@@ -122,15 +122,6 @@ test('mobile tags apply and cancel immediately without an apply button', async (
   await page.screenshot({path:'test-results/library-mobile.png',fullPage:true});
 });
 
-test('SQL download works', async ({request}) => {
-  const response = await request.get('/api/exports/sql?db=sqlite');
-  expect(response.headers()['content-disposition']).toContain('exercises-sqlite.sql');
-  const sql = await response.text();
-  expect(sql.match(/INSERT INTO exercises/g)).toHaveLength(1324);
-  expect(sql).toContain('instructions_fr');
-  expect((await request.get('/api/exports/sql?db=invalid')).status()).toBe(400);
-});
-
 test('first load does not fetch the dataset or animations', async ({page}) => {
   const urls: string[] = []; page.on('request',request=>urls.push(request.url()));
   await page.goto('/en/exercises');

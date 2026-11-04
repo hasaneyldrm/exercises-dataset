@@ -28,16 +28,15 @@ The production build uses Next.js Webpack for reproducible builds in restricted 
 1. Import this repository with Framework Preset **Next.js**, Root Directory `.` and Node.js **24.x**.
 2. Install using `pnpm install --frozen-lockfile`; Build Command `pnpm build`. Keep Next.js's default output directory; do not use static export.
 3. Set `NEXT_PUBLIC_SITE_URL` to your production HTTPS domain. `.env.example` lists the setting. Vercel's production domain is used as a fallback; localhost is only a local fallback.
-4. Deploy a Preview and verify `/zh/exercises?equipment=barbell`, the exercise detail drawer, images and `/api/exports/sql?db=sqlite`. Removed setup and standalone HTML routes must return HTTP 404.
+4. Deploy a Preview and verify `/zh/exercises?equipment=barbell`, the exercise detail drawer and images. Removed setup and standalone HTML routes must return HTTP 404.
 5. Preview deployments emit `noindex` and a disallow-all robots file. Verify production canonical/hreflang and sitemap after assigning the domain, then promote the verified deployment. Roll back using Vercel's prior deployment.
 
-`data/exercises.json` is traced into server functions and read once per warm process. Media are copied to `public` at build time and served as static assets, not imported into SSR functions. SQL exports stream from a Node.js Route Handler. Runtime does not write to the deployment filesystem. Check the actual Vercel account's deployment size, function and streaming limits in Preview; remote deployment has not been performed as part of the local refactor.
+`data/exercises.json` is traced into server functions and read once per warm process. Media are copied to `public` at build time and served as static assets, not imported into SSR functions. Runtime does not write to the deployment filesystem. Check the actual Vercel account's deployment size, function and streaming limits in Preview; remote deployment has not been performed as part of the local refactor.
 
 ## Routes and data
 
 - `/[locale]/exercises`: SSR list. Query keys: `q`, repeated `category`, `equipment`, `target`, `page`, `pageSize` (24/48/96), `sort` (name-asc/name-desc).
 - Exercise details open in a drawer from the list, preserving its URL and filters. IDs keep their leading zeros.
-- `/api/exports/sql?db=postgresql`: streaming download; also supports mysql/sqlite/mssql. This does not execute SQL or connect to a database.
 
 The SSR list uses real pagination, a native GET search form, and immediately applied multi-select tag links. Filters are grouped above the results; mobile tag rows scroll horizontally. There is no apply button, and tags also work without JavaScript. Exercise names use the `names` map for all ten locales, with an English fallback; `name` retains the original English source. Search matches both original and translated names. UI and 85 equipment/body/muscle labels are translated, with existing localized instructions. The non-English names were machine-translated using Google Translate and common Chinese fitness terms were reviewed. Translations require native-speaker editorial review before a formal multilingual release.
 
@@ -143,9 +142,8 @@ exercises-dataset/
 │   └── exercises.schema.json # JSON Schema (2020-12) describing every record
 ├── images/                  # 1,324 × 180×180 thumbnails  (© Gym visual)
 ├── videos/                  # 1,324 × 180×180 animation GIFs  (© Gym visual)
-├── src/app/                 # Next.js routes, layouts and SQL export endpoint
+├── src/app/                 # Next.js routes and layouts
 ├── src/features/exercises/  # Search, filters, media and detail drawer
-├── src/lib/exports/         # SQL generation and supported databases
 ├── messages/                # Localized UI messages
 ├── NOTICE.md                # Media attribution & license terms
 └── README.md
@@ -211,7 +209,7 @@ Each record in `data/exercises.json` follows this structure. A machine-readable 
 |---|---|---|
 | `id` | `string` | Unique numeric identifier (e.g. `"0001"`) |
 | `name` | `string` | Original English exercise name (e.g. `"3/4 sit-up"`) |
-| `names` | `object` | Localized names for `en`, `es`, `it`, `tr`, `ru`, `zh`, `hi`, `pl`, `ko`, `fr`; also included as JSON in SQL exports |
+| `names` | `object` | Localized names for `en`, `es`, `it`, `tr`, `ru`, `zh`, `hi`, `pl`, `ko`, `fr` |
 | `category` | `string` | Body part category (e.g. `"upper arms"`, `"chest"`, `"back"`) |
 | `body_part` | `string` | Same as `category` — body part targeted |
 | `equipment` | `string` | Required equipment (e.g. `"dumbbell"`, `"body weight"`) |
