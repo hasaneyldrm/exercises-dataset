@@ -1,0 +1,1156 @@
+{
+  "equipment": "Wall",
+  "slug": "wall",
+  "count": 25,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "728",
+      "slug": "doorway-chest-stretch",
+      "name": "Doorway Stretch",
+      "aliases": [
+        "Doorway Chest Stretch",
+        "Doorframe Pectoral Stretch",
+        "Doorway Pec Stretch"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.33,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "Stand in a doorway with both forearms on the frame and step one foot forward to stretch the chest and front shoulders.",
+      "instructions": [
+        "Stand in the middle of an open doorway with your feet close together and your weight even.",
+        "Raise both arms out to the sides with the elbows bent to about 90 degrees and the forearms upright.",
+        "Rest your forearms and hands against the door frame on each side, with the elbows at roughly shoulder height.",
+        "Step one foot forward through the doorway while your hands stay in place on the frame.",
+        "Keep your torso upright and let your chest move forward between your arms until you feel a stretch across the chest and front of the shoulders, then hold for 10 to 30 seconds with steady breathing.",
+        "Step the front foot back beside the other with your arms still resting on the frame, then repeat with the other foot leading."
+      ],
+      "video": "videos/doorway-chest-stretch.mp4",
+      "image": "images/doorway-chest-stretch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/doorway-chest-stretch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "138",
+      "slug": "dumbbell-superman",
+      "name": "Dumbbell Superman",
+      "aliases": [
+        "Weighted Superman",
+        "Loaded Superman",
+        "DB Superman",
+        "Weighted Superman Extension"
+      ],
+      "primaryMuscles": [
+        "Lower Back",
+        "Glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Wall"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A loaded version of the floor superman, lifting the chest, arms, and legs together while holding a dumbbell in each hand to train the lower back.",
+      "instructions": [
+        "Lie face-down on the floor with your legs straight, your feet against the wall, and arms extended overhead holding a light dumbbell in each hand.",
+        "Keep your head slightly above the floor and gaze straight down to keep the neck in line.",
+        "Brace your core and squeeze your glutes before starting the lift.",
+        "Lift your chest, arms, and straight legs off the floor together, raising the dumbbells overhead as your feet slide up along the wall.",
+        "Hold the top position for one to two seconds, squeezing your lower back and glutes hard.",
+        "Lower your chest, arms, and legs back down to the floor under control with your feet returning to the base of the wall, then reset before the next rep."
+      ],
+      "video": "videos/dumbbell-superman.mp4",
+      "image": "images/dumbbell-superman.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-superman",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "684",
+      "slug": "knee-to-wall-ankle-dorsiflexion-test",
+      "name": "Knee-to-Wall Test (weight-bearing ankle dorsiflexion lunge)",
+      "aliases": [
+        "Weight-Bearing Lunge Test",
+        "Ankle Dorsiflexion Knee-to-Wall Screen"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Tibialis"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.87,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A half-kneeling, heel-down knee-to-wall test for checking weight-bearing ankle dorsiflexion and comparing motion between sides.",
+      "instructions": [
+        "Kneel facing a wall with the other knee down, its lower leg extended behind you, and the working foot flat in front.",
+        "Point the working foot straight toward the wall, set it close to the wall, and rest both hands on the front thigh.",
+        "Keep your torso tall and align the front knee over the fourth and fifth toes with the whole foot planted.",
+        "Shift your hips forward slowly so the front knee travels over the toes and toward the wall without lifting the heel.",
+        "Stop at the farthest position you can control with the heel down, keeping the rear knee and foot relaxed on the floor.",
+        "Rock your hips back to the starting position, then repeat the forward reach with the same smooth, heel-down control."
+      ],
+      "video": "videos/knee-to-wall-ankle-dorsiflexion-test.mp4",
+      "image": "images/knee-to-wall-ankle-dorsiflexion-test.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "587",
+      "slug": "leg-swings",
+      "name": "Leg Swings",
+      "aliases": [
+        "Leg Swing",
+        "Standing Leg Swings",
+        "Wall Leg Swings"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A standing dynamic swing of one leg, using a wall for balance, to open the hips before running or lifting.",
+      "instructions": [
+        "Stand next to a wall and rest the nearer hand on it for balance, about chest to shoulder height.",
+        "Load the planted foot, unlock that knee a little, and keep the ribs stacked.",
+        "Let the free leg pendulum in the sagittal plane, first with a short arc.",
+        "Hold the trunk still so range comes from the hip joint rather than a lumbar rock.",
+        "Lengthen the arc only while the pelvis stays square and the planted foot stays quiet.",
+        "Complete the set on that side, then change stance legs."
+      ],
+      "video": "videos/leg-swings.mp4",
+      "image": "images/leg-swings.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/leg-swings",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "495",
+      "slug": "leg-swings-front-to-back",
+      "name": "Leg Swings (Front-to-Back)",
+      "aliases": [
+        "Front-to-Back Leg Swings",
+        "Forward and Backward Leg Swings",
+        "Sagittal Leg Swings"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A side-view front-to-back leg swing, one hand on a wall, taking the working hip through flexion and extension.",
+      "instructions": [
+        "Stand in profile next to a wall and place the inside hand on it for balance.",
+        "Shift onto the far stance leg with a soft knee and a quiet torso.",
+        "Swing the near leg forward from the hip, keeping it nearly straight without locking the knee.",
+        "Let the same leg swing back past the stance leg under control.",
+        "Keep the toes pointing forward and the pelvis from twisting.",
+        "Build range as the hip warms, then switch sides."
+      ],
+      "video": "videos/leg-swings-front-to-back.mp4",
+      "image": "images/leg-swings-front-to-back.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/leg-swings-front-to-back",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "572",
+      "slug": "medicine-ball-throw",
+      "name": "MB Throw",
+      "aliases": [
+        "Medicine Ball Throw",
+        "Med Ball Throw",
+        "Overhead MB Throw"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An overhead medicine-ball throw from a staggered stance, whipping the ball forward into a wall and catching the rebound.",
+      "instructions": [
+        "Stand in a staggered stance facing a wall, holding a medicine ball in both hands.",
+        "Brace the trunk and keep the eyes on the target.",
+        "Swing the ball overhead and bend the elbows so it sits behind the head.",
+        "Shift weight onto the back leg as you load the throw.",
+        "Keep the staggered stance and throw the ball by extending the hips, knees, and arms together.",
+        "Catch the rebound or reset, then repeat without collapsing the ribs."
+      ],
+      "video": "videos/medicine-ball-throw.mp4",
+      "image": "images/medicine-ball-throw.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/medicine-ball-throw",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "822",
+      "slug": "overhead-medicine-ball-throw-test",
+      "name": "Overhead Medicine Ball Throw",
+      "aliases": [
+        "Overhead Med Ball Wall Throw",
+        "Standing Overhead Med Ball Pass",
+        "Two-Hand Overhead Medicine Ball Throw"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing plyometric throw: load a medicine ball behind your head, throw it at a wall, and catch the rebound low.",
+      "instructions": [
+        "Stand facing a solid wall a few steps away with your feet staggered, one foot forward and one back, holding the medicine ball in both hands.",
+        "Raise the ball overhead and bring it behind your head with your elbows bent, leaning back slightly, abdominals braced and eyes on the wall.",
+        "Drive through the floor, shift your weight onto the planted front foot, extend your hips and knees, and swing both arms up and forward.",
+        "Release the ball toward the wall once your arms reach out in front of you, and let your arms follow through.",
+        "Let the ball rebound, then bend your knees and hips to gather it low in front of you.",
+        "Stand up with the ball, lift it overhead and back behind your head, and reset your staggered stance for the next throw."
+      ],
+      "video": "videos/overhead-medicine-ball-throw-test.mp4",
+      "image": "images/overhead-medicine-ball-throw-test.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/overhead-medicine-ball-throw-test",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "827",
+      "slug": "rotational-medicine-ball-throw",
+      "name": "Rotational Medicine Ball Throw",
+      "aliases": [
+        "Med Ball Rotational Wall Throw",
+        "Side Med Ball Scoop Toss",
+        "Rotational Med Ball Pass"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Adductors",
+        "Quadriceps",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.67,
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A standing, side-on medicine ball throw into a wall that builds rotational power through the hips, core and shoulders.",
+      "instructions": [
+        "Stand side-on to a solid wall, about 4 to 6 feet away, with your feet wider than shoulder-width apart and your knees bent.",
+        "Hold a light medicine ball in both hands low at the hip farthest from the wall, with long arms, a slight forward lean and your eyes on the wall.",
+        "Load by sitting into the hips and turning your torso a little away from the wall, keeping the ball close to your body.",
+        "Drive your hips toward the wall, let the torso and arms follow, and pivot on the back foot so the back heel lifts.",
+        "Extend both arms toward the wall and release the ball with both hands at about chest height, throwing through the wall rather than at it.",
+        "Catch the rebound with both hands, bring the ball back to the hip, and settle into the starting stance before the next rep. Switch sides after the set."
+      ],
+      "video": "videos/rotational-medicine-ball-throw.mp4",
+      "image": "images/rotational-medicine-ball-throw.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/rotational-medicine-ball-throw",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "828",
+      "slug": "seated-medicine-ball-chest-throw",
+      "name": "Seated Medicine Ball Throw",
+      "aliases": [
+        "Seated Med Ball Chest Pass",
+        "Seated Medicine Ball Put",
+        "Seated Chest Throw Test"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.08,
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Sit on a box facing a wall and throw a medicine ball at it with both hands from the chest, then retrieve it and repeat.",
+      "instructions": [
+        "Sit tall on a stable box facing the wall, with your feet flat on the floor and your knees bent to about 90 degrees.",
+        "Hold the medicine ball at chest height with both hands on its sides and your elbows bent.",
+        "Brace your core and push the ball forward off your chest, straightening both arms together.",
+        "Release the ball toward the wall at about chest height and finish with your arms extended in front of you and your torso upright.",
+        "Let the ball hit the wall and come back, then lean forward and pick it up with both hands near your feet.",
+        "Sit back upright and bring the ball to your chest, ready for the next throw."
+      ],
+      "video": "videos/seated-medicine-ball-chest-throw.mp4",
+      "image": "images/seated-medicine-ball-chest-throw.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-medicine-ball-chest-throw",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "762",
+      "slug": "side-to-side-leg-swings",
+      "name": "Side-to-Side Dynamic Leg Swings",
+      "aliases": [
+        "Lateral Leg Swings",
+        "Wall-Supported Lateral Leg Swings",
+        "Frontal-Plane Leg Swings"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.63,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A wall-supported dynamic leg swing that moves one leg out to the side and across the body to warm up the inner thighs and hips.",
+      "instructions": [
+        "Stand facing a wall about an arm's length away and place both palms flat on it at shoulder height, with a soft bend in the elbows.",
+        "Shift your weight onto one leg, keep that knee slightly bent, and lift the other foot just off the floor.",
+        "Stand upright with your core gently engaged, and point your pelvis straight at the wall so the motion originates in the hip joint itself.",
+        "Swing the working leg out to the side with a nearly straight knee, rising only as high as feels comfortable.",
+        "Let the leg drop and swing it across the front of the standing leg toward the other side, keeping a smooth, controlled rhythm, and build the range gradually over 10 to 15 swings.",
+        "Lower the foot to the floor, take your weight onto the other leg, and repeat the swings with the other side."
+      ],
+      "video": "videos/side-to-side-leg-swings.mp4",
+      "image": "images/side-to-side-leg-swings.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/side-to-side-leg-swings",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "547",
+      "slug": "standing-wall-shoulder-opening-stretch",
+      "name": "Standing Wall Shoulder Opening Stretch",
+      "aliases": [
+        "Wall Shoulder Stretch",
+        "Pec Wall Stretch",
+        "Wall Chest Opener Stretch"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Chest"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A one-arm wall stretch: the palm plants at shoulder height and the chest turns away so the front shoulder opens.",
+      "instructions": [
+        "Stand beside a wall, feet planted, spine tall.",
+        "Reach one arm straight out at shoulder height and plant that palm flat on the wall.",
+        "Keep the elbow locked and the planted shoulder down, not shrugged.",
+        "Rotate the chest away from the planted hand until the front of that shoulder and chest open.",
+        "Keep the free arm relaxed at the ribs and the feet still.",
+        "Hold, then switch arms."
+      ],
+      "video": "videos/standing-wall-shoulder-opening-stretch.mp4",
+      "image": "images/standing-wall-shoulder-opening-stretch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/standing-wall-shoulder-opening-stretch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "391",
+      "slug": "tibialis-raise",
+      "name": "Tibialis Raise",
+      "aliases": [
+        "Tib Raise",
+        "Shin Raise",
+        "Wall Tibialis Raise"
+      ],
+      "primaryMuscles": [
+        "Tibialis"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.04,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Wall-supported shin raise that lifts the toes toward the shin to load the tibialis anterior.",
+      "instructions": [
+        "Stand with your back against a wall and your heels flat on the floor.",
+        "Walk your feet a step forward so your body leans back slightly against the wall.",
+        "Brace lightly and keep your knees straight and your heels pinned to the floor.",
+        "Lift your toes and forefeet toward your shins as far as they will travel.",
+        "Pause at the top where the front of the shin is fully contracted.",
+        "Lower the toes back to the floor slowly under control and repeat."
+      ],
+      "video": "videos/tibialis-raise.mp4",
+      "image": "images/tibialis-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/tibialis-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "552",
+      "slug": "towel-doorframe-row",
+      "name": "Towel Doorframe Row",
+      "aliases": [
+        "Doorway Row",
+        "Towel Row",
+        "Door Row",
+        "Towel Door Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Trapezius",
+        "Forearms"
+      ],
+      "equipment": [
+        "Towel",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing row on a towel looped over a door: lean back, then pull the chest toward the fists.",
+      "instructions": [
+        "Loop a strong towel over the top of a closed door and grip one tail in each hand.",
+        "Walk the feet to the door base and lean back until the arms are long and the body is one line.",
+        "Brace the trunk so the hips do not sag.",
+        "Pull the chest toward the fists by driving the elbows back and squeezing the shoulder blades.",
+        "Lower until the arms are straight without losing the lean.",
+        "Repeat, keeping the feet planted and the towel taut."
+      ],
+      "video": "videos/towel-doorframe-row.mp4",
+      "image": "images/towel-doorframe-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/towel-doorframe-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "845",
+      "slug": "wall-angel-test",
+      "name": "Wall Angel Test",
+      "aliases": [
+        "Standing Wall Angels",
+        "Wall Angel Shoulder Mobility",
+        "Back-to-Wall Arm Slides"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.0,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A standing wall check of shoulder and upper-back mobility: slide both arms up from a W to overhead without losing contact.",
+      "instructions": [
+        "Stand with your feet about hip-width apart and your heels close to the base of the wall, then rest your buttocks, upper back and head against it.",
+        "Draw your belly button in, pull your ribs down and tuck your chin slightly so the back of your head touches the wall.",
+        "Bend your elbows and place your arms on the wall in a W: upper arms out to the sides near shoulder height, forearms vertical, elbows and the backs of your hands touching the wall.",
+        "Slide both arms up the wall at the same pace, keeping elbows and hands in contact, until your hands meet above your head.",
+        "Hold the top position briefly while your head, ribs and buttocks stay on the wall.",
+        "Slide your arms back down the same path to the W position and repeat."
+      ],
+      "video": "videos/wall-angel-test.mp4",
+      "image": "images/wall-angel-test.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wall-angel-test",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "401",
+      "slug": "wall-ball",
+      "name": "Wall Ball",
+      "aliases": [
+        "Wall Ball Shot",
+        "Wall Ball Shots",
+        "WB Shot"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Triceps",
+        "Calves"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.93,
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A front squat into an explosive overhead throw against a wall target, caught on the rebound and repeated.",
+      "instructions": [
+        "Stand about two feet from the wall with your feet shoulder-width apart and toes slightly turned out.",
+        "Hold the ball at chest height with the elbows tucked under it and your chest tall.",
+        "Squat down until your thighs are at least parallel, keeping the heels flat and the torso upright.",
+        "Drive up hard through the legs and use that momentum to launch the ball at the wall target.",
+        "Extend the arms fully at the top of the throw so the release comes from the whole body.",
+        "Catch the ball on the rebound and absorb it by dropping straight into the next squat."
+      ],
+      "video": "videos/wall-ball.mp4",
+      "image": "images/wall-ball.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wall-ball",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "783",
+      "slug": "wall-handstand-hold",
+      "name": "Wall Handstand Hold",
+      "aliases": [
+        "Back-to-Wall Handstand Hold",
+        "Wall-Supported Handstand Hold",
+        "Wall Handstand"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A static back-to-wall handstand: hands on the floor, arms locked, feet together on the wall and the body held in one straight line.",
+      "instructions": [
+        "Stand facing the wall, fold forward and place both hands flat on the floor about shoulder-width apart, fingers spread and pointing toward the wall.",
+        "Lock your elbows, press the floor away and shift your weight forward over your hands, pushing your shoulders up toward your ears.",
+        "Kick up with control, one leg after the other, until both feet rest against the wall.",
+        "Bring your legs together, straighten your knees and point your toes, then squeeze your glutes and brace your abdominals so your body forms one straight line from hands to feet.",
+        "Hold the position with your arms locked and your head between your arms, breathing steadily, for your target time.",
+        "Lower one foot at a time back to the floor with control, then stand up slowly before your next set."
+      ],
+      "video": "videos/wall-handstand-hold.mp4",
+      "image": "images/wall-handstand-hold.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wall-handstand-hold",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "846",
+      "slug": "wall-handstand-hold-test",
+      "name": "Wall Handstand Hold",
+      "aliases": [
+        "Chest-to-Wall Handstand Hold",
+        "Wall Handstand Endurance Test"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.42,
+      "met": 3.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A static chest-to-wall handstand: hands on the floor, feet resting on the wall, body held vertical and tight in one line.",
+      "instructions": [
+        "Begin with your toes pressed into the bottom of the wall, balls of the feet touching it, and place your palms on the ground roughly two steps away, in either a plank or an inverted-V position.",
+        "Walk your feet up the wall while stepping your hands toward it, until your chest and hips face the wall and your body is vertical.",
+        "Stack your shoulders over your wrists, spread your fingers, and lock your arms straight.",
+        "Press the floor away to keep your shoulders tall, and rest your feet on the wall with your legs straight and together.",
+        "Squeeze your glutes, tuck your ribs, and hold one straight line from wrists to toes while you breathe steadily for the target time.",
+        "Walk your hands away and lower your feet down the wall under control, then settle onto your knees."
+      ],
+      "video": "videos/wall-handstand-hold-test.mp4",
+      "image": "images/wall-handstand-hold-test.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wall-handstand-hold-test",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "784",
+      "slug": "wall-handstand-push-up",
+      "name": "Wall Handstand Push-Up",
+      "aliases": [
+        "Wall-Supported Handstand Push-Up",
+        "Wall HSPU",
+        "Back-to-Wall Handstand Push-Up"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core",
+        "Chest"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 4.77,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A strict bodyweight vertical press done upside down with the feet against a wall, lowering the head toward the floor and pressing back up.",
+      "instructions": [
+        "Place your hands flat on the floor, about shoulder-width apart, a short distance from the wall.",
+        "Kick up so both feet rest against the wall, with the legs straight and together.",
+        "Lock out your arms, squeeze your glutes, brace your core and point your toes so the body forms one straight line.",
+        "Bend your elbows and lower under control, letting the elbows track back while the head stays neutral.",
+        "Stop when your head is close to the floor, keeping both hands flat and your legs against the wall.",
+        "Press through the palms until your arms are straight again, then repeat or come down from the wall one leg at a time."
+      ],
+      "video": "videos/wall-handstand-push-up.mp4",
+      "image": "images/wall-handstand-push-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wall-handstand-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "847",
+      "slug": "wall-horizontal-adduction-shoulder-stretch",
+      "name": "Posterior Shoulder Flexibility (horizontal adduction against a wall)",
+      "aliases": [
+        "Wall Cross-Body Shoulder Stretch",
+        "Wall Posterior Capsule Stretch",
+        "Standing Wall Horizontal Adduction"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.5,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A standing cross-body stretch for the back of the shoulder, performed side-on to a wall with the shoulder blade kept back.",
+      "instructions": [
+        "Stand tall in a staggered stance with both feet flat, turned side-on to the wall so the non-working side is closest to it and the working shoulder is on the outer side.",
+        "Let both arms hang and draw the working shoulder blade back so it sits close to the wall.",
+        "Raise the working arm to about shoulder height and bring it across the front of your chest.",
+        "Rest the hand of the working arm over your other forearm near the wrist and ease the arm further across, keeping the shoulder blade drawn back.",
+        "Hold for 10 to 30 seconds, breathing steadily, and feel the stretch deep in the back of the shoulder.",
+        "Release the hold, lower both arms to your sides, and repeat before turning around to stretch the other side."
+      ],
+      "video": "videos/wall-horizontal-adduction-shoulder-stretch.mp4",
+      "image": "images/wall-horizontal-adduction-shoulder-stretch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wall-horizontal-adduction-shoulder-stretch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "811",
+      "slug": "wall-push-up",
+      "name": "Wall Push-Up",
+      "aliases": [
+        "Incline Wall Push-Up",
+        "Standing Wall Push-Up",
+        "Wall Press-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.73,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing push-up with both palms on a wall that trains the chest, shoulders and triceps at a low load, ideal for beginners.",
+      "instructions": [
+        "Stand facing a wall about an arm's length away, with your feet close together and flat on the floor.",
+        "Place both palms flat on the wall at shoulder height, about shoulder-width apart, with your fingers pointing up.",
+        "Lean onto your hands until your arms are straight and your body forms one line from head to heels, and brace your abs.",
+        "Bend your elbows slowly and lower your chest and face toward the wall, keeping that body line.",
+        "Stop when your head is close to the wall, without letting your hips dip toward it or drift back.",
+        "Drive your hands into the wall until your elbows are fully extended and you're back in the top position, then do the next rep in a slow, steady manner."
+      ],
+      "video": "videos/wall-push-up.mp4",
+      "image": "images/wall-push-up.webp",
+      "legacyIds": [
+        "0659"
+      ],
+      "url": "https://movekit.com/exercises/wall-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "848",
+      "slug": "wall-push-up-plus",
+      "name": "Wall Push-Up Plus (scapular stability)",
+      "aliases": [
+        "Wall Push-Up with Scapular Protraction",
+        "Wall Serratus Punch Push-Up",
+        "Scapular Wall Push-Up Plus"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.3,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing push-up against a wall that adds an extra press at the top to train shoulder blade control.",
+      "instructions": [
+        "Stand facing a wall with your feet about hip-width apart, far enough back that you have to lean forward to reach it.",
+        "Place both palms flat on the wall at about shoulder height and roughly shoulder width apart, with your arms straight.",
+        "Hold your body in one line from heels to head and keep both feet flat on the floor.",
+        "Bend your elbows and lean your chest and head toward the wall, moving slowly and under control.",
+        "Press through your palms until your elbows are straight, then push the wall away a little further so your shoulder blades spread apart without rounding your back.",
+        "Release the extra push, let your shoulder blades settle back, and return to the straight-arm starting position for the next repetition."
+      ],
+      "video": "videos/wall-push-up-plus.mp4",
+      "image": "images/wall-push-up-plus.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wall-push-up-plus",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "206",
+      "slug": "wall-sit",
+      "name": "Wall Sit",
+      "aliases": [
+        "Wall Squat",
+        "Wall Sits",
+        "Isometric Wall Sit"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "met": 3.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "An isometric squat hold against a wall that builds quad endurance and mental grit.",
+      "instructions": [
+        "Stand with your back flat against a smooth wall and your feet about two feet out from the wall.",
+        "Slide down the wall by bending the knees until your thighs are parallel to the floor.",
+        "Set your feet roughly shoulder-width apart with your knees stacked over your ankles.",
+        "Press your lower back firmly into the wall and rest your arms relaxed at your sides or out in front.",
+        "Hold the position with steady breathing as the quads burn, keeping the knees in line with the toes.",
+        "Stay in the hold for 30 to 60 seconds, then slowly slide back up the wall to stand."
+      ],
+      "video": "videos/wall-sit.mp4",
+      "image": "images/wall-sit.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wall-sit",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "785",
+      "slug": "wall-squat-with-ball",
+      "name": "Wall Squat with Ball",
+      "aliases": [
+        "Swiss Ball Wall Squat",
+        "Stability Ball Wall Squat",
+        "Exercise Ball Wall Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Stability Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.0,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A squat performed with a stability ball between your back and a wall, building the quadriceps and glutes.",
+      "instructions": [
+        "Stand with your back to a wall and place a stability ball between your lower back and the wall.",
+        "Walk your feet forward about a foot, hip-width apart with toes pointing forward, and put your hands on your hips.",
+        "Lean back into the ball with your legs nearly straight and your weight over your heels, and brace your abs.",
+        "Bend your knees and hips to squat down, letting the ball roll down the wall with you until your thighs are parallel to the floor.",
+        "Pause briefly at the bottom with your back pressed into the ball, your feet flat and your knees over your second toes.",
+        "Press through your heels, squeeze your glutes and straighten your hips and knees to roll back up to the start under control."
+      ],
+      "video": "videos/wall-squat-with-ball.mp4",
+      "image": "images/wall-squat-with-ball.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wall-squat-with-ball",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "849",
+      "slug": "wall-streamline-position-test",
+      "name": "Wall Streamline Position Test",
+      "aliases": [
+        "Wall Overhead Streamline Hold",
+        "Standing Streamline Shoulder Mobility Test",
+        "Back-to-Wall Overhead Reach Test"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.92,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A standing wall test where you raise both arms overhead against the wall and lower them to check overhead shoulder reach.",
+      "instructions": [
+        "Stand with your back against a wall, feet slightly apart, so your heels, hips, upper back and the back of your head touch it.",
+        "Raise both arms overhead beside your head, hands about shoulder width apart, and reach them back toward the wall.",
+        "Keep your ribs down and your lower back close to the wall, so the arms rise without an arch.",
+        "Lower both arms together in front of you, straight and level with each other, through shoulder height.",
+        "Continue down until your arms hang near your hips, angled slightly forward with the palms open.",
+        "Raise both arms back up through shoulder height to the overhead position while your body stays against the wall."
+      ],
+      "video": "videos/wall-streamline-position-test.mp4",
+      "image": "images/wall-streamline-position-test.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wall-streamline-position-test",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "786",
+      "slug": "wall-walk",
+      "name": "Wall Walk",
+      "aliases": [
+        "Wall Walks",
+        "Handstand Wall Walk",
+        "Wall Climb"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Chest",
+        "Core",
+        "Glutes",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.29,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bodyweight inverted push that walks the feet up a wall and the hands in toward it, loading the shoulders and trunk.",
+      "instructions": [
+        "Face the floor with the balls of your feet against the base of the wall and your hands flat on the floor beside your chest.",
+        "Press up into a high plank with straight arms and your body in one straight line from head to heels.",
+        "Walk one foot up the wall, then the other, and start stepping your hands in small steps toward the wall.",
+        "Keep walking until your body is close to vertical, with your chest facing the wall, your legs together and your feet high on the wall.",
+        "Pause briefly, then walk your hands back out in small steps while your feet walk down the wall, keeping your trunk braced.",
+        "Return to the high plank with your feet at the base of the wall, then lower your chest toward the floor under control to finish the repetition."
+      ],
+      "video": "videos/wall-walk.mp4",
+      "image": "images/wall-walk.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wall-walk",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

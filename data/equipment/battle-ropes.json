@@ -1,0 +1,64 @@
+{
+  "equipment": "Battle Ropes",
+  "slug": "battle-ropes",
+  "count": 1,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "224",
+      "slug": "battle-ropes",
+      "name": "Battle Ropes",
+      "aliases": [
+        "Battle Rope",
+        "Battling Ropes",
+        "Rope Waves"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Trapezius",
+        "Glutes",
+        "Quadriceps",
+        "Triceps"
+      ],
+      "equipment": [
+        "Battle Ropes"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.8,
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Anchored rope waves driven from an athletic stance, holding vigorous intensity while arms, trunk and hips all work.",
+      "instructions": [
+        "Anchor the rope at its midpoint and take one end in each hand.",
+        "Stand facing the anchor with feet hip to shoulder width and knees softly bent.",
+        "Hinge slightly at the hips, brace your trunk and let your arms hang ready.",
+        "Drive both hands up and down together to send continuous waves down the rope.",
+        "Keep the wave alive for the full work interval instead of pausing between reps.",
+        "Set the rope down and recover actively before the next interval starts."
+      ],
+      "video": "videos/battle-ropes.mp4",
+      "image": "images/battle-ropes.webp",
+      "legacyIds": [
+        "0128"
+      ],
+      "url": "https://movekit.com/exercises/battle-ropes",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

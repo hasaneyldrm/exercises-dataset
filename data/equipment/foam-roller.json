@@ -1,0 +1,56 @@
+{
+  "equipment": "Foam Roller",
+  "slug": "foam-roller",
+  "count": 1,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "551",
+      "slug": "thoracic-extension-over-foam-roller",
+      "name": "Thoracic Extension over Foam Roller",
+      "aliases": [
+        "Foam Roller Thoracic Extension",
+        "T-Spine Extension on Foam Roller",
+        "Foam Roller Thoracic Mobilization",
+        "Upper Back Extension over Roller"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Foam Roller"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10.04,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A supine mid-back opener: the roller sits under the shoulder blades and the upper spine extends over it, hips down.",
+      "instructions": [
+        "Sit on the floor with knees bent and a foam roller behind you, then lie back so it sits across the mid back.",
+        "Cross the arms over the chest and keep both feet flat.",
+        "Press the hips into the floor and keep them there for the whole drill.",
+        "Slowly let the upper spine extend back over the roller, chest opening.",
+        "Return the torso to the starting angle without sitting all the way up.",
+        "Repeat, then shift the roller a little up or down the mid back if you need another segment."
+      ],
+      "video": "videos/thoracic-extension-over-foam-roller.mp4",
+      "image": "images/thoracic-extension-over-foam-roller.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/thoracic-extension-over-foam-roller",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

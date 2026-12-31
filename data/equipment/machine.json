@@ -1,0 +1,4197 @@
+{
+  "equipment": "Machine",
+  "slug": "machine",
+  "count": 93,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "207",
+      "slug": "arc-trainer",
+      "name": "Arc Trainer",
+      "aliases": [
+        "Arc Machine",
+        "Cybex Arc Trainer",
+        "Standing Arc Trainer",
+        "Arc Trainer Machine"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "met": 7.0,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Standing arc-motion cardio where a long, low-impact stride and adjustable incline load the quads and glutes.",
+      "instructions": [
+        "Step onto the footplates with your feet flat and grip a moving upright handle in each hand.",
+        "Set the incline for your target: low to bias calves, glutes and hamstrings, high to bias quads.",
+        "Dial resistance in separately from incline so effort and muscle emphasis stay independent.",
+        "Press one foot down and back along the arc while the opposite plate rises into position.",
+        "Keep your torso tall and let the legs set the rhythm instead of pulling on the bar.",
+        "Wind resistance down for the last minute, then step off once the plates have stopped."
+      ],
+      "video": "videos/arc-trainer.mp4",
+      "image": "images/arc-trainer.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/arc-trainer",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "209",
+      "slug": "assault-bike",
+      "name": "Assault Bike",
+      "aliases": [
+        "Air Bike",
+        "Fan Bike",
+        "Echo Bike",
+        "Air Assault Bike"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "met": 8.0,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Seated fan-bike conditioning where pedals and moving arm bars work together and the fan answers every watt you add.",
+      "instructions": [
+        "Set the saddle so your knee stays slightly bent at the bottom of the pedal stroke.",
+        "Sit leaning forward, take the arm bars at chest height and brace your trunk.",
+        "Start pedaling smoothly and let the fan build resistance before you add effort.",
+        "Push one arm bar away as you pull the other back, matched to the pedal rhythm.",
+        "Hold your target output rather than a fixed resistance, since the fan answers your pace.",
+        "Spin down against light effort for a minute, then release the bars and step off."
+      ],
+      "video": "videos/assault-bike.mp4",
+      "image": "images/assault-bike.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/assault-bike",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "709",
+      "slug": "assisted-dip-machine",
+      "name": "Assisted Dip Machine",
+      "aliases": [
+        "Machine Assisted Dip",
+        "Kneeling Assisted Dip",
+        "Assisted Dips"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.03,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A kneeling dip on an assist machine: press between parallel handles while the weight stack offsets part of your bodyweight.",
+      "instructions": [
+        "Set the weight stack to an assistance level that lets you finish every repetition with control, then stand on the foot platform between the handles.",
+        "Grip both parallel handles, then place one knee and then the other on the knee pad, with your shins behind you and your feet off the floor.",
+        "Straighten your arms to hold yourself up, lean the torso slightly forward, and set your shoulders down and back with your elbows close to your sides.",
+        "Bend your elbows and lower your body in a controlled way, letting the torso tip forward, until your upper and lower arms form about a right angle.",
+        "Press through both hands to push the body back up until your arms are almost straight, keeping a small bend in the elbows at the top.",
+        "Repeat for the planned repetitions, then step back onto the foot platform one foot at a time and release the handles."
+      ],
+      "video": "videos/assisted-dip-machine.mp4",
+      "image": "images/assisted-dip-machine.webp",
+      "legacyIds": [
+        "0009",
+        "0019"
+      ],
+      "url": "https://movekit.com/exercises/assisted-dip-machine",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "227",
+      "slug": "belt-squat",
+      "name": "Belt Squat",
+      "aliases": [
+        "Hip Belt Squat",
+        "Belt Squat Machine"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A squat loaded through a hip belt on a machine, so the weight pulls at the hips instead of sitting on the spine.",
+      "instructions": [
+        "Fasten the hip belt around your pelvis and attach it to the machine.",
+        "Stand on the platform so the attachment point sits directly between your feet.",
+        "Set your feet at about shoulder width with the toes turned out slightly.",
+        "Take the weight, release the safeties and hold the frame lightly for balance.",
+        "Lower your hips down and back until your thighs reach roughly parallel.",
+        "Drive through your whole foot to stand tall and repeat."
+      ],
+      "video": "videos/belt-squat.mp4",
+      "image": "images/belt-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/belt-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "242",
+      "slug": "cable-single-leg-laying-leg-curl",
+      "name": "Machine Single Leg Lying Leg Curl",
+      "aliases": [
+        "Single-Leg Lying Machine Leg Curl",
+        "Single-Leg Machine Leg Curl",
+        "Unilateral Lying Machine Leg Curl",
+        "Prone Single-Leg Machine Leg Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Calves"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 11.67,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "Prone single leg curl on a lying leg curl machine with a padded roller that isolates one hamstring at a time.",
+      "instructions": [
+        "Adjust the machine's padded roller to sit against the working lower leg just above the heel.",
+        "Lie face down on the machine's bench with your knees at the edge.",
+        "Extend both legs and grip the machine's front handles for stability.",
+        "Brace your abs and press your hips into the bench.",
+        "Curl the working heel toward your glutes by bending only at the knee.",
+        "Pause at the top, lower under control, then finish the set and swap legs."
+      ],
+      "video": "videos/cable-single-leg-laying-leg-curl.mp4",
+      "image": "images/cable-single-leg-laying-leg-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-single-leg-laying-leg-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "679",
+      "slug": "calf-raise-seated",
+      "name": "Machine Seated Calf Raise",
+      "aliases": [
+        "Seated Calf Raise Machine",
+        "Plate-Loaded Seated Calf Machine"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.0,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A plate-loaded seated calf raise that plantarflexes the ankle with the knees bent, biasing the soleus.",
+      "instructions": [
+        "Sit on the seated calf machine and place the balls of your feet on the platform with your heels hanging off.",
+        "Set the thigh pad just above the knees and rest your hands on the pad or handles.",
+        "Release the safety and lower your heels back to the starting position with your forefeet on the platform.",
+        "Press through the balls of your feet to raise the heels as high as the ankles allow.",
+        "Pause briefly at the top without rolling onto the toes.",
+        "Lower under control back to the starting position and repeat."
+      ],
+      "video": "videos/calf-raise-seated.mp4",
+      "image": "images/calf-raise-seated.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/calf-raise-seated",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "246",
+      "slug": "chest-supported-t-bar-row",
+      "name": "Chest-Supported T-Bar Row",
+      "aliases": [
+        "Prone T-Bar Row",
+        "Lying T-Bar Row",
+        "Chest-Supported T-Bar Row Machine"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.03,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A plate-loaded T-bar row taken from a prone chest pad, so the mid back and lats pull without a free hinge.",
+      "instructions": [
+        "Load plates onto the T-bar row post and set the chest pad height.",
+        "Lie chest down on the pad with your feet flat on the platform.",
+        "Take the handles with a neutral or overhand grip and straighten your arms.",
+        "Brace your abdominals and pull your shoulder blades together.",
+        "Row the handles back until your elbows pass the line of your torso.",
+        "Lower the load under control to a full stretch and repeat."
+      ],
+      "video": "videos/chest-supported-t-bar-row.mp4",
+      "image": "images/chest-supported-t-bar-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/chest-supported-t-bar-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "259",
+      "slug": "decline-machine-chest-press",
+      "name": "Decline Machine Chest Press",
+      "aliases": [
+        "Decline Chest Press Machine",
+        "Machine Decline Press",
+        "Decline Chest Machine",
+        "Seated Decline Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Seated machine press on an upward and forward path that loads the lower chest without a decline bench or a spotter.",
+      "instructions": [
+        "Set the seat height so the handles line up with your lower chest and load the machine.",
+        "Sit back with your whole spine against the pad and fasten the seat belt if the machine has one.",
+        "Take a handle in each hand with an overhand grip and set your shoulder blades back and down.",
+        "Press the handles up and away from your chest until your elbows are almost straight.",
+        "Stop just short of locking out and hold the chest contraction briefly.",
+        "Return the handles slowly until you feel a stretch across the chest, then repeat."
+      ],
+      "video": "videos/decline-machine-chest-press.mp4",
+      "image": "images/decline-machine-chest-press.webp",
+      "legacyIds": [
+        "1300"
+      ],
+      "url": "https://movekit.com/exercises/decline-machine-chest-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "273",
+      "slug": "elliptical",
+      "name": "Elliptical",
+      "aliases": [
+        "Elliptical Trainer",
+        "Elliptical Machine",
+        "Stationary Elliptical"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.97,
+      "met": 7.0,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Standing cardio on linked pedals and moving handlebars, where the feet never leave the platform and the ramp sets emphasis.",
+      "instructions": [
+        "Step onto the pedals one foot at a time and hold the moving handlebars.",
+        "Set the ramp angle: lower to bias the quads, higher to bring in glutes and hamstrings.",
+        "Choose a resistance you can hold for the planned duration.",
+        "Press through the whole foot and keep it in contact with the pedal throughout.",
+        "Push and pull the handlebars in time with your legs and stand tall.",
+        "Ease the resistance off at the end, let the pedals slow, then step down."
+      ],
+      "video": "videos/elliptical.mp4",
+      "image": "images/elliptical.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/elliptical",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "281",
+      "slug": "glute-kickback-machine",
+      "name": "Glute Kickback Machine",
+      "aliases": [
+        "Kneeling Machine Glute Kickback",
+        "Machine Glute Kickback",
+        "Kneeling Glute Kickback Machine",
+        "Glute Kickback Station"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "Kneeling kickback machine that loads single leg hip extension with the torso against a pad and the other knee supported.",
+      "instructions": [
+        "Set the pad and roller positions to match your height.",
+        "Face the machine and hold the handles with your torso against the pad.",
+        "Rest your nonworking knee on the support pad and place the heel of your working foot against the padded roller.",
+        "Brace your abs and keep your hips square to the frame.",
+        "Drive the leg back by squeezing the glute, stopping before the lower back arches.",
+        "Return under control to the start, finish the set, then swap legs."
+      ],
+      "video": "videos/glute-kickback-machine.mp4",
+      "image": "images/glute-kickback-machine.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/glute-kickback-machine",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "735",
+      "slug": "hack-squat-machine-good-morning",
+      "name": "Hack Squat Machine Good Morning",
+      "aliases": [
+        "Hack Squat Good Morning",
+        "Reverse Hack Squat Good Morning",
+        "Hack Machine Good Morning"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.5,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A machine-guided hip hinge on the hack squat station that loads the hamstrings and glutes while the sled fixes the path.",
+      "instructions": [
+        "Set a light load on the sled, or leave it unloaded, and place your feet on the platform about hip width apart.",
+        "Face the backrest with your chest against it and your shoulders against the pads, then take a light grip on the handles with both hands.",
+        "Unlock your knees to a small bend, brace your core and keep your back flat.",
+        "Push your hips back so your torso folds forward at the hips, keeping the knee bend small and constant.",
+        "Lower until you feel a strong stretch in the hamstrings while your back stays flat, then pause briefly without relaxing into the machine.",
+        "Drive your hips forward to bring your torso back against the backrest, squeeze your glutes at the top and repeat."
+      ],
+      "video": "videos/hack-squat-machine-good-morning.mp4",
+      "image": "images/hack-squat-machine-good-morning.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hack-squat-machine-good-morning",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "282",
+      "slug": "hammer-strength-high-row",
+      "name": "Hammer Strength High Row",
+      "aliases": [
+        "HS High Row",
+        "High Row Machine",
+        "Plate-Loaded High Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Biceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.0,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A plate-loaded machine row pulled from a high anchor, driving the elbows down and back to work the lats.",
+      "instructions": [
+        "Load plates on both weight horns and set the seat so the handles sit above your shoulders.",
+        "Sit down, press your chest into the pad and settle your thighs under the pads.",
+        "Reach up and grasp both angled handles with a neutral grip (palms facing inward).",
+        "Depress your shoulder blades before the weight starts moving.",
+        "Pull the handles down and back until your elbows pass your torso.",
+        "Return to full arm extension under control and repeat."
+      ],
+      "video": "videos/hammer-strength-high-row.mp4",
+      "image": "images/hammer-strength-high-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hammer-strength-high-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "607",
+      "slug": "hammer-strength-iso-lateral-bench-press",
+      "name": "Iso-Lateral Bench Press (Hammer Strength)",
+      "aliases": [
+        "Hammer Strength Flat Chest Press",
+        "Plate-Loaded Iso-Lateral Flat Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated machine chest press: push both handles forward from chest height while your back stays on the pad.",
+      "instructions": [
+        "Adjust the seat so the handles sit level with your mid chest, then sit with your back flat against the pad.",
+        "Plant both feet flat on the floor, keep your head against the pad and hold your torso upright.",
+        "Grip one handle in each hand with your hands beside your chest and your elbows bent, and set your shoulders back and down.",
+        "Press both handles forward together until your arms are almost straight, stopping before your elbows lock.",
+        "Hold the end position for a moment while your back and head stay on the pad.",
+        "Bring the handles back with control until your hands return to chest level, then start the next repetition."
+      ],
+      "video": "videos/hammer-strength-iso-lateral-bench-press.mp4",
+      "image": "images/hammer-strength-iso-lateral-bench-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hammer-strength-iso-lateral-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "283",
+      "slug": "hammer-strength-iso-lateral-row",
+      "name": "Hammer Strength Iso-Lateral Row",
+      "aliases": [
+        "HS Iso-Lateral Row",
+        "Iso-Lateral Row Machine",
+        "Plate-Loaded Iso-Lateral Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Biceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A chest-supported plate-loaded row with independent arms, pulling horizontally into the lats and mid back.",
+      "instructions": [
+        "Load both weight horns and set the seat so the handles line up with your chest.",
+        "Sit with your chest firmly against the pad and your feet braced on the machine's raised foot supports.",
+        "Take a handle in each hand with your arms fully extended.",
+        "Draw your shoulder blades back and down to start the pull.",
+        "Row both handles toward your ribs until your elbows pass your torso.",
+        "Extend your arms slowly back to the stretched position and repeat."
+      ],
+      "video": "videos/hammer-strength-iso-lateral-row.mp4",
+      "image": "images/hammer-strength-iso-lateral-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hammer-strength-iso-lateral-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "608",
+      "slug": "hammer-strength-single-arm-high-row",
+      "name": "Single-Arm Hammer Strength High Row",
+      "aliases": [
+        "One-Arm Hammer Strength High Row",
+        "Unilateral Plate-Loaded High Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A seated plate-loaded high row where one arm pulls the handle down and back while the other hand holds the frame.",
+      "instructions": [
+        "Adjust the seat and pads, then sit upright with your feet flat on the floor and your torso supported by the pad.",
+        "Hold the handle on the pad frame with the non-working hand to keep your body steady.",
+        "Grip the pulling handle with the working hand, with the arm raised and reaching up and forward, elbow slightly bent.",
+        "Set your shoulder back and down, then drive the elbow down and back so the handle comes toward shoulder height.",
+        "Pause briefly with the elbow drawn back and the back muscles tight, keeping your torso upright.",
+        "Let the handle rise back to the start under control until the arm reaches up again, then finish your reps and switch sides."
+      ],
+      "video": "videos/hammer-strength-single-arm-high-row.mp4",
+      "image": "images/hammer-strength-single-arm-high-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hammer-strength-single-arm-high-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "609",
+      "slug": "hammer-strength-single-arm-iso-lateral-row",
+      "name": "Single-Arm Hammer Strength Iso-Lateral Row",
+      "aliases": [
+        "One-Arm Hammer Strength Iso-Lateral Row",
+        "Unilateral Iso-Lateral Machine Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "Train one side at a time on a chest-supported, plate-loaded row that targets the lats and mid-back with a guided pulling path.",
+      "instructions": [
+        "Load the machine, adjust the seat, and sit with your chest against the pad and both feet on the platforms.",
+        "Hold the moving handle with your working hand and the bent grip beside the chest pad with your other hand.",
+        "Extend the working arm forward, brace your trunk, and set your shoulders level without lifting your chest off the pad.",
+        "Pull the handle toward the side of your ribs by driving the working elbow back, keeping your torso and the other arm still.",
+        "Pause briefly with the handle in front of your torso, your wrist straight and your working shoulder down.",
+        "Return along the same path until the working arm is extended, finish the set, and repeat on the other side."
+      ],
+      "video": "videos/hammer-strength-single-arm-iso-lateral-row.mp4",
+      "image": "images/hammer-strength-single-arm-iso-lateral-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hammer-strength-single-arm-iso-lateral-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "701",
+      "slug": "horizontal-calf-extension-machine",
+      "name": "Horizontal Calf Extension Machine",
+      "aliases": [
+        "Horizontal Machine Calf Press",
+        "Seated Straight-Leg Calf Press Machine",
+        "Horizontal Calf Raise Machine"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.73,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated machine calf exercise: push a foot pad away with both ankles, then return to a calf stretch.",
+      "instructions": [
+        "Sit back against the pad, set the seat so the balls of both feet rest on the foot pad, and hold the handles at the sides of the seat.",
+        "Place your feet side by side and extend your legs so the knees are almost straight, with your torso upright against the back pad.",
+        "Let the weight draw your toes back until you feel a stretch through both calves.",
+        "Push the foot pad away by extending both ankles, keeping your knees still and your hands on the handles.",
+        "Continue until your ankles are fully extended and your toes point away from you.",
+        "Bend your ankles slowly to bring the pad back to the stretch position, then repeat."
+      ],
+      "video": "videos/horizontal-calf-extension-machine.mp4",
+      "image": "images/horizontal-calf-extension-machine.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/horizontal-calf-extension-machine",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "291",
+      "slug": "horizontal-leg-press-calf-press",
+      "name": "Calf Press",
+      "aliases": [
+        "Horizontal Leg Press Calf Press",
+        "Horizontal Calf Press",
+        "Leg Press Toe Press"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.13,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A plantar flexion press on a horizontal leg press, pressing through the balls of the feet to move the seat carriage.",
+      "instructions": [
+        "Load the machine and sit with your back flat against the pad.",
+        "Set the seat so you can reach the footplate with your knees slightly bent.",
+        "With the carriage at its resting stop, set the balls of both feet low on the footplate with your heels hanging free.",
+        "Keep your knees slightly bent and lower your heels under control while keeping the balls of your feet on the footplate.",
+        "Push the seat carriage back by extending your ankles and squeeze at the top.",
+        "After the final rep, return the carriage under control to its resting position and let the weight stack settle before stepping out."
+      ],
+      "video": "videos/horizontal-leg-press-calf-press.mp4",
+      "image": "images/horizontal-leg-press-calf-press.webp",
+      "legacyIds": [
+        "2289"
+      ],
+      "url": "https://movekit.com/exercises/horizontal-leg-press-calf-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "292",
+      "slug": "incline-machine-chest-press",
+      "name": "Incline Machine Chest Press",
+      "aliases": [
+        "Incline Chest Press Machine",
+        "Machine Incline Press",
+        "Incline Chest Machine",
+        "Seated Incline Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Seated machine press on an upward path that loads the upper chest along a fixed, guided arc.",
+      "instructions": [
+        "Adjust the seat so the handles sit just below shoulder height and load the machine.",
+        "Sit back against the pad with your feet planted and your hips square in the seat.",
+        "Grip the handles with palms facing forward and set your shoulder blades down and back.",
+        "Exhale and press the handles up and forward until your elbows are nearly straight.",
+        "Hold the top position briefly without locking the elbows out hard.",
+        "Lower the handles under control until your chest feels a stretch, then repeat."
+      ],
+      "video": "videos/incline-machine-chest-press.mp4",
+      "image": "images/incline-machine-chest-press.webp",
+      "legacyIds": [
+        "1299"
+      ],
+      "url": "https://movekit.com/exercises/incline-machine-chest-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "293",
+      "slug": "incline-treadmill-walk",
+      "name": "Incline Treadmill Walk",
+      "aliases": [
+        "Treadmill Incline Walk",
+        "Uphill Treadmill Walk",
+        "Incline Walking"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "met": 4.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Uphill walking on a treadmill, where the grade does the work and the glutes and quads take a longer, steadier load.",
+      "instructions": [
+        "Straddle the belt, start the treadmill and step on once it is moving slowly.",
+        "Set a walking speed you can hold comfortably before touching the incline.",
+        "Raise the grade in stages until the effort feels sustained but conversational.",
+        "Stand tall with your hips under your shoulders and take normal length steps.",
+        "Hold the front handrails with both hands, keeping your arms extended forward.",
+        "Lower the incline first, then the speed, and walk flat until breathing settles."
+      ],
+      "video": "videos/incline-treadmill-walk.mp4",
+      "image": "images/incline-treadmill-walk.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/incline-treadmill-walk",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "294",
+      "slug": "indoor-cycling-spin",
+      "name": "Indoor Cycling (Spin Bike)",
+      "aliases": [
+        "Spin Bike",
+        "Spin Class",
+        "Indoor Cycling",
+        "Stationary Spin Bike"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.07,
+      "met": 7.0,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Seated riding on a weighted-flywheel spin bike, the most programmable low-impact cardio pattern in a gym.",
+      "instructions": [
+        "Set the saddle level with the top of your hip bone while standing beside the bike.",
+        "Adjust the handlebars so you can reach them with a small bend in the elbows.",
+        "Clip or strap in and start pedalling against light resistance.",
+        "Keep your hips quiet in the saddle and your shoulders relaxed.",
+        "Add resistance until your cadence settles at the effort you are targeting.",
+        "Reduce resistance and spin easy for a few minutes before stepping off."
+      ],
+      "video": "videos/indoor-cycling-spin.mp4",
+      "image": "images/indoor-cycling-spin.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/indoor-cycling-spin",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "749",
+      "slug": "leg-curl-machine-hip-thrust",
+      "name": "Leg Curl Machine Hip Thrust",
+      "aliases": [
+        "Hamstring Curl Machine Hip Thrust",
+        "Leg Curl Pad Hip Thrust",
+        "Machine Leg Curl Hip Thrust"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A glute-focused hip thrust done on a selectorized leg curl machine, with the pad across your hips and both feet planted.",
+      "instructions": [
+        "Sit on the machine with your upper back against the backrest and set the pad across the top of your hips.",
+        "Place both feet flat on the floor about shoulder-width apart, far enough forward that your knees stay bent when your hips are high.",
+        "Rest both hands on top of the pad to keep it steady, tuck your chin and keep your ribs down.",
+        "Press through your heels and drive your hips up until your torso and thighs form one straight line.",
+        "Squeeze your glutes at the top for a brief moment without arching your lower back.",
+        "Lower your hips under control back to the starting position, keeping both feet flat, then repeat."
+      ],
+      "video": "videos/leg-curl-machine-hip-thrust.mp4",
+      "image": "images/leg-curl-machine-hip-thrust.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/leg-curl-machine-hip-thrust",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "581",
+      "slug": "leg-press-calf-raise",
+      "name": "Leg Press Calf Raise",
+      "aliases": [
+        "Leg Press Calf Raises",
+        "Calf Raise in the Leg Press"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A machine calf raise performed in a leg press, pressing the balls of the feet against a fixed footplate to drive the seat back while the knees stay steady.",
+      "instructions": [
+        "Load the leg press with a weight you can control through a comfortable ankle range and take a seat.",
+        "Set the seat so your hips stay down and your lower back stays supported against the pad.",
+        "With the seat at rest, place the balls of your feet about shoulder-width apart on the lower edge of the footplate so your heels hang free.",
+        "Grip the side handles and press the seat back until your legs are nearly straight, keeping a slight bend in your knees.",
+        "Keep the balls of your feet planted and lower your heels slightly into a comfortable calf stretch without bouncing.",
+        "Press against the fixed platform by extending the ankles to move the seat and backrest away, pause at the top, then repeat for the desired number of repetitions."
+      ],
+      "video": "videos/leg-press-calf-raise.mp4",
+      "image": "images/leg-press-calf-raise.webp",
+      "legacyIds": [
+        "1391"
+      ],
+      "url": "https://movekit.com/exercises/leg-press-calf-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "613",
+      "slug": "lever-incline-single-arm-chest-press",
+      "name": "Lever Incline Single Arm Chest Press",
+      "aliases": [
+        "Single-Arm Plate-Loaded Incline Chest Press",
+        "One-Arm Lever Incline Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.07,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A plate-loaded incline machine press where one arm drives the lever while the other hand stays put and the torso stays square.",
+      "instructions": [
+        "Set the seat so the handle starts level with your upper chest, then sit with your head, back and hips against the pad and your feet on the floor.",
+        "Grip one handle with a firm overhand grip, elbow bent and hand near shoulder height, and keep your other hand resting on its own handle.",
+        "Keep both shoulders level against the pad and brace your torso so it does not turn toward the working side.",
+        "Press the handle up and forward along the machine's path until the arm is almost fully extended, keeping a slight bend in the elbow.",
+        "Pause briefly at the top, then lower the handle slowly while the other hand and your torso stay still.",
+        "Bring the handle back to the start until you feel a stretch across the chest, finish your reps, then switch to the other side."
+      ],
+      "video": "videos/lever-incline-single-arm-chest-press.mp4",
+      "image": "images/lever-incline-single-arm-chest-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/lever-incline-single-arm-chest-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "496",
+      "slug": "lever-lateral-wide-pulldown",
+      "name": "Lever Lateral Wide Pulldown",
+      "aliases": [
+        "Lever Wide Pulldown",
+        "Plate-Loaded Wide Pulldown",
+        "Iso-Lateral Wide Pulldown",
+        "Wide Grip Lever Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 2.93,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A seated plate-loaded wide pulldown on independent lever arms, pulling from overhead into the lats.",
+      "instructions": [
+        "Sit on the machine and set the thigh pads so the hips stay planted.",
+        "Grip the wide handles overhead with a secure overhand grip.",
+        "Sit tall with the chest up and both feet flat.",
+        "Pull the handles down by driving the elbows toward the ribs.",
+        "Pause when the elbows are about in line with the torso.",
+        "Return the arms to full overhead reach without shrugging the traps up."
+      ],
+      "video": "videos/lever-lateral-wide-pulldown.mp4",
+      "image": "images/lever-lateral-wide-pulldown.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/lever-lateral-wide-pulldown",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "614",
+      "slug": "lever-lying-chest-press-plate-loaded",
+      "name": "Lever Lying Chest Press (plate loaded)",
+      "aliases": [
+        "Plate-Loaded Lying Chest Press",
+        "Flat Plate-Loaded Lever Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.53,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A plate-loaded lever press performed lying flat, driving two handles up from the chest to train the chest with a supported torso.",
+      "instructions": [
+        "Lie back on the machine's flat pad with your head, upper back and hips supported, and place both feet flat on the floor on either side of the bench.",
+        "Take hold of both handles with straight wrists, so the handles start beside your chest and your elbows are bent just below shoulder height.",
+        "Set your shoulder blades against the pad and keep your hips down before the first rep.",
+        "Press both handles up and away from your chest together until your arms are nearly straight and the handles sit over your chest.",
+        "Pause briefly at the top without locking your elbows, keeping your shoulders on the pad.",
+        "Lower the handles back along the same path under control until your elbows are bent beside your chest again, then repeat."
+      ],
+      "video": "videos/lever-lying-chest-press-plate-loaded.mp4",
+      "image": "images/lever-lying-chest-press-plate-loaded.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/lever-lying-chest-press-plate-loaded",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "615",
+      "slug": "lever-romanian-deadlift-plate-loaded",
+      "name": "Machine Romanian Deadlift (plate-loaded lever)",
+      "aliases": [
+        "Plate-Loaded Lever RDL",
+        "Standing Machine Lever Romanian Deadlift"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Adductors",
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.08,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A standing hip hinge on a plate-loaded lever machine that trains the hamstrings and glutes along a fixed, guided path.",
+      "instructions": [
+        "Load equal plates on both weight horns, then stand on the floor at the end of the machine facing it, feet hip-width apart, between the two handles.",
+        "Hinge forward with a slight knee bend and take one handle in each hand at the sides of your legs, arms straight and back flat.",
+        "Brace your core and drive your hips forward to stand fully upright, with your arms hanging straight and the handles beside your upper thighs.",
+        "Send your hips back and tip your torso forward, letting your knees bend a little more while your shins stay nearly vertical, and keep your arms straight as the handles move along the lever's arc.",
+        "Stop when your hamstrings are firmly stretched, with your torso well forward but above parallel and the handles near knee height.",
+        "Squeeze your glutes to drive back up to standing without leaning back, repeat, and after the last rep lower the lever to rest with a flat back before letting go."
+      ],
+      "video": "videos/lever-romanian-deadlift-plate-loaded.mp4",
+      "image": "images/lever-romanian-deadlift-plate-loaded.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/lever-romanian-deadlift-plate-loaded",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "305",
+      "slug": "long-run",
+      "name": "Long Run",
+      "aliases": [
+        "Long Slow Run",
+        "LSD Run",
+        "Endurance Run",
+        "Base Run"
+      ],
+      "primaryMuscles": [
+        "Calves",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 7.0,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Sustained treadmill running at an easy, repeatable pace, the aerobic base session of any endurance plan.",
+      "instructions": [
+        "Start the belt slowly and step on before bringing it up to walking pace.",
+        "Build gradually to an easy running pace you could hold in conversation.",
+        "Run tall with your hips underneath you and your shoulders relaxed.",
+        "Land under your center of mass rather than reaching the foot out in front.",
+        "Hold the pace steady for the planned duration instead of drifting faster.",
+        "Wind the speed back to a walk for several minutes before stepping off."
+      ],
+      "video": "videos/long-run.mp4",
+      "image": "images/long-run.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/long-run",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "306",
+      "slug": "lying-leg-curl",
+      "name": "Lying Leg Curl",
+      "aliases": [
+        "Prone Leg Curl",
+        "Lying Hamstring Curl",
+        "Prone Leg Curl Machine"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Calves",
+        "Glutes"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Prone machine leg curl that isolates knee flexion with the hips supported flat against the pad.",
+      "instructions": [
+        "Set the ankle pad so it rests just above your heels and adjust the machine to your height.",
+        "Lie face down with your hips and thighs supported on the main pad, your knees near its edge, and your forearms braced on the front pad.",
+        "Position your feet under the pad and grip the handles.",
+        "Brace your abs and press your hips into the bench.",
+        "Curl your heels toward your glutes by contracting the hamstrings.",
+        "Pause at the top, then lower slowly until the knees are almost straight."
+      ],
+      "video": "videos/lying-leg-curl.mp4",
+      "image": "images/lying-leg-curl.webp",
+      "legacyIds": [
+        "0586"
+      ],
+      "url": "https://movekit.com/exercises/lying-leg-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "616",
+      "slug": "machine-45-degree-single-leg-press",
+      "name": "Single-Leg 45° Leg Press",
+      "aliases": [
+        "One-Leg 45-Degree Leg Press",
+        "Unilateral 45-Degree Sled Leg Press"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.63,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "Build single-leg strength on a 45-degree sled by pressing through one foot while the other leg stays clear of the platform.",
+      "instructions": [
+        "Sit on the inclined seat with your back and hips against the pad, hold your head neutral, and grasp the side handles.",
+        "Place one foot flat on the platform, then extend the other leg downward so it stays clear of the sled.",
+        "Release the safety stops, brace your trunk, and begin with the working knee bent and the sled lowered under control.",
+        "Press through the working heel and midfoot to drive the sled upward until your knee is almost straight, without locking it.",
+        "Lower the sled along the rails by bending your hip and knee, stopping near 90 degrees of knee flexion while your hips and lower back stay on the pads.",
+        "Repeat with control, then secure the safety stops and complete the same number of repetitions on the other side."
+      ],
+      "video": "videos/machine-45-degree-single-leg-press.mp4",
+      "image": "images/machine-45-degree-single-leg-press.webp",
+      "legacyIds": [
+        "1425"
+      ],
+      "url": "https://movekit.com/exercises/machine-45-degree-single-leg-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "307",
+      "slug": "machine-assisted-pull-up",
+      "name": "Machine Assisted Pull Up",
+      "aliases": [
+        "Assisted Pull-Up Machine",
+        "Gravitron",
+        "Counterweight Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Shoulders",
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A counterweighted machine pull-up that offsets part of your bodyweight so you can train the full pulling range.",
+      "instructions": [
+        "Select a counterweight on the stack; more weight means more assistance.",
+        "Take the overhead handles with an overhand grip and rest both knees on the assistance pad.",
+        "Keep both knees on the assist pad and let your arms straighten.",
+        "Brace your core and pull your shoulder blades down.",
+        "Drive your elbows down and back until your chin clears the handles.",
+        "Lower yourself under control to a full hang and repeat."
+      ],
+      "video": "videos/machine-assisted-pull-up.mp4",
+      "image": "images/machine-assisted-pull-up.webp",
+      "legacyIds": [
+        "0017"
+      ],
+      "url": "https://movekit.com/exercises/machine-assisted-pull-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "502",
+      "slug": "machine-back-extension",
+      "name": "Machine Back Extension",
+      "aliases": [
+        "Selectorized Seated Back Extension",
+        "Seated Back Extension Machine",
+        "Selectorized Back Extension",
+        "Back Extension Machine"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.04,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated selectorized extension that presses the torso back into a roller pad to train the spinal erectors.",
+      "instructions": [
+        "Sit in the back-extension machine with both feet planted on the footplate.",
+        "Set the roller pad across the upper back at shoulder height and take the handles.",
+        "Start with a slight forward lean, hips heavy on the seat and ribs stacked.",
+        "Press backward into the pad by extending the spine until the torso is upright or just past.",
+        "Pause without cranking into a hard hyperextension at the top.",
+        "Return forward under control and repeat without bouncing the stack."
+      ],
+      "video": "videos/machine-back-extension.mp4",
+      "image": "images/machine-back-extension.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-back-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "180",
+      "slug": "machine-chest-press",
+      "name": "Machine Chest Press",
+      "aliases": [
+        "Chest Press Machine",
+        "Selectorized Chest Press",
+        "Flat Machine Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated machine chest press that works your chest, triceps, and front shoulders through a guided, beginner-friendly press path.",
+      "instructions": [
+        "Adjust the seat height so the handles line up with the middle of your chest.",
+        "Sit with your back against the pad and your feet planted in front of the seat.",
+        "Grip the handles with a neutral or pronated grip, depending on the machine setup.",
+        "Brace your core and press the handles forward until your arms are nearly locked out.",
+        "Pause briefly at the top with a chest squeeze, then bring the handles back under control.",
+        "Stop when the handles reach a deep stretch at chest height, then press for the next rep."
+      ],
+      "video": "videos/machine-chest-press.mp4",
+      "image": "images/machine-chest-press.webp",
+      "legacyIds": [
+        "0576",
+        "0577"
+      ],
+      "url": "https://movekit.com/exercises/machine-chest-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "181",
+      "slug": "machine-crunch",
+      "name": "Machine Crunch",
+      "aliases": [
+        "Ab Crunch Machine",
+        "Seated Crunch Machine",
+        "Abdominal Crunch Machine",
+        "Crunch Machine"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A seated, loaded crunch that isolates the upper abs through a fixed flexion path: the gym's progressive answer to bodyweight crunches.",
+      "instructions": [
+        "Sit on the machine and adjust the seat so your back rests against the support pad and the overhead handles are within reach.",
+        "Grip the overhead handles with both hands and rest your lower legs against the padded roller, keeping your feet off the floor.",
+        "Brace your core and curl your ribcage down toward your hips, keeping the motion in the abs.",
+        "Pause briefly at the bottom of the curl, squeezing the abs hard before reversing the motion.",
+        "Return slowly to the start over 2 to 3 seconds, keeping tension on the abs the entire way up.",
+        "Repeat for 10 to 15 controlled reps, never letting the weight stack slam back to rest between reps."
+      ],
+      "video": "videos/machine-crunch.mp4",
+      "image": "images/machine-crunch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-crunch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "182",
+      "slug": "machine-dips",
+      "name": "Machine Dips",
+      "aliases": [
+        "Seated Dip Press Machine",
+        "Seated Dip Machine",
+        "Dip Machine",
+        "Selectorized Seated Dip Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated selectorized dip press that trains the chest and triceps without lifting your body weight. Use it to build toward parallel bar dips.",
+      "instructions": [
+        "Set the seat height so the handles sit beside your hips and upper thighs when your arms are fully extended down.",
+        "Grip the handles with palms facing each other and press your back firmly into the pad.",
+        "Push the handles down and slightly forward by extending the elbows and engaging the chest and triceps.",
+        "Lock out at the bottom without slamming the joints, holding the squeeze for a beat.",
+        "Let the handles return slowly over 2 to 3 seconds to lower-chest height, letting your elbows travel back and bend past 90 degrees as far as comfortable.",
+        "Reset your posture and repeat for 8 to 12 reps, keeping the chest tall the whole set."
+      ],
+      "video": "videos/machine-dips.mp4",
+      "image": "images/machine-dips.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-dips",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "187",
+      "slug": "machine-front-military-press",
+      "name": "Machine Plate Loaded Front Military Press",
+      "aliases": [
+        "Machine Front Military Press",
+        "Plate-Loaded Shoulder Press Machine",
+        "Plate-Loaded Machine Military Press",
+        "Plate-Loaded Overhead Press Machine"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A plate-loaded seated press that trains the front delts through a fixed overhead path: a stable alternative to the standing barbell press.",
+      "instructions": [
+        "Set the seat so the handles sit just above shoulder height when your arms are bent and ready to press.",
+        "Grip both handles with palms facing forward and press your back firmly into the pad.",
+        "Brace your core and press the handles overhead along the machine’s guided arc, exhaling as you drive.",
+        "Lock out softly at the top with the arms extended, keeping the shoulders down away from the ears.",
+        "Lower the handles slowly over 2 to 3 seconds until they return to shoulder level.",
+        "Reset the breath and repeat for 8 to 12 reps, keeping the chest proud the whole set."
+      ],
+      "video": "videos/machine-front-military-press.mp4",
+      "image": "images/machine-front-military-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-front-military-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "503",
+      "slug": "machine-goblet-sissy-squat",
+      "name": "Machine Goblet Sissy Squat",
+      "aliases": [
+        "Weighted Sissy Squat",
+        "Loaded Sissy Squat",
+        "Dumbbell Sissy Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Machine",
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A knee-dominant squat on a sissy-squat station, holding one goblet dumbbell at the chest while the ankles stay fixed.",
+      "instructions": [
+        "Stand on the sissy-squat station with both feet on the footplate, your ankles against the rollers, and your calves against the pad.",
+        "Hold one dumbbell at the chest in a goblet grip with the elbows tucked.",
+        "Brace your trunk and keep your torso upright throughout the squat.",
+        "Bend your knees and sit your hips back and down while keeping your shins vertical between the pads.",
+        "Descend as far as you can control without losing the upright chest.",
+        "Drive through the feet to extend the knees and return to standing."
+      ],
+      "video": "videos/machine-goblet-sissy-squat.mp4",
+      "image": "images/machine-goblet-sissy-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-goblet-sissy-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "308",
+      "slug": "machine-hack-squat",
+      "name": "Machine Hack Squat",
+      "aliases": [
+        "Hack Squat",
+        "Hack Squat Machine",
+        "Sled Hack Squat",
+        "45-Degree Hack Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves",
+        "Core",
+        "Adductors"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A machine squat with the back braced on an angled sled, keeping load on the quads with no balance demand.",
+      "instructions": [
+        "Load the machine and step onto the platform under the shoulder pads.",
+        "Set your feet at shoulder width with your back flat against the pad.",
+        "Extend your legs, release the safety handles and take the load.",
+        "Bend your knees and lower the sled as far as you can control while keeping your hips against the pad.",
+        "Drive through the platform and extend the knees just short of lockout.",
+        "Finish your reps, then re-engage the safeties before stepping out."
+      ],
+      "video": "videos/machine-hack-squat.mp4",
+      "image": "images/machine-hack-squat.webp",
+      "legacyIds": [
+        "0743"
+      ],
+      "url": "https://movekit.com/exercises/machine-hack-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "309",
+      "slug": "machine-hip-abduction",
+      "name": "Machine Hip Abduction",
+      "aliases": [
+        "Hip Abduction Machine",
+        "Abductor Machine",
+        "Seated Hip Abduction",
+        "Outer Thigh Machine"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hip Abduction"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.0,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A seated machine isolation that presses the pads outward, loading the lateral hip through hip abduction.",
+      "instructions": [
+        "Set the starting width so your knees begin just inside neutral.",
+        "Sit upright with your back flat against the pad.",
+        "Place the outside of each thigh against the pads and grip the handles.",
+        "Press the legs apart until the hips reach the end of comfortable range.",
+        "Hold the open position for a beat and keep the pelvis still.",
+        "Return slowly to the start, letting the stack settle at its resting position."
+      ],
+      "video": "videos/machine-hip-abduction.mp4",
+      "image": "images/machine-hip-abduction.webp",
+      "legacyIds": [
+        "0597"
+      ],
+      "url": "https://movekit.com/exercises/machine-hip-abduction",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "310",
+      "slug": "machine-hip-adduction",
+      "name": "Machine Hip Adduction",
+      "aliases": [
+        "Hip Adduction",
+        "Leg Adduction Machine",
+        "Adductor Machine",
+        "Inner Thigh Machine"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.04,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated machine isolation that squeezes the pads together, loading the inner thigh through hip adduction.",
+      "instructions": [
+        "Set the machine so your legs start comfortably apart, without forcing the stretch.",
+        "Sit upright with your back flat against the pad and grip the handles.",
+        "Place the inside of each thigh against the pads.",
+        "Draw your legs together until the pads meet.",
+        "Squeeze briefly at the closed position without letting the pelvis rotate.",
+        "Open the legs slowly back to the start and repeat."
+      ],
+      "video": "videos/machine-hip-adduction.mp4",
+      "image": "images/machine-hip-adduction.webp",
+      "legacyIds": [
+        "0598"
+      ],
+      "url": "https://movekit.com/exercises/machine-hip-adduction",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "311",
+      "slug": "machine-hip-thrust",
+      "name": "Machine Hip Thrust",
+      "aliases": [
+        "Hip Thrust Machine",
+        "Seated Hip Thrust Machine",
+        "Glute Bridge Machine"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Adductors",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A seated machine hip thrust loading hip extension through a lap pad, with the glutes under tension throughout.",
+      "instructions": [
+        "Set the seat and lap pad so the pad sits across your hips, not your stomach.",
+        "Sit with your back flat against the pad and your feet on the platform.",
+        "Set your feet so your shins will be vertical at the top of the movement.",
+        "Draw your ribs down, then drive your hips up by squeezing the glutes.",
+        "Stop when your torso and thighs form a straight line and hold briefly.",
+        "Lower under control until your hips return to the starting position, then repeat."
+      ],
+      "video": "videos/machine-hip-thrust.mp4",
+      "image": "images/machine-hip-thrust.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-hip-thrust",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "312",
+      "slug": "machine-horizontal-leg-press",
+      "name": "Machine Horizontal Leg Press",
+      "aliases": [
+        "Horizontal Leg Press",
+        "Seated Horizontal Leg Press",
+        "Horizontal Leg Press Machine"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.8,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated leg press with a sliding seat, pushing your body away from a fixed footplate under back support.",
+      "instructions": [
+        "Set the seat so your knees start bent to about 90 degrees.",
+        "Sit with your back and hips flat against the pad.",
+        "Place your feet on the plate at shoulder width and grip the handles.",
+        "Press through both feet to straighten your legs almost fully and move the seat away from the fixed footplate.",
+        "Bend the knees and let the seat travel toward the fixed plate under control.",
+        "Press back out just short of lockout and repeat."
+      ],
+      "video": "videos/machine-horizontal-leg-press.mp4",
+      "image": "images/machine-horizontal-leg-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-horizontal-leg-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "313",
+      "slug": "machine-lat-pullover",
+      "name": "Machine Lat Pullover",
+      "aliases": [
+        "Pullover Machine",
+        "Nautilus Pullover",
+        "Machine Pullover"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Triceps",
+        "Biceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.5,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Seated pullover machine that works your lats as you pull your upper arms down from overhead in a guided arc.",
+      "instructions": [
+        "Set the seat so your shoulders line up with the machine's pivot and load the weight.",
+        "Sit down, fasten the seat belt if one is fitted, and press your back into the pad.",
+        "Brace the backs of your elbows against the pads and grip the overhead crossbar with both hands, keeping a bend in your elbows.",
+        "Pull your upper arms down and forward in an arc until your elbows reach your ribs.",
+        "Hold the contraction briefly with the shoulder blades depressed.",
+        "Let the arms travel back overhead under control until the lats lengthen, then repeat."
+      ],
+      "video": "videos/machine-lat-pullover.mp4",
+      "image": "images/machine-lat-pullover.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-lat-pullover",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "314",
+      "slug": "machine-lateral-raise",
+      "name": "Machine Lateral Raise",
+      "aliases": [
+        "Lateral Machine Raise",
+        "Lateral Raise Machine",
+        "Standing Lateral Raise Machine",
+        "Side Delt Machine"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing machine lateral raise that isolates the side of the shoulder by lifting both arms with the machine's handles.",
+      "instructions": [
+        "Set the machine's resistance and stand with the handles at your sides.",
+        "Stand upright with your feet flat on the floor and about hip-width apart.",
+        "Take a handle in each hand, keeping a slight bend in the elbows.",
+        "Relax your grip and let your shoulders settle down away from your ears.",
+        "Lift both arms out to the sides and above shoulder height into a raised V, then pause.",
+        "Lower slowly back to the start and repeat."
+      ],
+      "video": "videos/machine-lateral-raise.mp4",
+      "image": "images/machine-lateral-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-lateral-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "183",
+      "slug": "machine-leg-extension",
+      "name": "Machine Leg Extension",
+      "aliases": [
+        "Leg Extension Machine",
+        "Quad Extension Machine",
+        "Knee Extension Machine",
+        "Selectorized Leg Extension"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated knee-extension machine that isolates the quads through a fixed range: the most direct quad-builder in the gym.",
+      "instructions": [
+        "Sit on the machine and adjust the back pad so your knees line up with the machine's pivot point.",
+        "Place your shins behind the roller pad with the pad sitting just above the ankle joint, not on the foot.",
+        "Grip the side handles, brace your core, and press your back firmly into the pad.",
+        "Extend your knees smoothly until the legs are straight, squeezing the quads hard at the top.",
+        "Hold the lockout for a beat, keeping the toes pulled up toward the shins for max quad engagement.",
+        "Lower the pad slowly over 2 to 3 seconds back to the start, never letting the stack slam down."
+      ],
+      "video": "videos/machine-leg-extension.mp4",
+      "image": "images/machine-leg-extension.webp",
+      "legacyIds": [
+        "0585"
+      ],
+      "url": "https://movekit.com/exercises/machine-leg-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "184",
+      "slug": "machine-leg-press",
+      "name": "Machine Leg Press",
+      "aliases": [
+        "45-Degree Leg Press",
+        "45-Degree Leg Press Machine",
+        "Angled Leg Press"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.04,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated leg press that loads the quads and glutes through a guided press: the heavy-load alternative to the back squat.",
+      "instructions": [
+        "Sit in the machine with your back fully against the pad and feet shoulder-width on the platform.",
+        "Release the safety handles and grip the side bars to keep your torso and hips locked in place.",
+        "Lower the platform slowly toward your chest over 2 to 3 seconds until your knees reach about 90 degrees.",
+        "Keep your lower back flat against the pad and your knees tracking in line with your toes.",
+        "Drive the platform back up by pressing through the heels and the middle of the foot.",
+        "Stop just short of locking the knees at the top, then control the next rep down without resting the sled."
+      ],
+      "video": "videos/machine-leg-press.mp4",
+      "image": "images/machine-leg-press.webp",
+      "legacyIds": [
+        "0739"
+      ],
+      "url": "https://movekit.com/exercises/machine-leg-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "185",
+      "slug": "machine-neutral-row",
+      "name": "Machine Neutral Row",
+      "aliases": [
+        "Neutral Grip Row Machine",
+        "Hammer Grip Row Machine",
+        "Machine Row Neutral Grip"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.87,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A chest-supported neutral-grip row that trains the lats and mid-back through a fixed horizontal pull: easy to learn, hard to cheat.",
+      "instructions": [
+        "Set the chest pad so it sits across your upper chest with your shoulders just above the handle position.",
+        "Grip both neutral handles with palms facing each other and extend your arms forward with your chest against the pad.",
+        "Brace your core and press your chest firmly into the pad to lock your torso in place.",
+        "Pull the handles toward your ribs by driving the elbows back and squeezing the shoulder blades together.",
+        "Pause at the top of the pull with the elbows behind the body, feeling the mid-back contract hard.",
+        "Lower the handles slowly over 2 to 3 seconds back to a full stretch, then repeat without losing chest contact."
+      ],
+      "video": "videos/machine-neutral-row.mp4",
+      "image": "images/machine-neutral-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-neutral-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "186",
+      "slug": "machine-pec-fly",
+      "name": "Machine Pec Fly",
+      "aliases": [
+        "Pec Deck",
+        "Pec Deck Machine",
+        "Chest Fly Machine",
+        "Machine Chest Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated chest fly machine that trains the pecs through a wide arc, with help from the front deltoids.",
+      "instructions": [
+        "Adjust the seat so the handles sit at chest height with your elbows roughly in line with your shoulders.",
+        "Grip both handles with a slight bend in the elbows and press your back firmly into the pad.",
+        "Brace your core and pull your shoulder blades back and down to set a stable chest position.",
+        "Sweep the handles together in a wide arc by squeezing the chest, keeping the elbow angle fixed.",
+        "Pause at the middle when the handles meet, holding a hard chest squeeze for a full beat.",
+        "Let the handles open back out slowly over 2 to 3 seconds until you feel a controlled chest stretch."
+      ],
+      "video": "videos/machine-pec-fly.mp4",
+      "image": "images/machine-pec-fly.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-pec-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "188",
+      "slug": "machine-plate-loaded-leg-extension",
+      "name": "Machine Plate Loaded Leg Extension",
+      "aliases": [
+        "Plate-Loaded Leg Extension",
+        "Plate Loaded Quad Extension",
+        "Free Weight Leg Extension Machine"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.73,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A plate-loaded seated leg extension that isolates the quads: the heavier-feeling, gym-staple cousin of the selectorized version.",
+      "instructions": [
+        "Sit in the machine and align your knees with the machine's pivot point by adjusting the back pad.",
+        "Hook your shins behind the roller pad with the pad just above the ankle joint, not on the foot.",
+        "Grip the side handles, brace your core, and press your back firmly into the seat.",
+        "Extend the knees smoothly until the legs are straight, driving the lever arm up with the quads.",
+        "Squeeze hard at the top with toes pulled toward the shins, holding the contraction for a beat.",
+        "Lower the lever slowly over 2 to 3 seconds back to the start, keeping tension on the quads throughout."
+      ],
+      "video": "videos/machine-plate-loaded-leg-extension.mp4",
+      "image": "images/machine-plate-loaded-leg-extension.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-plate-loaded-leg-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "189",
+      "slug": "machine-plate-loaded-t-bar-row",
+      "name": "Machine Plate Loaded T Bar Row",
+      "aliases": [
+        "Standing T-Bar Row",
+        "Free-Standing T-Bar Row",
+        "Standing Plate-Loaded T-Bar Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A plate-loaded T-bar row that builds the lats and mid-back through a heavy hip-hinge pull: the gym's classic mass-builder.",
+      "instructions": [
+        "Load plates onto the T-bar's loading sleeve and step astride the bar with feet shoulder-width apart.",
+        "Hinge forward at the hips with a flat back and bend the knees until you can grip the handles.",
+        "Brace your core hard and squeeze your shoulder blades back and down to lock the torso position.",
+        "Pull the handles toward your lower ribs and upper abdomen by driving the elbows back, leading with the upper back.",
+        "Pause briefly at the top of the pull, squeezing the lats and mid-back hard before reversing.",
+        "Lower the bar slowly over 2 to 3 seconds back to the start, keeping the hinge position locked the whole rep."
+      ],
+      "video": "videos/machine-plate-loaded-t-bar-row.mp4",
+      "image": "images/machine-plate-loaded-t-bar-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-plate-loaded-t-bar-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "315",
+      "slug": "machine-preacher-curl",
+      "name": "Machine Preacher Curl",
+      "aliases": [
+        "Machine Seated Plate Loaded Preacher Curl",
+        "Preacher Curl Machine",
+        "Plate-Loaded Preacher Curl",
+        "Seated Machine Preacher Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Seated preacher curl machine that fixes the upper arms on a pad so the biceps work through a strict range.",
+      "instructions": [
+        "Set the seat height so your armpits rest against the top of the pad.",
+        "Sit with your chest against the support and your feet flat on the floor.",
+        "Take the handles with an underhand grip and lay your upper arms flat on the pad.",
+        "Straighten your arms to the start position without fully locking the elbows.",
+        "Curl the handles toward your shoulders and squeeze at the top.",
+        "Lower under control back to the stretched position and repeat."
+      ],
+      "video": "videos/machine-preacher-curl.mp4",
+      "image": "images/machine-preacher-curl.webp",
+      "legacyIds": [
+        "0592"
+      ],
+      "url": "https://movekit.com/exercises/machine-preacher-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "617",
+      "slug": "machine-seated-calf-raises",
+      "name": "Machine Seated Calf Raises",
+      "aliases": [
+        "Plate-Loaded Seated Calf Raise Machine",
+        "Seated Machine Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.47,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Sit at a plate-loaded machine with a padded lever across your thighs and raise your heels to train the calves, with the soleus emphasized.",
+      "instructions": [
+        "Sit upright on the seat and adjust the thigh pad so it rests across both thighs just above the knees.",
+        "Place the balls of both feet on the footplate with your heels hanging free, feet about hip-width apart and pointing forward, knees bent to about 90 degrees.",
+        "Hold the handle on top of the thigh pad with both hands and keep your torso tall and still.",
+        "Lower your heels slowly as far as you can without your toes slipping, until you feel a stretch in your calves.",
+        "Push through the balls of both feet to lift your heels as high as you can, raising the pad and the plates, and squeeze your calves briefly at the top.",
+        "Lower your heels with control back to the stretched position without bouncing, and repeat for the planned repetitions."
+      ],
+      "video": "videos/machine-seated-calf-raises.mp4",
+      "image": "images/machine-seated-calf-raises.webp",
+      "legacyIds": [
+        "0594"
+      ],
+      "url": "https://movekit.com/exercises/machine-seated-calf-raises",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "702",
+      "slug": "machine-seated-lateral-raise",
+      "name": "Seated Lateral Raise Machine, pads on the outside of the upper arms",
+      "aliases": [
+        "Machine Seated Lateral Raise",
+        "Seated Lateral Raise Machine",
+        "Upper-Arm Pad Machine Lateral Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.27,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated machine raise where pads on the outside of your upper arms and two handles let you lift both arms out to the sides, training the side delts.",
+      "instructions": [
+        "Set the seat height so your shoulders line up with the machine's pivot point, then sit with your back against the pad and your feet flat on the floor.",
+        "Select a light weight and bring the arm pads to the outside of your upper arms, just above the elbows.",
+        "Hold the handles with a relaxed grip, elbows bent and upper arms at your sides, forearms in front of you.",
+        "Press your upper arms into the pads and lift your elbows out and up in an arc, keeping your shoulders down away from your ears.",
+        "Stop when your elbows are level with or just above your shoulders and the handles are beside your head, then pause briefly.",
+        "Lower your arms slowly along the same arc until your upper arms are back at your sides, keeping your back on the pad."
+      ],
+      "video": "videos/machine-seated-lateral-raise.mp4",
+      "image": "images/machine-seated-lateral-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-seated-lateral-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "316",
+      "slug": "machine-tricep-extension",
+      "name": "Machine Tricep Extension",
+      "aliases": [
+        "Tricep Extension Machine",
+        "Triceps Extension Machine",
+        "Seated Tricep Machine"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Seated machine triceps extension that drives the handles forward on a fixed path with the arms supported.",
+      "instructions": [
+        "Adjust the seat so your upper arms rest flat on the pad and your shoulders stay down.",
+        "Sit with your back against the support and your feet flat on the floor.",
+        "Take the handles with a neutral grip (palms facing each other) and start with the elbows bent.",
+        "Brace your abs so the lower back stays against the pad.",
+        "Exhale and extend your elbows to push the handles forward.",
+        "Stop just short of lockout, then return the handles slowly and repeat."
+      ],
+      "video": "videos/machine-tricep-extension.mp4",
+      "image": "images/machine-tricep-extension.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-tricep-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "192",
+      "slug": "machine-underhand-row",
+      "name": "Machine Underhand Row",
+      "aliases": [
+        "Underhand Grip Row Machine",
+        "Supinated Row Machine",
+        "Reverse Grip Row Machine"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A machine row with an underhand grip that hits the lower lats and biceps hard: the supinated take on the chest-supported row.",
+      "instructions": [
+        "Set the chest pad height so it sits across your upper chest with your shoulders just above the handles.",
+        "Grip the underhand handles with palms facing up and let your arms extend fully forward toward the machine.",
+        "Brace your core and press your chest firmly into the pad to lock the torso in place.",
+        "Pull the handles back toward your lower ribs by driving the elbows back and down close to the body.",
+        "Pause at the top with the elbows behind you, squeezing the lats and biceps for a full beat.",
+        "Let the handles move forward slowly over 2 to 3 seconds back to a full stretch before the next rep."
+      ],
+      "video": "videos/machine-underhand-row.mp4",
+      "image": "images/machine-underhand-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-underhand-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "328",
+      "slug": "pendulum-squat-v-squat",
+      "name": "Pendulum Squat",
+      "aliases": [
+        "Pendulum Squat Machine",
+        "Plate-Loaded Pendulum Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A machine squat on a counterbalanced arc, keeping the torso supported while the quads work through deep range.",
+      "instructions": [
+        "Load the machine and set the foot plate to suit your height and ankle range.",
+        "Position your back and shoulders against the pads with your hips settled.",
+        "Place your feet hip to shoulder width on the plate, toes turned out slightly.",
+        "Release the safeties and brace your trunk.",
+        "Descend along the arc until your thighs pass parallel.",
+        "Drive through both feet to swing the lever up, finishing with your knees still noticeably bent."
+      ],
+      "video": "videos/pendulum-squat-v-squat.mp4",
+      "image": "images/pendulum-squat-v-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/pendulum-squat-v-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "336",
+      "slug": "reverse-hack-squat",
+      "name": "Reverse Hack Squat",
+      "aliases": [
+        "Reverse Hack",
+        "Facing Hack Squat Machine",
+        "Glute-Focused Hack Squat"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.27,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A hack squat performed facing the machine, loading the glutes and quadriceps as you straighten your hips and knees.",
+      "instructions": [
+        "Load the machine and step onto the platform facing the pad.",
+        "Rest your chest on the pad with your shoulders under the shoulder pads.",
+        "Set your feet about shoulder-width apart on the lower-to-middle part of the platform.",
+        "Extend the legs, release the safeties and take the load.",
+        "Push your hips back and lower until your knees bend past 90 degrees.",
+        "Drive through the heels to return without locking the knees."
+      ],
+      "video": "videos/reverse-hack-squat.mp4",
+      "image": "images/reverse-hack-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/reverse-hack-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "338",
+      "slug": "reverse-pec-deck",
+      "name": "Reverse Pec Deck",
+      "aliases": [
+        "Rear Delt Fly Machine",
+        "Reverse Fly Machine",
+        "Rear Delt Machine",
+        "Pec Deck Rear Delt Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Chest-supported machine fly performed in reverse, opening the arms backward to load the rear deltoids.",
+      "instructions": [
+        "Set the seat height so the handles sit level with your shoulders and select a light load.",
+        "Sit facing the machine with your chest against the pad and your feet flat on the floor.",
+        "Take a handle in each hand with a pronated or neutral grip and hold a fixed bend in the elbows.",
+        "Sweep both arms out and back until they reach roughly shoulder height in line with your torso.",
+        "Hold the end position for a beat without shrugging or pushing your head forward.",
+        "Return the handles slowly to the start under control, then repeat."
+      ],
+      "video": "videos/reverse-pec-deck.mp4",
+      "image": "images/reverse-pec-deck.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/reverse-pec-deck",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "340",
+      "slug": "rowing-intervals",
+      "name": "Rowing Intervals",
+      "aliases": [
+        "Erg Intervals",
+        "Row Intervals",
+        "Interval Rowing",
+        "Rowing HIIT"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Biceps",
+        "Shoulders",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Repeated hard efforts on the rowing machine separated by easy paddling, with stroke sequence held under fatigue.",
+      "instructions": [
+        "Strap your feet in and set the damper to a moderate setting so the stroke stays quick rather than heavy.",
+        "Row easy for a few minutes, then settle at the catch with knees behind the ankles, arms straight and shoulders ahead of the hips.",
+        "Start the work bout by driving through the footplates with straight arms, then swing your torso back as your legs extend.",
+        "Finish the drive by bending both elbows and drawing the handle toward your lower ribs.",
+        "Send the hands away first, hinge the body forward, then let the knees bend and slide back to the catch.",
+        "Hold that sequence for the full work bout, then drop to light paddling for the recovery and repeat."
+      ],
+      "video": "videos/rowing-intervals.mp4",
+      "image": "images/rowing-intervals.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/rowing-intervals",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "341",
+      "slug": "rowing-machine-steady-state",
+      "name": "Steady-State Rowing Machine",
+      "aliases": [
+        "Steady State Row",
+        "Steady State Rowing",
+        "Base Pace Row",
+        "Aerobic Row"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Biceps",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.04,
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Continuous rowing at a steady sustainable pace, holding one rhythm and one stroke rate for the whole piece.",
+      "instructions": [
+        "Strap your feet in so the strap crosses the ball of the foot, and set a moderate damper.",
+        "Come to the catch with shins vertical, arms straight, and the shoulders slightly ahead of the hips.",
+        "Push the legs down while the arms stay straight and the back holds its angle.",
+        "Once the legs are nearly flat, swing the back open and draw the handle to the bottom of the ribs.",
+        "Extend the arms away, hinge the torso forward, then bend the knees and slide back to the catch.",
+        "Repeat at a rate you can sustain, taking about twice as long on the recovery as on the drive."
+      ],
+      "video": "videos/rowing-machine-steady-state.mp4",
+      "image": "images/rowing-machine-steady-state.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/rowing-machine-steady-state",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "342",
+      "slug": "rowing-sprint",
+      "name": "Rowing Sprint",
+      "aliases": [
+        "Erg Sprint",
+        "Sprint Row",
+        "All-Out Row",
+        "Max Effort Row"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Biceps",
+        "Trapezius",
+        "Shoulders",
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "met": 8.0,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "An all-out short rowing effort where stroke rate and leg drive peak together and technique has to survive it.",
+      "instructions": [
+        "Strap in, set a moderate to firm damper, and row easy for several minutes before any hard effort.",
+        "Sit at the catch with shins vertical, arms straight and the torso hinged forward from the hips.",
+        "Drive the legs down as hard as you can while keeping the arms straight and the back angle fixed.",
+        "Snap the back open and pull the handle to the ribs, finishing the stroke with the legs already flat.",
+        "Push the hands away fast, rock the torso over, and let the knees rise into the next catch without collapsing.",
+        "Hold maximum effort for the planned distance or time, then paddle very light until breathing settles."
+      ],
+      "video": "videos/rowing-sprint.mp4",
+      "image": "images/rowing-sprint.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/rowing-sprint",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "348",
+      "slug": "seated-leg-curl",
+      "name": "Seated Leg Curl",
+      "aliases": [
+        "Seated Hamstring Curl",
+        "Seated Leg Curl Machine",
+        "Seated Knee Flexion Machine"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Calves"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.07,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A machine leg curl performed seated with the hips flexed, curling the heels down and back against the roller to load the hamstrings.",
+      "instructions": [
+        "Set the seat and back pad so your knees line up with the machine's pivot.",
+        "Sit back with your thighs flat and the lap pad locked down over them.",
+        "Rest your lower legs on top of the roller, contact just above the ankles.",
+        "Grip the handles on the lap pad and press your hips into the seat.",
+        "Curl your heels down and back toward the seat as far as the machine allows.",
+        "Return slowly until your knees are almost straight, then repeat."
+      ],
+      "video": "videos/seated-leg-curl.mp4",
+      "image": "images/seated-leg-curl.webp",
+      "legacyIds": [
+        "0599"
+      ],
+      "url": "https://movekit.com/exercises/seated-leg-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "704",
+      "slug": "seated-machine-lateral-raise-elbow-pads",
+      "name": "Seated Machine Lateral Raise with Elbow Pads",
+      "aliases": [
+        "Elbow-Pad Machine Lateral Raise",
+        "Bent-Arm Machine Lateral Raise",
+        "Seated Machine Side Raise with Elbow Pads"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.53,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Build lateral shoulder strength with a seated machine raise that guides padded levers to shoulder height while limiting body sway.",
+      "instructions": [
+        "Adjust the seat so the machine pivots align roughly with your shoulder joints and the pads meet your arms at elbow level.",
+        "Sit upright with your back against the pad, place your feet flat on the floor, and grasp both handles with your elbows bent.",
+        "Start with your elbows below shoulder height and your upper arms angled down, keeping your shoulders away from your ears.",
+        "Drive your upper arms against the pads and raise both levers out to the sides until your upper arms reach approximately shoulder height.",
+        "Hold the shoulder-height position briefly while keeping your back on the pad and avoiding a shrug.",
+        "Lower both levers slowly to the starting position, allowing the raised plates to return to the stationary stack without slamming, and repeat."
+      ],
+      "video": "videos/seated-machine-lateral-raise-elbow-pads.mp4",
+      "image": "images/seated-machine-lateral-raise-elbow-pads.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-machine-lateral-raise-elbow-pads",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "526",
+      "slug": "selectorized-overhead-press-machine",
+      "name": "Selectorized Overhead Press Machine",
+      "aliases": [
+        "Selectorized Shoulder Press",
+        "Pin-Loaded Shoulder Press",
+        "Selectorized Shoulder Press Machine"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.96,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A pin-loaded seated overhead press that drives machine handles from about ear height to lockout on a fixed path.",
+      "instructions": [
+        "Set up so the handles start beside your head at about ear height with your elbows bent.",
+        "Sit with your back against the pad, feet on the footrest or floor, and grip both handles.",
+        "Brace the trunk and keep the head aligned with the torso.",
+        "Press the handles overhead until the elbows straighten without shrugging.",
+        "Pause briefly at lockout while the selected plates stay lifted.",
+        "Lower the handles under control until they are beside your head at about ear height, then repeat."
+      ],
+      "video": "videos/selectorized-overhead-press-machine.mp4",
+      "image": "images/selectorized-overhead-press-machine.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/selectorized-overhead-press-machine",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "527",
+      "slug": "selectorized-torso-rotation-machine",
+      "name": "Selectorized Torso Rotation Machine",
+      "aliases": [
+        "Rotary Torso Machine",
+        "Torso Rotation Machine",
+        "Oblique Rotation Machine",
+        "Twist Machine"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.0,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A selectorized rotation station that loads the obliques while the hands stay on fixed handles and the lower body turns.",
+      "instructions": [
+        "Kneel between the side pads on the rotating padded platform. Let your feet hang off the back.",
+        "Grip the two vertical handles at chest height and set a tall, still upper body.",
+        "Select a load that lets you turn without yanking the handles or lifting the knees.",
+        "Keep the hands, chest, and head facing the same way while the hips and knees rotate to one side.",
+        "Pause at the end of a controlled turn, then rotate the lower body back to the starting position.",
+        "Repeat the same turn and return for all your reps on this side. Keep your shoulders and arms still."
+      ],
+      "video": "videos/selectorized-torso-rotation-machine.mp4",
+      "image": "images/selectorized-torso-rotation-machine.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/selectorized-torso-rotation-machine",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "706",
+      "slug": "single-arm-reverse-pec-deck",
+      "name": "Single-Arm Reverse Pec Deck",
+      "aliases": [
+        "Unilateral Reverse Pec Deck",
+        "One-Arm Reverse Pec Deck Fly",
+        "Single-Arm Machine Rear Delt Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.4,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A seated machine rear-delt isolation: one arm sweeps out and back against the pec deck handle while the chest stays on the pad.",
+      "instructions": [
+        "Set the machine arms to the reverse position and adjust the seat so your extended arm sits at shoulder height.",
+        "Sit facing the machine with your chest against the pad and both feet flat on the floor, and rest the free hand on the pad.",
+        "Grip one handle with the working hand and extend that arm in front of you at shoulder height, keeping a slight bend in the elbow.",
+        "Sweep the working arm out and back in a wide arc, leading with the upper arm rather than the hand.",
+        "Stop at the end of your controlled range with the chest still on the pad, letting the shoulder blade move only near the end of the arc.",
+        "Return the handle slowly to the start, complete your reps, then repeat with the other side."
+      ],
+      "video": "videos/single-arm-reverse-pec-deck.mp4",
+      "image": "images/single-arm-reverse-pec-deck.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-arm-reverse-pec-deck",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "361",
+      "slug": "single-leg-press",
+      "name": "Single-Leg Press",
+      "aliases": [
+        "Single Leg Leg Press",
+        "Unilateral Leg Press",
+        "One-Leg Press Machine",
+        "Single-Leg Machine Press"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A machine leg press driven by one leg at a time, loading the quadriceps with the torso fully supported.",
+      "instructions": [
+        "Set the seat so your working knee starts bent without your hips rolling off the pad.",
+        "Place one foot flat on the machine's footplate and let the other leg rest clear of it.",
+        "Grip the handles and press your lower back into the pad.",
+        "Press the footplate away by extending the knee and hip, keeping a bend in the knee at the end of the press.",
+        "Let the footplate return toward you under control until the working knee reaches roughly a right angle.",
+        "Finish the reps on that side, return the footplate under control, and switch legs."
+      ],
+      "video": "videos/single-leg-press.mp4",
+      "image": "images/single-leg-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-leg-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "364",
+      "slug": "sissy-squat",
+      "name": "Sissy Squat",
+      "aliases": [
+        "Sissy Squats",
+        "Bodyweight Sissy Squat",
+        "Machine Sissy Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An apparatus-supported squat where your lower legs stay secured as you bend your knees and hips to lower into a seated-like position.",
+      "instructions": [
+        "Stand with your feet about shoulder width apart on the apparatus base, your lower legs secured by the pads and your arms at your sides.",
+        "Keep your feet planted on the apparatus base throughout the movement.",
+        "Brace your trunk and squeeze your glutes to control your position as your hips bend.",
+        "Bend your knees and hips, lowering your hips backward and down while keeping your torso relatively upright.",
+        "Descend as far as you can control, lowering toward a seated-like position while your lower legs stay supported.",
+        "Press through your feet to return to standing, then repeat."
+      ],
+      "video": "videos/sissy-squat.mp4",
+      "image": "images/sissy-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/sissy-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "365",
+      "slug": "ski-erg",
+      "name": "Ski Erg",
+      "aliases": [
+        "SkiErg",
+        "Ski Ergometer",
+        "Nordic Ski Machine"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Core",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Chest",
+        "Quadriceps",
+        "Glutes",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Standing double-pole pulls on a ski ergometer, hinging at the hips to drive both handles down beside the lower thighs.",
+      "instructions": [
+        "Stand about eighteen to twenty-four inches from the flywheel with your feet shoulder-width apart.",
+        "Take a handle in each hand and raise them high overhead with the elbows nearly straight.",
+        "Brace your core and start the drive by hinging forward at the hips while the handles are still high.",
+        "Push the hips back into a hinge and drive both handles down alongside your thighs.",
+        "Finish with your knees bent and the handles beside your lower thighs near knee height, thumbs pointing toward your thighs.",
+        "Stand back up and lift the arms into the next stroke, taking about twice as long as the drive."
+      ],
+      "video": "videos/ski-erg.mp4",
+      "image": "images/ski-erg.webp",
+      "legacyIds": [
+        "2142"
+      ],
+      "url": "https://movekit.com/exercises/ski-erg",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "368",
+      "slug": "smith-machine-bench-press",
+      "name": "Smith Machine Bench Press",
+      "aliases": [
+        "Smith Bench Press",
+        "Smith Machine Flat Bench",
+        "Guided Barbell Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Flat bench press performed inside a Smith machine, where the bar runs on a fixed vertical track.",
+      "instructions": [
+        "Position a flat bench under the Smith machine bar and load the desired weight.",
+        "Lie back so the bar tracks over your mid-chest and plant your feet on the floor.",
+        "Grip the bar wider than shoulder width and set your shoulder blades into the bench.",
+        "Rotate and lift the bar to disengage it from the safety hooks.",
+        "Lower the bar under control until it sits about an inch above your chest, then pause.",
+        "Press it back up without locking the elbows hard, and repeat for the prescribed reps."
+      ],
+      "video": "videos/smith-machine-bench-press.mp4",
+      "image": "images/smith-machine-bench-press.webp",
+      "legacyIds": [
+        "0748"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "369",
+      "slug": "smith-machine-bent-over-row",
+      "name": "Smith Machine Bent-Over Row",
+      "aliases": [
+        "Smith Bent-Over Row",
+        "Smith Machine Row",
+        "Guided Bent-Over Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Bent-over row on a Smith machine, where the fixed bar path holds the line while you row to the torso.",
+      "instructions": [
+        "Set the Smith machine bar to the lowest catch height and load it.",
+        "Face the bar and take an overhand grip a little wider than your shoulders.",
+        "Unlock the bar, push your hips back with soft knees, and set a flat back.",
+        "Let the bar hang just below your knees, then pull it up to your lower ribs.",
+        "Squeeze your shoulder blades together at the top and keep the torso still.",
+        "Lower the bar along the rails to straight arms and repeat."
+      ],
+      "video": "videos/smith-machine-bent-over-row.mp4",
+      "image": "images/smith-machine-bent-over-row.webp",
+      "legacyIds": [
+        "1359"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-bent-over-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "626",
+      "slug": "smith-machine-bulgarian-split-squat",
+      "name": "Smith Machine Bulgarian Split Squat (rear foot on bench)",
+      "aliases": [
+        "Smith Machine Rear-Foot-Elevated Split Squat",
+        "Smith Bulgarian Split Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Adductors",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge",
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.33,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "Single-leg squat in a Smith machine with the rear foot on a bench, loading the front leg's quads and glutes on a fixed bar path.",
+      "instructions": [
+        "Set the Smith machine bar near shoulder height and place a bench behind the bar line, about a long stride back from where you will stand.",
+        "Step under the bar with your back to the bench, rest the bar across your upper back, not your neck, take an overhand grip a little wider than your shoulders, and rotate the bar to unrack it.",
+        "Rest one foot on the bench behind you and walk the other foot forward until your front shin can stay close to vertical at the bottom, then stand tall with your chest up.",
+        "Brace your core, then bend the front knee and hip to lower straight down, letting the rear knee drop toward the floor while the torso stays mostly upright with only a slight forward lean.",
+        "Lower under control to a bottom position where the front thigh angles down and the rear knee is still clear of the floor, keeping the front heel down and the front knee in line with the toes.",
+        "Push through the whole front foot to stand back up with the bar rising straight, finish all reps on one side, then re-rack the bar and repeat on the other side."
+      ],
+      "video": "videos/smith-machine-bulgarian-split-squat.mp4",
+      "image": "images/smith-machine-bulgarian-split-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/smith-machine-bulgarian-split-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "370",
+      "slug": "smith-machine-calf-raise",
+      "name": "Smith Machine Calf Raise",
+      "aliases": [
+        "Smith Calf Raise",
+        "Calf Raise Under Smith Bar",
+        "Smith Machine Toe Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A loaded standing calf raise performed under a Smith machine bar with both feet on a platform.",
+      "instructions": [
+        "Set the Smith bar just below shoulder height and place a block under it.",
+        "Step under the bar so it rests across your upper back, not on your neck.",
+        "Put both feet on the block with your heels supported at the bottom.",
+        "Unrack the bar and straighten your knees, keeping them straight for the set.",
+        "Bring both heels down to the block before each rep.",
+        "Press up onto the balls of your feet, pause, and lower under control."
+      ],
+      "video": "videos/smith-machine-calf-raise.mp4",
+      "image": "images/smith-machine-calf-raise.webp",
+      "legacyIds": [
+        "1396"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-calf-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "200",
+      "slug": "smith-machine-close-grip-bench-press",
+      "name": "Smith Machine Close Grip Bench Press",
+      "aliases": [
+        "Smith Close-Grip Bench",
+        "Smith Machine Narrow Grip Press",
+        "Guided Close-Grip Bench Press"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A close-grip bench press on the Smith machine that bias-loads the triceps: the guided take on the classic triceps mass-builder.",
+      "instructions": [
+        "Set the bench under the Smith machine so the bar lines up over your lower chest when you lie down. Set the safety stops to catch the bar before it can pin you.",
+        "Lie on the bench, plant your feet flat on the floor, and grip the bar with hands shoulder-width apart.",
+        "Pull your shoulder blades back and down into the bench to create a stable pressing platform.",
+        "Unrack the bar by rotating the wrists, then lower it slowly to your lower chest with elbows tucked close.",
+        "Pause briefly at the bottom with the bar touching the chest and the elbows still tight to the sides.",
+        "Press the bar back up to full lockout by driving through the triceps and chest in one smooth motion."
+      ],
+      "video": "videos/smith-machine-close-grip-bench-press.mp4",
+      "image": "images/smith-machine-close-grip-bench-press.webp",
+      "legacyIds": [
+        "0751"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-close-grip-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "539",
+      "slug": "smith-machine-decline-bench-press",
+      "name": "Smith Machine Decline Bench Press",
+      "aliases": [
+        "Smith Decline Bench",
+        "Smith Machine Decline Press",
+        "Guided Decline Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.47,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A decline chest press with the bar guided by a Smith machine, showing a steady descent and a controlled press back up.",
+      "instructions": [
+        "Position a decline bench beneath the Smith machine bar.",
+        "Lie back with feet firmly planted and the shoulders supported.",
+        "Take a secure grip slightly wider than shoulder width.",
+        "Unrack the bar while keeping the upper back set.",
+        "Lower the bar under control toward the lower chest.",
+        "Press along the rails to extend the elbows and repeat."
+      ],
+      "video": "videos/smith-machine-decline-bench-press.mp4",
+      "image": "images/smith-machine-decline-bench-press.webp",
+      "legacyIds": [
+        "0753"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-decline-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "371",
+      "slug": "smith-machine-front-squat",
+      "name": "Smith Machine Front Squat",
+      "aliases": [
+        "Smith Front Squat",
+        "Smith Machine Front Rack Squat",
+        "Guided Front Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Calves",
+        "Adductors"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A front-racked squat run on Smith machine rails, holding the torso upright so the quadriceps take the work.",
+      "instructions": [
+        "Set the Smith bar at shoulder height and step under it so it rests across your front deltoids.",
+        "Place your hands on top of the bar or use a front rack grip with two or three fingers.",
+        "Set your feet slightly ahead of the bar, about shoulder width, with the toes turned out a little.",
+        "Rotate your wrists to unrack the bar and brace your trunk.",
+        "Bend the knees and push the hips back together until your thighs reach parallel.",
+        "Drive the elbows up and press through the whole foot to return to standing."
+      ],
+      "video": "videos/smith-machine-front-squat.mp4",
+      "image": "images/smith-machine-front-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/smith-machine-front-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "770",
+      "slug": "smith-machine-good-morning",
+      "name": "Smith Machine Good Morning",
+      "aliases": [
+        "Smith Good Morning",
+        "Guided-Bar Good Morning",
+        "Smith Machine Hip Hinge"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.73,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A hip-hinge on the Smith machine with the bar across the upper back, working the hamstrings and glutes along a fixed bar path.",
+      "instructions": [
+        "Set the Smith machine bar to about shoulder height and the safety stops to about waist height.",
+        "Step under the bar so it rests across your upper traps, below the bump at the base of your neck, and hold it overhand with both hands just outside your shoulders.",
+        "Stand with your feet about hip-width apart and the bar over midfoot, brace your core, then lift and turn the bar to release it from the hooks.",
+        "Keep your knees slightly bent and push your hips back, leaning your torso well forward while your back stays flat and your head stays in line with your spine.",
+        "Stop when you feel a strong stretch in your hamstrings, with your shins close to vertical.",
+        "Drive your hips forward and squeeze your glutes to stand tall again, then reset your brace before the next rep."
+      ],
+      "video": "videos/smith-machine-good-morning.mp4",
+      "image": "images/smith-machine-good-morning.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/smith-machine-good-morning",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "771",
+      "slug": "smith-machine-haney-row",
+      "name": "Smith Machine Haney Row",
+      "aliases": [
+        "Smith Haney Row",
+        "Behind-the-Back Smith Machine Row",
+        "Smith Machine Rear-Delt Row"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Back",
+        "Biceps",
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.2,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Stand inside a Smith machine with the bar behind you and row it up toward your lower back to work the traps and rear shoulders.",
+      "instructions": [
+        "Set the Smith bar at about hip height, then step into the frame with your back to the bar and your feet roughly shoulder width apart.",
+        "Reach back, take the bar with both hands just outside your hips, and rotate it to unhook it from the catches.",
+        "Stand tall with a soft bend in the knees, chest up and core braced, so the bar hangs behind your glutes at arm's length.",
+        "Drive your elbows up and back while leaning the torso slightly forward, and raise the bar toward your lower back.",
+        "Squeeze your shoulder blades together at the top and hold for a moment, keeping the rest of your body still.",
+        "Lower the bar under control until your arms are straight and your torso is upright again, then repeat, and rotate the bar to hook it when you finish."
+      ],
+      "video": "videos/smith-machine-haney-row.mp4",
+      "image": "images/smith-machine-haney-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/smith-machine-haney-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "201",
+      "slug": "smith-machine-incline-bench-press",
+      "name": "Smith Machine Incline Bench Press",
+      "aliases": [
+        "Smith Incline Bench Press",
+        "Smith Machine Incline Press",
+        "Guided Incline Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An incline bench press on the Smith machine that bias-loads the upper chest: the guided take on the classic incline press.",
+      "instructions": [
+        "Set the incline bench under the Smith bar at about 30 to 45 degrees, with the bar over your upper chest.",
+        "Lie back on the bench, plant your feet flat on the floor, and grip the bar slightly wider than shoulders.",
+        "Pull your shoulder blades back and down into the bench to set a stable pressing position.",
+        "Unrack the bar by rotating the wrists, then lower it slowly to your upper chest with elbows at about 60 degrees.",
+        "Pause briefly at the bottom with the bar touching the chest and tension held through the upper body.",
+        "Drive the bar back up to full lockout by pressing through the upper chest and triceps."
+      ],
+      "video": "videos/smith-machine-incline-bench-press.mp4",
+      "image": "images/smith-machine-incline-bench-press.webp",
+      "legacyIds": [
+        "0757"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-incline-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "711",
+      "slug": "smith-machine-lunge",
+      "name": "Smith Machine Lunge",
+      "aliases": [
+        "Smith Machine Lunges",
+        "Smith Machine Static Lunge",
+        "Smith Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Adductors",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.2,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A split-stance leg exercise on a Smith machine that loads the quads and glutes one leg at a time with a fixed bar path.",
+      "instructions": [
+        "Set the Smith bar so you can unlock it without rising onto your toes, then step under it and rest it across your upper back.",
+        "Hold the bar with both hands just outside your shoulders, rotate it to release the hooks, and step into a split stance with the working foot flat under the bar.",
+        "Place the other foot behind you with the heel raised, so you balance on the ball of that foot, and stand tall with your chest up.",
+        "Bend both knees together and lower straight down until the front thigh is about parallel to the floor and the back knee stops just above it.",
+        "Drive through the front foot to straighten both legs and rise back to the tall split stance, keeping the torso upright.",
+        "Finish all reps with the same foot forward, rotate the bar back onto the hooks, then swap your foot positions and repeat."
+      ],
+      "video": "videos/smith-machine-lunge.mp4",
+      "image": "images/smith-machine-lunge.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/smith-machine-lunge",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "540",
+      "slug": "smith-machine-overhead-press",
+      "name": "Smith Machine Overhead Press",
+      "aliases": [
+        "Smith Machine Shoulder Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated overhead press inside a Smith machine, driving the guided bar from eye level to lockout.",
+      "instructions": [
+        "Set an upright bench inside the Smith machine and center it under the bar.",
+        "Adjust the bar to about eye level when seated, and load the working sleeves.",
+        "Sit with the back on the pad and grip the bar just outside shoulder width, overhand.",
+        "Unrack by rotating the hooks free, then brace the trunk.",
+        "Press the bar overhead until the elbows are almost straight.",
+        "Lower under control until the elbows are about ninety degrees, then repeat."
+      ],
+      "video": "videos/smith-machine-overhead-press.mp4",
+      "image": "images/smith-machine-overhead-press.webp",
+      "legacyIds": [
+        "0766"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-overhead-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "372",
+      "slug": "smith-machine-seated-overhead-press",
+      "name": "Smith Machine Seated Overhead Press",
+      "aliases": [
+        "Seated Smith OHP",
+        "Smith Machine Seated Shoulder Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated overhead press inside a Smith machine, driven from chin level to lockout while sitting upright on a flat bench.",
+      "instructions": [
+        "Set a flat bench inside the Smith machine and center it under the bar.",
+        "Adjust the bar to about chin level when you are seated, and load it.",
+        "Sit upright without back support and grip the bar just outside shoulder width with an overhand grip.",
+        "Unrack the bar by rotating the hooks free, then brace your abs.",
+        "Press the bar overhead until your elbows are almost straight.",
+        "Lower it under control until the bar reaches chin or upper-chest level, then repeat."
+      ],
+      "video": "videos/smith-machine-seated-overhead-press.mp4",
+      "image": "images/smith-machine-seated-overhead-press.webp",
+      "legacyIds": [
+        "0765"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-seated-overhead-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "627",
+      "slug": "smith-machine-single-arm-shoulder-press-seated-side-on",
+      "name": "Single-Arm Smith Machine Shoulder Press (seated, side-on)",
+      "aliases": [
+        "Seated Side-On Single-Arm Smith Shoulder Press",
+        "One-Arm Seated Smith Overhead Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A seated, one-arm overhead press on a Smith machine that trains the shoulders and triceps while the free hand rests on the thigh.",
+      "instructions": [
+        "Place a flat bench inside the Smith machine with its length running parallel to the bar, and set the hooks so the bar sits at about chin height once you are seated.",
+        "Sit across the bench with your shoulders parallel to the bar, feet flat on the floor in front of you, knees bent and apart, and your torso upright.",
+        "Grip the bar with the working hand just beside your head, forearm vertical, and rest your other hand on the upper part of the opposite thigh.",
+        "Rotate the bar off the hooks, brace your core and exhale as you press the bar straight up until the working arm is almost fully extended overhead.",
+        "Bend the elbow and lower the bar under control until it returns to about chin level, keeping the torso still.",
+        "Repeat for the planned reps, rotate the bar back onto the hooks, then repeat the set with the other arm."
+      ],
+      "video": "videos/smith-machine-single-arm-shoulder-press-seated-side-on.mp4",
+      "image": "images/smith-machine-single-arm-shoulder-press-seated-side-on.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/smith-machine-single-arm-shoulder-press-seated-side-on",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "373",
+      "slug": "smith-machine-squat",
+      "name": "Smith Machine Squat",
+      "aliases": [
+        "Smith Squat",
+        "Guided Back Squat",
+        "Smith Machine Back Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.37,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A back-racked squat on a Smith machine, where the guided bar path removes most of the stabilizing work.",
+      "instructions": [
+        "Set the Smith bar just below shoulder height with the safety stops above knee level.",
+        "Step under the bar so it rests at the base of your traps and grip the bar evenly.",
+        "Place your feet slightly ahead of the bar at about shoulder width.",
+        "Rotate your wrists to unrack the bar and brace your trunk.",
+        "Push your hips back and bend your knees together until your thighs reach parallel.",
+        "Drive through the whole foot and extend your hips and knees to return to standing."
+      ],
+      "video": "videos/smith-machine-squat.mp4",
+      "image": "images/smith-machine-squat.webp",
+      "legacyIds": [
+        "0770"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "202",
+      "slug": "smith-machine-standing-shrugs",
+      "name": "Smith Machine Standing Shrugs",
+      "aliases": [
+        "Smith Machine Shrugs",
+        "Smith Shrug",
+        "Guided Barbell Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing barbell shrug on the Smith machine that isolates the upper traps: the guided way to load shrugs heavy and safe.",
+      "instructions": [
+        "Set the Smith bar to about mid-thigh height and stand facing the bar with feet shoulder-width apart.",
+        "Grip the bar slightly wider than shoulder width with palms facing the body.",
+        "Unrack the bar by rotating the wrists and stand tall with arms hanging fully extended.",
+        "Brace your core and shrug your shoulders straight up toward your ears as high as you can.",
+        "Pause briefly at the top, squeezing the upper traps for a full beat without rolling the shoulders.",
+        "Lower the bar slowly over 2 to 3 seconds back to the start position before the next rep."
+      ],
+      "video": "videos/smith-machine-standing-shrugs.mp4",
+      "image": "images/smith-machine-standing-shrugs.webp",
+      "legacyIds": [
+        "0767"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-standing-shrugs",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "203",
+      "slug": "smith-machine-sumo-romanian-deadlift",
+      "name": "Smith Machine Sumo Romanian Deadlift",
+      "aliases": [
+        "Smith Sumo RDL",
+        "Smith Machine Sumo RDL",
+        "Guided Sumo Romanian Deadlift"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.07,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A wide-stance Romanian deadlift on the Smith machine that bias-loads the glutes and inner hamstrings: guided hip-hinge work.",
+      "instructions": [
+        "Set the Smith bar to about mid-shin height and stand with feet wider than shoulders, toes turned out.",
+        "Grip the bar with hands outside your knees and palms facing the body, then unrack by rotating the wrists.",
+        "Stand tall with the bar against your thighs, brace your core, and pull your shoulder blades down.",
+        "Hinge at the hips by pushing them back, letting the bar travel down the front of the legs.",
+        "Stop when you feel a deep stretch in the glutes and hamstrings, with the bar at about knee level or just below.",
+        "Drive the hips forward to stand back up to full lockout, squeezing the glutes hard at the top."
+      ],
+      "video": "videos/smith-machine-sumo-romanian-deadlift.mp4",
+      "image": "images/smith-machine-sumo-romanian-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/smith-machine-sumo-romanian-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "772",
+      "slug": "squat-machine-good-morning",
+      "name": "Squat Machine Good Morning",
+      "aliases": [
+        "Plate-Loaded Squat Machine Good Morning",
+        "V-Squat Machine Good Morning",
+        "Machine Squat Good Morning"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.46,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A plate-loaded squat machine hip hinge that trains the glutes and hamstrings while the machine guides the path.",
+      "instructions": [
+        "Set the shoulder pads so they rest across your upper back, then step onto the foot platform with both feet flat and your knees slightly bent.",
+        "Take hold of the handles beside your head with both hands, press your upper back into the pads and brace your core.",
+        "Let your knees bend as your hips travel back, so your torso tips forward as one line.",
+        "Lower until you feel a strong stretch in your hamstrings, keeping your back flat and your heels on the platform.",
+        "Pause briefly at the bottom, then drive your hips forward by pushing through your midfoot and heels.",
+        "Return to the start position with your glutes squeezed, without leaning back or locking your knees hard, then repeat."
+      ],
+      "video": "videos/squat-machine-good-morning.mp4",
+      "image": "images/squat-machine-good-morning.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/squat-machine-good-morning",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "381",
+      "slug": "stair-climber",
+      "name": "Stair Climber",
+      "aliases": [
+        "Stepmill",
+        "StairMaster",
+        "Stair Machine",
+        "Stair Mill"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Calves",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "met": 8.0,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Continuous stepping on a revolving staircase, driving through each step with the hip and knee extensors.",
+      "instructions": [
+        "Step onto the machine while the steps are stationary and select a low starting speed.",
+        "Stand tall with your chest up and your gaze forward rather than down at the steps.",
+        "Rest your hands lightly on the rails for balance or let your arms hang by your sides, without leaning your weight into the rails.",
+        "Step onto the middle of each step and drive through the whole foot, not just the toes.",
+        "Let the trailing leg extend fully at the hip before you lift it into the next step.",
+        "Hold that rhythm for the planned duration, then lower the speed and step off while it is slow."
+      ],
+      "video": "videos/stair-climber.mp4",
+      "image": "images/stair-climber.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/stair-climber",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "383",
+      "slug": "standing-calf-raise-machine",
+      "name": "Standing Calf Raise (Machine)",
+      "aliases": [
+        "Machine Standing Calf Raise",
+        "Machine Standing Calf Raises",
+        "Standing Calf Machine"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A shoulder-loaded calf machine raise with the knees straight and the heels free to drop below the platform.",
+      "instructions": [
+        "Adjust the shoulder pad so you can step under it with your knees slightly bent.",
+        "Set the forefoot on the platform edge with the toes pointing forward and the heels unsupported.",
+        "Straighten the hips and knees to take the shoulder pad off its rest.",
+        "Let the heels travel down under control until the calves reach a full stretch.",
+        "Press up through the balls of your feet until the ankles are fully extended.",
+        "Pause at the top, lower under control, and repeat for the prescribed reps."
+      ],
+      "video": "videos/standing-calf-raise-machine.mp4",
+      "image": "images/standing-calf-raise-machine.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/standing-calf-raise-machine",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "629",
+      "slug": "standing-calf-raise-machine-shrug",
+      "name": "Shrug on a standing calf raise machine",
+      "aliases": [
+        "Standing Calf Machine Shrug",
+        "Shoulder Shrug on Calf Raise Machine"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Back"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing shrug on a calf raise machine: the shoulder pads carry the load, so the traps work without any grip.",
+      "instructions": [
+        "Select a weight you can lift with the shoulders alone and step onto the foot platform with your feet about hip-width apart.",
+        "Duck under the shoulder pads and stand tall so a pad rests on top of each shoulder, with your knees straight and your torso upright.",
+        "Let your arms hang straight down at your sides, hands relaxed and not gripping anything, and keep your head neutral.",
+        "Lift both shoulders straight up toward your ears, pressing into the pads, while your arms stay straight and your legs stay locked.",
+        "Hold the top position for about a second and squeeze the traps.",
+        "Lower your shoulders slowly until the pads settle back onto them, then repeat for the planned number of repetitions."
+      ],
+      "video": "videos/standing-calf-raise-machine-shrug.mp4",
+      "image": "images/standing-calf-raise-machine-shrug.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/standing-calf-raise-machine-shrug",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "390",
+      "slug": "tempo-run",
+      "name": "Tempo Run",
+      "aliases": [
+        "Threshold Run",
+        "Lactate Threshold Run",
+        "Tempo Pace Run"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Tibialis"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 7.0,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A sustained run at threshold effort, fast enough to be uncomfortable but slow enough to hold for a while.",
+      "instructions": [
+        "Warm up with easy running for several minutes until breathing has lifted.",
+        "Lift the pace gradually into an effort you could hold for around twenty to thirty minutes.",
+        "Settle into a rhythm where speech is limited to short phrases rather than sentences.",
+        "Run tall with the hips forward and a relaxed upper body, keeping cadence even.",
+        "Hold that single effort for the full block instead of surging and backing off.",
+        "Ease down into an easy jog once the tempo block is finished."
+      ],
+      "video": "videos/tempo-run.mp4",
+      "image": "images/tempo-run.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/tempo-run",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "397",
+      "slug": "treadmill-run",
+      "name": "Treadmill Run",
+      "aliases": [
+        "Treadmill Running",
+        "Indoor Run",
+        "Treadmill Jog"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.47,
+      "met": 7.0,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Running on a motorized treadmill at a set speed and incline, with pace controlled by the machine.",
+      "instructions": [
+        "Stand on the side rails, start the belt at a walking speed, and step on once it is moving steadily.",
+        "Build to your running speed in stages rather than jumping straight to the target pace.",
+        "Run in the middle of the belt with the torso tall and the gaze forward, not down at the console.",
+        "Let the arms swing freely instead of holding the rails, so the stride stays natural.",
+        "Keep a quick cadence as the leading foot lands ahead of the hips and moves back underneath you during stance.",
+        "Slow the belt gradually at the end and walk for a minute before stepping off."
+      ],
+      "video": "videos/treadmill-run.mp4",
+      "image": "images/treadmill-run.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/treadmill-run",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "400",
+      "slug": "versaclimber",
+      "name": "VersaClimber",
+      "aliases": [
+        "Vertical Climber",
+        "Versa Climber",
+        "VersaClimber Machine"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core",
+        "Calves",
+        "Biceps",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Vertical climbing on a fixed track, driving alternating arms and legs through a continuous upward stride.",
+      "instructions": [
+        "Step onto the pedals and place one foot in each, keeping your body close to the column.",
+        "Take a handle in each hand at a comfortable height with a slight bend in the elbows.",
+        "Set a short stride length to start, so the pattern stays smooth before you lengthen it.",
+        "Drive the working foot down as the opposite hand pulls down, keeping the movement contralateral.",
+        "Reverse the pattern immediately so the other foot and its opposite hand drive on the next stride.",
+        "Hold the rhythm for the planned duration, then shorten the stride and slow down before stepping off."
+      ],
+      "video": "videos/versaclimber.mp4",
+      "image": "images/versaclimber.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/versaclimber",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

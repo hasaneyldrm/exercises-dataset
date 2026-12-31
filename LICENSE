@@ -1,12 +1,107 @@
-MIT License
+LICENSE MAP FOR THIS REPOSITORY
+
+This repository is NOT under one open-source license. Three separate sets of
+terms apply, by file path. This file is the only controlling statement of them.
+NOTICE.md, README files, in-file notices, and web pages are summaries only. If
+any summary differs from this file, this file controls.
+
+1. Code, Templates, and Legacy Text Archive: MIT License (full text below)
+   Paths: scripts/, index.html, setup.html, legacy/exercises.json, legacy/README.md,
+          README.md, NOTICE.md, .gitattributes, .gitignore
+   MoveKit claims no rights in legacy/exercises.json and gives no assurance about it.
+
+2. MoveKit Data: Creative Commons Attribution 4.0 International (CC BY 4.0)
+   Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+   Paths: data/, legacy/crosswalk.json
+   Required attribution: © MoveKit (https://movekit.com)
+   Suggested credit when sharing or using in an app:
+   Exercise data © MoveKit (https://movekit.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+3. MoveKit Media: MoveKit Media Evaluation License (MoveKit Media Exception) below.
+   Not open source. Neither the MIT License nor CC BY 4.0 covers MoveKit Media.
+   Paths: videos/, images/, previews/
+
+"MoveKit" means the owner and operator of https://movekit.com and its
+successors and assigns (legal details: https://movekit.com/terms). MoveKit, not
+the repository owner, is the licensor of items 2 and 3. The MoveKit name, logo,
+and watermark are trademarks and are not licensed by any item.
+
+------------------------------------------------------------------------------
+MOVEKIT MEDIA EVALUATION LICENSE (MOVEKIT MEDIA EXCEPTION)
+------------------------------------------------------------------------------
+
+Copyright (c) 2026 MoveKit (https://movekit.com). All rights reserved.
+
+"MoveKit Media" means every file in videos/, images/, and previews/, and any
+copy, frame, excerpt, re-encoding, or modified version of one, wherever
+obtained.
+
+Permission. MoveKit grants you a limited, non-exclusive, non-transferable,
+non-sublicensable license to download, copy, and display MoveKit Media free of
+charge solely for private prototyping, personal learning, and non-commercial
+evaluation, in each case with no commercial purpose and not in anything
+released to the public or to customers. You may keep MoveKit Media in a GitHub
+fork or private local clone of this repository only while keeping LICENSE,
+NOTICE.md, and all MoveKit watermarks intact. Public hosting and display of
+MoveKit Media inside the official hasaneyldrm/exercises-dataset repository
+(including its README previews and official GitHub Pages site at
+https://hasaneyldrm.github.io/exercises-dataset/) is separately authorized by
+MoveKit; downstream users remain bound by the private evaluation scope above.
+
+Conditions. This permission exists only while you comply with every condition
+below. You may not:
+- use, ship, display, embed, stream, or hotlink MoveKit Media (from this
+  repository, GitHub Pages, any CDN, or any mirror) in any commercial or
+  production app, website, product, service, course, advertisement, published
+  content, or client deliverable;
+- remove, crop, blur, cover, or alter any MoveKit watermark, exceed the 360p
+  preview resolution limit, upscale or enhance MoveKit Media, or extract frames
+  for separate reuse;
+- publish, redistribute, mirror off-GitHub, publicly display, sublicense, or
+  sell MoveKit Media, in whole or in part, independently or bundled with other
+  material, except inside a repository fork or private local clone as permitted
+  above;
+- use MoveKit Media to train, fine-tune, distill, test, or prompt any AI or
+  machine learning model, create training datasets, extract pose, motion, or 3D
+  data, or create competing exercise media.
+
+Text and Data Mining Reservation. MoveKit expressly reserves all rights to
+reproduce or extract MoveKit Media for text and data mining, including under
+Article 4(3) of Directive (EU) 2019/790 and applicable national implementing
+laws. No permission for AI or machine learning training is granted by MoveKit;
+rights independently granted under GitHub's Terms of Service and mandatory
+statutory exceptions remain unaffected.
+
+Termination and Reservation of Rights. Any use outside this permission is
+unlicensed. This permission ends automatically on any breach. All other rights
+are reserved.
+
+Warranty and Liability Disclaimer. MoveKit Media is provided "as is", without
+warranty of any kind, express or implied, and is not medical, health, or
+fitness training advice. To the fullest extent permitted by law, MoveKit is not
+liable for any claim, injury, or damage arising from its use.
+
+Commercial Licensing. Cloning or forking this repository does not grant a
+commercial media license. Commercial and production applications require
+separately licensed clean, unwatermarked commercial assets from
+https://movekit.com (https://movekit.com/license).
+
+------------------------------------------------------------------------------
+MIT LICENSE (APPLIES SOLELY TO ITEM 1 PATHS ABOVE)
+------------------------------------------------------------------------------
+
+Scope: Applies solely to scripts/, index.html, setup.html, legacy/exercises.json,
+legacy/README.md, README.md, NOTICE.md, .gitattributes, and .gitignore. Does
+not cover data/, legacy/crosswalk.json, videos/, images/, or previews/.
 
 Copyright (c) 2026 Hasan Emir Yıldırım
+Copyright (c) 2026 MoveKit (adapted browser and setup templates in index.html and setup.html)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation and data files (the "Software"),
-to deal in the Software without restriction, including without limitation the
-rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
-sell copies of the Software, and to permit persons to whom the Software is
+of this software and associated documentation and data files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all
@@ -19,20 +114,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-------------------------------------------------------------------------------
-MEDIA EXCEPTION
-------------------------------------------------------------------------------
-
-The MIT license above covers ONLY the code, tooling, dataset structure, and
-instruction text/translations in this repository.
-
-It DOES NOT cover the exercise media in the `images/` and `videos/`
-directories. That media is © Gym visual (https://gymvisual.com/) and is
-included here with the rights holder's written permission, at 180×180
-resolution, and must retain the attribution "© Gym visual —
-https://gymvisual.com/". Its use and reuse are governed by Gym visual's Terms
-& Conditions (https://gymvisual.com/content/3-terms-and-conditions-of-use) and
-by `NOTICE.md` in this repository — NOT by the MIT license above. Cloning this
-repository does not grant you any license to the media; obtain your own from
-Gym visual.

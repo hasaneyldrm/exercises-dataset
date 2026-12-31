@@ -1,0 +1,742 @@
+{
+  "muscle": "Adductors",
+  "slug": "adductors",
+  "count": 16,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "414",
+      "slug": "adductor-groin-stretch",
+      "name": "Adductor / Groin Stretch",
+      "aliases": [
+        "Seated Straddle Stretch",
+        "Wide-Leg Straddle Stretch",
+        "Seated Wide-Leg Groin Stretch",
+        "Seated Pancake Stretch"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A seated wide-straddle stretch that hinges the torso forward between straight legs to lengthen the inner thighs.",
+      "instructions": [
+        "Sit tall on the floor and spread both legs into a wide straddle with the knees facing up.",
+        "Point the toes upward, keep the heels down, and rest both hands on the floor between the thighs.",
+        "Lengthen the spine, then hinge forward from the hips rather than rounding the lower back.",
+        "Slide the hands farther forward between the legs until you feel a smooth pull along the inner thighs.",
+        "Pause in that forward position without bouncing or twisting.",
+        "Reverse the same hinge back to the upright sit and repeat."
+      ],
+      "video": "videos/adductor-groin-stretch.mp4",
+      "image": "images/adductor-groin-stretch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/adductor-groin-stretch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "812",
+      "slug": "adductor-squeeze-test-knees-bent",
+      "name": "Adductor Squeeze Test, Knees Flexed",
+      "aliases": [
+        "Bent-Knee Adductor Squeeze",
+        "45-Degree Adductor Squeeze Test",
+        "Hook-Lying Groin Squeeze Test"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Medicine Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.6,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A supine adductor squeeze with the knees bent: press both knees into a ball and hold to load the inner thigh muscles.",
+      "instructions": [
+        "Lie on your back on a mat with your head resting on the floor and your arms folded over your chest, hands overlapping on your chest.",
+        "Bend both knees and set your feet flat on the floor.",
+        "Hold a ball between your knees so it touches the inner side of each one, with your low back resting on the mat.",
+        "Brace your abdominals lightly and exhale, then squeeze both knees into the ball together, building the pressure over a second or two.",
+        "Hold the squeeze at a firm but steady effort, keeping the ball still, your hips level and your breathing going.",
+        "Release the pressure slowly, let the ball settle between your knees, and repeat for the planned number of squeezes."
+      ],
+      "video": "videos/adductor-squeeze-test-knees-bent.mp4",
+      "image": "images/adductor-squeeze-test-knees-bent.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/adductor-squeeze-test-knees-bent",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "813",
+      "slug": "adductor-squeeze-test-knees-straight",
+      "name": "Adductor Squeeze Test, Knees Extended",
+      "aliases": [
+        "Straight-Leg Adductor Squeeze",
+        "0-Degree Adductor Squeeze Test",
+        "Extended-Knee Groin Squeeze Test"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Medicine Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A lying isometric squeeze with straight legs: press the ankles into a small ball to load the inner thigh muscles.",
+      "instructions": [
+        "Lie on your back on the floor with your legs straight and your arms resting by your sides, palms down.",
+        "Place a small ball between your ankles, with the legs only slightly apart and the knees fully extended.",
+        "Keep your head, upper back and hips on the floor and brace your abdominals lightly.",
+        "Squeeze your ankles together into the ball by pulling the inner thighs together, without bending the knees.",
+        "Hold the squeeze steadily for the time your program or coach sets, keeping the torso still.",
+        "Ease the squeeze off slowly until your ankles rest against the ball again, then repeat."
+      ],
+      "video": "videos/adductor-squeeze-test-knees-straight.mp4",
+      "image": "images/adductor-squeeze-test-knees-straight.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/adductor-squeeze-test-knees-straight",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "440",
+      "slug": "bodyweight-squat-to-stand",
+      "name": "Bodyweight Squat to Stand",
+      "aliases": [
+        "Squat to Stand",
+        "Deep Squat to Stand",
+        "Toe Touch Squat"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Calves",
+        "Lower Back",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A mobility drill that folds forward, grips the toes, drops into a deep squat, then lifts the hips back into the fold.",
+      "instructions": [
+        "Stand with the feet wider than shoulder-width apart and the toes slightly out.",
+        "Hinge forward, keep the legs nearly straight, and grip the toes of each foot.",
+        "Bend the knees and drop the hips into a deep squat while lifting the chest, hands still on the toes.",
+        "Push the knees out with the elbows if they fit inside the thighs, and keep the heels down.",
+        "Straighten the legs slowly and lift the hips back into the forward fold without releasing the toes.",
+        "Cycle between the squat and the fold for the desired reps, then stand up."
+      ],
+      "video": "videos/bodyweight-squat-to-stand.mp4",
+      "image": "images/bodyweight-squat-to-stand.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bodyweight-squat-to-stand",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "229",
+      "slug": "breaststroke-swim",
+      "name": "Breaststroke Swim",
+      "aliases": [
+        "Breaststroke",
+        "Breast Stroke",
+        "Swimming Breaststroke"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Chest",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Hamstrings",
+        "Triceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.04,
+      "met": 7.0,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Prone simultaneous-stroke swimming that pairs a wide sweeping arm pull with a whip kick driven by the inner thighs.",
+      "instructions": [
+        "Float face down with your body straight and arms extended in front of you.",
+        "Sweep both hands outward then back toward the midline in a circle, keeping the elbows high.",
+        "Lift your head and shoulders to inhale as the arms complete the pull.",
+        "Recover the hands together ahead of your shoulders, then shoot them forward.",
+        "Draw your heels toward your seat, turn your feet out and whip them back together.",
+        "Hold the streamlined glide until speed drops, then start the next cycle."
+      ],
+      "video": "videos/breaststroke-swim.mp4",
+      "image": "images/breaststroke-swim.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/breaststroke-swim",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "451",
+      "slug": "copenhagen-plank",
+      "name": "Copenhagen Plank",
+      "aliases": [
+        "Copenhagen Side Plank",
+        "Copenhagen Adductor Plank",
+        "Bench Copenhagen Plank"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.71,
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": true,
+      "description": "Bench-supported side plank that loads the inner thighs while the trunk holds a straight, stable position.",
+      "instructions": [
+        "Lie on your side beside a stable bench and place your top ankle on its pad.",
+        "Position your supporting elbow below your shoulder and rest the forearm on the floor.",
+        "Press the upper ankle into the bench as you lift your hips.",
+        "Bring the lower leg up beneath the bench while keeping your torso side-on.",
+        "Hold a straight line from the supporting shoulder through the hips to the upper ankle.",
+        "Lower the hips under control and reset before repeating on the other side."
+      ],
+      "video": "videos/copenhagen-plank.mp4",
+      "image": "images/copenhagen-plank.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/copenhagen-plank",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "248",
+      "slug": "cossack-squat",
+      "name": "Cossack Squat",
+      "aliases": [
+        "Cossack Squats",
+        "Bodyweight Cossack Squat",
+        "Deep Side Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Mobility"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A deep sideways squat on one leg with the other leg extended straight, worked in the frontal plane.",
+      "instructions": [
+        "Stand with your feet well outside shoulder width and toes turned outward.",
+        "Brace your abdominals and lift your chest tall.",
+        "Shift your weight over one leg and bend that knee, sitting the hips back and down.",
+        "Keep the other leg straight and let its foot roll onto the heel with the toes up.",
+        "Descend only as far as your hips and ankles allow with the loaded heel flat.",
+        "Push through the bent leg to return to center, then repeat on the other side."
+      ],
+      "video": "videos/cossack-squat.mp4",
+      "image": "images/cossack-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cossack-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "264",
+      "slug": "dumbbell-cossack-squat",
+      "name": "Dumbbell Cossack Squat",
+      "aliases": [
+        "Loaded Cossack Squat",
+        "DB Cossack Squat",
+        "Weighted Cossack Squat",
+        "Double-Dumbbell Cossack Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Squat",
+        "Mobility"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A deep sideways squat on one leg holding two dumbbells with arms extended down between the legs.",
+      "instructions": [
+        "Hold a dumbbell by its handle in each hand with your arms extended down between your legs.",
+        "Stand with your feet well outside shoulder width and toes angled outward.",
+        "Brace your abdominals and keep your ribs pulled down.",
+        "Shift your weight over one leg and sit the hips back and down over that foot.",
+        "Keep the other leg straight with the foot rolled onto its heel and the toes up.",
+        "Push through the bent leg to return to center, then repeat on the other side."
+      ],
+      "video": "videos/dumbbell-cossack-squat.mp4",
+      "image": "images/dumbbell-cossack-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-cossack-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "268",
+      "slug": "dumbbell-lateral-lunge",
+      "name": "Dumbbell Lateral Lunge",
+      "aliases": [
+        "DB Lateral Lunge",
+        "Dumbbell Side Lunge",
+        "Weighted Lateral Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A sideways lunge holding a dumbbell in each hand, loading one hip while the other leg stays straight.",
+      "instructions": [
+        "Stand tall with a dumbbell in each hand and a slight bend in your knees.",
+        "Brace your abdominals and set your chest up with your head neutral.",
+        "Step wide to one side and plant that foot with the toes pointing forward.",
+        "Sit down and back into the stepping hip, keeping the other leg straight.",
+        "Stop before the knee travels out past the toes, letting your torso hinge forward at the hips.",
+        "Drive through the heel of the stepping leg back to the start, then switch sides."
+      ],
+      "video": "videos/dumbbell-lateral-lunge.mp4",
+      "image": "images/dumbbell-lateral-lunge.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-lateral-lunge",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "480",
+      "slug": "frog-rock-backs",
+      "name": "Frog Rock-Backs",
+      "aliases": [
+        "Frog Rock Back",
+        "Frog Rocks",
+        "Frog Stretch"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility",
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A wide-kneeling hip stretch that rocks the pelvis back between the knees while the hands stay planted.",
+      "instructions": [
+        "Kneel on the floor and spread the knees to a comfortable width.",
+        "Place both hands on the floor ahead of the shoulders.",
+        "Keep the knees, inner lower legs and feet supported on the floor.",
+        "Maintain a comfortable back position as you move the hips gently backward.",
+        "Pause within an easy inner-thigh stretch without forcing the range.",
+        "Bring the hips forward to the starting position and repeat slowly."
+      ],
+      "video": "videos/frog-rock-backs.mp4",
+      "image": "images/frog-rock-backs.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/frog-rock-backs",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "571",
+      "slug": "goblet-squat-prying-hold",
+      "name": "Goblet Squat Prying Hold",
+      "aliases": [
+        "Kettlebell Goblet Squat Hold with Hip Pry",
+        "Kettlebell Hip-Opener Squat Hold",
+        "Goblet Squat Pry Hold"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Squat",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 3.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "Deep goblet squat held at the bottom while the elbows pry the knees out and the hips shift.",
+      "instructions": [
+        "Hold a kettlebell by the horns at the chest with the elbows tucked.",
+        "Set the feet wide enough that you can sit between them with both heels down.",
+        "Squat to the deepest position you can keep the torso tall.",
+        "Place the elbows inside the knees and gently press the knees out.",
+        "Shift the hips slightly side to side without standing up.",
+        "Keep the kettlebell against the chest and the heels glued to the floor."
+      ],
+      "video": "videos/goblet-squat-prying-hold.mp4",
+      "image": "images/goblet-squat-prying-hold.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/goblet-squat-prying-hold",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "310",
+      "slug": "machine-hip-adduction",
+      "name": "Machine Hip Adduction",
+      "aliases": [
+        "Hip Adduction",
+        "Leg Adduction Machine",
+        "Adductor Machine",
+        "Inner Thigh Machine"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.04,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated machine isolation that squeezes the pads together, loading the inner thigh through hip adduction.",
+      "instructions": [
+        "Set the machine so your legs start comfortably apart, without forcing the stretch.",
+        "Sit upright with your back flat against the pad and grip the handles.",
+        "Place the inside of each thigh against the pads.",
+        "Draw your legs together until the pads meet.",
+        "Squeeze briefly at the closed position without letting the pelvis rotate.",
+        "Open the legs slowly back to the start and repeat."
+      ],
+      "video": "videos/machine-hip-adduction.mp4",
+      "image": "images/machine-hip-adduction.webp",
+      "legacyIds": [
+        "0598"
+      ],
+      "url": "https://movekit.com/exercises/machine-hip-adduction",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "762",
+      "slug": "side-to-side-leg-swings",
+      "name": "Side-to-Side Dynamic Leg Swings",
+      "aliases": [
+        "Lateral Leg Swings",
+        "Wall-Supported Lateral Leg Swings",
+        "Frontal-Plane Leg Swings"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.63,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A wall-supported dynamic leg swing that moves one leg out to the side and across the body to warm up the inner thighs and hips.",
+      "instructions": [
+        "Stand facing a wall about an arm's length away and place both palms flat on it at shoulder height, with a soft bend in the elbows.",
+        "Shift your weight onto one leg, keep that knee slightly bent, and lift the other foot just off the floor.",
+        "Stand upright with your core gently engaged, and point your pelvis straight at the wall so the motion originates in the hip joint itself.",
+        "Swing the working leg out to the side with a nearly straight knee, rising only as high as feels comfortable.",
+        "Let the leg drop and swing it across the front of the standing leg toward the other side, keeping a smooth, controlled rhythm, and build the range gradually over 10 to 15 swings.",
+        "Lower the foot to the floor, take your weight onto the other leg, and repeat the swings with the other side."
+      ],
+      "video": "videos/side-to-side-leg-swings.mp4",
+      "image": "images/side-to-side-leg-swings.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/side-to-side-leg-swings",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "625",
+      "slug": "slider-adductor-slide",
+      "name": "Adductor Slide (slider adduction test)",
+      "aliases": [
+        "Standing Slider Adduction",
+        "Floor Slider Groin Adductor Slide"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Slider"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A kneeling slider drill where one foot glides out to the side and back in, loading the inner thigh through a slow, controlled slide.",
+      "instructions": [
+        "Kneel on one knee facing forward and place the other foot on a slider disc, with that leg straight out to the side.",
+        "Clasp your hands together in front of your hips and stay tall on the kneeling knee with your chest lifted.",
+        "Press the sliding foot lightly down into the disc and keep your hips square to the front.",
+        "Squeeze the inner thigh of the sliding leg to pull the foot in toward the kneeling knee, moving slowly.",
+        "Pause briefly at the end of the pull without leaning your torso toward the sliding side.",
+        "Let the foot slide back out slowly to the straight-leg start position, repeat for the set, then switch sides."
+      ],
+      "video": "videos/slider-adductor-slide.mp4",
+      "image": "images/slider-adductor-slide.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/slider-adductor-slide",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "582",
+      "slug": "sumo-deadlift",
+      "name": "Sumo Deadlift",
+      "aliases": [
+        "Barbell Sumo Deadlift",
+        "Sumo DL",
+        "Sumo Pull"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Lower Back",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A wide-stance barbell deadlift: hips sit between the feet, hands inside the knees, bar pulled from the lower shins to lockout.",
+      "instructions": [
+        "Stand over the bar with a wide stance, toes turned out, bar over midfoot.",
+        "Hinge and sit the hips down between the feet until you can grip the bar inside the knees.",
+        "Brace the trunk, set the lats, and keep the chest above the bar.",
+        "Push the floor away and stand until the hips and knees are locked.",
+        "Lower the bar by pushing the hips back until it reaches the lower shins, keeping both plates above the floor.",
+        "Pause briefly with the plates above the floor, then repeat."
+      ],
+      "video": "videos/sumo-deadlift.mp4",
+      "image": "images/sumo-deadlift.webp",
+      "legacyIds": [
+        "0117"
+      ],
+      "url": "https://movekit.com/exercises/sumo-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "810",
+      "slug": "sumo-squat",
+      "name": "Sumo / Wide Squat",
+      "aliases": [
+        "Wide-Stance Bodyweight Squat",
+        "Wide Bodyweight Squat",
+        "Plie Bodyweight Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.07,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bodyweight squat with a wide stance and turned-out toes that trains the quads and inner thighs, arms reaching forward.",
+      "instructions": [
+        "Stand with your feet well wider than shoulder width and turn your toes out about 45 degrees.",
+        "Reach both arms straight forward at shoulder height with the hands together and palms down, and keep your chest up and core braced.",
+        "Bend your knees and send your hips back and down, keeping your knees tracking over your toes.",
+        "Lower until your thighs are about parallel to the floor, with the torso leaning only slightly forward and the arms still level.",
+        "Press through your whole feet, driving mainly through the heels, to straighten your legs and rise.",
+        "Finish standing tall in the same wide stance with the knees extended, then reset before the next repetition."
+      ],
+      "video": "videos/sumo-squat.mp4",
+      "image": "images/sumo-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/sumo-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

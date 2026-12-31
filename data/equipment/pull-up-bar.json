@@ -1,0 +1,1145 @@
+{
+  "equipment": "Pull-up Bar",
+  "slug": "pull-up-bar",
+  "count": 24,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "714",
+      "slug": "archer-pull-up",
+      "name": "Archer Pull-Up",
+      "aliases": [
+        "Archer Pull-Ups",
+        "Wide-Grip Archer Pull-Up",
+        "Side-to-Side Archer Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.17,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A wide-grip pull-up where one arm pulls the body toward the bar while the other stays straight, alternating sides.",
+      "instructions": [
+        "Grip a pull-up bar with an overhand grip wider than shoulder width and hang with both arms straight, legs together and feet off the floor.",
+        "Pull your shoulder blades down and brace your abs so the body hangs in one line.",
+        "Bend one arm and pull your body up and toward that hand, keeping the other arm as straight as you can.",
+        "Keep pulling until your head reaches the bar next to the working hand, with the straight arm reaching along the bar.",
+        "Lower under control by straightening the bent arm until both arms hang fully extended.",
+        "Pull toward the other side on the next rep, and keep alternating sides for the set."
+      ],
+      "video": "videos/archer-pull-up.mp4",
+      "image": "images/archer-pull-up.webp",
+      "legacyIds": [
+        "3293"
+      ],
+      "url": "https://movekit.com/exercises/archer-pull-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "213",
+      "slug": "band-assisted-pull-up",
+      "name": "Band Assisted Pull-Up",
+      "aliases": [
+        "Band-Assisted Pullup",
+        "Banded Pull-Up",
+        "Assisted Pull-Up with Band",
+        "Band Pull-Up Assist"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Band",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A vertical pull where a looped resistance band offsets part of your bodyweight as you pull up toward the bar.",
+      "instructions": [
+        "Secure a looped resistance band around the center of the pull-up bar so a single loop hangs below it.",
+        "Step both feet into the bottom of the band loop and keep your legs straight.",
+        "Grip the bar with palms facing forward, hands slightly wider than your shoulders.",
+        "Brace your core, squeeze your glutes and pull your shoulder blades down.",
+        "Drive your elbows toward the floor to pull yourself up until your face reaches bar height.",
+        "Lower under control to a near-straight arm hang and repeat."
+      ],
+      "video": "videos/band-assisted-pull-up.mp4",
+      "image": "images/band-assisted-pull-up.webp",
+      "legacyIds": [
+        "0970"
+      ],
+      "url": "https://movekit.com/exercises/band-assisted-pull-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "85",
+      "slug": "chin-ups",
+      "name": "Chin Ups",
+      "aliases": [
+        "Chin Up",
+        "Underhand Pull-Up",
+        "Supinated Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A vertical bodyweight pull with palms facing you that builds the lats, biceps, and grip in one of the most honest strength tests there is.",
+      "instructions": [
+        "Reach up and grip the bar with palms facing you, hands about shoulder-width apart.",
+        "Hang at full arm extension with the shoulders pulled down away from the ears and the core braced.",
+        "Pull yourself up by driving the elbows down toward your ribs, leading with the chest.",
+        "Continue the pull until your chin clears the bar and your upper chest is close to the bar.",
+        "Pause for a beat at the top, squeezing the back and biceps without swinging.",
+        "Lower yourself slowly to a full hang over 2 to 3 seconds, then repeat for reps."
+      ],
+      "video": "videos/chin-ups.mp4",
+      "image": "images/chin-ups.webp",
+      "legacyIds": [
+        "0674",
+        "1326"
+      ],
+      "url": "https://movekit.com/exercises/chin-ups",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "727",
+      "slug": "commando-pull-up",
+      "name": "Commando Pull-Up",
+      "aliases": [
+        "Commando Pull-Ups",
+        "Staggered-Grip Pull-Up",
+        "Side-to-Side Commando Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.9,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A pull-up variation with close, staggered hands on the bar, pulling your head to alternating sides of the bar.",
+      "instructions": [
+        "Grip the bar with your hands close together, one hand slightly in front of the other.",
+        "Hang with your arms straight, your legs together and your feet off the floor.",
+        "Drop your shoulders low, away from your ears, and tighten your core muscles so your torso holds steady.",
+        "Drive your elbows down and pull your head up to the bar on one side of your hands.",
+        "Pause briefly at the top, keeping your legs together and your torso from twisting more than needed.",
+        "Lower under control to a straight-arm hang, then pull to the opposite side on the next rep."
+      ],
+      "video": "videos/commando-pull-up.mp4",
+      "image": "images/commando-pull-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/commando-pull-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "256",
+      "slug": "dead-hang",
+      "name": "Dead Hang",
+      "aliases": [
+        "Dead Hangs",
+        "Passive Hang",
+        "Bar Hang"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "met": 2.3,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "An isometric hang from an overhead bar that loads the grip and forearm flexors while the upper body decompresses.",
+      "instructions": [
+        "Use a secure pull-up bar high enough for your feet to hang clear of the floor.",
+        "Take an overhand grip slightly wider than shoulder width with the thumbs wrapped around the bar.",
+        "Let your body hang with the arms straight and both feet off the floor.",
+        "Keep the neck long and let the shoulders relax toward the ears in a passive hang.",
+        "Squeeze the glutes lightly and hold the legs still so the body does not swing.",
+        "Hold for the prescribed time, keeping your body hanging freely from the bar."
+      ],
+      "video": "videos/dead-hang.mp4",
+      "image": "images/dead-hang.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dead-hang",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "820",
+      "slug": "flexed-arm-hang",
+      "name": "Flexed-Arm Hang (chin above the bar)",
+      "aliases": [
+        "Bent-Arm Hang",
+        "Chin-Over-Bar Hang",
+        "Isometric Pull-Up Top Hold"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Trapezius",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.08,
+      "met": 3.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A static bar hold with the elbows bent and the chin above the bar, building isometric pulling strength in the arms and back.",
+      "instructions": [
+        "Stand under the horizontal bar and reach up to it, using a box or step only if you need help getting up to it.",
+        "Grip the bar with both hands about shoulder width apart or slightly wider, with your fingers wrapped around it.",
+        "Draw your shoulders down and back and brace your core so your upper body is tight before you take your weight.",
+        "Get into the top position with help rather than pulling up: step or jump up so your chin is above the bar with your elbows bent, then let your full body weight hang from the bar.",
+        "Keep your legs straight and together, your body still and your breathing steady, and hold with your chin above the bar for the target time.",
+        "Lower with control by straightening your elbows until your arms are fully extended, or step back onto the box, then release the bar."
+      ],
+      "video": "videos/flexed-arm-hang.mp4",
+      "image": "images/flexed-arm-hang.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/flexed-arm-hang",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "150",
+      "slug": "hanging-knee-raises",
+      "name": "Hanging Knee Raises",
+      "aliases": [
+        "Hanging Knee Raise",
+        "Hanging Knee Tucks",
+        "Bar Knee Raise"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.27,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A bar-hung knee raise that trains the abs and hip flexors: the entry point to hanging core work.",
+      "instructions": [
+        "Hang from a pull-up bar with hands shoulder-width apart and arms fully extended overhead.",
+        "Engage your shoulders by pulling them slightly down and back to keep your body stable.",
+        "Bend your knees and pull them up toward your chest by curling your hips under, not just lifting the legs.",
+        "Squeeze your abs hard at the top with your knees pulled high and your pelvis tilted up.",
+        "Lower your legs slowly back down over 2 to 3 seconds until you reach a dead hang again.",
+        "Repeat without swinging, letting the bar still completely between reps if needed."
+      ],
+      "video": "videos/hanging-knee-raises.mp4",
+      "image": "images/hanging-knee-raises.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hanging-knee-raises",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "682",
+      "slug": "hanging-leg-raise",
+      "name": "Hanging Leg Raise",
+      "aliases": [
+        "Straight-Leg Hanging Raise",
+        "Bar Hanging Leg Raise"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Hang from a pull-up bar and raise both straight legs together toward the bar before lowering under control to a dead hang.",
+      "instructions": [
+        "Hang from a pull-up bar with an overhand grip, arms straight, and the feet off the floor.",
+        "Brace the trunk so the body does not swing.",
+        "Keep both legs straight and raise them together in front of you, curling the pelvis so the feet rise toward the bar.",
+        "Pause when the thighs are near the torso without throwing the head back.",
+        "Lower the legs under control to the hang.",
+        "Reset the brace before the next raise."
+      ],
+      "video": "videos/hanging-leg-raise.mp4",
+      "image": "images/hanging-leg-raise.webp",
+      "legacyIds": [
+        "0472"
+      ],
+      "url": "https://movekit.com/exercises/hanging-leg-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "737",
+      "slug": "hanging-oblique-side-crunch",
+      "name": "Hanging Oblique Side Crunch",
+      "aliases": [
+        "Hanging Side Knee Raise",
+        "Hanging Oblique Knee Crunch",
+        "Hanging Side Crunch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 10.0,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A hanging core exercise: from a dead hang, you draw bent knees up toward one side, then the other, to work the obliques.",
+      "instructions": [
+        "Grip the bar with an overhand grip, hands about shoulder-width apart, and hang with your arms straight and your feet off the floor.",
+        "Keep your legs together and brace your abs so your body hangs still and in one line before the first rep.",
+        "Bend your knees and hips and draw both knees up toward one side of your ribcage, shortening that side of your waist.",
+        "Pause briefly with your thighs near hip height and your knees pointing to that side, keeping your torso steady.",
+        "Lower your legs under control back to the straight hang without swinging.",
+        "Lift toward the other side in the same way, and keep alternating sides for the planned reps."
+      ],
+      "video": "videos/hanging-oblique-side-crunch.mp4",
+      "image": "images/hanging-oblique-side-crunch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hanging-oblique-side-crunch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "738",
+      "slug": "hanging-straight-leg-raise",
+      "name": "Hanging Straight-Leg Raise",
+      "aliases": [
+        "Hanging Straight-Leg Raises",
+        "Strict Hanging Leg Raise",
+        "Hanging Toes-to-Front Leg Raise"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.13,
+      "met": 4.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A hanging core exercise: lift both straight legs in front of you from a dead hang on a pull-up bar, then lower them with control.",
+      "instructions": [
+        "Stand under the bar, take an overhand grip with both hands, and hang with your arms straight and your feet off the floor.",
+        "Press your legs together, lock your knees, and brace your abs so your body hangs still in one line.",
+        "Tilt your pelvis up slightly and lift both straight legs in front of you, keeping the knees locked.",
+        "Stop when your legs reach about hip height or a little higher, with your torso leaning back only slightly.",
+        "Pause briefly, then lower your legs slowly, keeping your abs tight and avoiding any swing.",
+        "Return to the straight hanging position with your legs together and your arms extended before you start the next repetition."
+      ],
+      "video": "videos/hanging-straight-leg-raise.mp4",
+      "image": "images/hanging-straight-leg-raise.webp",
+      "legacyIds": [
+        "0474",
+        "0475"
+      ],
+      "url": "https://movekit.com/exercises/hanging-straight-leg-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "739",
+      "slug": "hanging-windshield-wipers",
+      "name": "Hanging Windshield Wipers",
+      "aliases": [
+        "Hanging Windshield Wiper",
+        "Bar Windshield Wipers",
+        "Hanging Bar Wipers"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Back"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core",
+        "Rotation"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 3.63,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A hanging core exercise in which you sweep straight, joined legs from side to side while gripping a pull-up bar.",
+      "instructions": [
+        "Grip a pull-up bar with an overhand grip, hands about shoulder width apart, and hang with your arms straight.",
+        "Squeeze your legs together and lift them straight until they point up past the bar, with your hips folded.",
+        "Keeping your knees straight and your upper body steady, rotate your legs together toward one side until they are level with your hips.",
+        "Keep the legs joined and your arms steady while they travel, so the swing comes from the hips and trunk.",
+        "Use your abs and obliques to bring the legs back up through the center until they point straight up again.",
+        "Rotate to the other side to the same height, return to the center, and repeat for the planned reps."
+      ],
+      "video": "videos/hanging-windshield-wipers.mp4",
+      "image": "images/hanging-windshield-wipers.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hanging-windshield-wipers",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "686",
+      "slug": "l-sit-pull-up",
+      "name": "L-Sit Pull-Up",
+      "aliases": [
+        "L-Hang Pull-Up",
+        "Strict L-Sit Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms",
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Pair a strict pull-up with a straight-leg L-sit hold to train back strength, core endurance, grip and total-body control in one advanced movement.",
+      "instructions": [
+        "Grip a pull-up bar with both hands pronated and slightly wider than shoulder-width, then hang with your arms straight.",
+        "Brace your abdomen and raise your straight, joined legs in front of you until your thighs are about parallel to the floor.",
+        "Keep your legs together and extended, your feet clear of the floor, and your torso braced without swinging.",
+        "Pull your shoulder blades down, drive your elbows toward your sides, and lift your chin toward the bar while allowing your torso to recline.",
+        "Hold your legs straight in front of you as you reach the top, and stop when your lats are fully contracted.",
+        "Lower under control until your arms are straight again, maintaining the L-sit throughout before repeating or releasing the bar."
+      ],
+      "video": "videos/l-sit-pull-up.mp4",
+      "image": "images/l-sit-pull-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/l-sit-pull-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "504",
+      "slug": "muscle-up",
+      "name": "Muscle-up",
+      "aliases": [
+        "Bar Muscle-Up",
+        "Pullup to Dip",
+        "Muscle-Ups"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 3.73,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A bar skill that links a high pull-up to a straight-bar dip, taking the body from a hang to locked-out support.",
+      "instructions": [
+        "Hang from a pull-up bar with an overhand grip slightly wider than the shoulders.",
+        "Set an active hang with the legs together and the trunk braced.",
+        "Pull the bar toward the lower chest or stomach, keeping both sides even.",
+        "As the chest clears the bar, lean the shoulders forward and turn the wrists over together.",
+        "Press to straight-arm support with the torso stacked over the bar.",
+        "Lower under control through the dip and the hang, then reset."
+      ],
+      "video": "videos/muscle-up.mp4",
+      "image": "images/muscle-up.webp",
+      "legacyIds": [
+        "0631"
+      ],
+      "url": "https://movekit.com/exercises/muscle-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "756",
+      "slug": "negative-pull-up",
+      "name": "Negative Pull-Up",
+      "aliases": [
+        "Eccentric Pull-Up",
+        "Negative Pull-Ups",
+        "Slow-Lowering Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Step up to the top of a pull-up, then lower yourself slowly to a dead hang to build the strength for a full pull-up.",
+      "instructions": [
+        "Place a sturdy box under a pull-up bar and stand on it.",
+        "Take an overhand grip just wider than shoulder width and bring your chin above the bar with your elbows bent.",
+        "Draw your shoulder blades down and back, then lift your feet off the box and keep your legs together.",
+        "Lower yourself slowly, holding the bar the whole time and keeping the same speed all the way down.",
+        "Continue until your arms are fully straight in a dead hang and your feet reach the floor beside the box.",
+        "Bend your knees, step back onto the box and bring your chin above the bar again to set up the next rep."
+      ],
+      "video": "videos/negative-pull-up.mp4",
+      "image": "images/negative-pull-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/negative-pull-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "323",
+      "slug": "neutral-grip-pull-up",
+      "name": "Neutral-Grip Pull-Up",
+      "aliases": [
+        "Parallel-Handle Pull-Up",
+        "Parallel-Grip Pull-Up",
+        "Hammer Grip Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Shoulders",
+        "Forearms"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 2.93,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A bodyweight pull-up performed on parallel handles with palms facing each other, easier on the shoulders.",
+      "instructions": [
+        "Use the fixed parallel handles built into the pull-up rack.",
+        "Grip the handles so your palms face each other and hang with a bend in your elbows.",
+        "Brace your core and squeeze your glutes to stop your legs swinging.",
+        "Pull your shoulder blades down and back to begin the movement.",
+        "Drive your elbows toward your ribs until your chin reaches handle height.",
+        "Lower under control until your arms are mostly extended with a visible bend still in the elbows, then repeat."
+      ],
+      "video": "videos/neutral-grip-pull-up.mp4",
+      "image": "images/neutral-grip-pull-up.webp",
+      "legacyIds": [
+        "0651"
+      ],
+      "url": "https://movekit.com/exercises/neutral-grip-pull-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "197",
+      "slug": "pull-ups",
+      "name": "Pull Ups",
+      "aliases": [
+        "Pull Up",
+        "Pullups",
+        "Strict Pull-Up",
+        "Overhand Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.47,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "The classic bodyweight vertical pull that builds the lats, biceps, and upper back: the benchmark for upper-body pulling strength.",
+      "instructions": [
+        "Reach up and grip a fixed pull-up bar with palms facing forward, hands slightly wider than shoulders.",
+        "Hang from the bar with arms fully extended, then engage the lats by pulling the shoulder blades down.",
+        "Brace your core, squeeze the glutes, and keep the feet side by side to keep the body in a tight line.",
+        "Pull yourself up by driving the elbows down toward the ribs until your chin clears the bar.",
+        "Pause briefly at the top with the chin over the bar, squeezing the lats and upper back.",
+        "Lower yourself slowly over 2 to 3 seconds back to a full dead hang before the next rep."
+      ],
+      "video": "videos/pull-ups.mp4",
+      "image": "images/pull-ups.webp",
+      "legacyIds": [
+        "0652"
+      ],
+      "url": "https://movekit.com/exercises/pull-ups",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "516",
+      "slug": "reverse-grip-incline-push-up",
+      "name": "Incline Push-Up Reverse Grip",
+      "aliases": [
+        "Reverse-Grip Incline Pushup",
+        "Fingers-Back Incline Push-Up",
+        "Reverse-Hand Incline Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.07,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An incline push-up with both hands gripping a fixed horizontal bar underhand (reverse grip), loading the chest as you lower toward the bar and press away.",
+      "instructions": [
+        "Grip a fixed horizontal bar with both hands using a reverse (underhand) grip, with your thumbs pointing outward.",
+        "Set both feet on the platform behind you and straighten your elbows so your body forms a line from head to heels.",
+        "Brace the trunk and keep the elbows close to the ribs rather than flared into a T.",
+        "Lower the chest toward the bar by bending the elbows until the chest is close to the bar.",
+        "Press the bar away until the elbows straighten, without shrugging the shoulders.",
+        "Reset the plank if the hips sag or pike, then repeat."
+      ],
+      "video": "videos/reverse-grip-incline-push-up.mp4",
+      "image": "images/reverse-grip-incline-push-up.webp",
+      "legacyIds": [
+        "0494"
+      ],
+      "url": "https://movekit.com/exercises/reverse-grip-incline-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "518",
+      "slug": "scapular-pull-up",
+      "name": "Scapular Pull-up",
+      "aliases": [
+        "Scapular Pull-Ups",
+        "Scapula Pull-Up",
+        "Shrug Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.03,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A small hanging pull that moves the shoulder blades down and back while the elbows stay straight.",
+      "instructions": [
+        "Take an overhand grip on a secure overhead pull-up bar.",
+        "Hang with your feet clear of the floor and elbows straight.",
+        "Keep the body quiet and allow the shoulders to rise into the starting hang.",
+        "Draw the shoulder blades down and slightly back to lift the body a small distance.",
+        "Pause briefly without bending the elbows or reaching the chin upward.",
+        "Release the shoulder blades slowly and return to the hang."
+      ],
+      "video": "videos/scapular-pull-up.mp4",
+      "image": "images/scapular-pull-up.webp",
+      "legacyIds": [
+        "0688"
+      ],
+      "url": "https://movekit.com/exercises/scapular-pull-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "778",
+      "slug": "straight-bar-dip",
+      "name": "Straight-Bar Dip",
+      "aliases": [
+        "Straight-Bar Dips",
+        "Single-Bar Dip",
+        "Horizontal Bar Dip"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.5,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bodyweight push on one fixed horizontal bar that trains the chest, triceps and front shoulders as you lower and press back up.",
+      "instructions": [
+        "Take an overhand grip on the fixed bar with your hands about shoulder width apart, keeping your wrists straight.",
+        "Press up until your arms are straight and your feet are off the floor, with your legs together and hanging straight below you.",
+        "Brace your abs and keep your shoulders down, then bend your elbows to lower your body, leaning your torso forward as you go.",
+        "Keep your legs together and straight and keep your head in line with your torso until your elbows are bent to about a right angle.",
+        "Press through your palms to straighten your arms, bringing your torso back toward upright.",
+        "Finish with your arms straight, your torso upright and your legs together and hanging straight, then set up the next repetition."
+      ],
+      "video": "videos/straight-bar-dip.mp4",
+      "image": "images/straight-bar-dip.webp",
+      "legacyIds": [
+        "2462"
+      ],
+      "url": "https://movekit.com/exercises/straight-bar-dip",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "392",
+      "slug": "toes-to-bar",
+      "name": "Toes-to-Bar",
+      "aliases": [
+        "TTB",
+        "Toes 2 Bar",
+        "T2B"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Forearms",
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.67,
+      "met": 4.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Hanging from a bar, you raise your legs, bending your knees as you lift, until the toes touch the bar, then lower them.",
+      "instructions": [
+        "Grip a pull-up bar slightly wider than shoulder width and hang with the arms straight.",
+        "Pull your shoulder blades down and back into an active hang and point your toes.",
+        "Push your palms into the bar so your head travels slightly behind your arms.",
+        "Brace hard and raise your legs in front of you, bending your knees and keeping the ribs down.",
+        "Finish by driving the toes up to touch the bar between your hands.",
+        "Lower the legs under control to the hang without letting the body swing."
+      ],
+      "video": "videos/toes-to-bar.mp4",
+      "image": "images/toes-to-bar.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/toes-to-bar",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "696",
+      "slug": "towel-hang",
+      "name": "Towel Hang",
+      "aliases": [
+        "Double Towel Dead Hang",
+        "Two-Towel Pull-Up Bar Hang"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Towel",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.23,
+      "met": 3.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A straight-arm hang from a pull-up bar while gripping one towel in each hand, held for time to train grip and forearm endurance.",
+      "instructions": [
+        "Drape two towels over a pull-up bar about shoulder-width apart.",
+        "Stand under the bar between the towels and grip one towel in each hand, closing your fist around the fabric just below the bar.",
+        "Bend your knees and lift your feet off the floor so your weight hangs from the towels, keeping your legs together and your feet behind you.",
+        "Let your arms straighten fully overhead, with your torso upright, your head between your arms and your shoulders settled down.",
+        "Squeeze both towels hard and hold your body as still as you can while your arms stay straight.",
+        "Breathe evenly and keep the same straight-arm hang, without pulling up, until your target time is reached, then bring your feet back to stable floor or box support before releasing the towels."
+      ],
+      "video": "videos/towel-hang.mp4",
+      "image": "images/towel-hang.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/towel-hang",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "782",
+      "slug": "typewriter-pull-up",
+      "name": "Typewriter Pull-Up",
+      "aliases": [
+        "Typewriter Pull-Ups",
+        "Wide-Grip Typewriter Pull-Up",
+        "Bar Typewriter Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.63,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A wide-grip bar pull-up that adds a sideways travel at the top, moving your chin from one hand to the other.",
+      "instructions": [
+        "Take an overhand grip on the bar wider than your shoulders and hang with straight arms and your legs together.",
+        "Brace your core, keep your chest up, and set your shoulders so your body is still before you pull.",
+        "Pull up while drifting toward one hand: bend that elbow and keep the opposite arm nearly straight along the bar, until your chin is at or above the bar.",
+        "Keep your chin at bar height or higher and slide across the middle with both elbows bent.",
+        "Continue toward the other hand, bending that elbow as the first arm straightens along the bar.",
+        "Lower under control back to the center and a full straight-arm hang, then reset before the next rep."
+      ],
+      "video": "videos/typewriter-pull-up.mp4",
+      "image": "images/typewriter-pull-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/typewriter-pull-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "402",
+      "slug": "weighted-pull-ups",
+      "name": "Weighted Pull Ups",
+      "aliases": [
+        "Weighted Pull-Up",
+        "Dip Belt Pull-Up",
+        "Loaded Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Pull-up Bar",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.73,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Pull-up loaded with extra weight on a dip belt, adding resistance once bodyweight reps are easy.",
+      "instructions": [
+        "Load a dip belt with the prescribed weight and fasten it around your waist.",
+        "Take an overhand grip on the bar slightly wider than your shoulders and hang with straight arms.",
+        "Brace your abs and squeeze your glutes so the load stops swinging.",
+        "Depress your shoulder blades, then drive your elbows down until your chin clears the bar.",
+        "Pause at the top with the lats fully shortened and the neck neutral.",
+        "Lower under control to near full arm extension and repeat."
+      ],
+      "video": "videos/weighted-pull-ups.mp4",
+      "image": "images/weighted-pull-ups.webp",
+      "legacyIds": [
+        "0841"
+      ],
+      "url": "https://movekit.com/exercises/weighted-pull-ups",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "406",
+      "slug": "wide-grip-pull-up",
+      "name": "Wide-Grip Pull-Up",
+      "aliases": [
+        "Wide-Grip Pull-Ups",
+        "Wide-Grip Pullup",
+        "Snatch-Grip Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Trapezius",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.47,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Bodyweight pull-up with the hands set well outside shoulder width, pulling the chin over the bar.",
+      "instructions": [
+        "Set an overhand grip on the bar noticeably wider than your shoulders.",
+        "Start suspended from the bar with your hands wide and both elbows visibly bent.",
+        "Brace your abs and squeeze your glutes to stop the legs swinging.",
+        "Depress your shoulder blades, then drive your elbows down toward the floor.",
+        "Pull until your chin clears the bar and the lats are fully shortened.",
+        "Lower under control until your feet touch down with your elbows still bent, then pull again."
+      ],
+      "video": "videos/wide-grip-pull-up.mp4",
+      "image": "images/wide-grip-pull-up.webp",
+      "legacyIds": [
+        "1429"
+      ],
+      "url": "https://movekit.com/exercises/wide-grip-pull-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

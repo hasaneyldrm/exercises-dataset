@@ -1,0 +1,1842 @@
+{
+  "muscle": "Biceps",
+  "slug": "biceps",
+  "count": 41,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "415",
+      "slug": "alternating-hammer-curl",
+      "name": "Alternate Hammer Curl",
+      "aliases": [
+        "Alternating Hammer Curl",
+        "Alternating Dumbbell Hammer Curl",
+        "DB Alternating Hammer Curl",
+        "Alternate Dumbbell Hammer Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A standing dumbbell curl done one arm at a time with a neutral grip, loading the biceps, brachialis, and forearms.",
+      "instructions": [
+        "Stand tall with a dumbbell in each hand, arms hanging, palms facing your thighs.",
+        "Set a slight bend in both elbows so the biceps stay under tension at the bottom.",
+        "Keep the torso still and pin both elbows to your sides.",
+        "Curl one dumbbell toward the shoulder, keeping the palm facing in the whole way.",
+        "Squeeze at the top, then lower that dumbbell until the arm is almost straight.",
+        "Curl the other arm the same way and keep alternating for the set."
+      ],
+      "video": "videos/alternating-hammer-curl.mp4",
+      "image": "images/alternating-hammer-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/alternating-hammer-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "714",
+      "slug": "archer-pull-up",
+      "name": "Archer Pull-Up",
+      "aliases": [
+        "Archer Pull-Ups",
+        "Wide-Grip Archer Pull-Up",
+        "Side-to-Side Archer Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.17,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A wide-grip pull-up where one arm pulls the body toward the bar while the other stays straight, alternating sides.",
+      "instructions": [
+        "Grip a pull-up bar with an overhand grip wider than shoulder width and hang with both arms straight, legs together and feet off the floor.",
+        "Pull your shoulder blades down and brace your abs so the body hangs in one line.",
+        "Bend one arm and pull your body up and toward that hand, keeping the other arm as straight as you can.",
+        "Keep pulling until your head reaches the bar next to the working hand, with the straight arm reaching along the bar.",
+        "Lower under control by straightening the bent arm until both arms hang fully extended.",
+        "Pull toward the other side on the next rep, and keep alternating sides for the set."
+      ],
+      "video": "videos/archer-pull-up.mp4",
+      "image": "images/archer-pull-up.webp",
+      "legacyIds": [
+        "3293"
+      ],
+      "url": "https://movekit.com/exercises/archer-pull-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "419",
+      "slug": "backpack-curls",
+      "name": "Backpack Curls",
+      "aliases": [
+        "Backpack Bicep Curl",
+        "Book Bag Curl",
+        "Loaded Backpack Curl",
+        "Weighted Backpack Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Backpack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing curl that uses a loaded backpack held by the straps as the resistance for the biceps and forearms.",
+      "instructions": [
+        "Pack a sturdy backpack so the load is even, then stand tall with the feet about hip-width apart.",
+        "Gather both shoulder straps in one hand so the bag hangs beside the thigh.",
+        "Keep the torso still and the working elbow close to the side.",
+        "Curl the bag toward the shoulder by bending the elbow, without swinging the hips.",
+        "Squeeze at the top, then lower the bag until the arm is almost straight.",
+        "Finish the set, then switch hands if you are curling one side at a time."
+      ],
+      "video": "videos/backpack-curls.mp4",
+      "image": "images/backpack-curls.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/backpack-curls",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "5",
+      "slug": "band-curl",
+      "name": "Band Curl",
+      "aliases": [
+        "Resistance Band Curl",
+        "Band Bicep Curl",
+        "Standing Band Curl",
+        "Band Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing biceps curl using a resistance band: same movement pattern as a dumbbell curl, with progressive tension through the rep.",
+      "instructions": [
+        "Stand on the middle of the band with your feet shoulder-width apart, holding one handle in each hand at your sides.",
+        "Keep your elbows tucked into your ribs and your palms facing forward at the bottom of the rep.",
+        "Curl both hands up toward your shoulders by squeezing the biceps, keeping the elbows pinned in place.",
+        "Pause briefly at the top with the biceps fully contracted, feeling the band's tension at peak resistance.",
+        "Lower both handles back to your sides under control over about one second.",
+        "Repeat for 10 to 15 reps, focusing on the squeeze at the top rather than the speed of the movement."
+      ],
+      "video": "videos/band-curl.mp4",
+      "image": "images/band-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "23",
+      "slug": "barbell-curl",
+      "name": "Barbell Curl",
+      "aliases": [
+        "BB Curl",
+        "Standing Barbell Curl",
+        "Barbell Bicep Curl",
+        "Straight Bar Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "The original biceps builder: a standing two-handed curl that loads both arms heavy and trains pure elbow flexion strength.",
+      "instructions": [
+        "Stand tall with feet shoulder-width apart, gripping the bar underhand at shoulder width with arms fully extended.",
+        "Pin your elbows to your sides and brace your core to stop your torso from swinging back.",
+        "Curl the bar upward by bending only at the elbows, keeping the upper arms locked in place.",
+        "Squeeze the biceps hard at the top with the bar near the front of the shoulders.",
+        "Lower the bar slowly over 2 to 3 seconds, fighting the bar all the way back to full extension.",
+        "Pause at the bottom in a fully straight-arm position, then repeat for clean controlled reps."
+      ],
+      "video": "videos/barbell-curl.mp4",
+      "image": "images/barbell-curl.webp",
+      "legacyIds": [
+        "0031"
+      ],
+      "url": "https://movekit.com/exercises/barbell-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "25",
+      "slug": "barbell-drag-curl",
+      "name": "Barbell Drag Curl",
+      "aliases": [
+        "Drag Curl",
+        "Barbell Bicep Drag Curl",
+        "BB Drag Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.77,
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A barbell curl variation that drags the bar up the torso, pulling the elbows back to bias the long head of the biceps.",
+      "instructions": [
+        "Stand tall holding a barbell with an underhand grip at shoulder width and arms fully extended.",
+        "Brace your core and pin your shoulders down and back to lock the upper body in place.",
+        "Pull the bar straight up the front of your torso by driving your elbows back behind you.",
+        "Stop the bar at the lower chest with elbows tucked back, feeling a strong biceps contraction.",
+        "Lower the bar slowly down the front of the body, keeping it in contact with the torso.",
+        "Finish with arms fully extended and elbows reset under the shoulders before the next rep."
+      ],
+      "video": "videos/barbell-drag-curl.mp4",
+      "image": "images/barbell-drag-curl.webp",
+      "legacyIds": [
+        "0038"
+      ],
+      "url": "https://movekit.com/exercises/barbell-drag-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "225",
+      "slug": "bayesian-curl",
+      "name": "Bayesian Curl",
+      "aliases": [
+        "Cable Bayesian Curl",
+        "Behind-the-Body Cable Curl",
+        "Stretch-Position Cable Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.53,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "Single-arm cable curl performed with the elbow held behind the torso to train the biceps in a stretched position.",
+      "instructions": [
+        "Set a single handle on the lowest pulley and select a light weight.",
+        "Face away from the stack and take the handle with your palm forward.",
+        "Step forward until your working elbow sits behind your ribs and the selected plates stay slightly lifted at the bottom.",
+        "Brace your abs and lean slightly forward in a split stance.",
+        "Bend the elbow to curl the handle toward your shoulder without letting the elbow move forward.",
+        "Lower under control back into the stretch, finish the set, then swap arms."
+      ],
+      "video": "videos/bayesian-curl.mp4",
+      "image": "images/bayesian-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bayesian-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "719",
+      "slug": "bodyweight-curl",
+      "name": "Bodyweight Curl",
+      "aliases": [
+        "Bodyweight Biceps Curl",
+        "Inverted Bar Biceps Curl",
+        "Bodyweight Bar Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.9,
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A bodyweight pull that curls your torso up to a fixed bar by bending the elbows, training the biceps while you lean back on a rack.",
+      "instructions": [
+        "Set the bar in a rack at a height where your arms stay straight when you hang under it and lean back.",
+        "Hold the bar with both hands about shoulder width apart and place your feet together on the floor with your legs straight.",
+        "Lean back until your arms are fully extended and your body forms one straight line from your heels to your head, then brace your core.",
+        "Bend your elbows and pull your head and chest up toward the bar as your torso rises closer to upright, keeping your feet planted.",
+        "Keep pulling until your head reaches the bar and your elbows are fully bent, then squeeze your biceps.",
+        "Straighten your elbows slowly and lean back to the starting position with your feet still in place."
+      ],
+      "video": "videos/bodyweight-curl.mp4",
+      "image": "images/bodyweight-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bodyweight-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "61",
+      "slug": "cable-bar-curl",
+      "name": "Cable Bar Curl",
+      "aliases": [
+        "Low Pulley Bar Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing, two-handed biceps curl using a wide bar with angled ends on a low cable pulley.",
+      "instructions": [
+        "Attach a wide bar with downturned ends to the low pulley and grip the straight center section underhand at about shoulder width.",
+        "Step back so the cable has tension at full arm extension and stand tall with your elbows tucked at your ribs.",
+        "Curl the bar up toward your shoulders by bending only at the elbows, keeping the upper arms locked in place.",
+        "Squeeze the biceps hard at the top with the bar a few inches from your collarbone.",
+        "Lower the bar slowly over 2 to 3 seconds, fighting the cable tension all the way back to full extension.",
+        "Reset your stance and repeat for 10 to 15 controlled reps without using your back or hips."
+      ],
+      "video": "videos/cable-bar-curl.mp4",
+      "image": "images/cable-bar-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-bar-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "239",
+      "slug": "cable-rope-hammer-curl",
+      "name": "Cable Rope Hammer Curl",
+      "aliases": [
+        "Cable Hammer Curl",
+        "Rope Hammer Curl",
+        "Cable Rope Curl",
+        "Standing Cable Hammer Curl",
+        "Neutral-Grip Cable Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Standing cable curl on a rope with a neutral grip that loads the biceps, brachialis and forearms together.",
+      "instructions": [
+        "Attach a rope to the low pulley and select a light weight.",
+        "Stand facing the stack with your feet about shoulder width apart.",
+        "Take one end of the rope in each hand with your palms facing each other.",
+        "Tuck your elbows against your sides and brace your abs.",
+        "Curl the rope up toward your shoulders, keeping the wrists neutral.",
+        "Squeeze at the top, then lower until the arms are almost straight."
+      ],
+      "video": "videos/cable-rope-hammer-curl.mp4",
+      "image": "images/cable-rope-hammer-curl.webp",
+      "legacyIds": [
+        "0165"
+      ],
+      "url": "https://movekit.com/exercises/cable-rope-hammer-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "247",
+      "slug": "close-grip-barbell-curl",
+      "name": "Close-Grip Barbell Curl",
+      "aliases": [
+        "Close-Grip Curl",
+        "Narrow-Grip Barbell Curl",
+        "Close-Grip Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Standing barbell curl with the hands set inside shoulder width, shifting emphasis toward the outer biceps.",
+      "instructions": [
+        "Load a straight barbell and stand with your feet about hip width apart.",
+        "Take an underhand grip with your hands inside shoulder width.",
+        "Stand tall with the bar at arms length and your elbows at your sides.",
+        "Brace your abs and curl the bar toward your shoulders.",
+        "Squeeze the biceps at the top without letting the elbows travel forward.",
+        "Lower under control, stopping just short of a locked elbow, then repeat."
+      ],
+      "video": "videos/close-grip-barbell-curl.mp4",
+      "image": "images/close-grip-barbell-curl.webp",
+      "legacyIds": [
+        "0106"
+      ],
+      "url": "https://movekit.com/exercises/close-grip-barbell-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "727",
+      "slug": "commando-pull-up",
+      "name": "Commando Pull-Up",
+      "aliases": [
+        "Commando Pull-Ups",
+        "Staggered-Grip Pull-Up",
+        "Side-to-Side Commando Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.9,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A pull-up variation with close, staggered hands on the bar, pulling your head to alternating sides of the bar.",
+      "instructions": [
+        "Grip the bar with your hands close together, one hand slightly in front of the other.",
+        "Hang with your arms straight, your legs together and your feet off the floor.",
+        "Drop your shoulders low, away from your ears, and tighten your core muscles so your torso holds steady.",
+        "Drive your elbows down and pull your head up to the bar on one side of your hands.",
+        "Pause briefly at the top, keeping your legs together and your torso from twisting more than needed.",
+        "Lower under control to a straight-arm hang, then pull to the opposite side on the next rep."
+      ],
+      "video": "videos/commando-pull-up.mp4",
+      "image": "images/commando-pull-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/commando-pull-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "249",
+      "slug": "cross-body-hammer-curl",
+      "name": "Cross-Body Hammer Curl",
+      "aliases": [
+        "Pinwheel Curl",
+        "Cross-Body Dumbbell Hammer Curl",
+        "Diagonal Hammer Curl",
+        "Cross-Body Dumbbell Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "Dumbbell hammer curl swept diagonally across the torso, loading the biceps, brachialis and forearms.",
+      "instructions": [
+        "Hold a dumbbell in each hand at your sides with your palms facing your body.",
+        "Stand tall with your feet hip width apart and your abs braced.",
+        "Keep a small bend in the elbows and set your shoulders back and down.",
+        "Curl one dumbbell diagonally across your chest toward the opposite shoulder.",
+        "Squeeze at the top without letting the dumbbell touch your body.",
+        "Lower under control to your side, then repeat with the other arm."
+      ],
+      "video": "videos/cross-body-hammer-curl.mp4",
+      "image": "images/cross-body-hammer-curl.webp",
+      "legacyIds": [
+        "0298"
+      ],
+      "url": "https://movekit.com/exercises/cross-body-hammer-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "92",
+      "slug": "dumbbell-concentration-curl",
+      "name": "Dumbbell Concentration Curl",
+      "aliases": [
+        "Concentration Curl",
+        "Seated Concentration Curl",
+        "DB Concentration Curl",
+        "Seated Dumbbell Concentration Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A seated single-arm curl with the elbow braced against the inner thigh to limit swing and focus the work on the biceps.",
+      "instructions": [
+        "Sit on the edge of a bench with your feet planted wide and a dumbbell in one hand.",
+        "Lean forward slightly and brace the back of your working arm against the inside of your thigh.",
+        "Let the dumbbell hang at full arm extension with the palm facing forward.",
+        "Curl the dumbbell up toward your shoulder by bending only at the elbow, keeping the upper arm pinned.",
+        "Squeeze the biceps hard at the top with the dumbbell close to your shoulder for a one-second hold.",
+        "Lower the dumbbell slowly to full extension over 2 to 3 seconds, then repeat before switching arms."
+      ],
+      "video": "videos/dumbbell-concentration-curl.mp4",
+      "image": "images/dumbbell-concentration-curl.webp",
+      "legacyIds": [
+        "0297"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-concentration-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "94",
+      "slug": "dumbbell-curl",
+      "name": "Dumbbell Curl",
+      "aliases": [
+        "DB Curl",
+        "Standing Dumbbell Curl",
+        "Bicep Curl with Dumbbells",
+        "Dumbbell Bicep Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "The standard standing dumbbell biceps curl: the most-used arm exercise in any program, anywhere.",
+      "instructions": [
+        "Stand tall with a dumbbell in each hand at your sides, palms facing forward.",
+        "Set your feet shoulder-width apart, brace your core, and pull your shoulders back and down.",
+        "Curl both dumbbells up toward your shoulders by bending at the elbows, keeping the upper arms pinned to your sides.",
+        "Squeeze the biceps hard at the top with the dumbbells in front of your upper chest and forearms angled upward for a brief pause.",
+        "Lower the dumbbells slowly to full arm extension over 2 to 3 seconds.",
+        "Reset at the bottom with the arms straight and the shoulders set, then repeat for reps."
+      ],
+      "video": "videos/dumbbell-curl.mp4",
+      "image": "images/dumbbell-curl.webp",
+      "legacyIds": [
+        "0294",
+        "0416"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "107",
+      "slug": "dumbbell-hammer-curl",
+      "name": "Dumbbell Hammer Curl",
+      "aliases": [
+        "DB Hammer Curl",
+        "Neutral-Grip Dumbbell Curl",
+        "Standing Hammer Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A neutral-grip dumbbell curl that builds the brachialis and forearms: the arm-thickness curl every program needs.",
+      "instructions": [
+        "Stand tall with a dumbbell in each hand, arms at your sides, and palms facing your thighs.",
+        "Keep the elbows pinned to the ribs and the shoulders pulled back and down throughout the set.",
+        "Curl both dumbbells up by bending only at the elbow, keeping palms facing each other the whole time.",
+        "Squeeze hard at the top with the dumbbells just below shoulder height and the wrists locked straight.",
+        "Lower the weights under control over 2 to 3 seconds back to a fully straight-arm position.",
+        "Pause briefly at the bottom with the elbows extended, then curl back up for the next rep."
+      ],
+      "video": "videos/dumbbell-hammer-curl.mp4",
+      "image": "images/dumbbell-hammer-curl.webp",
+      "legacyIds": [
+        "0313"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-hammer-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "569",
+      "slug": "dumbbell-hammer-preacher-curl",
+      "name": "Dumbbell Hammer Preacher Curl",
+      "aliases": [
+        "Hammer Preacher Curl",
+        "Neutral-Grip Preacher Curl",
+        "Preacher Hammer Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.87,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A preacher curl with a neutral hammer grip, so the brachialis and brachioradialis share the elbow flexion.",
+      "instructions": [
+        "Set the preacher seat so the upper arms lie flat on the pad from armpit to elbow.",
+        "Sit with the chest against the support and a dumbbell in each hand, palms facing each other.",
+        "Let the arms extend until the elbows are almost straight, wrists neutral.",
+        "Curl both dumbbells toward the shoulders by bending only at the elbows.",
+        "Squeeze at the top without lifting the upper arms off the pad.",
+        "Lower under control to the stretch and repeat."
+      ],
+      "video": "videos/dumbbell-hammer-preacher-curl.mp4",
+      "image": "images/dumbbell-hammer-preacher-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-hammer-preacher-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "111",
+      "slug": "dumbbell-incline-curl",
+      "name": "Dumbbell Incline Curl",
+      "aliases": [
+        "Incline Dumbbell Curl",
+        "Incline DB Curl",
+        "Seated Incline Dumbbell Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A seated curl on an incline bench that stretches the biceps long-head before each rep: the cleanest peak-builder.",
+      "instructions": [
+        "Set a bench to about a 60 degree incline and sit back with a dumbbell hanging from each hand.",
+        "Let the arms fully extend straight down, palms facing forward, and pull the shoulder blades back into the bench.",
+        "Keep the elbows pinned at your sides and resist letting them swing forward as you start the rep.",
+        "Curl both dumbbells up by bending at the elbow only, squeezing the biceps as the weights rise.",
+        "Stop the curl just shy of the elbows traveling forward, then squeeze hard for a brief pause at the top.",
+        "Lower the dumbbells under control over 2 to 3 seconds back to the fully stretched bottom position."
+      ],
+      "video": "videos/dumbbell-incline-curl.mp4",
+      "image": "images/dumbbell-incline-curl.webp",
+      "legacyIds": [
+        "0315",
+        "0318"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-incline-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "113",
+      "slug": "dumbbell-incline-hammer-curl",
+      "name": "Dumbbell Incline Hammer Curl",
+      "aliases": [
+        "Incline Hammer Curl",
+        "Incline DB Hammer Curl",
+        "Seated Incline Hammer Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10.0,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A neutral-grip curl done seated on an incline bench. Keep your elbows slightly bent at the bottom.",
+      "instructions": [
+        "Set a bench to about a 60 degree incline and sit back with a dumbbell hanging from each hand.",
+        "Start with the dumbbells beside your hips and a slight bend in your elbows, palms facing each other, with your shoulder blades against the bench.",
+        "Keep the elbows pinned at your sides and resist any urge to swing them forward as you curl.",
+        "Curl both dumbbells up by bending only at the elbow, palms staying in the neutral hammer position.",
+        "Stop the curl just before the elbows travel forward, squeezing hard for a brief pause at the top.",
+        "Lower the dumbbells under control over 2 to 3 seconds until they are beside your hips with a slight bend in your elbows."
+      ],
+      "video": "videos/dumbbell-incline-hammer-curl.mp4",
+      "image": "images/dumbbell-incline-hammer-curl.webp",
+      "legacyIds": [
+        "0320"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-incline-hammer-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "117",
+      "slug": "dumbbell-preacher-curl",
+      "name": "Dumbbell Preacher Curl",
+      "aliases": [
+        "DB Preacher Curl",
+        "Preacher Curl with Dumbbell"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A two-arm dumbbell curl with both upper arms fixed against a preacher pad for strict biceps isolation.",
+      "instructions": [
+        "Set up at a preacher bench with two dumbbells ready and the seat adjusted so the armpits sit at the top of the pad.",
+        "Sit down and press the backs of both upper arms flat against the angled pad, gripping a dumbbell in each hand with palms facing up.",
+        "Let both arms extend almost fully together at the bottom, stopping just shy of full lockout to keep tension on the biceps.",
+        "Curl both dumbbells up together by bending only at the elbows, keeping both upper arms glued to the pad.",
+        "Squeeze the biceps hard at the top with both dumbbells near shoulder height, pausing briefly.",
+        "Lower both dumbbells together under control over 2 to 3 seconds back to the near-extended start position."
+      ],
+      "video": "videos/dumbbell-preacher-curl.mp4",
+      "image": "images/dumbbell-preacher-curl.webp",
+      "legacyIds": [
+        "0372"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-preacher-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "467",
+      "slug": "dumbbell-single-arm-incline-bench-preacher-curl",
+      "name": "Single-Arm Dumbbell Preacher Curl on an Incline Bench Backrest",
+      "aliases": [
+        "Standing One-Arm Preacher Curl",
+        "Incline-Bench Dumbbell Preacher Curl",
+        "Incline Backrest Preacher Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A standing one-arm curl with the working upper arm braced over an incline-bench backrest, isolating the biceps.",
+      "instructions": [
+        "Set an adjustable bench to a steep incline and stand behind the high end of the pad.",
+        "Drape the working upper arm over the top edge so the triceps rest flat on the backrest.",
+        "Hold a dumbbell with a supinated grip and let the arm hang long along the pad.",
+        "Brace the free hand on the bench and keep the wrist straight.",
+        "Curl the dumbbell by bending only at the elbow, stopping before the forearm goes vertical.",
+        "Lower under control until the arm is nearly straight, then switch arms."
+      ],
+      "video": "videos/dumbbell-single-arm-incline-bench-preacher-curl.mp4",
+      "image": "images/dumbbell-single-arm-incline-bench-preacher-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-single-arm-incline-bench-preacher-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "135",
+      "slug": "dumbbell-standing-single-arm-curl",
+      "name": "Dumbbell Standing Single Arm Curl",
+      "aliases": [
+        "One-Arm Dumbbell Curl",
+        "Single-Arm Dumbbell Bicep Curl",
+        "Standing Single-Arm DB Curl",
+        "DB One-Arm Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.47,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A standing one-arm curl with a dumbbell: the simplest unilateral biceps builder in any arm program.",
+      "instructions": [
+        "Stand tall with a dumbbell in one hand at your side and the other hand hanging beside your thigh.",
+        "Set your feet shoulder-width apart with knees soft and core lightly braced.",
+        "Start with the working arm fully extended and palm facing forward.",
+        "Curl the dumbbell up toward your shoulder, keeping an underhand grip as the elbow bends.",
+        "Squeeze the biceps hard at the top with the elbow tucked beside your ribs.",
+        "Lower the dumbbell slowly back down to full extension, then repeat for reps before switching arms."
+      ],
+      "video": "videos/dumbbell-standing-single-arm-curl.mp4",
+      "image": "images/dumbbell-standing-single-arm-curl.webp",
+      "legacyIds": [
+        "1670"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-standing-single-arm-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "136",
+      "slug": "dumbbell-standing-single-arm-hammer-curl",
+      "name": "Dumbbell Standing Single Arm Hammer Curl",
+      "aliases": [
+        "One-Arm Hammer Curl",
+        "Single-Arm Dumbbell Hammer Curl",
+        "Standing One-Arm Hammer Curl",
+        "DB Single-Arm Hammer Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.2,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A one-arm hammer curl that trains the biceps and brachialis with a neutral grip: the curl that builds thicker-looking arms.",
+      "instructions": [
+        "Stand tall with a dumbbell in one hand at your side and the other hand hanging beside your thigh.",
+        "Set your feet shoulder-width apart with knees soft and core lightly braced.",
+        "Start with the working arm fully extended and palm facing your thigh.",
+        "Curl the dumbbell up toward your shoulder while keeping the palm facing in throughout the rep.",
+        "Squeeze the biceps and brachialis hard at the top with the elbow tucked beside your ribs.",
+        "Lower the dumbbell slowly back down to full extension, then repeat for reps before switching arms."
+      ],
+      "video": "videos/dumbbell-standing-single-arm-hammer-curl.mp4",
+      "image": "images/dumbbell-standing-single-arm-hammer-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-standing-single-arm-hammer-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "819",
+      "slug": "elbow-flexion-extension-range-of-motion",
+      "name": "Elbow Flexion / Extension Range of Motion",
+      "aliases": [
+        "Active Elbow ROM",
+        "Elbow Bending and Straightening ROM",
+        "Elbow Flexion and Extension Mobility"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Towel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A supine, towel-supported elbow bend and straighten that moves the working arm through its comfortable range with no load.",
+      "instructions": [
+        "Lie on your back on the floor with your knees bent and your feet flat, and rest the hand of your other arm on your stomach.",
+        "Fold a small towel and slide it under the upper arm of the working side, just above the elbow, with the arm resting along your side and the palm turned up.",
+        "Keeping the upper arm on the towel, bend the elbow and bring your hand up so the forearm points toward the ceiling.",
+        "Keep bending until your hand reaches your shoulder, without lifting the shoulder or the upper arm.",
+        "Straighten the elbow slowly, lowering your hand back toward the floor until the arm is as long as you can comfortably make it.",
+        "Let the arm settle at your side, then repeat the bend and straighten for your planned repetitions and switch to the other side if you need both."
+      ],
+      "video": "videos/elbow-flexion-extension-range-of-motion.mp4",
+      "image": "images/elbow-flexion-extension-range-of-motion.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/elbow-flexion-extension-range-of-motion",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "145",
+      "slug": "ez-bar-preacher-curl",
+      "name": "EZ Bar Preacher Curl",
+      "aliases": [
+        "EZ Bar Preacher",
+        "EZ-Curl Bar Preacher Curl",
+        "Preacher Curl with EZ Bar"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A strict biceps curl performed with an EZ bar and the upper arms supported on a preacher bench.",
+      "instructions": [
+        "Set the preacher bench so the top pad sits just under your armpits with your chest pressed against it.",
+        "Grip the EZ bar at the outer-angled grips with your palms facing up and arms almost fully extended down the pad.",
+        "Curl the bar up toward your shoulders by bending only at the elbows, keeping your upper arms locked on the pad.",
+        "Squeeze the biceps hard at the top of the rep without letting the elbows drift forward off the bench.",
+        "Lower the bar slowly over 2 to 3 seconds until your arms are almost fully extended at the bottom.",
+        "Stop just short of full lockout to keep tension on the biceps, then curl back up for the next rep."
+      ],
+      "video": "videos/ez-bar-preacher-curl.mp4",
+      "image": "images/ez-bar-preacher-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/ez-bar-preacher-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "146",
+      "slug": "ez-bar-reverse-preacher-curl",
+      "name": "EZ Bar Reverse Preacher Curl",
+      "aliases": [
+        "Reverse-Grip EZ Bar Preacher Curl",
+        "EZ Bar Pronated Preacher Curl",
+        "Reverse Preacher Curl EZ Bar"
+      ],
+      "primaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.8,
+      "met": 2.9,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A palms-down preacher curl that hits the brachialis, forearms, and bicep together: an underused arm-day finisher.",
+      "instructions": [
+        "Set the preacher bench so the top pad sits just under your armpits with your chest pressed firmly against it.",
+        "Grip the EZ bar at the inner-angled grips with your palms facing down and arms extended down the pad.",
+        "Curl the bar upward by bending only at the elbows, keeping your wrists straight and your upper arms locked in place.",
+        "Squeeze the top of the rep with your wrists held neutral, feeling the work in the forearms and outer biceps.",
+        "Lower the bar slowly over 2 to 3 seconds until your arms are nearly straight at the bottom of the rep.",
+        "Stop just short of full lockout to keep constant tension, then curl the bar back up for the next rep."
+      ],
+      "video": "videos/ez-bar-reverse-preacher-curl.mp4",
+      "image": "images/ez-bar-reverse-preacher-curl.webp",
+      "legacyIds": [
+        "0452"
+      ],
+      "url": "https://movekit.com/exercises/ez-bar-reverse-preacher-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "820",
+      "slug": "flexed-arm-hang",
+      "name": "Flexed-Arm Hang (chin above the bar)",
+      "aliases": [
+        "Bent-Arm Hang",
+        "Chin-Over-Bar Hang",
+        "Isometric Pull-Up Top Hold"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Trapezius",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.08,
+      "met": 3.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A static bar hold with the elbows bent and the chin above the bar, building isometric pulling strength in the arms and back.",
+      "instructions": [
+        "Stand under the horizontal bar and reach up to it, using a box or step only if you need help getting up to it.",
+        "Grip the bar with both hands about shoulder width apart or slightly wider, with your fingers wrapped around it.",
+        "Draw your shoulders down and back and brace your core so your upper body is tight before you take your weight.",
+        "Get into the top position with help rather than pulling up: step or jump up so your chin is above the bar with your elbows bent, then let your full body weight hang from the bar.",
+        "Keep your legs straight and together, your body still and your breathing steady, and hold with your chin above the bar for the target time.",
+        "Lower with control by straightening your elbows until your arms are fully extended, or step back onto the box, then release the bar."
+      ],
+      "video": "videos/flexed-arm-hang.mp4",
+      "image": "images/flexed-arm-hang.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/flexed-arm-hang",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "158",
+      "slug": "kettlebell-curl",
+      "name": "Kettlebell Curl",
+      "aliases": [
+        "KB Curl",
+        "Standing Kettlebell Curl",
+        "Double Kettlebell Curl",
+        "Kettlebell Bicep Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.87,
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing biceps curl performed simultaneously with two kettlebells, one in each hand.",
+      "instructions": [
+        "Stand tall with your feet hip-width apart, holding a kettlebell in each hand by the handle, palms facing forward.",
+        "Let the bells hang naturally below your wrists with your arms fully extended at your sides.",
+        "Brace your core and keep your elbows pinned to your ribs throughout the rep.",
+        "Curl both kettlebells up toward your shoulders by bending only at the elbows.",
+        "Squeeze the biceps hard at the top with the bells hanging below your wrists for a clean contraction.",
+        "Lower the kettlebells slowly back to full arm extension over 2 to 3 seconds, then start the next rep."
+      ],
+      "video": "videos/kettlebell-curl.mp4",
+      "image": "images/kettlebell-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "161",
+      "slug": "kettlebell-goblet-curl",
+      "name": "Kettlebell Goblet Curl",
+      "aliases": [
+        "KB Goblet Curl",
+        "Two-Handed Kettlebell Curl",
+        "Goblet Bicep Curl",
+        "Double-Grip Kettlebell Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A two-handed bicep curl performed with a single kettlebell: a kettlebell-only path to direct bicep work.",
+      "instructions": [
+        "Stand tall with your feet hip-width apart and cup the sides of a single kettlebell near the base of its handle.",
+        "Let the kettlebell hang in front of your hips with your arms straight and elbows pinned to your ribs.",
+        "Brace your core to lock your torso so it doesn't swing or rock through the rep.",
+        "Curl the kettlebell up toward your chest by bending both elbows together in a smooth motion.",
+        "Squeeze your biceps hard at the top with the kettlebell at chest height, holding briefly for the contraction.",
+        "Lower the kettlebell slowly back to full arm extension over 2 to 3 seconds, then start the next rep."
+      ],
+      "video": "videos/kettlebell-goblet-curl.mp4",
+      "image": "images/kettlebell-goblet-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-goblet-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "315",
+      "slug": "machine-preacher-curl",
+      "name": "Machine Preacher Curl",
+      "aliases": [
+        "Machine Seated Plate Loaded Preacher Curl",
+        "Preacher Curl Machine",
+        "Plate-Loaded Preacher Curl",
+        "Seated Machine Preacher Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Seated preacher curl machine that fixes the upper arms on a pad so the biceps work through a strict range.",
+      "instructions": [
+        "Set the seat height so your armpits rest against the top of the pad.",
+        "Sit with your chest against the support and your feet flat on the floor.",
+        "Take the handles with an underhand grip and lay your upper arms flat on the pad.",
+        "Straighten your arms to the start position without fully locking the elbows.",
+        "Curl the handles toward your shoulders and squeeze at the top.",
+        "Lower under control back to the stretched position and repeat."
+      ],
+      "video": "videos/machine-preacher-curl.mp4",
+      "image": "images/machine-preacher-curl.webp",
+      "legacyIds": [
+        "0592"
+      ],
+      "url": "https://movekit.com/exercises/machine-preacher-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "757",
+      "slug": "overhead-cable-curl",
+      "name": "Overhead Cable Curl",
+      "aliases": [
+        "High-Pulley Cable Biceps Curl",
+        "Crucifix Cable Curl",
+        "Dual High-Cable Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing two-arm biceps curl on a dual cable machine, with both handles held out to the sides at or above shoulder height.",
+      "instructions": [
+        "Set both pulleys above shoulder height, attach a handle to each, and select the same weight on both stacks.",
+        "Stand centered between the stacks, facing forward, with your feet about hip-width apart and your torso upright.",
+        "Take a handle in each hand with your palms facing up and extend your arms out to the sides toward the pulleys until the cables are taut.",
+        "Exhale and bend your elbows, bringing both handles toward the sides of your head while your upper arms stay out to the sides.",
+        "Pause briefly at the top with your hands beside your head and squeeze your biceps.",
+        "Inhale and straighten your elbows slowly until your arms are back out to the sides, keeping your feet planted and your torso still."
+      ],
+      "video": "videos/overhead-cable-curl.mp4",
+      "image": "images/overhead-cable-curl.webp",
+      "legacyIds": [
+        "1636"
+      ],
+      "url": "https://movekit.com/exercises/overhead-cable-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "347",
+      "slug": "seated-dumbbell-curl",
+      "name": "Seated Dumbbell Curl",
+      "aliases": [
+        "DB Seated Curl",
+        "Seated Bicep Curl with Dumbbell",
+        "Seated Dumbbell Bicep Curl",
+        "Back-Supported Dumbbell Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A seated dumbbell curl with the back supported, removing the swing so the biceps work through a strict range.",
+      "instructions": [
+        "Set an adjustable bench upright and sit with your back flat against the pad.",
+        "Plant your feet on the floor about hip-width apart with your knees bent.",
+        "Hold a dumbbell in each hand with your arms hanging and palms facing forward.",
+        "Curl both dumbbells toward your shoulders, moving only at the elbows.",
+        "Squeeze the biceps at the top without letting your shoulders shrug.",
+        "Lower the dumbbells slowly to full extension and repeat."
+      ],
+      "video": "videos/seated-dumbbell-curl.mp4",
+      "image": "images/seated-dumbbell-curl.webp",
+      "legacyIds": [
+        "0391",
+        "1677"
+      ],
+      "url": "https://movekit.com/exercises/seated-dumbbell-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "366",
+      "slug": "sled-pull",
+      "name": "Sled Pull",
+      "aliases": [
+        "Rope Sled Pull",
+        "Rope Sled Drag",
+        "Sled Rope Pull"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Biceps",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Forearms",
+        "Calves"
+      ],
+      "equipment": [
+        "Sled"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.04,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A hand-over-hand rope pull that brings the sled toward you while you hold a stable, crouched stance.",
+      "instructions": [
+        "Attach a rope to the sled and load the sled with the weight you can move smoothly.",
+        "Stand facing the sled with the rope taut and your feet in a wide, stable stance.",
+        "Sit back into a partial squat and lean forward, with both hands gripping the rope and your trunk braced.",
+        "Keep your hips and knees bent as you start pulling the rope toward you.",
+        "Pull the rope in hand over hand to bring the sled toward you.",
+        "Reset your stance and repeat for the prescribed distance, time, or rounds."
+      ],
+      "video": "videos/sled-pull.mp4",
+      "image": "images/sled-pull.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/sled-pull",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "377",
+      "slug": "spider-curl",
+      "name": "Spider Curl",
+      "aliases": [
+        "Dumbbell Spider Curl",
+        "Incline Spider Curl",
+        "Prone Dumbbell Spider Curl",
+        "Chest-Supported Spider Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.8,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A chest-supported curl performed face down on an incline bench, with the arms hanging free below the shoulders.",
+      "instructions": [
+        "Set an incline bench to roughly fifty degrees and stand at the low end facing up the pad.",
+        "Lie chest-down on the pad so your torso is supported from sternum to hips.",
+        "Plant your feet on the floor behind the bench for a stable base.",
+        "Let your arms hang straight down with a dumbbell in each hand, palms forward.",
+        "Curl both dumbbells up while keeping your upper arms vertical and still.",
+        "Lower under control until the elbows are straight, then repeat."
+      ],
+      "video": "videos/spider-curl.mp4",
+      "image": "images/spider-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/spider-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "638",
+      "slug": "suspension-biceps-curl",
+      "name": "Suspension Biceps Curl",
+      "aliases": [
+        "Suspension Strap Biceps Curl",
+        "Suspension Curl",
+        "Suspended Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Suspension straps curl that loads the biceps with bodyweight while the torso stays rigid and the feet remain planted.",
+      "instructions": [
+        "Secure the suspension straps overhead and hold one handle in each hand while facing the anchor.",
+        "Place your feet together, walk them toward the anchor, and lean back with straight arms, taut straps, and your body aligned from head to heels.",
+        "Brace your core, lift your elbows near shoulder height, and keep your wrists neutral.",
+        "Bend both elbows to pull your body toward the handles, bringing your hands in front of your forehead without moving your feet.",
+        "Keep your upper arms lifted and your torso rigid as you reach full elbow flexion.",
+        "Straighten your elbows under control to return to the leaned-back position while maintaining tension on the straps."
+      ],
+      "video": "videos/suspension-biceps-curl.mp4",
+      "image": "images/suspension-biceps-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-biceps-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "651",
+      "slug": "suspension-inverted-biceps-curl",
+      "name": "Suspension Inverted Biceps Curl",
+      "aliases": [
+        "Suspension Strap Inverted Curl",
+        "Suspension Supine Underhand Biceps Curl",
+        "Suspended Inverted Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.47,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Suspension straps curl done on your back, where you bend the elbows to pull your chest up toward the handles.",
+      "instructions": [
+        "Secure the suspension straps to a stable anchor and adjust the straps so the handles hang at a height your straight arms can reach while your torso is lifted off the floor.",
+        "Lie face up beneath the anchor with your chest below the handles, then grip one handle in each hand with your arms straight up from your shoulders.",
+        "Plant both feet flat on the floor, close together, with your knees bent, and lift your hips until your torso is nearly horizontal and your body forms one line from shoulders to knees.",
+        "Brace your core, then bend your elbows to pull your chest up toward your hands, keeping your elbows pointing up toward the anchor.",
+        "Continue until your hands are beside your head and your elbows are bent at roughly a right angle, keeping your hips lifted and your feet planted, and pause briefly.",
+        "Straighten your elbows slowly to lower your torso back to the start with your arms straight up, holding the same body line throughout."
+      ],
+      "video": "videos/suspension-inverted-biceps-curl.mp4",
+      "image": "images/suspension-inverted-biceps-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-inverted-biceps-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "659",
+      "slug": "suspension-reverse-biceps-curl",
+      "name": "Suspension Reverse Biceps Curl",
+      "aliases": [
+        "Suspension Strap Reverse Curl",
+        "Suspension Pronated-Grip Curl",
+        "Suspended Reverse Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.5,
+      "met": 3.1,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Build biceps and forearm strength with a palms-down suspension curl, using a rigid inclined body position and adjustable bodyweight resistance.",
+      "instructions": [
+        "Secure the suspension straps to an overhead anchor, then stand facing it with your feet together and hold one handle in each hand.",
+        "Turn your palms down, straighten your arms in front of your face, and lean back until the straps are taut.",
+        "Brace your core, keep your head, torso, and legs in one line, and set your elbows near shoulder height.",
+        "Curl both handles toward the front of your forehead by bending your elbows, keeping your upper arms still and your palms facing down.",
+        "Stop with your hands in front of your forehead, keep your wrists straight, and maintain tension in the straps.",
+        "Straighten your elbows slowly to return to the leaned-back starting position, keeping your body rigid and your feet planted."
+      ],
+      "video": "videos/suspension-reverse-biceps-curl.mp4",
+      "image": "images/suspension-reverse-biceps-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-reverse-biceps-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "661",
+      "slug": "suspension-single-arm-biceps-curl",
+      "name": "Suspension Single-Arm Biceps Curl",
+      "aliases": [
+        "Suspension Strap Single-Arm Curl",
+        "Suspension One-Arm Biceps Curl",
+        "Suspended Single-Arm Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A one-arm suspension curl done side-on to a high anchor, bending the working elbow to bring the handle above the working shoulder.",
+      "instructions": [
+        "Set the straps to a high anchor and stand side-on to it, holding one handle in the hand on the side nearest the anchor and resting your free hand on your hip.",
+        "Take a wide stance with the working-side leg straight and angled out toward the anchor and the other knee bent.",
+        "Lean away from the anchor until the strap is taut and the working arm is nearly straight, reaching up and out along the strap line.",
+        "Brace your trunk and bend the working elbow to draw the handle in toward the working shoulder, keeping the upper arm raised out to the side.",
+        "Stop when the forearm is close to vertical and the hand sits just above and outside the working shoulder, with your torso pulled nearer the anchor and more upright and both feet staying in place.",
+        "Straighten the elbow slowly to lower back into the lean until the arm is nearly straight, repeat for the set, then switch to work the other side."
+      ],
+      "video": "videos/suspension-single-arm-biceps-curl.mp4",
+      "image": "images/suspension-single-arm-biceps-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-single-arm-biceps-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "553",
+      "slug": "towel-isometric-curls",
+      "name": "Towel Isometric Curls",
+      "aliases": [
+        "Isometric Towel Curl",
+        "Towel Bicep Curl",
+        "Seated Towel Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Towel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A seated isometric biceps hold with a towel looped around one foot, both hands pulling against that foot without a curl rep.",
+      "instructions": [
+        "Sit tall with one knee bent and the other leg extended, and loop a long towel around the sole of the bent leg's foot.",
+        "Grip one towel end in each fist with the elbows bent about ninety degrees.",
+        "Brace the trunk and keep the upper arms close to the ribs.",
+        "Pull on the towel as if curling, while the looped foot resists the pull.",
+        "Hold the contraction without letting the elbows travel or the spine round.",
+        "Breathe steadily, then ease the pull and reset the grip before the next hold."
+      ],
+      "video": "videos/towel-isometric-curls.mp4",
+      "image": "images/towel-isometric-curls.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/towel-isometric-curls",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "404",
+      "slug": "wide-grip-barbell-curl",
+      "name": "Wide-Grip Barbell Curl",
+      "aliases": [
+        "Wide Grip Curl",
+        "Wide Grip Barbell Curls",
+        "Wide-Grip BB Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing barbell curl with the hands set wider than the shoulders, shifting emphasis toward the inner biceps.",
+      "instructions": [
+        "Load a barbell and stand upright with your feet about hip-width apart.",
+        "Grip the bar palms up with your hands set wider than your shoulders.",
+        "Let the bar rest across your thighs with your elbows straight.",
+        "Pin your elbows to your sides and curl the bar toward your chest.",
+        "Squeeze the biceps at the top without letting your elbows travel forward.",
+        "Lower the bar under control to full extension and repeat."
+      ],
+      "video": "videos/wide-grip-barbell-curl.mp4",
+      "image": "images/wide-grip-barbell-curl.webp",
+      "legacyIds": [
+        "0113"
+      ],
+      "url": "https://movekit.com/exercises/wide-grip-barbell-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "412",
+      "slug": "zottman-curl",
+      "name": "Zottman Curl",
+      "aliases": [
+        "Dumbbell Zottman Curl",
+        "Zottman Curls",
+        "DB Zottman Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.33,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A dumbbell curl that lifts palms up and lowers with the forearms turned partway toward an overhand grip, training the biceps and forearms in one rep.",
+      "instructions": [
+        "Stand upright with a dumbbell in each hand and your feet shoulder-width apart.",
+        "Let your arms hang at your sides with your palms facing forward.",
+        "Curl both dumbbells to your shoulders with your elbows pinned to your ribs.",
+        "Near the top, rotate both forearms from the palms-up grip through neutral and partway toward an overhand grip.",
+        "Lower the dumbbells slowly and under control with your forearms turned partway toward an overhand grip.",
+        "Rotate back to palms up at the bottom and repeat."
+      ],
+      "video": "videos/zottman-curl.mp4",
+      "image": "images/zottman-curl.webp",
+      "legacyIds": [
+        "0439"
+      ],
+      "url": "https://movekit.com/exercises/zottman-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

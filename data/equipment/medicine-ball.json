@@ -1,0 +1,389 @@
+{
+  "equipment": "Medicine Ball",
+  "slug": "medicine-ball",
+  "count": 8,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "812",
+      "slug": "adductor-squeeze-test-knees-bent",
+      "name": "Adductor Squeeze Test, Knees Flexed",
+      "aliases": [
+        "Bent-Knee Adductor Squeeze",
+        "45-Degree Adductor Squeeze Test",
+        "Hook-Lying Groin Squeeze Test"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Medicine Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.6,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A supine adductor squeeze with the knees bent: press both knees into a ball and hold to load the inner thigh muscles.",
+      "instructions": [
+        "Lie on your back on a mat with your head resting on the floor and your arms folded over your chest, hands overlapping on your chest.",
+        "Bend both knees and set your feet flat on the floor.",
+        "Hold a ball between your knees so it touches the inner side of each one, with your low back resting on the mat.",
+        "Brace your abdominals lightly and exhale, then squeeze both knees into the ball together, building the pressure over a second or two.",
+        "Hold the squeeze at a firm but steady effort, keeping the ball still, your hips level and your breathing going.",
+        "Release the pressure slowly, let the ball settle between your knees, and repeat for the planned number of squeezes."
+      ],
+      "video": "videos/adductor-squeeze-test-knees-bent.mp4",
+      "image": "images/adductor-squeeze-test-knees-bent.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/adductor-squeeze-test-knees-bent",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "813",
+      "slug": "adductor-squeeze-test-knees-straight",
+      "name": "Adductor Squeeze Test, Knees Extended",
+      "aliases": [
+        "Straight-Leg Adductor Squeeze",
+        "0-Degree Adductor Squeeze Test",
+        "Extended-Knee Groin Squeeze Test"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Medicine Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A lying isometric squeeze with straight legs: press the ankles into a small ball to load the inner thigh muscles.",
+      "instructions": [
+        "Lie on your back on the floor with your legs straight and your arms resting by your sides, palms down.",
+        "Place a small ball between your ankles, with the legs only slightly apart and the knees fully extended.",
+        "Keep your head, upper back and hips on the floor and brace your abdominals lightly.",
+        "Squeeze your ankles together into the ball by pulling the inner thighs together, without bending the knees.",
+        "Hold the squeeze steadily for the time your program or coach sets, keeping the torso still.",
+        "Ease the squeeze off slowly until your ankles rest against the ball again, then repeat."
+      ],
+      "video": "videos/adductor-squeeze-test-knees-straight.mp4",
+      "image": "images/adductor-squeeze-test-knees-straight.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/adductor-squeeze-test-knees-straight",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "703",
+      "slug": "medicine-ball-slam",
+      "name": "Medicine Ball Slam",
+      "aliases": [
+        "Med Ball Slam",
+        "Overhead Medicine Ball Slam",
+        "Ball Slam"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Quadriceps",
+        "Glutes"
+      ],
+      "equipment": [
+        "Medicine Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.27,
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A full-body explosive move: raise a medicine ball overhead, slam it into the floor, then pick it up and repeat.",
+      "instructions": [
+        "Stand tall with your feet about hip-width apart and hold the medicine ball overhead in both hands, arms straight and heels slightly lifted.",
+        "Brace your core, then bring the ball down in front of you as you hinge forward at the hips and bend your knees.",
+        "Throw the ball into the floor just ahead of your feet, driving it down hard with your abs and lats.",
+        "Let the ball come to rest on the floor, then reach down with both hands and sink into a squat to grasp it near the floor.",
+        "Bring the ball up to your chest and keep your chest up and your lower back flat.",
+        "Stand up by extending your hips and knees, and raise the ball overhead to return to the start."
+      ],
+      "video": "videos/medicine-ball-slam.mp4",
+      "image": "images/medicine-ball-slam.webp",
+      "legacyIds": [
+        "1354"
+      ],
+      "url": "https://movekit.com/exercises/medicine-ball-slam",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "572",
+      "slug": "medicine-ball-throw",
+      "name": "MB Throw",
+      "aliases": [
+        "Medicine Ball Throw",
+        "Med Ball Throw",
+        "Overhead MB Throw"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An overhead medicine-ball throw from a staggered stance, whipping the ball forward into a wall and catching the rebound.",
+      "instructions": [
+        "Stand in a staggered stance facing a wall, holding a medicine ball in both hands.",
+        "Brace the trunk and keep the eyes on the target.",
+        "Swing the ball overhead and bend the elbows so it sits behind the head.",
+        "Shift weight onto the back leg as you load the throw.",
+        "Keep the staggered stance and throw the ball by extending the hips, knees, and arms together.",
+        "Catch the rebound or reset, then repeat without collapsing the ribs."
+      ],
+      "video": "videos/medicine-ball-throw.mp4",
+      "image": "images/medicine-ball-throw.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/medicine-ball-throw",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "822",
+      "slug": "overhead-medicine-ball-throw-test",
+      "name": "Overhead Medicine Ball Throw",
+      "aliases": [
+        "Overhead Med Ball Wall Throw",
+        "Standing Overhead Med Ball Pass",
+        "Two-Hand Overhead Medicine Ball Throw"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing plyometric throw: load a medicine ball behind your head, throw it at a wall, and catch the rebound low.",
+      "instructions": [
+        "Stand facing a solid wall a few steps away with your feet staggered, one foot forward and one back, holding the medicine ball in both hands.",
+        "Raise the ball overhead and bring it behind your head with your elbows bent, leaning back slightly, abdominals braced and eyes on the wall.",
+        "Drive through the floor, shift your weight onto the planted front foot, extend your hips and knees, and swing both arms up and forward.",
+        "Release the ball toward the wall once your arms reach out in front of you, and let your arms follow through.",
+        "Let the ball rebound, then bend your knees and hips to gather it low in front of you.",
+        "Stand up with the ball, lift it overhead and back behind your head, and reset your staggered stance for the next throw."
+      ],
+      "video": "videos/overhead-medicine-ball-throw-test.mp4",
+      "image": "images/overhead-medicine-ball-throw-test.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/overhead-medicine-ball-throw-test",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "827",
+      "slug": "rotational-medicine-ball-throw",
+      "name": "Rotational Medicine Ball Throw",
+      "aliases": [
+        "Med Ball Rotational Wall Throw",
+        "Side Med Ball Scoop Toss",
+        "Rotational Med Ball Pass"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Adductors",
+        "Quadriceps",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.67,
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A standing, side-on medicine ball throw into a wall that builds rotational power through the hips, core and shoulders.",
+      "instructions": [
+        "Stand side-on to a solid wall, about 4 to 6 feet away, with your feet wider than shoulder-width apart and your knees bent.",
+        "Hold a light medicine ball in both hands low at the hip farthest from the wall, with long arms, a slight forward lean and your eyes on the wall.",
+        "Load by sitting into the hips and turning your torso a little away from the wall, keeping the ball close to your body.",
+        "Drive your hips toward the wall, let the torso and arms follow, and pivot on the back foot so the back heel lifts.",
+        "Extend both arms toward the wall and release the ball with both hands at about chest height, throwing through the wall rather than at it.",
+        "Catch the rebound with both hands, bring the ball back to the hip, and settle into the starting stance before the next rep. Switch sides after the set."
+      ],
+      "video": "videos/rotational-medicine-ball-throw.mp4",
+      "image": "images/rotational-medicine-ball-throw.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/rotational-medicine-ball-throw",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "828",
+      "slug": "seated-medicine-ball-chest-throw",
+      "name": "Seated Medicine Ball Throw",
+      "aliases": [
+        "Seated Med Ball Chest Pass",
+        "Seated Medicine Ball Put",
+        "Seated Chest Throw Test"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.08,
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Sit on a box facing a wall and throw a medicine ball at it with both hands from the chest, then retrieve it and repeat.",
+      "instructions": [
+        "Sit tall on a stable box facing the wall, with your feet flat on the floor and your knees bent to about 90 degrees.",
+        "Hold the medicine ball at chest height with both hands on its sides and your elbows bent.",
+        "Brace your core and push the ball forward off your chest, straightening both arms together.",
+        "Release the ball toward the wall at about chest height and finish with your arms extended in front of you and your torso upright.",
+        "Let the ball hit the wall and come back, then lean forward and pick it up with both hands near your feet.",
+        "Sit back upright and bring the ball to your chest, ready for the next throw."
+      ],
+      "video": "videos/seated-medicine-ball-chest-throw.mp4",
+      "image": "images/seated-medicine-ball-chest-throw.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-medicine-ball-chest-throw",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "401",
+      "slug": "wall-ball",
+      "name": "Wall Ball",
+      "aliases": [
+        "Wall Ball Shot",
+        "Wall Ball Shots",
+        "WB Shot"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Triceps",
+        "Calves"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.93,
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A front squat into an explosive overhead throw against a wall target, caught on the rebound and repeated.",
+      "instructions": [
+        "Stand about two feet from the wall with your feet shoulder-width apart and toes slightly turned out.",
+        "Hold the ball at chest height with the elbows tucked under it and your chest tall.",
+        "Squat down until your thighs are at least parallel, keeping the heels flat and the torso upright.",
+        "Drive up hard through the legs and use that momentum to launch the ball at the wall target.",
+        "Extend the arms fully at the top of the throw so the release comes from the whole body.",
+        "Catch the ball on the rebound and absorb it by dropping straight into the next squat."
+      ],
+      "video": "videos/wall-ball.mp4",
+      "image": "images/wall-ball.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wall-ball",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

@@ -1,0 +1,1796 @@
+{
+  "equipment": "Box",
+  "slug": "box",
+  "count": 39,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "426",
+      "slug": "banded-ankle-dorsiflexion-mobilization",
+      "name": "Banded Ankle Dorsiflexion Mobilization",
+      "aliases": [
+        "Band Ankle Dorsiflexion Mobilization",
+        "Banded Ankle Mobilization",
+        "Ankle Dorsiflexion Band Stretch"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Shoulders",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Band",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A split-stance ankle mobility drill with a band pulling the talus back as the front knee drives over a planted heel.",
+      "instructions": [
+        "Anchor a looped band low on a rack and step the working foot into it so the band sits below the ankle bones.",
+        "Place that foot flat on a low box with the heel down and the band pulling backward.",
+        "Set the rear foot behind you in a split stance and rest the hands or forearm on the front thigh.",
+        "Drive the front knee forward over the toes without lifting the heel.",
+        "Ease back until the shin is just past vertical, then repeat in a slow pumping rhythm.",
+        "Switch feet and match the same range on the other ankle."
+      ],
+      "video": "videos/banded-ankle-dorsiflexion-mobilization.mp4",
+      "image": "images/banded-ankle-dorsiflexion-mobilization.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/banded-ankle-dorsiflexion-mobilization",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "584",
+      "slug": "barbell-box-squats",
+      "name": "Box Squats",
+      "aliases": [
+        "Barbell Box Squat",
+        "Box Squat",
+        "Back Squat to Box",
+        "BB Box Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Lower Back",
+        "Calves"
+      ],
+      "equipment": [
+        "Barbell",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A back squat to a box behind the heels, sitting back until the hips touch, then standing without bouncing off the box.",
+      "instructions": [
+        "Set a sturdy box behind you at about parallel and unrack a barbell across the upper back.",
+        "Step back so the box sits just behind your heels and set the feet a little wider than the shoulders.",
+        "Brace the trunk, then sit the hips back and down until they rest on the box.",
+        "Pause briefly without bouncing or rounding the low back.",
+        "Drive the feet into the floor and stand until the hips and knees are straight.",
+        "Reset the stance and repeat, keeping the bar path over the midfoot."
+      ],
+      "video": "videos/barbell-box-squats.mp4",
+      "image": "images/barbell-box-squats.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-box-squats",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "26",
+      "slug": "barbell-front-rack-step-up-knee-drive",
+      "name": "Barbell Front Rack Step Up Knee Drive",
+      "aliases": [
+        "Front-Rack Step-Up with Knee Drive",
+        "Front Rack Barbell Step-Up",
+        "Barbell Front-Rack Step-Up with Knee Drive"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A loaded single-leg step-up with a driving knee at the top: quad strength, glute power, and balance under a front-racked bar.",
+      "instructions": [
+        "Set a box at about knee height and rack the barbell across the front of your shoulders with high elbows.",
+        "Stand close to the box, brace your core, and place one foot fully flat on top of it.",
+        "Drive through the full foot on the box to stand tall, keeping the chest up and bar steady.",
+        "At the top, drive the trailing knee up and forward to hip height in a sprint-style action.",
+        "Lower that leg back to the floor under control with no thud, keeping the working foot planted on the box.",
+        "Reset to the starting position and repeat for the prescribed reps before switching legs."
+      ],
+      "video": "videos/barbell-front-rack-step-up-knee-drive.mp4",
+      "image": "images/barbell-front-rack-step-up-knee-drive.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-front-rack-step-up-knee-drive",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "39",
+      "slug": "barbell-step-up-knee-drive",
+      "name": "Barbell Step Up Knee Drive",
+      "aliases": [
+        "Back-Rack Step-Up with Knee Drive",
+        "Barbell Back-Rack Step-Up Knee Drive",
+        "Back Rack Barbell Step-Up"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Barbell",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A back-racked step-up with a driving knee at the top: single-leg quad and glute strength with explosive hip drive built in.",
+      "instructions": [
+        "Set a sturdy box around mid-shin height and rack the bar across your upper back.",
+        "Stand close to the box, brace your core, and place one foot fully flat on top of it.",
+        "Drive through the full foot on the box to stand tall, keeping the chest up and bar steady.",
+        "At the top, drive the trailing knee up and forward to hip height in a sprint-style action.",
+        "Lower that leg back to the floor under control with no thud, keeping the working foot planted on the box.",
+        "Reset to the starting position and repeat for the prescribed reps before switching legs."
+      ],
+      "video": "videos/barbell-step-up-knee-drive.mp4",
+      "image": "images/barbell-step-up-knee-drive.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-step-up-knee-drive",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "437",
+      "slug": "bent-knee-soleus-raise",
+      "name": "Bent-Knee Soleus Raise",
+      "aliases": [
+        "Standing Bent-Knee Soleus Raise",
+        "Knee-Bent Calf Raise",
+        "Standing Soleus Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10.13,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing heel raise done with a constant knee bend on a low platform, biasing plantarflexion toward the soleus.",
+      "instructions": [
+        "Stand on a low platform with the balls of both feet on the front edge and the heels free to hang.",
+        "Bend both knees slightly and hold that angle; do not squat deeper during the set.",
+        "Brace the trunk, keep the hip angle steady, and let both arms hang with your hands beside your thighs.",
+        "Lower both overhanging heels back down until the feet are level with the top surface of the platform.",
+        "Press through the balls of the feet and raise the heels as high as the ankles allow.",
+        "Pause briefly at the top, then lower under control and repeat without changing the knee bend."
+      ],
+      "video": "videos/bent-knee-soleus-raise.mp4",
+      "image": "images/bent-knee-soleus-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bent-knee-soleus-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "47",
+      "slug": "bodyweight-box-squat",
+      "name": "Bodyweight Box Squat",
+      "aliases": [
+        "Bodyweight Squat to Box",
+        "Beginner Box Squat"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.87,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bodyweight squat to a box that teaches beginners to control squat depth and sit the hips back.",
+      "instructions": [
+        "Set a sturdy box behind you and stand in front of it with feet shoulder-width apart.",
+        "Clasp your hands together in front of your upper chest, keeping your elbows bent.",
+        "Sit your hips back as if reaching for the box, keeping your chest tall and your weight in your heels.",
+        "Lower under control until your glutes touch the box softly: do not crash down onto it.",
+        "Pause briefly on the box without losing core or leg tension, staying ready to drive back up.",
+        "Push through the floor with both feet to stand back up tall, squeezing your glutes at the top."
+      ],
+      "video": "videos/bodyweight-box-squat.mp4",
+      "image": "images/bodyweight-box-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bodyweight-box-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "439",
+      "slug": "bodyweight-deficit-reverse-lunge",
+      "name": "Bodyweight Deficit Reverse Lunge",
+      "aliases": [
+        "Elevated Back Lunge",
+        "Deficit Reverse Lunge",
+        "Elevated Reverse Lunge"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.6,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A reverse lunge stepped off a low platform so the rear knee drops below the front foot, done with empty hands.",
+      "instructions": [
+        "Stand on a low platform with both feet on top and the torso upright.",
+        "Brace the trunk and clasp the hands at the chest.",
+        "Step one leg straight back and plant the ball of that foot on the floor.",
+        "Bend both knees until the rear knee drops below the level of the front foot.",
+        "Keep the front foot flat on the platform and most of the weight on that leg.",
+        "Drive through the front foot to return to standing on the platform, then switch sides."
+      ],
+      "video": "videos/bodyweight-deficit-reverse-lunge.mp4",
+      "image": "images/bodyweight-deficit-reverse-lunge.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bodyweight-deficit-reverse-lunge",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "49",
+      "slug": "bodyweight-donkey-calf-raise",
+      "name": "Bodyweight Donkey Calf Raise",
+      "aliases": [
+        "Donkey Calf Raise",
+        "Donkey Calf Raises",
+        "Bent-Over Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Bench",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bent-over calf raise that targets the gastrocnemius through a controlled stretch. This old-school calf builder needs no machine.",
+      "instructions": [
+        "Stand with the balls of your feet on a low slanted platform, with your heels toward the lower end.",
+        "Hinge forward at the hips and place your hands on a bench in front of you for support.",
+        "Keep your back flat and your legs nearly straight with just a soft bend in the knees.",
+        "Lower your heels slowly toward the low end of the platform until you feel a stretch through the calves.",
+        "Press through the balls of your feet to rise up as high as possible onto your toes.",
+        "Squeeze the calves hard at the top, then lower under control over 2 to 3 seconds and repeat."
+      ],
+      "video": "videos/bodyweight-donkey-calf-raise.mp4",
+      "image": "images/bodyweight-donkey-calf-raise.webp",
+      "legacyIds": [
+        "0284"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-donkey-calf-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "50",
+      "slug": "bodyweight-elevated-push-up",
+      "name": "Bodyweight Elevated Push Up",
+      "aliases": [
+        "Hands-Elevated Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.0,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A deficit push-up with each hand raised on a low box so the chest lowers below hand level for an extended range of motion.",
+      "instructions": [
+        "Set up two sturdy boxes of equal height and place one hand on each, slightly wider than shoulder width.",
+        "Walk your feet back until your body forms a straight line from head to heels at an incline.",
+        "Brace your core, squeeze your glutes, and pull your shoulder blades back and down.",
+        "Lower your chest between the two boxes under control with elbows tracked at about 45 degrees from your torso.",
+        "Pause briefly when your chest is between the boxes and slightly below their tops, keeping full-body tension throughout.",
+        "Press back up explosively through the palms until your arms lock out, then reset for the next rep."
+      ],
+      "video": "videos/bodyweight-elevated-push-up.mp4",
+      "image": "images/bodyweight-elevated-push-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bodyweight-elevated-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "596",
+      "slug": "bodyweight-step-up",
+      "name": "Bodyweight Step-Up",
+      "aliases": [
+        "BW Step-Up",
+        "Box Step-Up"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Adductors",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A single-leg step onto a low box, driven by the lead leg alone, then lowered back to the floor under control.",
+      "instructions": [
+        "Stand facing a stable box about 8 to 12 inches high, arms hanging at your sides.",
+        "Place one foot fully on the box with the knee tracking over the second toe.",
+        "Lean slightly over the lead leg and drive through that whole foot.",
+        "Extend the lead knee and hip until you are standing tall on the box.",
+        "Bring the trailing foot up beside the lead foot, finishing with both feet on the box.",
+        "Lower under control by sending the trailing foot back to the floor, then step the lead foot down."
+      ],
+      "video": "videos/bodyweight-step-up.mp4",
+      "image": "images/bodyweight-step-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bodyweight-step-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "57",
+      "slug": "box-jump",
+      "name": "Box Jump",
+      "aliases": [
+        "Box Jumps",
+        "Jump to Box",
+        "Box Jump-Up"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An explosive two-foot jump from the floor onto a sturdy box to train lower-body power.",
+      "instructions": [
+        "Stand a comfortable distance in front of a sturdy box with feet shoulder-width apart.",
+        "Drop into a quarter squat by sitting your hips back and swinging your arms behind you.",
+        "Explode upward by driving through the floor and swinging your arms forward and up.",
+        "Pull your knees up underneath you in mid-air and aim to land softly on top of the box.",
+        "Land in a soft quarter squat with both feet flat on the box and your chest tall.",
+        "Stand fully tall on top of the box. The clip shows a brief backward hop to the floor with one foot leading, followed by a reset on both feet."
+      ],
+      "video": "videos/box-jump.mp4",
+      "image": "images/box-jump.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/box-jump",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "723",
+      "slug": "box-step-over",
+      "name": "Box Step-Over",
+      "aliases": [
+        "Lateral Box Step-Over",
+        "Sideways Box Step-Over",
+        "Box Step-Overs"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.4,
+      "met": 6.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "Step sideways up onto a box, cross it and step down the far side, then return the same way for single-leg strength and balance.",
+      "instructions": [
+        "Stand tall facing forward with your feet about hip width apart, the box a short step to one side and your arms relaxed.",
+        "Lift the knee closest to the box and set that whole foot flat on top of it, keeping the other foot planted on the floor and your chest upright.",
+        "Press through the foot on the box to stand up, then bring the other foot up so both feet rest on the box.",
+        "Reach the foot nearest the far edge out and down to the floor beyond the box, lower under control, then bring the other foot down beside it.",
+        "Without turning around, lift the knee closest to the box and step back up onto it, press through that foot and bring the other foot up beside it.",
+        "Step down on the starting side with the leading foot, bring the other foot down next to it and finish standing tall where you began."
+      ],
+      "video": "videos/box-step-over.mp4",
+      "image": "images/box-step-over.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/box-step-over",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "86",
+      "slug": "decline-push-up",
+      "name": "Decline Push Up",
+      "aliases": [
+        "Feet-Elevated Push-Up",
+        "Feet-Up Push-Up",
+        "Decline Pushups"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A push up with your feet elevated on a box to bias the upper chest, front delts, and triceps.",
+      "instructions": [
+        "Place your feet on a sturdy box and lower your hands to the floor.",
+        "Set your hands slightly wider than shoulder width with arms straight and your body in a long line.",
+        "Brace your core and squeeze your glutes so your hips don't sag or pike during the rep.",
+        "Lower your chest toward the floor under control, keeping the elbows tracked at about 45 degrees.",
+        "Pause briefly when your chest is just above the floor, holding tension through the upper body.",
+        "Press back up to full arm extension by driving through the chest and triceps, then repeat."
+      ],
+      "video": "videos/decline-push-up.mp4",
+      "image": "images/decline-push-up.webp",
+      "legacyIds": [
+        "0279"
+      ],
+      "url": "https://movekit.com/exercises/decline-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "261",
+      "slug": "deficit-deadlift",
+      "name": "Deficit Deadlift",
+      "aliases": [
+        "Deadlift from a Deficit",
+        "Deficit Barbell Deadlift",
+        "Conventional Deficit Deadlift"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Back",
+        "Trapezius",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.27,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A conventional deadlift pulled while standing on a raised platform, adding range at the bottom of the lift.",
+      "instructions": [
+        "Stand on a stable platform roughly four to eight inches high with the bar over your midfoot.",
+        "Set your feet hip width apart and grip the bar just outside your shins.",
+        "Drop your hips until your shoulders sit over the bar with the shins near vertical.",
+        "Brace your abdominals hard and pull the slack out of the bar.",
+        "Drive through the whole foot and extend the hips and knees together to lockout.",
+        "Lower the bar under control back to the starting position and reset before the next rep."
+      ],
+      "video": "videos/deficit-deadlift.mp4",
+      "image": "images/deficit-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/deficit-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "262",
+      "slug": "deficit-dumbbell-romanian-deadlift",
+      "name": "Deficit Dumbbell Romanian Deadlift",
+      "aliases": [
+        "Deficit Dumbbell RDL",
+        "Dumbbell RDL from a Deficit",
+        "Elevated Deficit Dumbbell RDL",
+        "Deficit DB Romanian Deadlift"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Trapezius",
+        "Calves",
+        "Adductors"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A dumbbell Romanian deadlift performed from a low platform, lowering both dumbbells to about foot level.",
+      "instructions": [
+        "Stand on a low stable platform with your feet hip width apart.",
+        "Hold a dumbbell in each hand at your sides with a neutral grip.",
+        "Set your shoulders back and down and brace your abdominals.",
+        "Push your hips backward and lower the dumbbells close to your legs to about platform height.",
+        "Stop when the hamstrings reach the end of their stretch with the back still flat.",
+        "Drive your hips forward to stand fully upright with your hips extended."
+      ],
+      "video": "videos/deficit-dumbbell-romanian-deadlift.mp4",
+      "image": "images/deficit-dumbbell-romanian-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/deficit-dumbbell-romanian-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "90",
+      "slug": "dumbbell-bulgarian-split-squat",
+      "name": "Dumbbell Bulgarian Split Squat",
+      "aliases": [
+        "DB Bulgarian Split Squat",
+        "Rear-Foot-Elevated Split Squat with Dumbbells",
+        "Dumbbell RFESS",
+        "Bulgarian Split Squat with Dumbbells"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A rear-foot-elevated split squat loaded with dumbbells: one of the highest-return single-leg exercises for quads and glutes.",
+      "instructions": [
+        "Hold a dumbbell in each hand and stand a long stride in front of a knee-high box.",
+        "Place the top of your back foot on the box and plant your front foot where you can bend the front knee in line with the toes.",
+        "Brace your core and stand tall, with shoulders pulled back and chest up.",
+        "Lower yourself by bending the front knee until your back knee is just above the floor.",
+        "Pause briefly at the bottom with the front thigh roughly parallel to the floor and the torso upright.",
+        "Drive through the front-foot heel to stand back up to the starting position, then repeat for reps."
+      ],
+      "video": "videos/dumbbell-bulgarian-split-squat.mp4",
+      "image": "images/dumbbell-bulgarian-split-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-bulgarian-split-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "98",
+      "slug": "dumbbell-feet-elevated-glute-bridge",
+      "name": "Dumbbell Feet Elevated Glute Bridge",
+      "aliases": [
+        "Feet-Elevated Glute Bridge",
+        "Weighted Feet-Elevated Glute Bridge",
+        "Dumbbell Feet-Elevated Hip Bridge"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Box"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.53,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A glute bridge with the heels supported on a raised platform and a dumbbell held across the hips.",
+      "instructions": [
+        "Lie on your back in front of a stable raised platform with a dumbbell positioned across your hips.",
+        "Place your heels on the platform with your knees bent, holding the dumbbell steady with both hands.",
+        "Brace your trunk and keep your upper back resting on the floor.",
+        "Press through your heels and lift your hips into the bridge position.",
+        "Keep the dumbbell secure and avoid arching your lower back at the top.",
+        "Lower your hips under control and repeat the movement."
+      ],
+      "video": "videos/dumbbell-feet-elevated-glute-bridge.mp4",
+      "image": "images/dumbbell-feet-elevated-glute-bridge.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-feet-elevated-glute-bridge",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "124",
+      "slug": "dumbbell-seated-rear-delt-fly",
+      "name": "Dumbbell Seated Rear Delt Fly",
+      "aliases": [
+        "Seated Rear Delt Fly",
+        "Seated Dumbbell Reverse Fly",
+        "Seated Rear Deltoid Fly",
+        "Seated Reverse Flye"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A bent-over seated fly that trains the rear shoulders and upper-back detail: the fix for the most under-trained area in lifting.",
+      "instructions": [
+        "Sit toward the front edge of a sturdy box with a dumbbell in each hand and your feet planted about hip-width apart.",
+        "Hinge forward from the hips until your chest is close to your thighs and your arms hang straight down.",
+        "Keep a small bend in the elbows and palms facing each other, with the dumbbells underneath your shoulders.",
+        "Raise both dumbbells out to the sides in a wide arc until your upper arms are parallel to the floor.",
+        "Squeeze your shoulder blades together at the top and feel the rear shoulders working.",
+        "Lower the dumbbells under control along the same arc and reset before the next rep."
+      ],
+      "video": "videos/dumbbell-seated-rear-delt-fly.mp4",
+      "image": "images/dumbbell-seated-rear-delt-fly.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-seated-rear-delt-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "586",
+      "slug": "dumbbell-step-up-high",
+      "name": "Dumbbell Step-Up (High)",
+      "aliases": [
+        "Dumbbell High Step-Up",
+        "DB High Step-Up",
+        "High Box Dumbbell Step-Up",
+        "Knee-Height Dumbbell Step-Up"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.43,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "Step onto a knee-height box with a dumbbell in each hand, then drive the trailing knee above hip height while balancing on the lead leg.",
+      "instructions": [
+        "Hold a dumbbell in each hand with your arms hanging at your sides.",
+        "Stand facing a sturdy platform at about knee height with your feet hip-width apart.",
+        "Brace your abs and keep the chest tall.",
+        "Place one foot flat on the platform with the knee tracking over the second toe.",
+        "Press through the foot on the box to stand tall, then drive the opposite knee above hip height and balance on the lead leg.",
+        "Step down with the trailing foot first, then the working foot, and repeat."
+      ],
+      "video": "videos/dumbbell-step-up-high.mp4",
+      "image": "images/dumbbell-step-up-high.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-step-up-high",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "272",
+      "slug": "dumbbell-step-up-low",
+      "name": "Dumbbell Step-Up (Low)",
+      "aliases": [
+        "Dumbbell Step-Up",
+        "Dumbbell Step Ups",
+        "DB Step-Up",
+        "Low Box Dumbbell Step-Up"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.8,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A single leg step onto a low box while holding a dumbbell in each hand, driven by the top leg.",
+      "instructions": [
+        "Hold a dumbbell in each hand with your arms straight at your sides.",
+        "Stand facing a low, stable box with your feet hip width apart.",
+        "Pull your shoulders down and back and brace your abdominals.",
+        "Place one foot flat on the box with the knee tracking over the second toe.",
+        "Press through that heel to stand tall on the box and bring the other foot up.",
+        "Step back down with the trailing foot, keeping the working foot planted on the box, and repeat."
+      ],
+      "video": "videos/dumbbell-step-up-low.mp4",
+      "image": "images/dumbbell-step-up-low.webp",
+      "legacyIds": [
+        "0431"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-step-up-low",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "477",
+      "slug": "eccentric-calf-lowers",
+      "name": "Eccentric Calf Lowers",
+      "aliases": [
+        "Eccentric Calf Raise",
+        "Negative Calf Raise",
+        "Slow Eccentric Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "Supported step-edge calf raise with a slow single-leg heel lower to about step height and a two-leg rise.",
+      "instructions": [
+        "Stand on a stable step with the balls of both feet on the edge and the heels free.",
+        "Rest one hand lightly on a stable support for balance.",
+        "Rise onto the balls of both feet until the ankles are fully plantarflexed.",
+        "Lift the other foot clear of the step, then slowly lower the working heel to about step level with the working knee nearly straight.",
+        "Pause at the bottom stretch, then rise again with both legs.",
+        "Keep the torso upright and do not bounce out of the bottom."
+      ],
+      "video": "videos/eccentric-calf-lowers.mp4",
+      "image": "images/eccentric-calf-lowers.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/eccentric-calf-lowers",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "733",
+      "slug": "elevated-pike-push-up",
+      "name": "Elevated Pike Push-Up",
+      "aliases": [
+        "Feet-Elevated Pike Push-Up",
+        "Box Pike Push-Up",
+        "Decline Pike Push-Up"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.57,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bodyweight vertical press with the feet on a box and the hips high, loading the shoulders and triceps.",
+      "instructions": [
+        "Place a stable box behind you, put both hands on the floor about shoulder width apart, and rest the balls of both feet on the box.",
+        "Walk your hands back toward the box until your legs are straight and your hips are the highest point, so your body forms an inverted V.",
+        "Straighten your arms, keep your head relaxed between them, and brace your core.",
+        "Bend your elbows and lower your head down and forward toward the floor, letting your shoulders travel ahead of your hands.",
+        "Stop when your head is just above the floor, with your elbows at about 45 degrees from your torso.",
+        "Press through both hands to straighten your elbows and drive your hips back up to the starting pike, then repeat with control."
+      ],
+      "video": "videos/elevated-pike-push-up.mp4",
+      "image": "images/elevated-pike-push-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/elevated-pike-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "277",
+      "slug": "front-foot-elevated-split-squat",
+      "name": "Front-Foot-Elevated Split Squat",
+      "aliases": [
+        "FFE Split Squat",
+        "Dumbbell Front-Foot-Elevated Split Squat",
+        "Reverse Bulgarian Split Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A split-stance squat with the front foot on a low riser, deepening front-leg range under dumbbell load.",
+      "instructions": [
+        "Place a one to two inch riser on the floor and hold a dumbbell at each side.",
+        "Step the working foot onto the riser and the other foot back into a split stance.",
+        "Stand tall with the rear heel lifted and your weight on the front foot.",
+        "Bend both knees together and lower until the rear knee is just above the floor.",
+        "Drive through the front foot and extend the front knee to stand back up.",
+        "Finish all reps on one side, then switch the front foot and repeat."
+      ],
+      "video": "videos/front-foot-elevated-split-squat.mp4",
+      "image": "images/front-foot-elevated-split-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/front-foot-elevated-split-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "151",
+      "slug": "incline-push-up",
+      "name": "Incline Push Up",
+      "aliases": [
+        "Incline Pushups",
+        "Elevated-Hands Push-Up",
+        "Push-Up on a Box"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A push-up performed with hands raised on a box, an easier on-ramp to a full bodyweight push-up.",
+      "instructions": [
+        "Place your hands on a sturdy box, slightly wider than shoulder-width, with arms straight.",
+        "Walk your feet back until your body forms a long line from your head to your heels.",
+        "Brace your core and squeeze your glutes so your hips don't sag or lift through the rep.",
+        "Lower your chest toward the box by bending your elbows at about a 45-degree angle from your torso.",
+        "Stop just before your chest touches the box, then press through your palms back to the start.",
+        "Lock out the arms at the top with your shoulder blades spread, then start the next rep."
+      ],
+      "video": "videos/incline-push-up.mp4",
+      "image": "images/incline-push-up.webp",
+      "legacyIds": [
+        "0493"
+      ],
+      "url": "https://movekit.com/exercises/incline-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "488",
+      "slug": "incline-push-up-depth-jump",
+      "name": "Decline Push-Up Depth Jump",
+      "aliases": [
+        "Depth-Jump Push-Up",
+        "Plyo Depth-Jump Push-Up",
+        "Box Depth-Jump Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric",
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.0,
+      "met": 8.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A plyometric push-up with feet on a box and hands jumping between two low platforms, loading the chest on each drop.",
+      "instructions": [
+        "Set a sturdy box behind you and two low platforms just outside shoulder width.",
+        "Place both feet on the box and both hands on the platforms in a rigid plank.",
+        "Lower into a push-up, then press hard enough that the hands leave the platforms.",
+        "Land the hands on the floor between the platforms with soft elbows.",
+        "Press again and jump the hands back onto the platforms.",
+        "Keep the hips level and the trunk braced through every drop and rebound."
+      ],
+      "video": "videos/incline-push-up-depth-jump.mp4",
+      "image": "images/incline-push-up-depth-jump.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/incline-push-up-depth-jump",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "748",
+      "slug": "lateral-step-up",
+      "name": "Lateral Step-Up",
+      "aliases": [
+        "Side Step-Up",
+        "Bodyweight Lateral Step-Up",
+        "Lateral Box Step-Up"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.23,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "Stand beside a low box, rise onto it on one leg with hands clasped at the chest, then step the free foot back down.",
+      "instructions": [
+        "Stand beside a low, stable box with one foot flat on top of it and the other foot on the floor next to it, and clasp your hands in front of your chest.",
+        "Keep your chest tall, brace your core, and shift your weight over the foot on the box.",
+        "Press through the whole foot on the box and straighten that leg until you stand upright on the box.",
+        "Let the free foot touch down on the box beside the working foot, and stand tall with both feet on the box.",
+        "Move your weight onto the working leg, then reach the free foot out and down off the side of the box.",
+        "Bend the working knee to lower under control until the free foot touches the floor, then repeat and switch to the other side after your last rep."
+      ],
+      "video": "videos/lateral-step-up.mp4",
+      "image": "images/lateral-step-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/lateral-step-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "751",
+      "slug": "low-step-drop-landing-single-leg-stick",
+      "name": "Low Step Drop-Landing to Single-Leg Stick",
+      "aliases": [
+        "Single-Leg Drop Landing Stick",
+        "Low-Box Single-Leg Stick Landing",
+        "Single-Leg Drop and Stick"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.56,
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A low-step drop that ends in a quiet one-leg landing, training you to absorb body weight through one hip, knee and ankle.",
+      "instructions": [
+        "Stand tall on a low, stable step with both feet on it, one foot near the front edge and your hands clasped in front of you.",
+        "Brace your core lightly, look at a fixed point ahead and shift your weight over the leg you plan to land on.",
+        "Step forward off the edge instead of jumping, and let your body drop to the floor in front of the step.",
+        "Land on the working leg with the whole foot, bending the hip, knee and ankle together while your trunk leans slightly forward and your hands stay clasped in front of your chest.",
+        "Hold the landed position for a moment with the other foot off the floor, keeping the knee over your toes and avoiding any hop.",
+        "Place the other foot back on the step, step up and stand tall with both feet on the step, then reset for the next rep."
+      ],
+      "video": "videos/low-step-drop-landing-single-leg-stick.mp4",
+      "image": "images/low-step-drop-landing-single-leg-stick.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/low-step-drop-landing-single-leg-stick",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "756",
+      "slug": "negative-pull-up",
+      "name": "Negative Pull-Up",
+      "aliases": [
+        "Eccentric Pull-Up",
+        "Negative Pull-Ups",
+        "Slow-Lowering Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Step up to the top of a pull-up, then lower yourself slowly to a dead hang to build the strength for a full pull-up.",
+      "instructions": [
+        "Place a sturdy box under a pull-up bar and stand on it.",
+        "Take an overhand grip just wider than shoulder width and bring your chin above the bar with your elbows bent.",
+        "Draw your shoulder blades down and back, then lift your feet off the box and keep your legs together.",
+        "Lower yourself slowly, holding the bar the whole time and keeping the same speed all the way down.",
+        "Continue until your arms are fully straight in a dead hang and your feet reach the floor beside the box.",
+        "Bend your knees, step back onto the box and bring your chin above the bar again to set up the next rep."
+      ],
+      "video": "videos/negative-pull-up.mp4",
+      "image": "images/negative-pull-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/negative-pull-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "516",
+      "slug": "reverse-grip-incline-push-up",
+      "name": "Incline Push-Up Reverse Grip",
+      "aliases": [
+        "Reverse-Grip Incline Pushup",
+        "Fingers-Back Incline Push-Up",
+        "Reverse-Hand Incline Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.07,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An incline push-up with both hands gripping a fixed horizontal bar underhand (reverse grip), loading the chest as you lower toward the bar and press away.",
+      "instructions": [
+        "Grip a fixed horizontal bar with both hands using a reverse (underhand) grip, with your thumbs pointing outward.",
+        "Set both feet on the platform behind you and straighten your elbows so your body forms a line from head to heels.",
+        "Brace the trunk and keep the elbows close to the ribs rather than flared into a T.",
+        "Lower the chest toward the bar by bending the elbows until the chest is close to the bar.",
+        "Press the bar away until the elbows straighten, without shrugging the shoulders.",
+        "Reset the plank if the hips sag or pike, then repeat."
+      ],
+      "video": "videos/reverse-grip-incline-push-up.mp4",
+      "image": "images/reverse-grip-incline-push-up.webp",
+      "legacyIds": [
+        "0494"
+      ],
+      "url": "https://movekit.com/exercises/reverse-grip-incline-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "346",
+      "slug": "seated-calf-raise",
+      "name": "Seated Calf Raise",
+      "aliases": [
+        "DB Seated Calf Raise",
+        "Seated Dumbbell Calf Raise",
+        "Seated Soleus Raise",
+        "Weighted Seated Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated calf raise with a dumbbell resting upright on the thigh near the knee, biasing the soleus with the knee bent.",
+      "instructions": [
+        "Sit on the edge of a sturdy box with your knees bent about 90 degrees and your heels slightly raised.",
+        "Rest one dumbbell vertically on the working thigh, close to the knee.",
+        "Hold the dumbbell steady with both hands and sit tall.",
+        "Place the balls of your feet directly on the floor.",
+        "Lower your heels toward the floor, keeping them slightly raised at the bottom.",
+        "Push through the balls of your feet, squeeze at the top and lower slowly."
+      ],
+      "video": "videos/seated-calf-raise.mp4",
+      "image": "images/seated-calf-raise.webp",
+      "legacyIds": [
+        "1379"
+      ],
+      "url": "https://movekit.com/exercises/seated-calf-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "828",
+      "slug": "seated-medicine-ball-chest-throw",
+      "name": "Seated Medicine Ball Throw",
+      "aliases": [
+        "Seated Med Ball Chest Pass",
+        "Seated Medicine Ball Put",
+        "Seated Chest Throw Test"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.08,
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Sit on a box facing a wall and throw a medicine ball at it with both hands from the chest, then retrieve it and repeat.",
+      "instructions": [
+        "Sit tall on a stable box facing the wall, with your feet flat on the floor and your knees bent to about 90 degrees.",
+        "Hold the medicine ball at chest height with both hands on its sides and your elbows bent.",
+        "Brace your core and push the ball forward off your chest, straightening both arms together.",
+        "Release the ball toward the wall at about chest height and finish with your arms extended in front of you and your torso upright.",
+        "Let the ball hit the wall and come back, then lean forward and pick it up with both hands near your feet.",
+        "Sit back upright and bring the ball to your chest, ready for the next throw."
+      ],
+      "video": "videos/seated-medicine-ball-chest-throw.mp4",
+      "image": "images/seated-medicine-ball-chest-throw.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-medicine-ball-chest-throw",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "575",
+      "slug": "single-leg-barbell-squat",
+      "name": "One Leg Barbell Squat",
+      "aliases": [
+        "Single-Leg Barbell Squat",
+        "One-Leg Squat with Barbell",
+        "Barbell Single-Leg Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Adductors",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Barbell",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Lunge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 4.27,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A rear-foot-elevated split squat with a barbell on the back, descending on the front leg until the thigh is near parallel.",
+      "instructions": [
+        "Set a low box behind you and unrack a barbell onto the upper back.",
+        "Place the rear foot on the box and plant the front foot far enough forward to squat without the knee collapsing.",
+        "Brace the trunk and keep the front heel down.",
+        "Lower by bending the front knee until the thigh is near parallel, rear knee traveling toward the floor.",
+        "Drive through the front foot to stand without locking the knee hard at the top.",
+        "Finish the set, then switch legs and match the same depth."
+      ],
+      "video": "videos/single-leg-barbell-squat.mp4",
+      "image": "images/single-leg-barbell-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-leg-barbell-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "360",
+      "slug": "single-leg-kettlebell-romanian-deadlift-deficit",
+      "name": "Single-Leg Kettlebell Romanian Deadlift (Deficit)",
+      "aliases": [
+        "Deficit Single-Leg RDL",
+        "Single-Leg RDL from a Low Platform",
+        "Elevated Single-Leg Kettlebell RDL",
+        "Deficit Two-Kettlebell Single-Leg RDL"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Kettlebell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.8,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A single-leg Romanian deadlift with two kettlebells and the working foot on a low platform.",
+      "instructions": [
+        "Set a stable platform one to three inches high and stand on it with one foot.",
+        "Hold a kettlebell in each hand and shift your weight onto the standing leg.",
+        "Soften the standing knee and set your shoulders back.",
+        "Push the hip back and let the free leg extend behind you.",
+        "Let the kettlebells hang as you hinge, lowering toward platform height while keeping the hips level.",
+        "Drive the hip forward to stand, then finish the set and switch sides."
+      ],
+      "video": "videos/single-leg-kettlebell-romanian-deadlift-deficit.mp4",
+      "image": "images/single-leg-kettlebell-romanian-deadlift-deficit.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "363",
+      "slug": "single-leg-step-down",
+      "name": "Single-Leg Step-Down",
+      "aliases": [
+        "Step-Down to Floor Tap",
+        "Box Step-Down with Floor Tap",
+        "Floor-Tap Step-Down"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Core",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "Single-leg lowering off a low box, tapping the floor beside it with the free foot before driving back up to the top.",
+      "instructions": [
+        "Stand tall on a low box or step with both feet on top.",
+        "Shift your weight onto one foot and reach both arms forward for balance.",
+        "Bend the standing knee slowly and lower the other foot down beside the box.",
+        "Tap the floor lightly with your toes without shifting any weight onto that foot.",
+        "Drive back up through the standing leg and bring the free foot back onto the box.",
+        "Complete your reps, then repeat on the other leg."
+      ],
+      "video": "videos/single-leg-step-down.mp4",
+      "image": "images/single-leg-step-down.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-leg-step-down",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "370",
+      "slug": "smith-machine-calf-raise",
+      "name": "Smith Machine Calf Raise",
+      "aliases": [
+        "Smith Calf Raise",
+        "Calf Raise Under Smith Bar",
+        "Smith Machine Toe Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A loaded standing calf raise performed under a Smith machine bar with both feet on a platform.",
+      "instructions": [
+        "Set the Smith bar just below shoulder height and place a block under it.",
+        "Step under the bar so it rests across your upper back, not on your neck.",
+        "Put both feet on the block with your heels supported at the bottom.",
+        "Unrack the bar and straighten your knees, keeping them straight for the set.",
+        "Bring both heels down to the block before each rep.",
+        "Press up onto the balls of your feet, pause, and lower under control."
+      ],
+      "video": "videos/smith-machine-calf-raise.mp4",
+      "image": "images/smith-machine-calf-raise.webp",
+      "legacyIds": [
+        "1396"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-calf-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "548",
+      "slug": "step-down-to-balance",
+      "name": "Step-Down to Balance",
+      "aliases": [
+        "Balance Step-Down",
+        "Single-Leg Step-Down to Balance",
+        "Hovering Heel Step-Down"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.8,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A single-leg lower off a small block: the free heel hovers just above the floor, then the stance leg stands back up.",
+      "instructions": [
+        "Stand on a low, stable block with one foot fully on it and the other foot free.",
+        "Clasp the hands in front of the chest and level the hips.",
+        "Bend the stance knee just enough to lower the free heel to a hover above the floor.",
+        "Let the free toes point down so the forefoot can reach the floor.",
+        "Straighten the stance knee to return to the tall start without hopping.",
+        "Stay on the same stance leg for the set, then switch."
+      ],
+      "video": "videos/step-down-to-balance.mp4",
+      "image": "images/step-down-to-balance.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/step-down-to-balance",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "776",
+      "slug": "step-edge-pelvic-drop-hip-hike",
+      "name": "Step-Edge Pelvic Drop & Hip Hike",
+      "aliases": [
+        "Standing Hip Hike",
+        "Step-Edge Hip Drop",
+        "Single-Leg Pelvic Drop and Hike"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hip Abduction"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.63,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A bodyweight frontal-plane drill: stand on a low step, drop the free-side hip toward the floor, then hike it up past level.",
+      "instructions": [
+        "Stand tall facing forward with one foot flat on a low step, the other foot hanging off the side of the step, and both hands on your hips.",
+        "Keep your legs close together and straight, with most of your weight on the foot on the step.",
+        "Let the pelvis on the hanging side sink so that foot lowers slowly toward the floor, without bending either knee or the hip.",
+        "Pause briefly at the bottom while your torso stays upright.",
+        "Lift the hanging-side hip toward your ribs, using the standing-leg hip and the side of your waist, so the free foot rises.",
+        "Hike the free-side hip up past level, then lower into the next drop, repeating at a slow, controlled pace for all reps, then switch feet to work the other side."
+      ],
+      "video": "videos/step-edge-pelvic-drop-hip-hike.mp4",
+      "image": "images/step-edge-pelvic-drop-hip-hike.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/step-edge-pelvic-drop-hip-hike",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "693",
+      "slug": "step-up",
+      "name": "Step Up",
+      "aliases": [
+        "Bodyweight Box Step-Up",
+        "Basic Step-Up"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A lead-leg step onto a low platform that finishes with a trail-knee drive, then a controlled step down.",
+      "instructions": [
+        "Stand facing a stable low step with the feet about hip width and the arms hanging.",
+        "Place one foot fully on the step, knee tracking over the second toe.",
+        "Drive through that whole lead foot until you are standing tall on the step.",
+        "Drive the trail knee up beside the lead thigh as you reach the top.",
+        "Step the trail foot back to the floor under control.",
+        "Return the lead foot to the floor and repeat, or finish the set on one side first."
+      ],
+      "video": "videos/step-up.mp4",
+      "image": "images/step-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/step-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "842",
+      "slug": "three-minute-step-test",
+      "name": "3-Minute Step Test",
+      "aliases": [
+        "YMCA 3-Minute Step Test",
+        "Three-Minute Cardio Step Test",
+        "Step Test Endurance"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.9,
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A timed step-up and step-down on a low box at a fixed cadence for three minutes, used to check cardiorespiratory fitness.",
+      "instructions": [
+        "Stand facing a sturdy box about 12 inches (30 cm) high, feet close together, torso upright and arms hanging relaxed at your sides.",
+        "Set a metronome to 96 beats per minute and start a 3-minute timer, so that each step cycle takes four beats.",
+        "On the first beat, step up with one foot and place the whole foot on top of the box; on the second beat, bring the other foot up beside it and stand tall.",
+        "On the third beat, step down to the floor with the foot that went up first; on the fourth beat, bring the other foot down beside it.",
+        "Repeat the up, up, down, down pattern without pausing for the full three minutes, switching the lead foot from time to time.",
+        "When the timer ends, stop at once, sit down and stay still, then start counting your pulse within 5 seconds and count for one full minute."
+      ],
+      "video": "videos/three-minute-step-test.mp4",
+      "image": "images/three-minute-step-test.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/three-minute-step-test",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

@@ -2,452 +2,546 @@
 
 # 💪 Exercises Dataset
 
+**<!-- movekit:count -->849<!-- /movekit:count --> fitness exercises, each with a looping 3D animation, muscle and equipment data, and step-by-step instructions in <!-- movekit:languages -->13<!-- /movekit:languages --> languages. JSON, CSV, and SQL export included.**
+
 <p>
-  <img src="videos/0025-EIeI8Vf.gif" width="120" alt="barbell bench press" />
-  <img src="videos/0043-qXTaZnJ.gif" width="120" alt="barbell full squat" />
-  <img src="videos/0032-ila4NZS.gif" width="120" alt="barbell deadlift" />
-  <img src="videos/0652-lBDjFxJ.gif" width="120" alt="pull-up" />
-  <img src="videos/0294-NbVPDMW.gif" width="120" alt="dumbbell biceps curl" />
-  <img src="videos/0334-DsgkuIt.gif" width="120" alt="dumbbell lateral raise" />
+  <a href="https://hasaneyldrm.github.io/exercises-dataset/"><img src="previews/barbell-bench-press.webp" width="32%" alt="Barbell Bench Press 3D animation" /></a>
+  <a href="https://hasaneyldrm.github.io/exercises-dataset/"><img src="previews/barbell-squat.webp" width="32%" alt="Barbell Squat 3D animation" /></a>
+  <a href="https://hasaneyldrm.github.io/exercises-dataset/"><img src="previews/box-jump.webp" width="32%" alt="Box Jump 3D animation" /></a>
+  <br />
+  <a href="https://hasaneyldrm.github.io/exercises-dataset/"><img src="previews/pull-ups.webp" width="32%" alt="Pull Ups 3D animation" /></a>
+  <a href="https://hasaneyldrm.github.io/exercises-dataset/"><img src="previews/dumbbell-lateral-raise.webp" width="32%" alt="Dumbbell Lateral Raise 3D animation" /></a>
+  <a href="https://hasaneyldrm.github.io/exercises-dataset/"><img src="previews/kettlebell-swing.webp" width="32%" alt="Kettlebell Swing 3D animation" /></a>
 </p>
 
-**A comprehensive, ready-to-use fitness exercise dataset with 1,324 exercises — each with an animation GIF, 180×180 thumbnail image, category, body-part, equipment, target and muscle-group data, and step-by-step instructions in 10 languages (English, Spanish, Italian, Turkish, Russian, Chinese, Hindi, Polish, Korean, French).**
-
-[![Exercises](https://img.shields.io/badge/Exercises-1324-blue?style=flat-square)](data/exercises.json)
-[![Animation GIFs](https://img.shields.io/badge/Animation%20GIFs-1324-brightgreen?style=flat-square)](videos/)
-[![Thumbnails](https://img.shields.io/badge/Thumbnails-1324-orange?style=flat-square)](images/)
-[![Languages](https://img.shields.io/badge/Languages-10-green?style=flat-square)](#-overview)
+[![Exercises](https://img.shields.io/badge/Exercises-849-0ea5e9?style=flat-square)](data/exercises.json)
+[![3D Previews](https://img.shields.io/badge/3D_Previews-360p_MP4-10b981?style=flat-square)](videos/)
+[![Languages](https://img.shields.io/badge/Languages-13-6366f1?style=flat-square)](data/i18n/index.json)
+[![Live Browser](https://img.shields.io/badge/Live_Browser-GitHub_Pages-f59e0b?style=flat-square)](https://hasaneyldrm.github.io/exercises-dataset/)
 [![Mobile App](https://img.shields.io/badge/App-LogPress-111111?style=flat-square&logo=react)](https://github.com/hasaneyldrm/logpress-public)
-[![License](https://img.shields.io/badge/License-MIT%20%2B%20media%20terms-blue?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/License-MIT_%2B_CC_BY_4.0_%2B_Media_Terms-blue?style=flat-square)](LICENSE)
+
+<p>
+  <strong>
+    <a href="https://hasaneyldrm.github.io/exercises-dataset/">Browse all <!-- movekit:count -->849<!-- /movekit:count --> exercises</a>
+    &nbsp;&middot;&nbsp;
+    <a href="https://hasaneyldrm.github.io/exercises-dataset/setup.html#sql">Setup &amp; SQL Export</a>
+    &nbsp;&middot;&nbsp;
+    <a href="https://movekit.com/packs?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=hasaneyldrm-exercises-dataset&amp;utm_content=hero">Clean 1080p Packs</a>
+  </strong>
+</p>
 
 </div>
 
-> **📱 Powers the [LogPress](https://github.com/hasaneyldrm/logpress-public) app** — an AI-assisted workout tracker; this dataset is its exercise data layer. Building your own fitness app? Drop it straight into your backend.
+> 📱 **Created alongside [LogPress](https://github.com/hasaneyldrm/logpress-public)**, an AI-assisted workout tracker. Building your own fitness app? Drop the data straight into your backend or export SQL in one click.
+
+> 🎥 **3D animations by [MoveKit](https://movekit.com/?utm_source=github&utm_medium=readme&utm_campaign=hasaneyldrm-exercises-dataset&utm_content=callout).** The exercise data is free to use in personal and commercial apps with attribution (CC BY 4.0, `© MoveKit (https://movekit.com)`). The watermarked 360p previews are for private prototyping, personal learning, and non-commercial evaluation only. Shipping a commercial or production app? [Explore clean 1080p packs](https://movekit.com/packs?utm_source=github&utm_medium=readme&utm_campaign=hasaneyldrm-exercises-dataset&utm_content=callout) ([license details](#-license--attribution)).
 
 ---
 
-## 📦 Data Source
+## ✨ What's Inside
 
-**This repository provides:**
+- 🏋️ **<!-- movekit:count -->849<!-- /movekit:count --> exercises with looping 3D MP4s and posters:** Self-contained 360p videos (`videos/`) and WebP thumbnails (`images/`) right inside this repo.
+- 🌍 **<!-- movekit:languages -->13<!-- /movekit:languages --> languages at 100% coverage:** Names, gym aliases, descriptions, and step-by-step instructions, including RTL Arabic.
+- 🧠 **Rich workout metadata:** Primary and secondary muscles, equipment, dumbbell/kettlebell count, movement pattern, difficulty, MET estimate, and unilateral flag.
+- 💻 **Browser and setup tools included:** Search and play every animation live in [`index.html`](https://hasaneyldrm.github.io/exercises-dataset/) or export SQL and starter code in [`setup.html`](https://hasaneyldrm.github.io/exercises-dataset/setup.html).
 
-- 1,324 exercises with category, body-part, equipment, target and muscle-group data
-- an animation GIF + 180×180 thumbnail for every exercise (media © [Gym visual](https://gymvisual.com/) — see [License](#-license--use))
-- step-by-step instructions in 10 languages (🇬🇧 English, 🇪🇸 Spanish, 🇮🇹 Italian, 🇹🇷 Turkish, 🇷🇺 Russian, 🇨🇳 Chinese, 🇮🇳 Hindi, 🇵🇱 Polish, 🇰🇷 Korean, 🇫🇷 French)
-- the interactive browser (`index.html`) and developer setup guide (`setup.html`)
+**Good for:** fitness and workout apps, coaching platforms, ML exercise recommendation projects (using the structured data), and private prototypes.
 
----
+<details>
+<summary>Table of Contents</summary>
 
-## 📋 Table of Contents
-
-- [Data Source](#-data-source)
-- [Overview](#-overview)
-- [Interactive Browser & Developer Setup](#-interactive-browser--developer-setup)
-- [File Structure](#-file-structure)
-- [Statistics](#-statistics)
-- [Data Schema](#-data-schema)
+- [What's Inside](#-whats-inside)
 - [Sample Exercises](#-sample-exercises)
-- [Usage Examples](#-usage-examples)
-- [License & Use](#-license--use)
+- [Quick Start](#-quick-start)
+- [Browser & Developer Setup](#-browser--developer-setup)
+- [Clean 1080p Commercial Clips](#-clean-1080p-commercial-clips)
+- [13 Languages & Coverage](#-13-languages--coverage)
+- [Data Schema & Files](#-data-schema--files)
+- [License & Attribution](#-license--attribution)
 
----
-
-## 🔍 Overview
-
-This dataset is a curated collection of **1,324 fitness exercises** for educational and research purposes. It covers a wide range of muscle groups, equipment types, and exercise categories — making it ideal for:
-
-- Building fitness or workout planning applications
-- Machine learning projects involving exercise recognition or recommendation
-- Health and wellness research
-- Educational demonstrations and prototypes
-
-Each exercise entry contains:
-
-| Field | Description |
-|---|---|
-| Unique ID | Numeric identifier (e.g. `"0001"`) |
-| Name | Full descriptive exercise name |
-| Category | Primary muscle group targeted |
-| Target | Specific target muscle |
-| Muscle Group | Supporting / synergist muscles |
-| Equipment | Equipment required (or `body weight` for bodyweight) |
-| Instructions | Step-by-step instructions for each exercise |
-| Available Languages | 🇬🇧 English · 🇪🇸 Spanish · 🇮🇹 Italian · 🇹🇷 Turkish · 🇷🇺 Russian · 🇨🇳 Chinese · 🇮🇳 Hindi · 🇵🇱 Polish · 🇰🇷 Korean · 🇫🇷 French |
-| Media | 180×180 thumbnail (`image`) + animation GIF (`gif_url`) per exercise — media © Gym visual, see [License](#-license--use) |
-
----
-
-## 🖥️ Interactive Browser & Developer Setup
-
-This repository includes two ready-to-use HTML tools — no server required, just open in a browser.
-
-> **Note:** the browser displays each exercise's 180×180 thumbnail and animation GIF alongside its metadata and instructions.
-
-### `index.html` — Exercise Browser
-
-A fully client-side exercise explorer with:
-- Live search across all 1,324 exercises
-- Filter by category, equipment, and target muscle
-- Infinite scroll grid
-- Click any card to see full details and instructions in English, Spanish, Italian, Turkish, Russian, Chinese, Hindi, Polish, Korean, or French
-
-### `setup.html` — Developer Setup Guide
-
-A step-by-step guide for integrating the dataset into your own application:
-
-1. **Database Setup** — `CREATE TABLE` SQL for SQL Server, PostgreSQL, MySQL, and SQLite. Generate a ready-to-run `.sql` file with all 1,324 INSERT statements, built entirely in your browser.
-2. **API Integration** — Copy-paste client code in **JavaScript, Python, C#, Java, PHP, Go, and cURL** showing how to call your backend API. Enter your base URL and all examples update live.
-3. **Ask Your LLM** — A structured prompt (choose your framework + database) that you can paste into ChatGPT, Claude, or Gemini to generate a complete, production-ready REST API in one shot. Supports Express.js, FastAPI, ASP.NET Core, Spring Boot, Laravel, and Gin.
-
----
-
-## 📂 File Structure
-
-```
-exercises-dataset/
-├── data/
-│   ├── exercises.json        # Full dataset — 1,324 exercise records (JSON array)
-│   └── exercises.schema.json # JSON Schema (2020-12) describing every record
-├── images/                  # 1,324 × 180×180 thumbnails  (© Gym visual)
-├── videos/                  # 1,324 × 180×180 animation GIFs  (© Gym visual)
-├── index.html               # Interactive exercise browser (client-side, no server needed)
-├── setup.html               # Developer setup guide (DB import + API integration)
-├── NOTICE.md                # Media attribution & license terms
-└── README.md
-```
-
-### Key Files
-
-- **`data/exercises.json`** — The primary data file. A JSON array of 1,324 exercise objects with all metadata. `image` / `gif_url` point to the local 180×180 assets, and each record carries an `attribution` field; `media_id` holds the original media reference id.
-- **`data/exercises.schema.json`** — A [JSON Schema](https://json-schema.org/) (Draft 2020-12) that formally describes every field, its type and constraints. Use it to validate the dataset or your own additions with any standard JSON Schema validator.
-- **`images/`, `videos/`** — 180×180 thumbnails and animation GIFs (© [Gym visual](https://gymvisual.com/), used with permission).
-- **`index.html`** — Standalone exercise browser. Open directly in any modern browser.
-- **`setup.html`** — Developer guide for DB setup, API integration, and LLM-assisted backend generation.
-- **`LICENSE`, `NOTICE.md`** — MIT (code/data) + the Gym visual media terms.
-
----
-
-## 📊 Statistics
-
-| Metric | Count |
-|---|---|
-| Total Exercises | **1,324** |
-| Instruction Languages | **10** |
-
-### Exercises by Body Part
-
-| Body Part | Exercise Count |
-|---|---|
-| Upper Arms | 292 |
-| Upper Legs | 227 |
-| Back | 203 |
-| Waist | 169 |
-| Chest | 163 |
-| Shoulders | 143 |
-| Lower Legs | 59 |
-| Lower Arms | 37 |
-| Cardio | 29 |
-| Neck | 2 |
-
-### Exercises by Equipment
-
-| Equipment | Exercise Count |
-|---|---|
-| Body Weight | 325 |
-| Dumbbell | 294 |
-| Cable | 157 |
-| Barbell | 154 |
-| Leverage Machine | 81 |
-| Band | 54 |
-| Smith Machine | 48 |
-| Kettlebell | 41 |
-| Weighted | 36 |
-| Stability Ball | 28 |
-| EZ Barbell | 23 |
-| Other | 83 |
-
-> **Note:** ~25% of exercises require no equipment at all — great for at-home workout applications.
-
----
-
-## 🗂️ Data Schema
-
-Each record in `data/exercises.json` follows this structure. A machine-readable [JSON Schema](data/exercises.schema.json) is also provided for validation.
-
-| Field | Type | Description |
-|---|---|---|
-| `id` | `string` | Unique numeric identifier (e.g. `"0001"`) |
-| `name` | `string` | Full exercise name (e.g. `"3/4 Sit-up"`) |
-| `category` | `string` | Body part category (e.g. `"upper arms"`, `"chest"`, `"back"`) |
-| `body_part` | `string` | Same as `category` — body part targeted |
-| `equipment` | `string` | Required equipment (e.g. `"dumbbell"`, `"body weight"`) |
-| `instructions.en` | `string` | Full step-by-step instructions in English |
-| `instructions.es` | `string` | Full step-by-step instructions in Spanish |
-| `instructions.it` | `string` | Full step-by-step instructions in Italian |
-| `instructions.tr` | `string` | Full step-by-step instructions in Turkish |
-| `instructions.ru` | `string` | Full step-by-step instructions in Russian |
-| `instructions.zh` | `string` | Full step-by-step instructions in Chinese |
-| `instructions.hi` | `string` | Full step-by-step instructions in Hindi |
-| `instructions.pl` | `string` | Full step-by-step instructions in Polish |
-| `instructions.ko` | `string` | Full step-by-step instructions in Korean |
-| `instructions.fr` | `string` | Full step-by-step instructions in French |
-| `instruction_steps.<lang>` | `array[string]` | Same instructions split into an ordered array of steps, per language (`en`, `es`, `it`, `tr`, `ru`, `zh`, `hi`, `pl`, `ko`, `fr`) |
-| `muscle_group` | `string` | Primary synergist muscle group |
-| `secondary_muscles` | `array[string]` | Additional muscles involved |
-| `target` | `string` | Primary target muscle (e.g. `"biceps"`, `"pectoralis major"`) |
-| `media_id` | `string` | Original media reference id (e.g. `"2gPfomN"`) |
-| `image` | `string` | Path to the 180×180 thumbnail (e.g. `"images/0001-2gPfomN.jpg"`) |
-| `gif_url` | `string` | Path to the 180×180 animation GIF (e.g. `"videos/0001-2gPfomN.gif"`) |
-| `attribution` | `string` | Media copyright notice — `"© Gym visual — https://gymvisual.com/"` |
-| `created_at` | `string` | ISO 8601 timestamp of record creation |
-
-### Sample Record
-
-```json
-{
-  "id": "0001",
-  "name": "3/4 sit-up",
-  "category": "waist",
-  "body_part": "waist",
-  "equipment": "body weight",
-  "instructions": {
-    "en": "Lie flat on your back with your knees bent and feet flat on the ground. Place your hands behind your head with your elbows pointing outwards. Engaging your abs, slowly lift your upper body off the ground, curling forward until your torso is at a 45-degree angle. Pause for a moment at the top, then slowly lower your upper body back down to the starting position. Repeat for the desired number of repetitions.",
-    "es": "Túmbate sobre tu espalda con las rodillas flexionadas y los pies apoyados en el suelo. ...",
-    "it": "Sdraiati sulla schiena con le ginocchia piegate e i piedi appoggiati a terra. ...",
-    "tr": "Sırt üstü yatın, dizlerinizi bükün ve ayaklarınızı yere düz koyun. ...",
-    "ru": "Лягте на спину, согните колени и поставьте ступни на землю. ...",
-    "zh": "平躺，膝盖弯曲，双脚平放在地上。...",
-    "hi": "अपने घुटनों को मोड़कर और पैरों को ज़मीन पर सपाट रखते हुए अपनी पीठ के बल लेट जाएँ।...",
-    "pl": "Połóż się płasko na plecach, ugnij kolana i oprzyj stopy płasko na pod ...",
-    "ko": "등을 바닥에 누워 무릎을 구부리고 발을 바닥에 붙입니다. ...",
-    "fr": "Allonge-toi sur le dos, les genoux fléchis et les pieds à plat au sol. ..."
-  },
-  "muscle_group": "hip flexors",
-  "secondary_muscles": ["hip flexors", "lower back"],
-  "target": "abs",
-  "media_id": "2gPfomN",
-  "image": "images/0001-2gPfomN.jpg",
-  "gif_url": "videos/0001-2gPfomN.gif",
-  "attribution": "© Gym visual — https://gymvisual.com/",
-  "created_at": "2026-03-18T12:31:32.854798+00:00"
-}
-```
+</details>
 
 ---
 
 ## 🎬 Sample Exercises
 
-> Each example ships a 180×180 thumbnail (`image`) and animation GIF (`gif_url`), © [Gym visual](https://gymvisual.com/).
+### Barbell Bench Press
 
-### 1 — Barbell Bench Press · Chest
+<img src="previews/barbell-bench-press.webp" width="34%" align="right" alt="Barbell Bench Press 3D animation" />
 
-<img src="videos/0025-EIeI8Vf.gif" width="150" align="right" alt="Barbell Bench Press" />
+> **Target:** Chest &middot; **Also works:** Triceps, Shoulders &middot; **Equipment:** Barbell, Bench &middot; **Level:** Intermediate
 
-> **Equipment:** Barbell · **Target:** Pectorals · **Secondary:** Triceps, Shoulders · **Media ID:** `EIeI8Vf`
+The classic horizontal press for chest, triceps, and front-delt strength: the cornerstone of every push day.
 
-The Barbell Bench Press is the cornerstone of chest training and one of the "Big Three" powerlifting movements. Lying flat on a bench, you lower a loaded barbell to your chest and press it back up explosively. It simultaneously recruits the pectorals, triceps, and anterior deltoids, making it the single most effective exercise for upper body pushing strength and chest mass development.
+**Key cue:** Pull your shoulder blades back and down into the bench to create a stable pressing platform, then lower slowly with elbows tracked at 60 to 75 degrees.
 
-**Key cues:** Retract and depress your scapulae before unracking. Keep your feet flat on the floor, arch your lower back naturally, and maintain a shoulder-width grip. Lower the bar under control to mid-chest and drive up through the heels.
+`barbell-bench-press` &middot; 6.7s loop &middot; 6 steps in 13 languages &middot; [MP4](videos/barbell-bench-press.mp4) &middot; [Poster](images/barbell-bench-press.webp)
 
-### 2 — Barbell Deadlift · Upper Legs / Back
+<br clear="right" />
 
-<img src="videos/0032-ila4NZS.gif" width="150" align="right" alt="Barbell Deadlift" />
+### Pull Ups
 
-> **Equipment:** Barbell · **Target:** Glutes · **Secondary:** Hamstrings, Lower Back · **Media ID:** `ila4NZS`
+<img src="previews/pull-ups.webp" width="34%" align="right" alt="Pull Ups 3D animation" />
 
-The Barbell Deadlift is widely regarded as the ultimate full-body strength exercise. It engages virtually every major muscle in the posterior chain — glutes, hamstrings, and lower back — while also demanding significant contribution from the upper back, traps, and grip. Proper spinal alignment and bracing technique are critical for both performance and safety.
+> **Target:** Back &middot; **Also works:** Biceps, Trapezius &middot; **Equipment:** Bodyweight, Pull-up Bar &middot; **Level:** Intermediate
 
-**Key cues:** Set up with the bar over your mid-foot. Hinge at the hips, grip just outside your legs, brace your core hard, and keep the bar in contact with your shins throughout the lift. Drive the floor away, lock out at the top by squeezing glutes and extending hips fully.
+The classic bodyweight vertical pull that builds the lats, biceps, and upper back: the benchmark for upper-body pulling strength.
 
-### 3 — Barbell Full Squat · Upper Legs
+**Key cue:** Hang with arms fully extended, pull your shoulder blades down to engage the lats, and keep your core and glutes braced in a tight line.
 
-<img src="videos/0043-qXTaZnJ.gif" width="150" align="right" alt="Barbell Full Squat" />
+`pull-ups` &middot; 7.5s loop &middot; 6 steps in 13 languages &middot; [MP4](videos/pull-ups.mp4) &middot; [Poster](images/pull-ups.webp)
 
-> **Equipment:** Barbell · **Target:** Glutes · **Secondary:** Quadriceps, Hamstrings, Calves, Core · **Media ID:** `qXTaZnJ`
+<br clear="right" />
 
-Often called "the king of all exercises," the Barbell Full Squat demands coordinated strength across the entire lower body and core. Breaking parallel maximizes glute and hamstring activation compared to partial squats. It is the foundation of nearly every strength and hypertrophy program.
+### Kettlebell Swing
 
-**Key cues:** Bar on upper traps (high bar) or rear deltoids (low bar). Brace your core before descent, push knees out in line with toes, sit into your hips, and descend until your thighs pass parallel to the floor. Drive through the whole foot to stand.
+<img src="previews/kettlebell-swing.webp" width="34%" align="right" alt="Kettlebell Swing 3D animation" />
 
-### 4 — Dumbbell Biceps Curl · Upper Arms
+> **Target:** Glutes, Hamstrings &middot; **Also works:** Core &middot; **Equipment:** 1 Kettlebell &middot; **Level:** Intermediate
 
-<img src="videos/0294-NbVPDMW.gif" width="150" align="right" alt="Dumbbell Biceps Curl" />
+The defining kettlebell exercise: an explosive hip hinge that swings the bell to chest height for power and conditioning.
 
-> **Equipment:** Dumbbell · **Target:** Biceps · **Secondary:** Forearms · **Media ID:** `NbVPDMW`
+**Key cue:** Hinge at the hips with a flat back, hike the bell back between your legs, and drive the bell forward with your hips rather than lifting with your arms.
 
-The Dumbbell Biceps Curl is the most recognized isolation exercise for the arms. Training each side independently helps identify and correct strength imbalances between limbs. The supinated (palms-up) grip maximizes biceps contraction at the top of the movement.
+`kettlebell-swing` &middot; 5.6s loop &middot; 6 steps in 13 languages &middot; [MP4](videos/kettlebell-swing.mp4) &middot; [Poster](images/kettlebell-swing.webp) *(also included in MoveKit's 12 free unwatermarked sample clips)*
 
-**Key cues:** Stand tall with elbows pinned to your sides. Supinate your wrists as you curl up, squeeze at the top, and lower under control without swinging. Avoid using momentum from the shoulders or lower back.
+<br clear="right" />
 
-### 5 — Pull-up · Back
-
-<img src="videos/0652-lBDjFxJ.gif" width="150" align="right" alt="Pull-up" />
-
-> **Equipment:** Body Weight · **Target:** Lats · **Secondary:** Biceps, Forearms · **Media ID:** `lBDjFxJ`
-
-The Pull-up is the gold standard bodyweight exercise for upper body pulling strength. It primarily develops the latissimus dorsi — creating the coveted V-taper — while heavily involving the biceps, rear deltoids, and core stabilizers. It scales from beginner (band-assisted) to advanced (weighted).
-
-**Key cues:** Dead hang from an overhand grip, shoulder-width or slightly wider. Initiate with your lats by depressing your shoulder blades, then pull your chest toward the bar. Lower fully between reps to maintain range of motion.
-
-### 6 — Dumbbell Lateral Raise · Shoulders
-
-<img src="videos/0334-DsgkuIt.gif" width="150" align="right" alt="Dumbbell Lateral Raise" />
-
-> **Equipment:** Dumbbell · **Target:** Delts · **Secondary:** Traps · **Media ID:** `DsgkuIt`
-
-The Dumbbell Lateral Raise is the go-to isolation exercise for building shoulder width. It directly targets the lateral (middle) head of the deltoid, which is responsible for the broad-shouldered look. Controlled tempo and strict form matter far more than load.
-
-**Key cues:** Stand with a slight bend in your elbows throughout. Raise the dumbbells out to the sides until your arms are parallel to the floor — no higher. Lead with your elbows, not your wrists. Lower slowly under control to maximize time under tension.
+👉 **[Browse all <!-- movekit:count -->849<!-- /movekit:count --> exercises in the interactive 3D browser](https://hasaneyldrm.github.io/exercises-dataset/)**
 
 ---
 
-## 🚀 Usage Examples
+## 🚀 Quick Start
 
-### Python — Load and Filter
+Load JSON or CSV directly from a clone or over jsDelivr CDN with zero API key:
+
+### JavaScript / TypeScript
+
+```ts
+type Exercise = {
+  id: string;
+  slug: string;
+  name: string;
+  primaryMuscles: string[];
+  video: string;
+  image: string;
+};
+
+const BASE = "https://cdn.jsdelivr.net/gh/hasaneyldrm/exercises-dataset@main";
+const exercises: Exercise[] = await fetch(`${BASE}/data/exercises.json`).then((r) => r.json());
+const chest = exercises.filter((ex) => ex.primaryMuscles.includes("Chest"));
+const swing = exercises.find((ex) => ex.slug === "kettlebell-swing");
+
+console.log(chest.length); // 93
+if (swing) console.log(`${BASE}/${swing.video}`, `${BASE}/${swing.image}`);
+```
+
+### Python
 
 ```python
 import json
 
-with open("data/exercises.json", "r", encoding="utf-8") as f:
+with open("data/exercises.json", encoding="utf-8") as f:
     exercises = json.load(f)
 
-print(f"Total exercises loaded: {len(exercises)}")
+with open("data/i18n/es.json", encoding="utf-8") as f:
+    es = json.load(f)
 
-# Filter by category
-chest_exercises = [ex for ex in exercises if ex["category"] == "chest"]
-print(f"Chest exercises: {len(chest_exercises)}")
-# -> Chest exercises: 163
-
-# Filter by equipment
-bodyweight = [ex for ex in exercises if ex["equipment"] == "body weight"]
-print(f"Bodyweight exercises: {len(bodyweight)}")
-# -> Bodyweight exercises: 325
-
-# Get all unique categories
-categories = sorted({ex["category"] for ex in exercises})
-print("Categories:", categories)
-
-# Access multilingual instructions
-ex = exercises[0]
-print(ex["instructions"]["en"])  # English
-print(ex["instructions"]["es"])  # Spanish
-print(ex["instructions"]["it"])  # Italian
-print(ex["instructions"]["tr"])  # Turkish
-print(ex["instructions"]["ru"])  # Russian
-print(ex["instructions"]["zh"])  # Chinese
-print(ex["instructions"]["hi"])  # Hindi
-print(ex["instructions"]["pl"])  # Polish
-print(ex["instructions"]["ko"])  # Korean
-print(ex["instructions"]["fr"])  # French
+bench = next(ex for ex in exercises if ex["slug"] == "barbell-bench-press")
+print("EN:", bench["name"], "->", bench["video"])
+print("ES:", es["exercises"][bench["slug"]]["name"])
+print("ES steps:", es["exercises"][bench["slug"]]["instructions"])
 ```
 
-### Python — Load with Pandas
+<details>
+<summary>More examples: Pandas, SwiftUI, Flutter, and SQLite</summary>
+
+**Python (Pandas)**
 
 ```python
 import json
 import pandas as pd
 
-with open("data/exercises.json", "r", encoding="utf-8") as f:
-    data = json.load(f)
+with open("data/exercises.json", encoding="utf-8") as f:
+    df = pd.DataFrame(json.load(f))
 
-df = pd.DataFrame(data)
-
-# Top categories by exercise count
-print(df["category"].value_counts().head(10))
-
-# All barbell exercises targeting upper legs
-barbell_quads = df[(df["equipment"] == "barbell") & (df["category"] == "upper legs")]
-print(barbell_quads[["name", "target", "equipment"]])
+barbell_quads = df[
+    df["equipment"].apply(lambda eq: "Barbell" in eq)
+    & df["primaryMuscles"].apply(lambda m: "Quadriceps" in m)
+]
+print(barbell_quads[["id", "slug", "name", "met", "video"]].head())
 ```
 
-### JavaScript / Node.js
+**SwiftUI**
 
-```js
-const exercises = require("./data/exercises.json");
-
-console.log(`Total exercises: ${exercises.length}`);
-
-// Bodyweight exercises only
-const bodyweight = exercises.filter(ex => ex.equipment === "body weight");
-console.log(`Bodyweight exercises: ${bodyweight.length}`);
-// -> Bodyweight exercises: 325
-
-// Group exercises by category
-const byCategory = exercises.reduce((acc, ex) => {
-  acc[ex.category] = (acc[ex.category] || []);
-  acc[ex.category].push(ex);
-  return acc;
-}, {});
-
-// Access multilingual instructions
-const ex = exercises[0];
-console.log(ex.instructions.en); // English
-console.log(ex.instructions.es); // Spanish
-console.log(ex.instructions.it); // Italian
-console.log(ex.instructions.tr); // Turkish
-console.log(ex.instructions.ru); // Russian
-console.log(ex.instructions.zh); // Chinese
-console.log(ex.instructions.hi); // Hindi
-console.log(ex.instructions.pl); // Polish
-console.log(ex.instructions.ko); // Korean
-console.log(ex.instructions.fr); // French
-```
-
-### TypeScript — Type-safe Usage
-
-```typescript
-interface Exercise {
-  id: string;
-  name: string;
-  category: string;
-  body_part: string;
-  equipment: string;
-  instructions: {
-    en: string;
-    es: string;
-    it: string;
-    tr: string;
-    ru: string;
-    zh: string;
-    hi: string;
-    pl: string;
-    ko: string;
-    fr: string;
-  };
-  instruction_steps: {
-    en: string[];
-    es: string[];
-    it: string[];
-    tr: string[];
-    ru: string[];
-    zh: string[];
-    hi: string[];
-    pl: string[];
-    ko: string[];
-    fr: string[];
-  };
-  muscle_group: string;
-  secondary_muscles: string[];
-  target: string;
-  media_id: string;
-  image: string;
-  gif_url: string;
-  attribution: string;
-  created_at: string;
+```swift
+struct Exercise: Decodable, Identifiable {
+    let id: String
+    let slug: String
+    let name: String
+    let primaryMuscles: [String]
+    let equipment: [String]
+    let description: String
+    let instructions: [String]
+    let video: String
+    let image: String
+    let attribution: String
 }
 
-import exercises from "./data/exercises.json";
-const data = exercises as Exercise[];
-
-const randomWorkout: Exercise[] = data.slice(0, 6);
-console.log("First 6 exercises:", randomWorkout.map(e => e.name));
+let url = URL(string: "https://cdn.jsdelivr.net/gh/hasaneyldrm/exercises-dataset@main/data/exercises.json")!
+let (data, _) = try await URLSession.shared.data(from: url)
+let exercises = try JSONDecoder().decode([Exercise].self, from: data)
 ```
+
+**Flutter / Dart**
+
+```dart
+import 'dart:convert';
+import 'package:http/http.dart' as http;
+
+Future<List<dynamic>> loadExercises() async {
+  final res = await http.get(Uri.parse(
+    'https://cdn.jsdelivr.net/gh/hasaneyldrm/exercises-dataset@main/data/exercises.json',
+  ));
+  return jsonDecode(res.body) as List<dynamic>;
+}
+```
+
+**SQLite (one-liner from CSV)**
+
+```bash
+sqlite3 exercises.db ".mode csv" ".import data/exercises.csv exercises"
+sqlite3 exercises.db "SELECT id, slug, name, met, video FROM exercises WHERE primaryMuscles LIKE '%Chest%' LIMIT 5;"
+```
+
+</details>
 
 ---
 
-## 📄 License & Use
+## 💻 Browser & Developer Setup
 
-This repository is a **developer setup wizard and structured exercise dataset** — exercise metadata, multilingual instruction translations, and 180×180 exercise media.
+Open both tools live on GitHub Pages, or serve this repository locally with `python3 -m http.server --bind 127.0.0.1`:
 
-- **Code, tooling, dataset structure, and instruction text** are released under the [MIT License](LICENSE).
-- **Exercise media (images & GIFs) is © [Gym visual](https://gymvisual.com/)** and redistributed here **with permission**, at 180×180 resolution — see [`NOTICE.md`](NOTICE.md) and the media exception in [`LICENSE`](LICENSE). Keep the `© Gym visual — https://gymvisual.com/` attribution intact. Reuse is governed by [Gym visual's Terms & Conditions](https://gymvisual.com/content/3-terms-and-conditions-of-use); obtain your own license there before reusing the media.
-- This repository does **not** claim ownership of the underlying exercise content or media.
+- **[`index.html`](https://hasaneyldrm.github.io/exercises-dataset/) (Interactive 3D Browser):** Search across names, gym aliases, muscles, and equipment. Filter by muscle, equipment, movement pattern, difficulty, or unilateral moves, switch between all 13 languages (including RTL Arabic), preview every 3D animation, and copy JSON or SDK snippets in one click.
+- **[`setup.html`](https://hasaneyldrm.github.io/exercises-dataset/setup.html) (Developer Setup Wizard):** Grab starter code for Next.js, React Native, Flutter, SwiftUI, Python, and cURL; generate a ready-to-run [`.sql` file in your browser](https://hasaneyldrm.github.io/exercises-dataset/setup.html#sql) for PostgreSQL, SQLite, MySQL, or SQL Server; and copy coding-agent prompts.
+
+---
+
+## 💎 Clean 1080p Commercial Clips
+
+Prototype privately with the local 360p watermarked previews in this repo. When your app is ready for production, MoveKit offers clean unwatermarked 1080p H.264 MP4s and print-grade posters using the **exact same `id` and `slug` keys**, so you never have to rewrite your database.
+
+| | In this repo | MoveKit packs |
+| --- | --- | --- |
+| **Video** | 360p (20 fps), watermarked | 1080p H.264 MP4, clean unwatermarked |
+| **Commercial / production apps** | Data yes (CC BY 4.0), media no | Yes, full commercial license |
+| **Exercise IDs & slugs** | Canonical MoveKit keys | Identical keys (zero schema rewrite) |
+| **Price** | Free | One-time purchase, from US$<!-- movekit:price-starter -->199<!-- /movekit:price-starter --> (localized by country, API included) |
+
+**[Compare MoveKit packs and pricing](https://movekit.com/packs?utm_source=github&utm_medium=readme&utm_campaign=hasaneyldrm-exercises-dataset&utm_content=upgrade_section)** &middot; [Read the commercial license](https://movekit.com/license?utm_source=github&utm_medium=readme&utm_campaign=hasaneyldrm-exercises-dataset&utm_content=upgrade_section)
+
+<details>
+<summary>Import 12 free unwatermarked sample clips or connect coding agents (CLI &amp; MCP)</summary>
+
+Run `npm install movekit` and `npx movekit import --assets-dir public/movekit` to pull 12 free unwatermarked sample clips (including `kettlebell-swing`), or every clip you own when `MOVEKIT_API_KEY` is set:
+
+```ts
+import { createExerciseMediaResolver } from "movekit";
+import importedCatalog from "./movekit/catalog.json";
+
+const media = createExerciseMediaResolver({
+  mode: "local",
+  catalog: importedCatalog,
+  localBaseUrl: "/movekit",
+});
+
+const slug = "kettlebell-swing";
+if (media.has(slug)) {
+  const { videoUrl, posterUrl } = media.resolve(slug);
+  console.log(videoUrl, posterUrl);
+}
+```
+
+```bash
+# Pull 12 free unwatermarked sample clips (or every clip you own with MOVEKIT_API_KEY)
+npx movekit import --assets-dir public/movekit
+
+# Coding agents (Claude Code, Codex, Cursor)
+npx skills add movekit-dev/agent-skills
+claude mcp add --transport http movekit https://movekit.com/mcp/catalog
+codex mcp add movekit --url https://movekit.com/mcp/catalog
+```
+
+</details>
+
+---
+
+## 🌍 13 Languages & Coverage
+
+Every exercise is **100% translated** (names, aliases, descriptions, and step-by-step instructions) across all **<!-- movekit:languages -->13<!-- /movekit:languages --> languages**:
+
+🇬🇧 English &middot; 🇧🇷 Português (Brasil) &middot; 🇪🇸 Español &middot; 🇩🇪 Deutsch &middot; 🇫🇷 Français &middot; 🇮🇹 Italiano &middot; 🇹🇷 Türkçe &middot; 🇵🇱 Polski &middot; 🇰🇷 한국어 &middot; 🇯🇵 日本語 &middot; 🇮🇳 हिन्दी &middot; 🇸🇦 العربية (RTL) &middot; 🇨🇳 简体中文
+
+Covers **<!-- movekit:muscles -->16<!-- /movekit:muscles --> primary muscle groups** and **<!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types** (~18% require no equipment at all and ~30% include bodyweight movements, ideal for at-home workout apps).
+
+<details>
+<summary>All 13 language pack files (<code>data/i18n/</code>)</summary>
+
+<!-- movekit:i18n-table:start -->
+
+| Locale | Language | Direction | Exercises | File |
+| --- | --- | --- | ---: | --- |
+| `en` | English | LTR | 849 / 849 | [`data/exercises.json`](./data/exercises.json) |
+| `pt-BR` | Português (Brasil) (Portuguese (Brazil)) | LTR | 849 / 849 | [`data/i18n/pt-BR.json`](./data/i18n/pt-BR.json) |
+| `es` | Español (Spanish) | LTR | 849 / 849 | [`data/i18n/es.json`](./data/i18n/es.json) |
+| `de` | Deutsch (German) | LTR | 849 / 849 | [`data/i18n/de.json`](./data/i18n/de.json) |
+| `fr` | Français (French) | LTR | 849 / 849 | [`data/i18n/fr.json`](./data/i18n/fr.json) |
+| `it` | Italiano (Italian) | LTR | 849 / 849 | [`data/i18n/it.json`](./data/i18n/it.json) |
+| `tr` | Türkçe (Turkish) | LTR | 849 / 849 | [`data/i18n/tr.json`](./data/i18n/tr.json) |
+| `pl` | Polski (Polish) | LTR | 849 / 849 | [`data/i18n/pl.json`](./data/i18n/pl.json) |
+| `ko` | 한국어 (Korean) | LTR | 849 / 849 | [`data/i18n/ko.json`](./data/i18n/ko.json) |
+| `ja` | 日本語 (Japanese) | LTR | 849 / 849 | [`data/i18n/ja.json`](./data/i18n/ja.json) |
+| `hi` | हिन्दी (Hindi) | LTR | 849 / 849 | [`data/i18n/hi.json`](./data/i18n/hi.json) |
+| `ar` | العربية (Arabic (MSA)) | RTL | 849 / 849 | [`data/i18n/ar.json`](./data/i18n/ar.json) |
+| `zh-CN` | 简体中文 (Simplified Chinese) | LTR | 849 / 849 | [`data/i18n/zh-CN.json`](./data/i18n/zh-CN.json) |
+
+<!-- movekit:i18n-table:end -->
+
+</details>
+
+<details>
+<summary>All <!-- movekit:muscles -->16<!-- /movekit:muscles --> primary muscles and top equipment slices (<!-- movekit:equipment -->29<!-- /movekit:equipment --> total)</summary>
+
+### Primary Muscles
+
+<!-- movekit:muscles-table:start -->
+
+| Primary Muscle | Exercises | Static JSON |
+| --- | ---: | --- |
+| Glutes | 194 | [`data/muscles/glutes.json`](./data/muscles/glutes.json) |
+| Quadriceps | 186 | [`data/muscles/quadriceps.json`](./data/muscles/quadriceps.json) |
+| Shoulders | 147 | [`data/muscles/shoulders.json`](./data/muscles/shoulders.json) |
+| Back | 113 | [`data/muscles/back.json`](./data/muscles/back.json) |
+| Core | 106 | [`data/muscles/core.json`](./data/muscles/core.json) |
+| Chest | 93 | [`data/muscles/chest.json`](./data/muscles/chest.json) |
+| Hamstrings | 72 | [`data/muscles/hamstrings.json`](./data/muscles/hamstrings.json) |
+| Trapezius | 50 | [`data/muscles/trapezius.json`](./data/muscles/trapezius.json) |
+| Triceps | 47 | [`data/muscles/triceps.json`](./data/muscles/triceps.json) |
+| Biceps | 41 | [`data/muscles/biceps.json`](./data/muscles/biceps.json) |
+| Calves | 33 | [`data/muscles/calves.json`](./data/muscles/calves.json) |
+| Forearms | 26 | [`data/muscles/forearms.json`](./data/muscles/forearms.json) |
+| Lower Back | 18 | [`data/muscles/lower-back.json`](./data/muscles/lower-back.json) |
+| Adductors | 16 | [`data/muscles/adductors.json`](./data/muscles/adductors.json) |
+| Neck | 7 | [`data/muscles/neck.json`](./data/muscles/neck.json) |
+| Tibialis | 6 | [`data/muscles/tibialis.json`](./data/muscles/tibialis.json) |
+
+<!-- movekit:muscles-table:end -->
+
+### Top Equipment Slices
+
+All <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types are indexed in [`data/taxonomies.json`](./data/taxonomies.json).
+
+<!-- movekit:equipment-table:start -->
+
+| Equipment | Exercises | Static JSON |
+| --- | ---: | --- |
+| Bodyweight | 257 | [`data/equipment/bodyweight.json`](./data/equipment/bodyweight.json) |
+| Dumbbell | 146 | [`data/equipment/dumbbell.json`](./data/equipment/dumbbell.json) |
+| Bench | 117 | [`data/equipment/bench.json`](./data/equipment/bench.json) |
+| Barbell | 97 | [`data/equipment/barbell.json`](./data/equipment/barbell.json) |
+| Machine | 93 | [`data/equipment/machine.json`](./data/equipment/machine.json) |
+| Cable Machine | 76 | [`data/equipment/cable-machine.json`](./data/equipment/cable-machine.json) |
+| Suspension Straps | 50 | [`data/equipment/suspension-straps.json`](./data/equipment/suspension-straps.json) |
+| Kettlebell | 48 | [`data/equipment/kettlebell.json`](./data/equipment/kettlebell.json) |
+| Box | 39 | [`data/equipment/box.json`](./data/equipment/box.json) |
+| Band | 36 | [`data/equipment/band.json`](./data/equipment/band.json) |
+| Wall | 25 | [`data/equipment/wall.json`](./data/equipment/wall.json) |
+| Pull-up Bar | 24 | [`data/equipment/pull-up-bar.json`](./data/equipment/pull-up-bar.json) |
+
+<!-- movekit:equipment-table:end -->
+
+</details>
+
+---
+
+## 📂 Data Schema & Files
+
+[`data/exercises.json`](data/exercises.json) is a top-level JSON array validated by [`data/exercises.schema.json`](data/exercises.schema.json). Every exercise includes these core fields:
+
+| Field | Type | Example |
+| --- | --- | --- |
+| `id` | `string` | `"19"` (shared across this repo, MoveKit packs, and API) |
+| `slug` | `string` | `"barbell-bench-press"` |
+| `name` | `string` | `"Barbell Bench Press"` |
+| `primaryMuscles` | `string[]` | `["Chest"]` |
+| `equipment` | `string[]` | `["Barbell", "Bench"]` |
+| `instructions` | `string[]` | Ordered step-by-step coaching cues |
+| `video` / `image` | `string` | `"videos/barbell-bench-press.mp4"` / `"images/barbell-bench-press.webp"` |
+
+<details>
+<summary>View all 22 schema fields and types</summary>
+
+| Field | Type | Description |
+| --- | --- | --- |
+| `id` | `string` | Stable numeric-string ID (shared across this dataset, MoveKit packs, and API v1) |
+| `slug` | `string` | Canonical URL-safe slug (`barbell-bench-press`) |
+| `name` | `string` | Canonical English exercise name |
+| `aliases` | `string[]` | Common gym abbreviations and alternate names |
+| `primaryMuscles` | `string[]` | Primary targeted muscles (<!-- movekit:muscles -->16<!-- /movekit:muscles --> canonical groups) |
+| `secondaryMuscles` | `string[]` | Supporting / synergist muscles |
+| `equipment` | `string[]` | Required equipment list (<!-- movekit:equipment -->29<!-- /movekit:equipment --> canonical types) |
+| `implementsNeeded` | `1 \| 2 \| null` | `2` for a matched pair of dumbbells/kettlebells, `1` for one, `null` otherwise |
+| `movementPattern` | `string[]` | Biomechanical pattern (`Push`, `Pull`, `Squat`, `Hinge`, `Lunge`, `Core`, ...) |
+| `difficulty` | `string` | `beginner`, `intermediate`, or `advanced` |
+| `durationSeconds` | `number` | Loop duration in seconds |
+| `met` | `number` | Estimated metabolic equivalent (MET) |
+| `mechanic` | `"compound" \| "isolation" \| null` | Movement mechanic (`null` for pure stretches, mobility drills, or cyclical cardio) |
+| `forceType` | `"push" \| "pull" \| "static" \| "hinge" \| "other"` | Primary force vector |
+| `isUnilateral` | `boolean` | `true` for single-arm, single-leg, split-stance, or alternating exercises |
+| `description` | `string` | Concise 1-line summary |
+| `instructions` | `string[]` | Ordered step-by-step English instructions (12 more languages in `data/i18n/<locale>.json`) |
+| `video` | `string` | Relative path to watermarked 360p H.264 MP4 (`videos/<slug>.mp4`) |
+| `image` | `string` | Relative path to watermarked 480x270 WebP poster (`images/<slug>.webp`) |
+| `legacyIds` | `string[]` | Mapped legacy 4-digit IDs (`["0025"]`) |
+| `url` | `string` | Public MoveKit exercise page URL |
+| `attribution` | `string` | Required copyright notice: `"© MoveKit (https://movekit.com)"` |
+
+</details>
+
+<details>
+<summary>View a complete JSON record</summary>
+
+<!-- movekit:sample-record:start -->
+
+```json
+{
+  "id": "19",
+  "slug": "barbell-bench-press",
+  "name": "Barbell Bench Press",
+  "aliases": [
+    "Bench Press",
+    "BB Bench Press",
+    "Flat Barbell Bench Press",
+    "Flat Barbell Chest Press",
+    "Flat Bench Press"
+  ],
+  "primaryMuscles": [
+    "Chest"
+  ],
+  "secondaryMuscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "equipment": [
+    "Barbell",
+    "Bench"
+  ],
+  "implementsNeeded": null,
+  "movementPattern": [
+    "Push"
+  ],
+  "difficulty": "intermediate",
+  "durationSeconds": 6.67,
+  "met": 5.5,
+  "mechanic": "compound",
+  "forceType": "push",
+  "isUnilateral": false,
+  "description": "The classic horizontal press for chest, triceps, and front-delt strength: the cornerstone of every push day.",
+  "instructions": [
+    "Lie on the bench with your eyes directly under the bar and your feet planted flat on the floor.",
+    "Pull your shoulder blades back and down into the bench to create a stable pressing platform.",
+    "Grip the bar slightly wider than shoulder width with wrists stacked over elbows, then unrack and hold the bar above your chest.",
+    "Lower the bar slowly to your lower chest with elbows tracked at about 60 to 75 degrees from your torso.",
+    "Pause briefly with the bar touching the chest, keeping full-body tension and a tight upper back.",
+    "Drive the bar back up explosively by pressing through the chest and triceps, stopping just short of locking your elbows."
+  ],
+  "video": "videos/barbell-bench-press.mp4",
+  "image": "images/barbell-bench-press.webp",
+  "legacyIds": [
+    "0025"
+  ],
+  "url": "https://movekit.com/exercises/barbell-bench-press",
+  "attribution": "© MoveKit (https://movekit.com)"
+}
+```
+
+<!-- movekit:sample-record:end -->
+
+</details>
+
+<details>
+<summary>Repository file structure and validation commands</summary>
+
+```text
+exercises-dataset/
+├── data/
+│   ├── exercises.json          # All 849 exercises (JSON array, canonical schema + attribution)
+│   ├── exercises.csv           # Flat CSV export (OWASP formula-escaped)
+│   ├── exercises.schema.json   # JSON Schema (Draft 2020-12)
+│   ├── taxonomies.json         # Muscles, equipment, movement patterns, and difficulty counts
+│   ├── muscles/<slug>.json     # 16 primary muscle slices
+│   ├── equipment/<slug>.json   # 29 equipment slices
+│   └── i18n/
+│       ├── index.json          # 13-language manifest with coverage counts and RTL metadata
+│       └── <locale>.json       # 12 localized packs (names, aliases, descriptions, instructions)
+├── videos/                     # 849 watermarked 640x360 @ 20 fps H.264 MP4 loops (© MoveKit)
+├── images/                     # 849 watermarked 480x270 WebP poster thumbnails (© MoveKit)
+├── previews/                   # 6 animated WebP hero previews for README.md (© MoveKit)
+├── legacy/
+│   ├── exercises.json          # All 1,324 text-only legacy records (non-contiguous IDs "0001" to "5201")
+│   ├── crosswalk.json          # Guarded legacy string ID -> canonical MoveKit id/slug crosswalk
+│   └── README.md               # Legacy archive & namespace migration notes
+├── scripts/
+│   └── validate.mjs            # Zero-dependency Node 20+ integrity & hygiene validator
+├── index.html                  # Interactive 3D exercise browser (GitHub Pages root)
+├── setup.html                  # Developer setup guide, SQL export & crosswalk tester
+├── LICENSE                     # Controlling license map, MoveKit Media Evaluation License & scoped MIT
+├── NOTICE.md                   # Attribution & license summary (root LICENSE controls)
+└── README.md
+```
+
+Run the built-in zero-dependency integrity check (Node 20+):
+
+```bash
+node scripts/validate.mjs
+# Optional full ffprobe media verification (MP4s, WebP posters, and README previews):
+node scripts/validate.mjs --probe-media
+```
+
+</details>
+
+<details>
+<summary>Legacy 4-digit ID archive and crosswalk (<code>legacy/</code>)</summary>
+
+If your app already stores older 4-digit IDs from this repository, all **1,324** prior text-only records remain archived in [`legacy/exercises.json`](legacy/exercises.json) (non-contiguous 4-digit string IDs from `"0001"` to `"5201"`, including 526 IDs above `"1324"`).
+
+To map saved workout logs to canonical MoveKit slugs, use [`legacy/crosswalk.json`](legacy/crosswalk.json) (**<!-- movekit:crosswalk-matched -->227<!-- /movekit:crosswalk-matched -->** of 1,324 mapped, **<!-- movekit:crosswalk-pct -->17.1%<!-- /movekit:crosswalk-pct -->**: <!-- movekit:crosswalk-exact -->126<!-- /movekit:crosswalk-exact --> exact, <!-- movekit:crosswalk-alias -->76<!-- /movekit:crosswalk-alias --> alias, <!-- movekit:crosswalk-close -->25<!-- /movekit:crosswalk-close --> close; <!-- movekit:crosswalk-unmatched -->1097<!-- /movekit:crosswalk-unmatched --> unmatched):
+
+```ts
+import crosswalk from "./legacy/crosswalk.json";
+
+const hit = crosswalk.byLegacyId["0025"];
+// -> { movekitId: "19", movekitSlug: "barbell-bench-press", confidence: "exact", ... }
+```
+
+**Namespace warning:** Always keep legacy IDs as 4-digit strings in their own namespace (`legacyId`). Do not cast them to integers and mix them with canonical MoveKit numeric-string IDs: **652 numeric IDs collide** across the two catalogs (for example, legacy `"0025"` is Barbell Bench Press while canonical MoveKit `"25"` is Barbell Drag Curl). Keep your original legacy ID for any unmatched entry, and review `close` matches before migrating saved user histories. Test lookups interactively on the [Developer Setup & Crosswalk page](https://hasaneyldrm.github.io/exercises-dataset/setup.html#migrate).
+
+</details>
+
+---
+
+## 📄 License & Attribution
+
+> **Summary only:** This repository is not under one open-source license. The root [`LICENSE`](LICENSE) file is the only controlling statement of terms.
+
+| What | License | Commercial apps |
+| --- | --- | --- |
+| **Code, templates, and `legacy/exercises.json`** (`scripts/`, `index.html`, `setup.html`, `legacy/exercises.json`, `legacy/README.md`, `README.md`, `NOTICE.md`, `.gitattributes`, `.gitignore`) | [MIT License](LICENSE) | Yes |
+| **MoveKit Data** (`data/`, `legacy/crosswalk.json`) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Yes, with `© MoveKit (https://movekit.com)` attribution |
+| **MoveKit Media** (`videos/`, `images/`, `previews/`) | [MoveKit Media Evaluation License](LICENSE) (MoveKit Media Exception) | No (requires a MoveKit commercial license) |
+
+- **Code, templates, and `legacy/exercises.json`:** [MIT License](LICENSE) (Copyright (c) 2026 Hasan Emir Yıldırım; adapted `index.html` and `setup.html` templates Copyright (c) 2026 MoveKit). MoveKit claims no rights in `legacy/exercises.json` and gives no assurance about it.
+- **MoveKit Data (`data/`, `legacy/crosswalk.json`):** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode). Free for commercial and non-commercial apps with attribution:
+  > Exercise data © MoveKit (https://movekit.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+- **MoveKit Media (`videos/`, `images/`, `previews/`), MoveKit Media Exception:** Copyrighted by MoveKit (`© MoveKit (https://movekit.com)`; legal details at [movekit.com/terms](https://movekit.com/terms)). Licensed solely for **private prototyping, personal learning, and non-commercial evaluation** (not released to the public or to customers). No commercial or production use (including streaming or hotlinking), no watermark removal/upscaling/frame extraction, no off-GitHub mirroring or redistribution, and no AI/ML training, prompting, or pose/motion extraction (EU Directive 2019/790 Art. 4(3) TDM rights expressly reserved). Provided "as is", without warranty or medical advice, and ends automatically on any breach. Commercial and production apps require a license from [movekit.com/license](https://movekit.com/license?utm_source=github&utm_medium=readme&utm_campaign=hasaneyldrm-exercises-dataset&utm_content=license_section). See root [`LICENSE`](LICENSE) (controlling) and [`NOTICE.md`](NOTICE.md).

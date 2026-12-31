@@ -1,0 +1,1146 @@
+{
+  "muscle": "Forearms",
+  "slug": "forearms",
+  "count": 26,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "815",
+      "slug": "band-two-handed-rein-hold",
+      "name": "Two-Handed Resistance Band Hold (rein simulation)",
+      "aliases": [
+        "Banded Rein Hold",
+        "Two-Handed Band Isometric Row Hold",
+        "Seated Band Rein Hold"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Trapezius",
+        "Biceps"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "met": 3.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A standing isometric band pull: hold both band ends at your ribs with steady tension, as if drawing in a pair of reins.",
+      "instructions": [
+        "Anchor a looped resistance band to a sturdy fixed point at about the height of your hands, face it, and hold one end in each hand.",
+        "Stand with your feet about hip-width apart, bend your knees into a shallow squat, and keep your chest tall.",
+        "Step back until the band is taut, with your hands in front of your ribs and your elbows bent at about right angles.",
+        "Pull your elbows back past your torso until your hands reach your ribs, drawing your shoulder blades together as if taking up reins.",
+        "Hold that position with steady tension, keeping your torso still, your hands level and your breathing even.",
+        "Extend your arms slowly to return to the start, keeping tension on the band the whole way."
+      ],
+      "video": "videos/band-two-handed-rein-hold.mp4",
+      "image": "images/band-two-handed-rein-hold.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-two-handed-rein-hold",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "816",
+      "slug": "barbell-front-rack-position-hold",
+      "name": "Front Rack Position (bar in front of the shoulders)",
+      "aliases": [
+        "Barbell Front Rack Hold",
+        "Front Rack Mobility Hold",
+        "Clean Rack Position Hold"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.8,
+      "met": 6.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A static barbell hold with the bar resting across the front of the shoulders, elbows forward and torso upright.",
+      "instructions": [
+        "Set a loaded barbell in a rack at about collarbone height or slightly below, then stand facing it with your feet flat on the floor.",
+        "Wrap both hands over the bar just outside your shoulders, using a loose grip.",
+        "Drive your elbows forward so the bar settles across the front of your shoulders, then stand up to lift it out of the rack and take a small step back.",
+        "Stand tall with your chest lifted and your torso upright, with your forearms pointing up and your elbows pointing forward.",
+        "Brace your trunk, pull your lats tight and hold the bar still on your shoulders while you breathe steadily.",
+        "End the hold with the bar still on your shoulders, then step forward and set the bar back in the rack under control."
+      ],
+      "video": "videos/barbell-front-rack-position-hold.mp4",
+      "image": "images/barbell-front-rack-position-hold.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-front-rack-position-hold",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "43",
+      "slug": "barbell-wrist-curl",
+      "name": "Barbell Wrist Curl",
+      "aliases": [
+        "BB Wrist Curl",
+        "Barbell Forearm Curl",
+        "Palms-Up Barbell Wrist Curl"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "met": 2.9,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A small-range wrist flexion that isolates the forearm flexors: the classic finisher for grip strength and forearm size.",
+      "instructions": [
+        "Kneel behind a bench and rest your forearms on its pad with your wrists hanging just past the edge.",
+        "Hold the bar with a closed underhand grip, hands about shoulder-width apart, and let your wrists extend downward.",
+        "Curl the bar up by flexing both wrists, keeping your grip closed and your forearms supported on the bench pad.",
+        "Squeeze hard at the top with the wrists fully flexed and feel the forearms contract.",
+        "Lower the bar under control by extending both wrists while maintaining your grip.",
+        "Repeat for high reps, focusing on a slow tempo and moving from wrist extension to full flexion."
+      ],
+      "video": "videos/barbell-wrist-curl.mp4",
+      "image": "images/barbell-wrist-curl.webp",
+      "legacyIds": [
+        "0126",
+        "1412"
+      ],
+      "url": "https://movekit.com/exercises/barbell-wrist-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "597",
+      "slug": "cable-bar-reverse-grip-curl",
+      "name": "Cable Bar Reverse Grip Curl",
+      "aliases": [
+        "Reverse-Grip Cable Bar Curl"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing cable curl on a low pulley with a straight bar held palms down, built to load the forearms and the front of the upper arm.",
+      "instructions": [
+        "Attach a straight bar to a low pulley on a cable machine and select a load you can lift without swinging.",
+        "Face the stack, grip the bar with your palms down and your hands about shoulder-width apart, then step back until the cable is taut.",
+        "Set your feet about hip-width apart, stand tall with your chest up, and tuck your elbows against your sides with the bar resting at upper thigh height.",
+        "Bend your elbows to curl the bar toward the front of your shoulders, keeping your palms facing down and your wrists straight.",
+        "Pause briefly at the top with your elbows still at your sides and your torso upright.",
+        "Lower the bar under control until your arms are nearly straight and the cable is still taut, then repeat for the planned reps."
+      ],
+      "video": "videos/cable-bar-reverse-grip-curl.mp4",
+      "image": "images/cable-bar-reverse-grip-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-bar-reverse-grip-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "700",
+      "slug": "cable-straight-bar-reverse-curl",
+      "name": "Cable Straight-Bar Reverse Curl",
+      "aliases": [
+        "Straight-Bar Cable Reverse Curl",
+        "Cable Overhand Straight-Bar Curl",
+        "Standing Cable Straight-Bar Reverse Curl"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Standing overhand curl with a straight bar on a low cable pulley, targeting the forearms with help from the biceps.",
+      "instructions": [
+        "Attach a straight bar to the low pulley of the cable machine and select a load you can control for every rep.",
+        "Stand upright facing the weight stack with your feet planted, and take the bar with an overhand grip, hands about shoulder-width apart.",
+        "Let your arms hang in front of your thighs with the elbows at your sides, and take up the slack so the stack is just lifted.",
+        "Keeping your elbows against your sides and your wrists straight, bend the elbows and curl the bar up toward your shoulders.",
+        "Pause briefly at the top with the bar near shoulder height and your torso still upright.",
+        "Lower the bar slowly along the same path until your arms are nearly straight, then repeat."
+      ],
+      "video": "videos/cable-straight-bar-reverse-curl.mp4",
+      "image": "images/cable-straight-bar-reverse-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-straight-bar-reverse-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "243",
+      "slug": "cable-wrist-curl",
+      "name": "Cable Wrist Curl",
+      "aliases": [
+        "Standing Cable Wrist Curl",
+        "Low-Pulley Wrist Curl",
+        "Cable Wrist Flexion Curl"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Standing cable wrist curl with the arms hanging by your sides that isolates wrist flexion and builds grip strength.",
+      "instructions": [
+        "Attach a straight bar to a low pulley and set a light weight.",
+        "Stand facing the stack with your feet about hip width apart.",
+        "Grip the bar underhand at shoulder width and let your arms hang down in front of your thighs.",
+        "Let the bar drop by bending only at the wrists, allowing it to roll toward your fingers.",
+        "Close your grip and curl your wrists upward, squeezing the forearms at the top.",
+        "Pause briefly, then lower under control and repeat for reps."
+      ],
+      "video": "videos/cable-wrist-curl.mp4",
+      "image": "images/cable-wrist-curl.webp",
+      "legacyIds": [
+        "0247"
+      ],
+      "url": "https://movekit.com/exercises/cable-wrist-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "450",
+      "slug": "controlled-forearm-pronation-supination",
+      "name": "Controlled Forearm Pronation and Supination",
+      "aliases": [
+        "Dumbbell Pronation-Supination",
+        "Forearm Rotation Drill",
+        "Dumbbell Forearm Rotation",
+        "Pronation/Supination Drill"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.07,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A standing single-dumbbell drill that rotates the forearm from palm-up to palm-down with the elbow fixed.",
+      "instructions": [
+        "Stand tall with a light dumbbell in one hand and the opposite arm relaxed at your side.",
+        "Pin the working upper arm to the torso and bend the elbow to about 90 degrees.",
+        "Hold the handle at its center with the wrist straight and the thumb pointing up.",
+        "Rotate the forearm until the palm faces down, keeping the elbow glued to the waist.",
+        "Reverse the rotation until the palm faces up, still without moving the upper arm.",
+        "Finish the set, then switch hands and repeat."
+      ],
+      "video": "videos/controlled-forearm-pronation-supination.mp4",
+      "image": "images/controlled-forearm-pronation-supination.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/controlled-forearm-pronation-supination",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "256",
+      "slug": "dead-hang",
+      "name": "Dead Hang",
+      "aliases": [
+        "Dead Hangs",
+        "Passive Hang",
+        "Bar Hang"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "met": 2.3,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "An isometric hang from an overhead bar that loads the grip and forearm flexors while the upper body decompresses.",
+      "instructions": [
+        "Use a secure pull-up bar high enough for your feet to hang clear of the floor.",
+        "Take an overhand grip slightly wider than shoulder width with the thumbs wrapped around the bar.",
+        "Let your body hang with the arms straight and both feet off the floor.",
+        "Keep the neck long and let the shoulders relax toward the ears in a passive hang.",
+        "Squeeze the glutes lightly and hold the legs still so the body does not swing.",
+        "Hold for the prescribed time, keeping your body hanging freely from the bar."
+      ],
+      "video": "videos/dead-hang.mp4",
+      "image": "images/dead-hang.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dead-hang",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "568",
+      "slug": "dumbbell-farmer-carry",
+      "name": "Dumbbell Farmer Carry",
+      "aliases": [
+        "DB Farmer's Carry",
+        "Farmer's Walk with Dumbbells",
+        "Dumbbell Farmer's Walk",
+        "Two-Dumbbell Farmer Carry"
+      ],
+      "primaryMuscles": [
+        "Forearms",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.53,
+      "met": 6.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A loaded walk with a dumbbell in each hand, training grip, upper traps, and an upright trunk.",
+      "instructions": [
+        "Set a dumbbell outside each foot and hinge down to grip the handles.",
+        "Stand tall, brace the midsection, and pull the shoulders down and back.",
+        "Walk forward with short, even steps, looking ahead rather than down.",
+        "Keep the dumbbells close to the thighs and the ribs stacked over the pelvis.",
+        "Breathe while you walk; do not hold a locked breath the whole distance.",
+        "Stop, hinge, and set the bells down under control when the set ends."
+      ],
+      "video": "videos/dumbbell-farmer-carry.mp4",
+      "image": "images/dumbbell-farmer-carry.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-farmer-carry",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "136",
+      "slug": "dumbbell-standing-single-arm-hammer-curl",
+      "name": "Dumbbell Standing Single Arm Hammer Curl",
+      "aliases": [
+        "One-Arm Hammer Curl",
+        "Single-Arm Dumbbell Hammer Curl",
+        "Standing One-Arm Hammer Curl",
+        "DB Single-Arm Hammer Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.2,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A one-arm hammer curl that trains the biceps and brachialis with a neutral grip: the curl that builds thicker-looking arms.",
+      "instructions": [
+        "Stand tall with a dumbbell in one hand at your side and the other hand hanging beside your thigh.",
+        "Set your feet shoulder-width apart with knees soft and core lightly braced.",
+        "Start with the working arm fully extended and palm facing your thigh.",
+        "Curl the dumbbell up toward your shoulder while keeping the palm facing in throughout the rep.",
+        "Squeeze the biceps and brachialis hard at the top with the elbow tucked beside your ribs.",
+        "Lower the dumbbell slowly back down to full extension, then repeat for reps before switching arms."
+      ],
+      "video": "videos/dumbbell-standing-single-arm-hammer-curl.mp4",
+      "image": "images/dumbbell-standing-single-arm-hammer-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-standing-single-arm-hammer-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "142",
+      "slug": "dumbbell-wrist-curl",
+      "name": "Dumbbell Wrist Curl",
+      "aliases": [
+        "DB Wrist Curl",
+        "Seated Dumbbell Wrist Curl",
+        "Palms-Up Dumbbell Wrist Curl",
+        "Dumbbell Forearm Curl"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.07,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A seated forearm flexor curl that builds wrist strength and forearm thickness: the small accessory every arm day needs.",
+      "instructions": [
+        "Sit on a bench and rest your forearms along your thighs with your palms facing up and wrists hanging just past your knees.",
+        "Hold a dumbbell in each hand with a firm closed grip and let your wrists extend downward at the bottom of the rep.",
+        "Curl the dumbbells back up by flexing only at the wrists, keeping your forearms pinned to your thighs.",
+        "Squeeze hard at the top with both wrists flexed, holding the contraction for a brief count.",
+        "Lower both dumbbells together with control until both wrists extend again.",
+        "Repeat for 12 to 20 reps with both arms working together."
+      ],
+      "video": "videos/dumbbell-wrist-curl.mp4",
+      "image": "images/dumbbell-wrist-curl.webp",
+      "legacyIds": [
+        "0401"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-wrist-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "143",
+      "slug": "dumbbell-wrist-extension",
+      "name": "Dumbbell Wrist Extension",
+      "aliases": [
+        "DB Wrist Extension",
+        "Dumbbell Reverse Wrist Curl",
+        "Seated Dumbbell Wrist Extension",
+        "Palms-Down Dumbbell Wrist Curl"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated reverse wrist curl that targets the often-neglected forearm extensors: the balancing piece to every wrist curl.",
+      "instructions": [
+        "Sit on a bench with your forearms resting on your thighs, palms facing down, and your wrists hanging just past your knees.",
+        "Hold a light dumbbell in each hand and let both wrists drop fully so the weights pull your hands down toward the floor.",
+        "Lift the dumbbells by extending your wrists upward, keeping your forearms completely still on your thighs.",
+        "Squeeze the tops of your forearms at peak contraction with the backs of your hands drawn toward your forearms.",
+        "Lower both dumbbells together with control, resisting the weights on the way down.",
+        "Repeat for 12 to 15 controlled reps with both hands working together."
+      ],
+      "video": "videos/dumbbell-wrist-extension.mp4",
+      "image": "images/dumbbell-wrist-extension.webp",
+      "legacyIds": [
+        "0385"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-wrist-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "146",
+      "slug": "ez-bar-reverse-preacher-curl",
+      "name": "EZ Bar Reverse Preacher Curl",
+      "aliases": [
+        "Reverse-Grip EZ Bar Preacher Curl",
+        "EZ Bar Pronated Preacher Curl",
+        "Reverse Preacher Curl EZ Bar"
+      ],
+      "primaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.8,
+      "met": 2.9,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A palms-down preacher curl that hits the brachialis, forearms, and bicep together: an underused arm-day finisher.",
+      "instructions": [
+        "Set the preacher bench so the top pad sits just under your armpits with your chest pressed firmly against it.",
+        "Grip the EZ bar at the inner-angled grips with your palms facing down and arms extended down the pad.",
+        "Curl the bar upward by bending only at the elbows, keeping your wrists straight and your upper arms locked in place.",
+        "Squeeze the top of the rep with your wrists held neutral, feeling the work in the forearms and outer biceps.",
+        "Lower the bar slowly over 2 to 3 seconds until your arms are nearly straight at the bottom of the rep.",
+        "Stop just short of full lockout to keep constant tension, then curl the bar back up for the next rep."
+      ],
+      "video": "videos/ez-bar-reverse-preacher-curl.mp4",
+      "image": "images/ez-bar-reverse-preacher-curl.webp",
+      "legacyIds": [
+        "0452"
+      ],
+      "url": "https://movekit.com/exercises/ez-bar-reverse-preacher-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "159",
+      "slug": "kettlebell-farmers-carry",
+      "name": "Kettlebell Farmers Carry",
+      "aliases": [
+        "KB Farmers Carry",
+        "Double Kettlebell Carry",
+        "Two-Kettlebell Farmer Carry"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.04,
+      "met": 6.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A heavy walking carry with kettlebells in each hand: full-body strength training disguised as a stroll.",
+      "instructions": [
+        "Set two heavy kettlebells on the floor at your sides, just outside your feet.",
+        "Hinge down to grip both handles with a strong, full-fist grip and a neutral spine.",
+        "Stand up by pushing through your heels and locking out your hips and knees at the top.",
+        "Pull your shoulders down and back to stand tall with the kettlebells hanging at your sides.",
+        "Walk forward with short, controlled steps, keeping your core braced and ribs stacked over hips.",
+        "Walk for the target distance or time, then hinge to set the kettlebells down with control."
+      ],
+      "video": "videos/kettlebell-farmers-carry.mp4",
+      "image": "images/kettlebell-farmers-carry.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-farmers-carry",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "497",
+      "slug": "loaded-wrist-extensor-eccentric",
+      "name": "Loaded Wrist-Extensor Eccentric",
+      "aliases": [
+        "Eccentric Wrist Extension",
+        "Dumbbell Eccentric Wrist Extension",
+        "Wrist Extensor Eccentric"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Chair"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A seated, palm-down wrist lower with a light dumbbell, using the free hand to reset so only the eccentric loads.",
+      "instructions": [
+        "Sit beside a low table and rest the working forearm on it, palm down, wrist past the edge.",
+        "Hold a light dumbbell in the working hand with the wrist starting in flexion.",
+        "Use the free hand to lift the working wrist into extension.",
+        "Let go with the free hand so only the working wrist holds the bell.",
+        "Lower the dumbbell slowly into wrist flexion, keeping the forearm glued to the table.",
+        "Reset with the free hand and repeat, then switch sides."
+      ],
+      "video": "videos/loaded-wrist-extensor-eccentric.mp4",
+      "image": "images/loaded-wrist-extensor-eccentric.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/loaded-wrist-extensor-eccentric",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "498",
+      "slug": "loaded-wrist-flexor-eccentric",
+      "name": "Loaded Wrist-Flexor Eccentric",
+      "aliases": [
+        "Eccentric Wrist Flexion",
+        "Dumbbell Eccentric Wrist Curl",
+        "Golfer's Elbow Eccentric Curl",
+        "Wrist Flexor Eccentric"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Chair"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A seated, palm-up wrist lower with a light dumbbell, using the free hand to reset so only the eccentric loads.",
+      "instructions": [
+        "Sit on a chair and rest the working forearm palm-up on the armrest, wrist just past the edge.",
+        "Hold a light dumbbell in the working hand.",
+        "Use the free hand to curl the working wrist into flexion.",
+        "Let go with the free hand so only the working wrist holds the bell.",
+        "Lower the dumbbell slowly into wrist extension, keeping the forearm glued to the support.",
+        "Reset with the free hand and repeat, then switch sides."
+      ],
+      "video": "videos/loaded-wrist-flexor-eccentric.mp4",
+      "image": "images/loaded-wrist-flexor-eccentric.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/loaded-wrist-flexor-eccentric",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "330",
+      "slug": "plate-pinch",
+      "name": "One-Hand Plate Hold",
+      "aliases": [
+        "One-Hand Weight Plate Hold",
+        "Static Plate Grip Hold",
+        "Two-Plate Hold"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.03,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": true,
+      "description": "Static grip hold in which you hold two weight plates together by their top edges in one hand.",
+      "instructions": [
+        "Stand two plates together on edge with their upper grip recesses accessible.",
+        "Grip the upper edges of both plates together with one hand, using the near plate's upper grip recess.",
+        "Squeeze the plates together and stand up tall with the arm hanging at your side.",
+        "Keep your shoulder packed and your wrist neutral, with no swinging.",
+        "Hold until the grip is about to fail, aiming for twenty to thirty seconds.",
+        "Set the plates down under control and repeat with the other hand."
+      ],
+      "video": "videos/plate-pinch.mp4",
+      "image": "images/plate-pinch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/plate-pinch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "823",
+      "slug": "prayer-position-wrist-mobility",
+      "name": "Wrist Flexion / Extension Mobility (prayer position)",
+      "aliases": [
+        "Prayer Wrist Stretch",
+        "Reverse Prayer Wrist Mobility",
+        "Seated Prayer Wrist Flexion Extension"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility",
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.73,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A seated prayer-position drill: press the palms together and lower the hands to stretch the wrists and forearms.",
+      "instructions": [
+        "Sit tall on a chair with your feet flat on the floor, knees about hip width apart, and your arms relaxed.",
+        "Press your palms together in front of your chest with the fingertips pointing up just below your chin.",
+        "Keep the palms and fingers together as you let your elbows move out to the sides.",
+        "Lower your joined hands slowly toward your upper abdomen while your torso stays upright and your shoulders stay relaxed.",
+        "Stop where you feel a mild to moderate stretch along the underside of your forearms and hold there for a few seconds.",
+        "Raise your hands back up toward your chin along the same path and repeat."
+      ],
+      "video": "videos/prayer-position-wrist-mobility.mp4",
+      "image": "images/prayer-position-wrist-mobility.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/prayer-position-wrist-mobility",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "826",
+      "slug": "quadruped-wrist-extension-mobility",
+      "name": "Weight-Bearing Wrist Extension Mobility (all fours)",
+      "aliases": [
+        "All-Fours Wrist Extension Stretch",
+        "Tabletop Wrist Rocking",
+        "Quadruped Wrist Mobility"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.27,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A kneeling wrist mobility drill: with palms flat on the floor, rock forward and back to move the wrists through extension under body weight.",
+      "instructions": [
+        "Kneel on the floor with your knees under your hips and place both hands flat on the ground, fingers pointing forward and shoulders over the wrists.",
+        "Spread your fingers and press each palm evenly into the floor so the whole hand stays in contact with the ground.",
+        "Keep your arms long with at most a soft bend at the elbows, and let your head hang in line with your spine.",
+        "Slowly shift your body forward over your hands until you feel a mild stretch across the wrists and forearms.",
+        "Pause there for a few seconds within a pain free range, keeping the hands planted in the same spot.",
+        "Shift your body back to the start position to ease the load, then repeat the slow forward and back rocks for the planned repetitions."
+      ],
+      "video": "videos/quadruped-wrist-extension-mobility.mp4",
+      "image": "images/quadruped-wrist-extension-mobility.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/quadruped-wrist-extension-mobility",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "334",
+      "slug": "reverse-grip-barbell-curl",
+      "name": "Reverse Grip Barbell Curl",
+      "aliases": [
+        "Reverse Curl",
+        "Reverse-Grip Curl",
+        "Overhand Grip Barbell Curl"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "met": 2.9,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing barbell curl taken with the palms facing down, emphasizing the forearms while the biceps assist.",
+      "instructions": [
+        "Load a barbell and stand upright with your feet about hip-width apart.",
+        "Grip the bar palms down with your hands roughly shoulder-width apart.",
+        "Let the bar rest at your thighs with your elbows straight and pinned to your sides.",
+        "Curl the bar up by bending your elbows, keeping your wrists straight and your upper arms close to your sides.",
+        "Stop when the bar reaches chest height and hold the top briefly.",
+        "Lower the bar under control to full extension and repeat."
+      ],
+      "video": "videos/reverse-grip-barbell-curl.mp4",
+      "image": "images/reverse-grip-barbell-curl.webp",
+      "legacyIds": [
+        "0080",
+        "0110"
+      ],
+      "url": "https://movekit.com/exercises/reverse-grip-barbell-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "588",
+      "slug": "seated-wrist-extensor-stretch",
+      "name": "Seated Wrist Extensor Stretch",
+      "aliases": [
+        "Wrist Extensor Stretch",
+        "Forearm Extensor Stretch",
+        "Tennis Elbow Stretch"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A seated forearm stretch that flexes one wrist with the other hand to lengthen the top of the forearm.",
+      "instructions": [
+        "Sit tall on a chair with both feet planted and the shoulders relaxed.",
+        "Straighten one arm forward at about chest height with the palm facing down.",
+        "Flex that wrist so the fingers point toward the floor.",
+        "Place the other hand over the back of the working hand and fingers.",
+        "Gently draw the working hand farther into flexion until you feel a stretch along the top of the forearm.",
+        "Hold, then release and switch arms, keeping the working elbow straight."
+      ],
+      "video": "videos/seated-wrist-extensor-stretch.mp4",
+      "image": "images/seated-wrist-extensor-stretch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-wrist-extensor-stretch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "525",
+      "slug": "seated-wrist-flexor-stretch",
+      "name": "Seated Wrist Flexor Stretch",
+      "aliases": [
+        "Wrist Flexor Stretch",
+        "Assisted Seated Wrist Flexor Stretch",
+        "Finger-Assisted Wrist Flexor Stretch"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A seated forearm stretch that uses the opposite hand to gently draw the working fingers back and lengthen the underside of the forearm.",
+      "instructions": [
+        "Sit tall on a chair with both feet planted and the shoulders level.",
+        "Raise your forearms in front of you with your elbows bent and turn the working palm up.",
+        "Extend the working wrist so the fingers point toward the floor.",
+        "Take hold of the working fingers with the other hand and maintain that grip as you straighten the working arm forward.",
+        "Gently add extension until you feel a stretch along the underside of the forearm.",
+        "Hold, then release and switch arms, keeping the working elbow straight."
+      ],
+      "video": "videos/seated-wrist-flexor-stretch.mp4",
+      "image": "images/seated-wrist-flexor-stretch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-wrist-flexor-stretch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "659",
+      "slug": "suspension-reverse-biceps-curl",
+      "name": "Suspension Reverse Biceps Curl",
+      "aliases": [
+        "Suspension Strap Reverse Curl",
+        "Suspension Pronated-Grip Curl",
+        "Suspended Reverse Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.5,
+      "met": 3.1,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Build biceps and forearm strength with a palms-down suspension curl, using a rigid inclined body position and adjustable bodyweight resistance.",
+      "instructions": [
+        "Secure the suspension straps to an overhead anchor, then stand facing it with your feet together and hold one handle in each hand.",
+        "Turn your palms down, straighten your arms in front of your face, and lean back until the straps are taut.",
+        "Brace your core, keep your head, torso, and legs in one line, and set your elbows near shoulder height.",
+        "Curl both handles toward the front of your forehead by bending your elbows, keeping your upper arms still and your palms facing down.",
+        "Stop with your hands in front of your forehead, keep your wrists straight, and maintain tension in the straps.",
+        "Straighten your elbows slowly to return to the leaned-back starting position, keeping your body rigid and your feet planted."
+      ],
+      "video": "videos/suspension-reverse-biceps-curl.mp4",
+      "image": "images/suspension-reverse-biceps-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-reverse-biceps-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "696",
+      "slug": "towel-hang",
+      "name": "Towel Hang",
+      "aliases": [
+        "Double Towel Dead Hang",
+        "Two-Towel Pull-Up Bar Hang"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Towel",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.23,
+      "met": 3.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A straight-arm hang from a pull-up bar while gripping one towel in each hand, held for time to train grip and forearm endurance.",
+      "instructions": [
+        "Drape two towels over a pull-up bar about shoulder-width apart.",
+        "Stand under the bar between the towels and grip one towel in each hand, closing your fist around the fabric just below the bar.",
+        "Bend your knees and lift your feet off the floor so your weight hangs from the towels, keeping your legs together and your feet behind you.",
+        "Let your arms straighten fully overhead, with your torso upright, your head between your arms and your shoulders settled down.",
+        "Squeeze both towels hard and hold your body as still as you can while your arms stay straight.",
+        "Breathe evenly and keep the same straight-arm hang, without pulling up, until your target time is reached, then bring your feet back to stable floor or box support before releasing the towels."
+      ],
+      "video": "videos/towel-hang.mp4",
+      "image": "images/towel-hang.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/towel-hang",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "554",
+      "slug": "trap-bar-carry",
+      "name": "Trap Bar Carry",
+      "aliases": [
+        "Hex Bar Carry",
+        "Hex Bar Walk",
+        "Trap Bar Farmer Walk"
+      ],
+      "primaryMuscles": [
+        "Forearms",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.42,
+      "met": 6.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A loaded walk inside a hexagonal trap bar, training grip, upper traps, and an upright trunk.",
+      "instructions": [
+        "Step inside a loaded trap bar with the feet about hip-width apart.",
+        "Hinge, grip both raised handles, brace the midsection, and stand tall.",
+        "Set the shoulders down and slightly back before the first step.",
+        "Walk forward with short, even steps, looking ahead rather than down.",
+        "Keep the frame from swinging and the ribs stacked over the pelvis.",
+        "Stop, hinge, and set the bar down under control when the set ends."
+      ],
+      "video": "videos/trap-bar-carry.mp4",
+      "image": "images/trap-bar-carry.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/trap-bar-carry",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "408",
+      "slug": "wrist-roller",
+      "name": "Wrist Roller",
+      "aliases": [
+        "Forearm Roller",
+        "Rope and Plate Roller",
+        "Wrist Roller Curl"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Wrist Roller",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.67,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Hold a loaded roller near your upper chest with bent elbows and wind the rope up using only wrist rotation.",
+      "instructions": [
+        "Load a plate on the roller rope and let the rope hang fully unwound.",
+        "Stand with your feet about shoulder width and grip the roller with your palms facing down.",
+        "Hold the roller in front of your upper chest with both elbows bent.",
+        "Wind the rope up by rotating one wrist at a time, keeping the arms and body still.",
+        "Continue winding as the plate rises from shin height toward your upper abdomen.",
+        "Finish with the plate at upper-abdomen height, still hanging below the roller."
+      ],
+      "video": "videos/wrist-roller.mp4",
+      "image": "images/wrist-roller.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wrist-roller",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

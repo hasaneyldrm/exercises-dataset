@@ -1,0 +1,2138 @@
+{
+  "muscle": "Triceps",
+  "slug": "triceps",
+  "count": 47,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "709",
+      "slug": "assisted-dip-machine",
+      "name": "Assisted Dip Machine",
+      "aliases": [
+        "Machine Assisted Dip",
+        "Kneeling Assisted Dip",
+        "Assisted Dips"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.03,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A kneeling dip on an assist machine: press between parallel handles while the weight stack offsets part of your bodyweight.",
+      "instructions": [
+        "Set the weight stack to an assistance level that lets you finish every repetition with control, then stand on the foot platform between the handles.",
+        "Grip both parallel handles, then place one knee and then the other on the knee pad, with your shins behind you and your feet off the floor.",
+        "Straighten your arms to hold yourself up, lean the torso slightly forward, and set your shoulders down and back with your elbows close to your sides.",
+        "Bend your elbows and lower your body in a controlled way, letting the torso tip forward, until your upper and lower arms form about a right angle.",
+        "Press through both hands to push the body back up until your arms are almost straight, keeping a small bend in the elbows at the top.",
+        "Repeat for the planned repetitions, then step back onto the foot platform one foot at a time and release the handles."
+      ],
+      "video": "videos/assisted-dip-machine.mp4",
+      "image": "images/assisted-dip-machine.webp",
+      "legacyIds": [
+        "0009",
+        "0019"
+      ],
+      "url": "https://movekit.com/exercises/assisted-dip-machine",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "425",
+      "slug": "band-tricep-kickbacks",
+      "name": "Band Tricep Kickbacks",
+      "aliases": [
+        "Banded Tricep Kickback",
+        "Band Triceps Kickbacks",
+        "Resistance Band Triceps Kickback"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.73,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A hinged elbow-extension drill standing on a looped band, isolating the triceps through a full lockout.",
+      "instructions": [
+        "Stand on the middle of a looped band with your feet hip-width apart and hold one end in each hand.",
+        "Hinge at the hips until your torso is inclined about 45 degrees above the floor, keeping a long spine.",
+        "Hold both upper arms beside and behind your torso, nearly horizontal, with your elbows bent past 90 degrees and your hands near your lower ribs.",
+        "Extend both elbows until the arms are straight and the band is taut behind you.",
+        "Pause briefly at lockout without raising the upper arms or shrugging.",
+        "Bend the elbows under control back to the start and repeat."
+      ],
+      "video": "videos/band-tricep-kickbacks.mp4",
+      "image": "images/band-tricep-kickbacks.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-tricep-kickbacks",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "22",
+      "slug": "barbell-close-grip-bench-press",
+      "name": "Barbell Close Grip Bench Press",
+      "aliases": [
+        "Close-Grip Bench Press",
+        "CGBP",
+        "Narrow-Grip Barbell Bench Press",
+        "Close Grip Barbell Press"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A narrow-grip horizontal press that loads the triceps hard while still working the chest: the heaviest triceps lift in the gym.",
+      "instructions": [
+        "Lie on the bench with eyes under the bar and feet planted flat on the floor for a stable base.",
+        "Grip the bar with hands about shoulder-width apart, slightly inside your normal bench grip.",
+        "Pull your shoulder blades back and down, then unrack the bar to full arm extension over the chest.",
+        "Lower the bar slowly to the lower chest with elbows tucked close to your sides at around 30 to 45 degrees.",
+        "Pause briefly at the chest, keeping the wrists stacked over the elbows and full-body tension intact.",
+        "Press the bar back up by driving through the triceps until the arms are fully locked out."
+      ],
+      "video": "videos/barbell-close-grip-bench-press.mp4",
+      "image": "images/barbell-close-grip-bench-press.webp",
+      "legacyIds": [
+        "0030",
+        "0055"
+      ],
+      "url": "https://movekit.com/exercises/barbell-close-grip-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "435",
+      "slug": "barbell-skullcrusher",
+      "name": "Barbell Skullcrusher",
+      "aliases": [
+        "Barbell Skullcrusher on a Flat Bench",
+        "Barbell Skull Crusher",
+        "Flat Bench Barbell Skullcrusher",
+        "Barbell Lying Triceps Extension",
+        "Barbell Lying Triceps Press"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.83,
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A lying elbow-extension lift on a flat bench, lowering a barbell toward the forehead then pressing it back to lockout.",
+      "instructions": [
+        "Lie on a flat bench with both feet on the floor and a barbell held over the shoulders.",
+        "Grip the bar overhand at about shoulder width, palms facing away.",
+        "Lock the upper arms vertical so the elbows point toward the ceiling.",
+        "Bend only the elbows and lower the bar in an arc to about an inch from the forehead.",
+        "Extend the elbows and return the bar over the shoulders without locking out hard.",
+        "Keep the head, back, and hips on the bench for every rep."
+      ],
+      "video": "videos/barbell-skullcrusher.mp4",
+      "image": "images/barbell-skullcrusher.webp",
+      "legacyIds": [
+        "0060",
+        "0061"
+      ],
+      "url": "https://movekit.com/exercises/barbell-skullcrusher",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "44",
+      "slug": "bench-dips",
+      "name": "Bench Dips",
+      "aliases": [
+        "Bench Dip",
+        "Tricep Bench Dips"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.8,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bodyweight triceps dip off a bench that builds arm pushing strength for home or travel workouts.",
+      "instructions": [
+        "Sit on the edge of a sturdy bench and grip the edge with hands just outside your hips.",
+        "Slide your hips off the bench and walk your feet out so your weight is supported by your arms.",
+        "Lower your body slowly by bending your elbows straight back until your upper arms are roughly parallel to the floor.",
+        "Keep your back close to the bench and your shoulders pulled down away from your ears the whole way.",
+        "Pause briefly at the bottom with the triceps loaded, then press through your palms back up to the start.",
+        "Finish the press with your elbows still bent and your shoulders down, then repeat for the prescribed reps."
+      ],
+      "video": "videos/bench-dips.mp4",
+      "image": "images/bench-dips.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bench-dips",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "720",
+      "slug": "bodyweight-skull-crusher",
+      "name": "Bodyweight Skull Crusher",
+      "aliases": [
+        "Barbell-Rack Bodyweight Skull Crusher",
+        "Inclined Bodyweight Skull Crusher",
+        "Fixed-Bar Bodyweight Triceps Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An inclined bodyweight triceps exercise: hands on a rack-set barbell, bend the elbows to lower the head to the bar, then extend to return.",
+      "instructions": [
+        "Set a barbell in a squat rack at about belly button height and lock it in place so it cannot move.",
+        "Grip the bar overhand with your hands about shoulder width or slightly wider, then walk your feet back, keeping them close together, until your arms are straight and your body forms an inclined line.",
+        "Brace your core and keep your body in one straight line from head to heels, with your elbows pointing toward the floor.",
+        "Bend your elbows to lower your head forward toward the bar, keeping your upper arms in place and your elbows from flaring out.",
+        "Stop when your head is close to the bar, then straighten your elbows to push your body back up the incline under control.",
+        "Return to the start with your arms extended, pause for a second, then repeat; when the set ends, step your feet forward and stand up."
+      ],
+      "video": "videos/bodyweight-skull-crusher.mp4",
+      "image": "images/bodyweight-skull-crusher.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bodyweight-skull-crusher",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "721",
+      "slug": "bodyweight-triceps-extension",
+      "name": "Bodyweight Triceps Extension",
+      "aliases": [
+        "Floor Bodyweight Triceps Extension",
+        "Plank Triceps Extension",
+        "Sphinx Push-Up"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.1,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A floor-based bodyweight move where you press from forearms to straight arms in a plank to train the triceps without any equipment.",
+      "instructions": [
+        "Get into a plank on the floor with your toes tucked, feet slightly apart, elbows below your shoulders, and forearms and palms flat on the floor pointing forward.",
+        "Squeeze your abs and glutes so your body forms one straight line from head to heels.",
+        "Press your palms into the floor and straighten your elbows, lifting your chest and hips together.",
+        "Stop when your arms are straight, with your hands on the floor ahead of your shoulders and your body still in one line.",
+        "Bend your elbows slowly to lower your head and chest back toward the floor, keeping your hips level with your torso.",
+        "Lower until your forearms rest flat on the floor, then reset your brace and repeat."
+      ],
+      "video": "videos/bodyweight-triceps-extension.mp4",
+      "image": "images/bodyweight-triceps-extension.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bodyweight-triceps-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "63",
+      "slug": "cable-bar-pushdown",
+      "name": "Cable Bar Pushdown",
+      "aliases": [
+        "Straight Bar Pushdown",
+        "Straight Bar Tricep Pushdown",
+        "Bar Pushdown"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing triceps pushdown using a straight bar attachment: the most efficient way to isolate the triceps with cables.",
+      "instructions": [
+        "Set the pulley to the highest position and attach a straight bar, then grip it overhand at shoulder width.",
+        "Step close to the stack and tuck your elbows tight against your ribs with your forearms angled upward toward your chest.",
+        "Extend your elbows to press the bar down in an arc toward your thighs, keeping your upper arms steady.",
+        "Squeeze the triceps hard at the bottom with the arms straight and the bar near your thighs.",
+        "Let the bar travel back up slowly over 2 seconds, stopping when your forearms are angled upward toward your chest.",
+        "Repeat for 10 to 15 reps, keeping a steady forward torso lean and avoiding using bodyweight to muscle the bar down."
+      ],
+      "video": "videos/cable-bar-pushdown.mp4",
+      "image": "images/cable-bar-pushdown.webp",
+      "legacyIds": [
+        "0201"
+      ],
+      "url": "https://movekit.com/exercises/cable-bar-pushdown",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "445",
+      "slug": "cable-overhead-straight-bar-extensions",
+      "name": "Cable Overhead Straight Bar Extensions",
+      "aliases": [
+        "Straight Bar Overhead Extension",
+        "Straight-Bar Overhead Tricep Extension",
+        "Overhead Straight Bar Tricep Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.83,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing overhead triceps extension from a high cable, using a straight bar behind the head with the upper arms steady.",
+      "instructions": [
+        "Clip a straight bar to a high pulley and stand facing away from the stack.",
+        "Take an overhand grip on the short straight bar with your hands inside shoulder width, starting just behind the crown of your head.",
+        "Hinge the torso slightly forward so the upper arms sit beside the head, angled diagonally upward.",
+        "Brace your trunk, keep your upper arms steady, and move mainly at the elbows.",
+        "Extend the elbows until the arms are straight and the bar travels forward.",
+        "Bend the elbows under control to return the bar behind the head, then repeat."
+      ],
+      "video": "videos/cable-overhead-straight-bar-extensions.mp4",
+      "image": "images/cable-overhead-straight-bar-extensions.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-overhead-straight-bar-extensions",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "599",
+      "slug": "cable-overhead-tricep-press",
+      "name": "Cable Overhead Tricep Press",
+      "aliases": [
+        "Overhead Cable Triceps Press",
+        "Cable Overhead Triceps Extension Press"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Build triceps strength with a controlled overhead rope press from a low cable pulley, keeping your torso upright and upper arms steady.",
+      "instructions": [
+        "Attach a rope to the lowest pulley and select a load you can control.",
+        "Stand facing away from the machine with your feet hip-width apart and your torso upright.",
+        "Hold the rope with both hands behind your head, elbows bent and pointing upward beside your ears.",
+        "Brace your core and keep your upper arms stationary as you straighten your elbows.",
+        "Press the rope upward until your arms are nearly straight overhead, without leaning or moving your shoulders.",
+        "Bend your elbows slowly to return the rope behind your head, keeping tension on the cable."
+      ],
+      "video": "videos/cable-overhead-tricep-press.mp4",
+      "image": "images/cable-overhead-tricep-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-overhead-tricep-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "240",
+      "slug": "cable-rope-overhead-tricep-extension",
+      "name": "Cable Rope Overhead Tricep Extension",
+      "aliases": [
+        "Overhead Rope Extension",
+        "Rope Overhead Triceps Extension",
+        "High-Pulley Rope Overhead Tricep Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.53,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Overhead rope extension from a high pulley that stretches the triceps long head before every elbow extension.",
+      "instructions": [
+        "Attach a rope to a high pulley and select a moderate weight.",
+        "Grip both ends with a neutral grip and turn away from the stack.",
+        "Take a split stance and bring the rope behind your head with the elbows bent.",
+        "Hinge slightly forward at the hips and brace your abs.",
+        "Extend your elbows to drive the rope forward and slightly apart.",
+        "Stop just short of lockout, then lower back into the stretch under control."
+      ],
+      "video": "videos/cable-rope-overhead-tricep-extension.mp4",
+      "image": "images/cable-rope-overhead-tricep-extension.webp",
+      "legacyIds": [
+        "0194",
+        "1724"
+      ],
+      "url": "https://movekit.com/exercises/cable-rope-overhead-tricep-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "74",
+      "slug": "cable-rope-pushdown",
+      "name": "Cable Rope Pushdown",
+      "aliases": [
+        "Cable Rope Tricep Pushdown",
+        "Rope Pushdown",
+        "Rope Tricep Pushdown",
+        "Tricep Rope Pushdown",
+        "Cable Rope Triceps Pushdown"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing triceps pushdown using a rope attachment that lets the hands separate beside the thighs at full elbow extension.",
+      "instructions": [
+        "Set the pulley to the highest position and attach a rope, then grip both ends with palms facing each other.",
+        "Step close to the stack and tuck your elbows tight against your ribs with forearms angled upward and hands near your lower chest.",
+        "Press both ends of the rope straight down by extending your elbows until your arms are fully locked out.",
+        "Spread the rope ends apart as you finish straightening your elbows, ending with your hands beside your thighs.",
+        "Let the rope travel back up slowly over 2 seconds, stopping when your hands are near your lower chest and above your elbows.",
+        "Repeat for 10 to 15 reps with a slight forward lean, without letting the elbows drift away from the ribs."
+      ],
+      "video": "videos/cable-rope-pushdown.mp4",
+      "image": "images/cable-rope-pushdown.webp",
+      "legacyIds": [
+        "0200"
+      ],
+      "url": "https://movekit.com/exercises/cable-rope-pushdown",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "79",
+      "slug": "cable-single-arm-rope-pushdown",
+      "name": "Cable Single Arm Rope Pushdown",
+      "aliases": [
+        "Single-Arm Rope Pushdown",
+        "One-Arm Tricep Pushdown",
+        "Single-Arm Cable Tricep Pushdown",
+        "Single-Arm Cable Pushdown"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.07,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A one-arm rope pushdown that isolates each triceps independently so you can compare strength on both sides.",
+      "instructions": [
+        "Set the pulley to the highest position and attach a rope, then grip one end with one hand using a neutral grip.",
+        "Step close to the stack and tuck your working elbow tight against your ribs with the forearm angled upward.",
+        "Let your free arm hang beside and slightly behind your body, and brace your core to keep the torso square to the cable.",
+        "Press the rope end down by extending your elbow until your arm is fully straight beside your thigh.",
+        "Keep the wrist neutral in line with the forearm and pause briefly at lockout.",
+        "Let the rope travel back up slowly over 2 seconds and repeat for 10 to 15 reps per side."
+      ],
+      "video": "videos/cable-single-arm-rope-pushdown.mp4",
+      "image": "images/cable-single-arm-rope-pushdown.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-single-arm-rope-pushdown",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "448",
+      "slug": "cable-tricep-kickback",
+      "name": "Cable Tricep Kickback",
+      "aliases": [
+        "Single-Arm Bent-Over Cable Triceps Kickback",
+        "Cable Triceps Kickback",
+        "Standing Cable Tricep Kickback",
+        "Bent-Over Cable Tricep Kickback"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A hinged one-arm cable extension: the upper arm stays beside the torso while the elbow straightens behind the hip.",
+      "instructions": [
+        "Clip a single handle to a low or mid pulley and stand facing the stack.",
+        "Hinge the hips, plant the feet, and brace your core while holding the handle in your working hand.",
+        "Bring the working upper arm beside the torso so it is roughly aligned with the torso, with your elbow tightly bent and the handle near your lower ribs.",
+        "Keep that elbow still and extend the forearm backward until the arm is straight.",
+        "Squeeze the triceps at lockout without swinging the shoulder.",
+        "Bend the elbow under control to return, then repeat and switch arms."
+      ],
+      "video": "videos/cable-tricep-kickback.mp4",
+      "image": "images/cable-tricep-kickback.webp",
+      "legacyIds": [
+        "0860"
+      ],
+      "url": "https://movekit.com/exercises/cable-tricep-kickback",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "452",
+      "slug": "cross-body-cable-tricep-extension",
+      "name": "Cross-Body Cable Tricep Extension",
+      "aliases": [
+        "Cross-Body Triceps Extension",
+        "High Pulley Cross-Body Extension",
+        "Cross-Body Cable Triceps Extension",
+        "Across-Body Cable Tricep Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 2.1,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A high-pulley triceps extension that drives the working arm across the body from the opposite shoulder to lockout.",
+      "instructions": [
+        "Set a cable at a high pulley and hold the bare cable end in the working hand.",
+        "Stand beside the stack and bring that hand to the opposite shoulder, elbow bent.",
+        "Rest the free hand on your hip and brace the trunk so the torso stays still.",
+        "Extend the elbow down and out to the side until the arm is straight, keeping the upper arm close to your body.",
+        "Pause at lockout, then bend the elbow under control back to the opposite shoulder.",
+        "Finish the set, then switch arms."
+      ],
+      "video": "videos/cross-body-cable-tricep-extension.mp4",
+      "image": "images/cross-body-cable-tricep-extension.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cross-body-cable-tricep-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "87",
+      "slug": "diamond-push-ups",
+      "name": "Close-Grip Push-Up",
+      "aliases": [
+        "Close-Hand Push-Up",
+        "Tricep Push-Up"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A close-grip push-up with the palms close together and the elbows tucked to emphasize the triceps.",
+      "instructions": [
+        "Get into a high plank with both palms close together under your chest and your fingers pointing forward.",
+        "Set your feet close together and lock your body into a long line from head to heels.",
+        "Brace your core and squeeze the glutes so the hips stay in line throughout the rep.",
+        "Lower your chest toward your hands while keeping the elbows tucked close to your ribs.",
+        "Pause briefly when the chest is just above your hands, feeling the triceps fully loaded.",
+        "Press back up to full arm extension by driving through the triceps, then repeat for reps."
+      ],
+      "video": "videos/diamond-push-ups.mp4",
+      "image": "images/diamond-push-ups.webp",
+      "legacyIds": [
+        "0259"
+      ],
+      "url": "https://movekit.com/exercises/diamond-push-ups",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "456",
+      "slug": "dumbbell-close-grip-push-up",
+      "name": "Close-Grip Push-Up off a Dumbbell",
+      "aliases": [
+        "Dumbbell Close-Grip Push-Up",
+        "Close-Grip Push-Up on a Dumbbell",
+        "DB Close-Grip Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A close-grip push-up with both hands side by side on a single upright dumbbell under the chest.",
+      "instructions": [
+        "Stand one dumbbell on its end on the floor under your chest.",
+        "Place both hands on the top head, side by side, and step back into a high plank.",
+        "Brace the trunk so the body is a straight line from head to heels.",
+        "Lower the chest toward the dumbbell with the elbows tracking close to the ribs.",
+        "Stop just short of the top head, then press back to straight elbows.",
+        "Keep the dumbbell still; if it rocks, reset your hands and the plank before the next rep."
+      ],
+      "video": "videos/dumbbell-close-grip-push-up.mp4",
+      "image": "images/dumbbell-close-grip-push-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-close-grip-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "97",
+      "slug": "dumbbell-decline-skullcrusher",
+      "name": "Dumbbell Decline Skullcrusher",
+      "aliases": [
+        "Decline Dumbbell Skull Crusher",
+        "Decline DB Triceps Extension",
+        "Decline Dumbbell Lying Extension",
+        "Decline Skullcrusher with Dumbbells"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 13.33,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A decline-bench dumbbell triceps extension that biases the long head through a deep, stretched range.",
+      "instructions": [
+        "Set the bench to a slight decline and lock your feet under the foot pads.",
+        "Lie back with a dumbbell in each hand and press them up over your chest with palms facing each other.",
+        "Tilt your upper arms slightly back toward your head so the dumbbells sit just past vertical.",
+        "Bend at the elbows to lower the dumbbells slowly toward the sides of your head.",
+        "Stop when you feel a strong stretch across the back of the upper arms, with the elbows still pointed up.",
+        "Extend the arms back to the start by driving through the triceps, keeping the upper arms in place."
+      ],
+      "video": "videos/dumbbell-decline-skullcrusher.mp4",
+      "image": "images/dumbbell-decline-skullcrusher.webp",
+      "legacyIds": [
+        "0306"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-decline-skullcrusher",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "123",
+      "slug": "dumbbell-seated-overhead-tricep-extension",
+      "name": "Dumbbell Seated Overhead Tricep Extension",
+      "aliases": [
+        "Single-Dumbbell Overhead Tricep Extension",
+        "Double-Grip Overhead Tricep Extension",
+        "Two-Handed Dumbbell Tricep Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An overhead extension that puts the long head of the triceps on full stretch: the go-to seated arm-day isolation lift.",
+      "instructions": [
+        "Sit on a flat, backless bench and hold one dumbbell vertically with both hands gripping the handle between its plates.",
+        "Press the dumbbell straight overhead with your elbows slightly bent and close to your ears.",
+        "Brace your core and keep your back upright throughout the set.",
+        "Lower the dumbbell slowly behind your head by bending only at the elbows until you feel a deep triceps stretch.",
+        "Pause briefly in the stretched position, keeping the upper arms still and pointing straight up.",
+        "Extend the elbows to drive the dumbbell back overhead, squeezing the triceps hard at the top."
+      ],
+      "video": "videos/dumbbell-seated-overhead-tricep-extension.mp4",
+      "image": "images/dumbbell-seated-overhead-tricep-extension.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-seated-overhead-tricep-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "133",
+      "slug": "dumbbell-skullcrusher",
+      "name": "Dumbbell Skullcrusher",
+      "aliases": [
+        "Dumbbell Skull Crusher",
+        "Lying Dumbbell Tricep Extension",
+        "Lying Dumbbell Triceps Extension",
+        "DB Skullcrusher"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 11.43,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "The lying tricep extension done with two dumbbells: the most-programmed mass-builder for the back of the arms.",
+      "instructions": [
+        "Lie on a flat bench with a dumbbell in each hand pressed straight overhead with palms facing each other.",
+        "Plant your feet on the floor and pull your shoulder blades back and down into the bench.",
+        "Keep your upper arms locked vertical with elbows pointing straight up at the ceiling.",
+        "Lower the dumbbells slowly toward the sides of your forehead by bending only at the elbows.",
+        "Pause briefly when the dumbbells reach ear level and you feel a deep stretch in the triceps.",
+        "Extend the elbows to drive the dumbbells back up to the starting position and squeeze the triceps."
+      ],
+      "video": "videos/dumbbell-skullcrusher.mp4",
+      "image": "images/dumbbell-skullcrusher.webp",
+      "legacyIds": [
+        "0351"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-skullcrusher",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "140",
+      "slug": "dumbbell-tricep-kickback",
+      "name": "Dumbbell Tricep Kickback",
+      "aliases": [
+        "Dumbbell Triceps Kickback",
+        "Bent-Over Dumbbell Triceps Kickback",
+        "Two-Arm Dumbbell Tricep Kickback",
+        "DB Kickback"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bent-over two-arm tricep extension that trains the back of the arm with strict elbow control, a classic arm-day finisher.",
+      "instructions": [
+        "Stand with a dumbbell in each hand and a slight bend in your knees.",
+        "Hinge forward at the hips until your torso is at about 45 degrees and your back is flat.",
+        "Pin both upper arms against your sides with your elbows bent at 90 degrees.",
+        "Extend both elbows to move the dumbbells straight back until both arms are straight.",
+        "Squeeze the triceps hard at the top with both dumbbells behind you and your upper arms still pinned.",
+        "Lower both dumbbells back down to the bent-elbow start, then repeat for reps with both arms together."
+      ],
+      "video": "videos/dumbbell-tricep-kickback.mp4",
+      "image": "images/dumbbell-tricep-kickback.webp",
+      "legacyIds": [
+        "0333"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-tricep-kickback",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "733",
+      "slug": "elevated-pike-push-up",
+      "name": "Elevated Pike Push-Up",
+      "aliases": [
+        "Feet-Elevated Pike Push-Up",
+        "Box Pike Push-Up",
+        "Decline Pike Push-Up"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.57,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bodyweight vertical press with the feet on a box and the hips high, loading the shoulders and triceps.",
+      "instructions": [
+        "Place a stable box behind you, put both hands on the floor about shoulder width apart, and rest the balls of both feet on the box.",
+        "Walk your hands back toward the box until your legs are straight and your hips are the highest point, so your body forms an inverted V.",
+        "Straighten your arms, keep your head relaxed between them, and brace your core.",
+        "Bend your elbows and lower your head down and forward toward the floor, letting your shoulders travel ahead of your hands.",
+        "Stop when your head is just above the floor, with your elbows at about 45 degrees from your torso.",
+        "Press through both hands to straighten your elbows and drive your hips back up to the starting pike, then repeat with control."
+      ],
+      "video": "videos/elevated-pike-push-up.mp4",
+      "image": "images/elevated-pike-push-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/elevated-pike-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "478",
+      "slug": "ez-bar-skullcrusher",
+      "name": "EZ Bar Skullcrusher",
+      "aliases": [
+        "EZ-Bar Lying Triceps Extension",
+        "EZ Curl Bar Skullcrusher",
+        "Skull Crusher EZ Bar"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Lying elbow extension on a flat bench, lowering an EZ bar just behind the head and then straightening the arms.",
+      "instructions": [
+        "Lie on a flat bench with both feet on the floor and hold the EZ bar above the shoulder line, slightly toward the head.",
+        "Grip the inner angled sections overhand, palms facing away.",
+        "Keep your upper arms steady and angled slightly toward your head.",
+        "Bend both elbows and lower the bar in an arc until it is just behind the crown of the head.",
+        "Extend the elbows and return the bar to the position above the shoulder line, slightly toward the head, without slamming lockout.",
+        "Keep the head, back, and hips on the bench for every rep."
+      ],
+      "video": "videos/ez-bar-skullcrusher.mp4",
+      "image": "images/ez-bar-skullcrusher.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/ez-bar-skullcrusher",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "274",
+      "slug": "floor-press",
+      "name": "Floor Press",
+      "aliases": [
+        "Dumbbell Floor Press",
+        "DB Floor Press",
+        "Dumbbell Floor Chest Press",
+        "Two-Dumbbell Floor Press"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A supine dumbbell press from the floor where the upper arms stop at ground level, shortening the range and sparing the shoulder.",
+      "instructions": [
+        "Sit on the floor with a dumbbell resting on each thigh and your legs extended.",
+        "Rock back onto your shoulders while bringing the dumbbells to your chest.",
+        "Bend your knees so your feet sit flat on the floor and your lower back stays down.",
+        "Press both dumbbells up over your chest until the arms are almost straight.",
+        "Lower under control until the back of your upper arms touches the floor and pause.",
+        "Press back up without bouncing and repeat for the prescribed reps."
+      ],
+      "video": "videos/floor-press.mp4",
+      "image": "images/floor-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/floor-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "295",
+      "slug": "jm-press",
+      "name": "JM Press",
+      "aliases": [
+        "Barbell JM Press",
+        "JM Triceps Press",
+        "Close-Grip JM Press"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Isolation"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.07,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Barbell press that crosses a close-grip bench with a skull crusher to load the triceps at lockout.",
+      "instructions": [
+        "Lie back on a flat bench with your shoulder blades pinched down.",
+        "Grip the bar about fifteen to eighteen inches apart with your wrists stacked over your elbows.",
+        "Hold the bar over your upper chest with your arms extended.",
+        "Bend the elbows deeply, letting the upper arms lower beside the torso as the bar descends toward the upper chest.",
+        "Stop when your elbows are deeply bent, then drive the bar back up by extending the elbows hard.",
+        "Finish each rep with the bar over your upper chest and your arms extended."
+      ],
+      "video": "videos/jm-press.mp4",
+      "image": "images/jm-press.webp",
+      "legacyIds": [
+        "0052"
+      ],
+      "url": "https://movekit.com/exercises/jm-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "179",
+      "slug": "machine-cable-v-bar-push-downs",
+      "name": "Machine Cable V Bar Push Downs",
+      "aliases": [
+        "Parallel-Grip Pushdown",
+        "Cable Neutral-Grip Pushdown",
+        "Parallel-Grip Tricep Pushdown",
+        "Close-Grip Cable Pushdown",
+        "Machine Cable Parallel-Grip Pushdowns"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A parallel-grip cable pushdown that isolates all three heads of the triceps through a clean, controlled extension.",
+      "instructions": [
+        "Attach a short parallel-grip handle to a high cable pulley and stand facing the machine with feet hip-width apart.",
+        "Grip both sides of the parallel handle with a neutral grip, palms facing each other.",
+        "Tuck your elbows in close to your sides and pull the handle down to chest height as the start.",
+        "Brace your core and press the handle down by extending your elbows, keeping them pinned.",
+        "Lock the arms out fully at the bottom with a brief squeeze of the triceps.",
+        "Let the handle travel slowly back up to chest height under control before the next rep."
+      ],
+      "video": "videos/machine-cable-v-bar-push-downs.mp4",
+      "image": "images/machine-cable-v-bar-push-downs.webp",
+      "legacyIds": [
+        "0241"
+      ],
+      "url": "https://movekit.com/exercises/machine-cable-v-bar-push-downs",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "316",
+      "slug": "machine-tricep-extension",
+      "name": "Machine Tricep Extension",
+      "aliases": [
+        "Tricep Extension Machine",
+        "Triceps Extension Machine",
+        "Seated Tricep Machine"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Seated machine triceps extension that drives the handles forward on a fixed path with the arms supported.",
+      "instructions": [
+        "Adjust the seat so your upper arms rest flat on the pad and your shoulders stay down.",
+        "Sit with your back against the support and your feet flat on the floor.",
+        "Take the handles with a neutral grip (palms facing each other) and start with the elbows bent.",
+        "Brace your abs so the lower back stays against the pad.",
+        "Exhale and extend your elbows to push the handles forward.",
+        "Stop just short of lockout, then return the handles slowly and repeat."
+      ],
+      "video": "videos/machine-tricep-extension.mp4",
+      "image": "images/machine-tricep-extension.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-tricep-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "572",
+      "slug": "medicine-ball-throw",
+      "name": "MB Throw",
+      "aliases": [
+        "Medicine Ball Throw",
+        "Med Ball Throw",
+        "Overhead MB Throw"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An overhead medicine-ball throw from a staggered stance, whipping the ball forward into a wall and catching the rebound.",
+      "instructions": [
+        "Stand in a staggered stance facing a wall, holding a medicine ball in both hands.",
+        "Brace the trunk and keep the eyes on the target.",
+        "Swing the ball overhead and bend the elbows so it sits behind the head.",
+        "Shift weight onto the back leg as you load the throw.",
+        "Keep the staggered stance and throw the ball by extending the hips, knees, and arms together.",
+        "Catch the rebound or reset, then repeat without collapsing the ribs."
+      ],
+      "video": "videos/medicine-ball-throw.mp4",
+      "image": "images/medicine-ball-throw.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/medicine-ball-throw",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "504",
+      "slug": "muscle-up",
+      "name": "Muscle-up",
+      "aliases": [
+        "Bar Muscle-Up",
+        "Pullup to Dip",
+        "Muscle-Ups"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 3.73,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A bar skill that links a high pull-up to a straight-bar dip, taking the body from a hang to locked-out support.",
+      "instructions": [
+        "Hang from a pull-up bar with an overhand grip slightly wider than the shoulders.",
+        "Set an active hang with the legs together and the trunk braced.",
+        "Pull the bar toward the lower chest or stomach, keeping both sides even.",
+        "As the chest clears the bar, lean the shoulders forward and turn the wrists over together.",
+        "Press to straight-arm support with the torso stacked over the bar.",
+        "Lower under control through the dip and the hang, then reset."
+      ],
+      "video": "videos/muscle-up.mp4",
+      "image": "images/muscle-up.webp",
+      "legacyIds": [
+        "0631"
+      ],
+      "url": "https://movekit.com/exercises/muscle-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "755",
+      "slug": "negative-dip",
+      "name": "Negative Dip",
+      "aliases": [
+        "Eccentric Parallel-Bar Dip",
+        "Eccentric Dip",
+        "Slow-Lowering Dip"
+      ],
+      "primaryMuscles": [
+        "Triceps",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.67,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A slow lowering between parallel bars that builds eccentric pressing strength in the triceps, chest and shoulders.",
+      "instructions": [
+        "Stand between the parallel bars and hold one bar in each hand.",
+        "Jump or press up until your arms are straight and your shoulders sit over your hands.",
+        "Bend your knees, keep your feet side by side behind you, lean your torso slightly forward and brace your core.",
+        "Pull your shoulders down away from your ears before you start to lower.",
+        "Bend your elbows and lower over 3 to 5 seconds without swinging, keeping your elbows close to your ribs, until your feet reach the floor.",
+        "Place your feet down, then hop or step back up to the straight-arm support and reset your posture before the next rep."
+      ],
+      "video": "videos/negative-dip.mp4",
+      "image": "images/negative-dip.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/negative-dip",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "619",
+      "slug": "parallel-bar-support-hold",
+      "name": "Parallel Support Hold (chairs or parallel bars)",
+      "aliases": [
+        "Dip Bar Support Hold",
+        "Straight-Arm Parallel Bar Hold"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 3.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "Hold your bodyweight above parallel bars on straight, locked arms, with shoulders pressed down and knees bent and feet off the floor.",
+      "instructions": [
+        "Stand between the parallel bars and grip one bar in each hand, hands about shoulder width apart with wrists neutral.",
+        "Press or jump up until your arms are straight and your elbows are locked, with your body held above the bars.",
+        "Bend your knees and keep your legs together, with the thighs angled slightly forward and the lower legs trailing behind you so your feet stay off the floor.",
+        "Press your shoulders down and away from your ears, lift your head to a neutral position and keep your chest tall and your torso upright.",
+        "Brace your core and glutes, squeeze your triceps and hold the position for time without swinging, breathing steadily.",
+        "To finish, lower your feet to the floor under control, release the bars and shake out your wrists and shoulders."
+      ],
+      "video": "videos/parallel-bar-support-hold.mp4",
+      "image": "images/parallel-bar-support-hold.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/parallel-bar-support-hold",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "335",
+      "slug": "reverse-grip-tricep-pushdown",
+      "name": "Reverse-Grip Tricep Pushdown",
+      "aliases": [
+        "Underhand Tricep Pushdown",
+        "Reverse-Grip Cable Pushdown",
+        "Supinated-Grip Pushdown",
+        "Underhand-Grip Triceps Pushdown"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A cable pushdown taken with the palms up, keeping the elbows tucked so the triceps extend the arm through a long range.",
+      "instructions": [
+        "Set an angled bar on the high pulley of a cable stack and select your weight.",
+        "Face the machine and grip the bar palms up with your hands shoulder-width apart.",
+        "Pull your elbows in against your ribs and hinge forward very slightly.",
+        "Press the bar down by straightening your elbows, keeping your upper arms still.",
+        "Stop just short of lockout and hold the bottom for a beat.",
+        "Let the bar rise under control toward chest height, bending your elbows past 90 degrees while keeping your upper arms by your ribs."
+      ],
+      "video": "videos/reverse-grip-tricep-pushdown.mp4",
+      "image": "images/reverse-grip-tricep-pushdown.webp",
+      "legacyIds": [
+        "0207"
+      ],
+      "url": "https://movekit.com/exercises/reverse-grip-tricep-pushdown",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "828",
+      "slug": "seated-medicine-ball-chest-throw",
+      "name": "Seated Medicine Ball Throw",
+      "aliases": [
+        "Seated Med Ball Chest Pass",
+        "Seated Medicine Ball Put",
+        "Seated Chest Throw Test"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.08,
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Sit on a box facing a wall and throw a medicine ball at it with both hands from the chest, then retrieve it and repeat.",
+      "instructions": [
+        "Sit tall on a stable box facing the wall, with your feet flat on the floor and your knees bent to about 90 degrees.",
+        "Hold the medicine ball at chest height with both hands on its sides and your elbows bent.",
+        "Brace your core and push the ball forward off your chest, straightening both arms together.",
+        "Release the ball toward the wall at about chest height and finish with your arms extended in front of you and your torso upright.",
+        "Let the ball hit the wall and come back, then lean forward and pick it up with both hands near your feet.",
+        "Sit back upright and bring the ball to your chest, ready for the next throw."
+      ],
+      "video": "videos/seated-medicine-ball-chest-throw.mp4",
+      "image": "images/seated-medicine-ball-chest-throw.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-medicine-ball-chest-throw",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "349",
+      "slug": "shadow-boxing",
+      "name": "Shadow Boxing",
+      "aliases": [
+        "Shadowboxing",
+        "Air Boxing",
+        "Boxing Combos"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Chest",
+        "Biceps",
+        "Forearms",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Punching combinations thrown at empty air with footwork and rotation, worked in timed rounds without a bag.",
+      "instructions": [
+        "Stand with your feet about shoulder-width apart, one foot slightly back, and your weight balanced.",
+        "Raise both fists to chin height with the elbows tucked in to hold your guard.",
+        "Throw a straight lead punch, turning the shoulder over and keeping the other hand up.",
+        "Drive off the rear foot and rotate the waist to deliver the rear-hand punch through the same line.",
+        "Snap each hand straight back to the guard rather than letting it drift down.",
+        "Keep the feet moving and repeat combinations for the length of the round, then rest and go again."
+      ],
+      "video": "videos/shadow-boxing.mp4",
+      "image": "images/shadow-boxing.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/shadow-boxing",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "354",
+      "slug": "single-arm-overhead-cable-extension",
+      "name": "Single-Arm Overhead Cable Extension",
+      "aliases": [
+        "One-Arm Overhead Cable Extension",
+        "Unilateral Overhead Cable Extension",
+        "One-Arm Overhead Tricep Cable Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A standing single-arm cable extension with the handle held overhead, straightening the elbow against cable resistance.",
+      "instructions": [
+        "Attach a single handle to the low pulley of a cable stack and select your weight.",
+        "Take the handle in one hand and turn to face away from the machine.",
+        "Raise the working arm overhead so the upper arm sits beside your head.",
+        "Bend the elbow to let the handle travel down behind your head under control.",
+        "Extend the elbow to press the handle back overhead, stopping short of a hard lockout.",
+        "Complete the set, then swap hands and repeat on the other side."
+      ],
+      "video": "videos/single-arm-overhead-cable-extension.mp4",
+      "image": "images/single-arm-overhead-cable-extension.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-arm-overhead-cable-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "355",
+      "slug": "single-arm-tricep-extension",
+      "name": "Single-Arm Tricep Extension",
+      "aliases": [
+        "Seated Single-Arm Dumbbell Extension",
+        "One-Arm Dumbbell Overhead Extension",
+        "Single-Arm Dumbbell Tricep Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A seated single-arm overhead extension, lowering one dumbbell behind the head and pressing it back to lockout.",
+      "instructions": [
+        "Sit upright on a flat bench with your feet flat and about hip-width apart.",
+        "Press one dumbbell overhead until the arm is straight and beside your ear.",
+        "Point the working elbow at the ceiling and rest your free hand on your thigh.",
+        "Bend the working elbow to lower the dumbbell behind your head.",
+        "Press the dumbbell back overhead without letting the upper arm drift.",
+        "Finish the set, then move the weight to the other arm and repeat."
+      ],
+      "video": "videos/single-arm-tricep-extension.mp4",
+      "image": "images/single-arm-tricep-extension.webp",
+      "legacyIds": [
+        "0362"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-tricep-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "365",
+      "slug": "ski-erg",
+      "name": "Ski Erg",
+      "aliases": [
+        "SkiErg",
+        "Ski Ergometer",
+        "Nordic Ski Machine"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Core",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Chest",
+        "Quadriceps",
+        "Glutes",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Standing double-pole pulls on a ski ergometer, hinging at the hips to drive both handles down beside the lower thighs.",
+      "instructions": [
+        "Stand about eighteen to twenty-four inches from the flywheel with your feet shoulder-width apart.",
+        "Take a handle in each hand and raise them high overhead with the elbows nearly straight.",
+        "Brace your core and start the drive by hinging forward at the hips while the handles are still high.",
+        "Push the hips back into a hinge and drive both handles down alongside your thighs.",
+        "Finish with your knees bent and the handles beside your lower thighs near knee height, thumbs pointing toward your thighs.",
+        "Stand back up and lift the arms into the next stroke, taking about twice as long as the drive."
+      ],
+      "video": "videos/ski-erg.mp4",
+      "image": "images/ski-erg.webp",
+      "legacyIds": [
+        "2142"
+      ],
+      "url": "https://movekit.com/exercises/ski-erg",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "200",
+      "slug": "smith-machine-close-grip-bench-press",
+      "name": "Smith Machine Close Grip Bench Press",
+      "aliases": [
+        "Smith Close-Grip Bench",
+        "Smith Machine Narrow Grip Press",
+        "Guided Close-Grip Bench Press"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A close-grip bench press on the Smith machine that bias-loads the triceps: the guided take on the classic triceps mass-builder.",
+      "instructions": [
+        "Set the bench under the Smith machine so the bar lines up over your lower chest when you lie down. Set the safety stops to catch the bar before it can pin you.",
+        "Lie on the bench, plant your feet flat on the floor, and grip the bar with hands shoulder-width apart.",
+        "Pull your shoulder blades back and down into the bench to create a stable pressing platform.",
+        "Unrack the bar by rotating the wrists, then lower it slowly to your lower chest with elbows tucked close.",
+        "Pause briefly at the bottom with the bar touching the chest and the elbows still tight to the sides.",
+        "Press the bar back up to full lockout by driving through the triceps and chest in one smooth motion."
+      ],
+      "video": "videos/smith-machine-close-grip-bench-press.mp4",
+      "image": "images/smith-machine-close-grip-bench-press.webp",
+      "legacyIds": [
+        "0751"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-close-grip-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "778",
+      "slug": "straight-bar-dip",
+      "name": "Straight-Bar Dip",
+      "aliases": [
+        "Straight-Bar Dips",
+        "Single-Bar Dip",
+        "Horizontal Bar Dip"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.5,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bodyweight push on one fixed horizontal bar that trains the chest, triceps and front shoulders as you lower and press back up.",
+      "instructions": [
+        "Take an overhand grip on the fixed bar with your hands about shoulder width apart, keeping your wrists straight.",
+        "Press up until your arms are straight and your feet are off the floor, with your legs together and hanging straight below you.",
+        "Brace your abs and keep your shoulders down, then bend your elbows to lower your body, leaning your torso forward as you go.",
+        "Keep your legs together and straight and keep your head in line with your torso until your elbows are bent to about a right angle.",
+        "Press through your palms to straighten your arms, bringing your torso back toward upright.",
+        "Finish with your arms straight, your torso upright and your legs together and hanging straight, then set up the next repetition."
+      ],
+      "video": "videos/straight-bar-dip.mp4",
+      "image": "images/straight-bar-dip.webp",
+      "legacyIds": [
+        "2462"
+      ],
+      "url": "https://movekit.com/exercises/straight-bar-dip",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "646",
+      "slug": "suspension-feet-elevated-push-up",
+      "name": "Suspension Feet-Elevated Push-Up",
+      "aliases": [
+        "Suspension Strap Push-Up",
+        "Suspended Push-Up",
+        "Suspended Feet-Elevated Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.73,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A push-up with both feet in suspension strap foot cradles and hands on the floor, working chest and triceps while the trunk holds one line.",
+      "instructions": [
+        "Anchor the suspension straps overhead and slide both feet into the cradles, with the tops of your feet resting in them and your legs together.",
+        "Place your hands on the floor about shoulder-width apart, directly under your shoulders, with the fingers pointing forward and the arms straight.",
+        "Brace your abs, glutes and thighs so your head, hips and heels form one straight line, with your feet sitting higher than your hands.",
+        "Inhale and bend your elbows to lower your chest toward the floor, moving your torso and legs together as one unit.",
+        "Stop when your chest is just above the floor, keeping your head in line with your spine and the straps steady.",
+        "Exhale and press the floor away until your elbows are straight again, returning to the starting line without swinging the straps."
+      ],
+      "video": "videos/suspension-feet-elevated-push-up.mp4",
+      "image": "images/suspension-feet-elevated-push-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-feet-elevated-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "653",
+      "slug": "suspension-inverted-shoulder-press",
+      "name": "Suspension Inverted Shoulder Press",
+      "aliases": [
+        "Suspension Strap Pike Push-Up",
+        "Suspension Inverted Pike Press",
+        "Suspended Inverted Shoulder Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.8,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Press from an inverted position with both feet supported by suspension straps, building shoulder and triceps strength with strict body control.",
+      "instructions": [
+        "Begin inverted with both feet secured in the suspension strap foot cradles and both hands on the floor slightly wider than shoulder width with your fingers spread.",
+        "Hold the inverted position with your legs together and extended, your hips stacked over your shoulders, and your elbows bent.",
+        "Brace your core and glutes, keep your neck neutral, and hold your legs still so the straps remain vertical.",
+        "Bend your elbows and lower the crown of your head toward the floor between your hands.",
+        "Press through both palms and extend your elbows, keeping your torso rigid and your legs together as your head rises.",
+        "Finish with your hips over your hands and your elbows still bent, then lower again with the same control."
+      ],
+      "video": "videos/suspension-inverted-shoulder-press.mp4",
+      "image": "images/suspension-inverted-shoulder-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-inverted-shoulder-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "655",
+      "slug": "suspension-kneeling-triceps-extension",
+      "name": "Suspension Kneeling Triceps Extension",
+      "aliases": [
+        "Suspension Strap Kneeling Triceps Press",
+        "Suspension Kneeling Skullcrusher",
+        "Suspended Kneeling Triceps Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A kneeling suspension straps exercise that isolates the triceps by bending and straightening the elbows from a straight body line.",
+      "instructions": [
+        "Anchor the suspension straps at a secure point above head height, set both handles to the same length and place a mat under your knees.",
+        "Kneel on the mat facing away from the anchor and hold one handle in each hand with an overhand grip.",
+        "Straighten your arms in front of you at about shoulder height, lean slightly forward from the knees until the straps are taut and brace your core.",
+        "Bend your elbows to lower your upper body forward, letting your head pass between your hands until they sit near your forehead.",
+        "Keep your elbows pointing forward and your upper arms still, so only the elbows move and your body stays in one line from knees to shoulders.",
+        "Straighten your elbows to push your body back to the start with your arms extended in front of you, and squeeze your triceps at the top."
+      ],
+      "video": "videos/suspension-kneeling-triceps-extension.mp4",
+      "image": "images/suspension-kneeling-triceps-extension.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-kneeling-triceps-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "668",
+      "slug": "suspension-standing-triceps-extension",
+      "name": "Suspension Standing Triceps Extension",
+      "aliases": [
+        "Suspension Strap Triceps Extension",
+        "Suspension Standing Skullcrusher",
+        "Suspended Standing Triceps Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Chest",
+        "Back"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.07,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing suspension triceps exercise: lean forward on the handles, bend the elbows to bring your hands toward your forehead, then press back to straight arms.",
+      "instructions": [
+        "Stand facing the suspension strap handles and take one handle in each hand with your palms facing down.",
+        "Place your feet together and flat on the floor behind the handles, then lean forward onto them with straight arms reaching out just below shoulder height.",
+        "Brace your abs and squeeze your glutes so your body forms one straight line from your head to your heels.",
+        "Bend your elbows slowly so your body tips further forward and your head moves toward the gap between your hands, keeping your feet in place.",
+        "Stop when your hands reach your forehead and your elbows are deeply bent, with your body still straight from head to heels.",
+        "Press into the handles to straighten your elbows and push your body back to the more upright start position, then repeat."
+      ],
+      "video": "videos/suspension-standing-triceps-extension.mp4",
+      "image": "images/suspension-standing-triceps-extension.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-standing-triceps-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "389",
+      "slug": "tate-press",
+      "name": "Tate Press",
+      "aliases": [
+        "Dumbbell Tate Press",
+        "Elbows-Out Tricep Press",
+        "Tate Presses",
+        "DB Tate Press"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Chest"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.0,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Supine dumbbell press with the elbows flared out, lowering the dumbbell ends toward the chest.",
+      "instructions": [
+        "Sit on a flat bench with a dumbbell in each hand and lie back, keeping the weights close to your chest.",
+        "Raise the dumbbells over your chest with a pronated grip, keeping the weights separated and your elbows bent.",
+        "Brace your abdominals and keep your ribcage down against the bench.",
+        "Bend the elbows and let them flare out to the sides, lowering the dumbbell ends toward your chest.",
+        "Stop with the dumbbells above your upper chest, then extend your elbows partway to press the dumbbells back up.",
+        "Squeeze the triceps at the top and repeat for your target reps."
+      ],
+      "video": "videos/tate-press.mp4",
+      "image": "images/tate-press.webp",
+      "legacyIds": [
+        "0436"
+      ],
+      "url": "https://movekit.com/exercises/tate-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "784",
+      "slug": "wall-handstand-push-up",
+      "name": "Wall Handstand Push-Up",
+      "aliases": [
+        "Wall-Supported Handstand Push-Up",
+        "Wall HSPU",
+        "Back-to-Wall Handstand Push-Up"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core",
+        "Chest"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 4.77,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A strict bodyweight vertical press done upside down with the feet against a wall, lowering the head toward the floor and pressing back up.",
+      "instructions": [
+        "Place your hands flat on the floor, about shoulder-width apart, a short distance from the wall.",
+        "Kick up so both feet rest against the wall, with the legs straight and together.",
+        "Lock out your arms, squeeze your glutes, brace your core and point your toes so the body forms one straight line.",
+        "Bend your elbows and lower under control, letting the elbows track back while the head stays neutral.",
+        "Stop when your head is close to the floor, keeping both hands flat and your legs against the wall.",
+        "Press through the palms until your arms are straight again, then repeat or come down from the wall one leg at a time."
+      ],
+      "video": "videos/wall-handstand-push-up.mp4",
+      "image": "images/wall-handstand-push-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wall-handstand-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "848",
+      "slug": "wall-push-up-plus",
+      "name": "Wall Push-Up Plus (scapular stability)",
+      "aliases": [
+        "Wall Push-Up with Scapular Protraction",
+        "Wall Serratus Punch Push-Up",
+        "Scapular Wall Push-Up Plus"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.3,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing push-up against a wall that adds an extra press at the top to train shoulder blade control.",
+      "instructions": [
+        "Stand facing a wall with your feet about hip-width apart, far enough back that you have to lean forward to reach it.",
+        "Place both palms flat on the wall at about shoulder height and roughly shoulder width apart, with your arms straight.",
+        "Hold your body in one line from heels to head and keep both feet flat on the floor.",
+        "Bend your elbows and lean your chest and head toward the wall, moving slowly and under control.",
+        "Press through your palms until your elbows are straight, then push the wall away a little further so your shoulder blades spread apart without rounding your back.",
+        "Release the extra push, let your shoulder blades settle back, and return to the straight-arm starting position for the next repetition."
+      ],
+      "video": "videos/wall-push-up-plus.mp4",
+      "image": "images/wall-push-up-plus.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wall-push-up-plus",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "787",
+      "slug": "weighted-dip",
+      "name": "Weighted Dip",
+      "aliases": [
+        "Weighted Parallel-Bar Dip",
+        "Belt-Weighted Dip",
+        "Weighted Dips"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dip Bars",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.75,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A parallel-bar dip with a plate hanging from a dip belt, loading the chest, triceps and front shoulders.",
+      "instructions": [
+        "Fasten a dip belt around your waist with a weight plate hanging from the chain in front of your thighs, then take hold of the parallel bars.",
+        "Press up until your arms are straight, with your feet off the floor, your legs together and slightly behind you, and your torso leaning forward a little.",
+        "Brace your core, keep your head in line with your spine and hold the plate still.",
+        "Bend your elbows to lower your body under control, letting your chest tip forward and your hips drift back, until your shoulders are about level with your elbows.",
+        "Push down on the bars to straighten your elbows and rise back up, keeping your elbows close to your sides.",
+        "Finish with your arms straight and the plate hanging still before you start the next repetition."
+      ],
+      "video": "videos/weighted-dip.mp4",
+      "image": "images/weighted-dip.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/weighted-dip",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

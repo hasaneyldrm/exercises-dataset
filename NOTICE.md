@@ -1,39 +1,51 @@
-# Media Attribution & License
+# Attribution, Data License, and Media Terms (Summary)
 
-The exercise **media** (thumbnail images and animation GIFs) in this repository
-is the property of **Gym visual** and is redistributed here **with permission**.
+> **Summary only:** The root [`LICENSE`](LICENSE) file is the only controlling statement of licensing terms for this repository. If anything here differs from [`LICENSE`](LICENSE), [`LICENSE`](LICENSE) controls.
 
-> **© Gym visual — https://gymvisual.com/**
+This repository combines open-source tooling and legacy text with structured exercise data and 3D preview media provided by **MoveKit**, the official exercise media partner for `hasaneyldrm/exercises-dataset`.
 
-## Terms
+> **© MoveKit (https://movekit.com)**
 
-Per the rights holder's permission, the media is included under the following terms:
+---
 
-- **Resolution:** distributed at **180×180** only.
-- **Attribution:** every use must carry the copyright indication
-  **© Gym visual — https://gymvisual.com/**. Each record in
-  [`data/exercises.json`](data/exercises.json) also carries an `attribution`
-  field with this notice.
+## 1. Code, Templates, and Legacy Text Archive (MIT License)
 
-If you use this media, keep the attribution intact and respect the 180×180
-resolution limit.
+The repository's validation scripts (`scripts/`), adapted browser and setup templates (`index.html`, `setup.html`), prior text-only archive (`legacy/exercises.json`, `legacy/README.md`), and root documentation/config (`README.md`, `NOTICE.md`, `.gitattributes`, `.gitignore`) are licensed under the **MIT License** in root [`LICENSE`](LICENSE). MoveKit claims no rights in `legacy/exercises.json` and gives no assurance about it.
 
-## Reuse & licensing
+---
 
-The media is included here with the rights holder's **separate written
-permission** (the mechanism Gym visual's terms require for redistribution). It
-remains the property of Gym visual, and its use and reuse are governed by
-**Gym visual's Terms & Conditions of Use**:
+## 2. MoveKit Data (`data/`, `legacy/crosswalk.json`, CC BY 4.0)
 
-> **https://gymvisual.com/content/3-terms-and-conditions-of-use**
+All MoveKit structured exercise metadata, taxonomies, slices, 13-language names, aliases, descriptions, and step-by-step instructions (`data/`), and legacy ID crosswalks (`legacy/crosswalk.json`) are licensed under **CC BY 4.0**:
 
-If you want to use this media in your own project, review those terms and, where
-required, obtain your own license directly from Gym visual. **This repository
-does not grant you any rights to the media beyond what Gym visual's terms
-allow** — cloning this repo is not a license.
+> **https://creativecommons.org/licenses/by/4.0/legalcode**
 
-## Dataset (non-media)
+You may use MoveKit Data in personal, educational, and commercial applications provided you keep compliant CC BY 4.0 attribution intact:
 
-The exercise **data** (names, categories, body parts, equipment, targets,
-muscle groups, and multilingual instructions) is separate from the media and
-is released under the MIT License — see [`LICENSE`](LICENSE).
+```text
+Exercise data © MoveKit (https://movekit.com).
+Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Source: https://github.com/hasaneyldrm/exercises-dataset
+Changes: [describe modifications, if any].
+```
+
+Each canonical exercise record in [`data/exercises.json`](data/exercises.json) also includes `"attribution": "© MoveKit (https://movekit.com)"`.
+
+---
+
+## 3. MoveKit Media (`videos/`, `images/`, `previews/`)
+
+**Neither the MIT License nor CC BY 4.0 covers MoveKit Media.**
+
+All watermarked **360p (640x360, 20 fps) H.264 MP4** preview clips, watermarked **480x270 WebP** poster thumbnails, and **README animated preview files** (and any copy, frame, excerpt, or re-encoding) are governed by the **MoveKit Media Evaluation License (MoveKit Media Exception)** in the root [`LICENSE`](LICENSE):
+
+> **© MoveKit (https://movekit.com)** (All rights reserved; legal details at https://movekit.com/terms)
+
+- **Permitted use:** Private prototyping, personal learning, and non-commercial evaluation only, not released to the public or to customers. GitHub forks and private local clones are permitted only while keeping `LICENSE`, `NOTICE.md`, and all MoveKit watermarks intact. Public hosting inside the official `hasaneyldrm/exercises-dataset` repository and its official GitHub Pages site is separately authorized by MoveKit.
+- **Prohibited use:** Any commercial or production app, website, service, course, ad, published content, or client deliverable (including streaming or hotlinking from GitHub, GitHub Pages, or a CDN); watermark removal, upscaling, or frame extraction; publishing, redistributing, or off-GitHub mirroring; and AI/ML training, prompting, dataset creation, or pose/motion/3D extraction.
+- **TDM reservation & disclaimer:** MoveKit expressly reserves all text and data mining rights under Article 4(3) of Directive (EU) 2019/790 and applicable national laws. MoveKit Media is provided "as is", without warranty or medical/training advice, and ends automatically on any breach.
+
+**Cloning or forking this repository does not grant a commercial media license.**
+
+### Commercial Licensing
+Every exercise shares the same canonical `id` and `slug` across this repository and MoveKit's commercial 1080p library. For commercial rights and clean unwatermarked 1080p H.264 MP4s, see **https://movekit.com/packs** and **https://movekit.com/license**.

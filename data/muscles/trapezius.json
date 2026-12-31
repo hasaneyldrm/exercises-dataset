@@ -1,0 +1,2299 @@
+{
+  "muscle": "Trapezius",
+  "slug": "trapezius",
+  "count": 50,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "14",
+      "slug": "band-shrug",
+      "name": "Band Shrug",
+      "aliases": [
+        "Banded Shrug",
+        "Resistance Band Shrug",
+        "Band Trap Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.27,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing band shrug that isolates the upper traps: a low-impact way to build neck and upper back strength.",
+      "instructions": [
+        "Stand on the middle of a band with feet shoulder-width apart, holding one handle in each hand at your sides.",
+        "Stand tall with arms straight, shoulders relaxed down, and chin slightly tucked for a neutral neck.",
+        "Lift both shoulders straight up toward your ears, keeping your arms straight and elbows soft.",
+        "Pause briefly at the top, squeezing the upper traps under the band's peak tension.",
+        "Lower your shoulders back down with control over a 2 to 3 second eccentric, fighting the band.",
+        "Repeat for 12 to 20 reps, focusing on the trap squeeze at the top rather than the speed."
+      ],
+      "video": "videos/band-shrug.mp4",
+      "image": "images/band-shrug.webp",
+      "legacyIds": [
+        "1018"
+      ],
+      "url": "https://movekit.com/exercises/band-shrug",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "18",
+      "slug": "barbell-behind-the-back-30-degree-shrug",
+      "name": "Barbell Behind The Back 30 Degree Shrug",
+      "aliases": [
+        "Behind-the-Back Barbell Shrug",
+        "30-Degree Behind-the-Back Shrug",
+        "Barbell Behind-Back Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.27,
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A barbell shrug performed with the bar behind the body while standing upright, emphasizing the upper trapezius.",
+      "instructions": [
+        "Stand upright with your feet flat on the floor, holding a loaded barbell just behind your hips.",
+        "Grab the bar with an overhand grip slightly wider than shoulder width, palms facing back.",
+        "Hold the bar behind your hips with your arms straight, and keep your torso upright throughout the shrug.",
+        "Shrug both shoulders up toward your ears to lift the bar behind your hips.",
+        "Lower the shoulders back down with control over a 2-second eccentric, keeping the bar path stable.",
+        "Repeat for 8 to 12 reps, focusing on lifting both shoulders toward the ears."
+      ],
+      "video": "videos/barbell-behind-the-back-30-degree-shrug.mp4",
+      "image": "images/barbell-behind-the-back-30-degree-shrug.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-behind-the-back-30-degree-shrug",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "219",
+      "slug": "barbell-bent-over-row-overhand",
+      "name": "Barbell Bent Over Row - Overhand",
+      "aliases": [
+        "Barbell Bent Over Row (Overhand Grip)",
+        "Pronated Grip Barbell Row",
+        "Overhand-Grip Bent-Over Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.27,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A hip-hinged barbell row pulled with palms down to the belly button, loading the lats and mid back together.",
+      "instructions": [
+        "Stand with the barbell over your midfoot and grip it with both palms facing down.",
+        "Set your feet hip width apart and put a slight bend in your knees.",
+        "Push your hips back and fold forward until your torso is roughly 35 to 45 degrees above horizontal.",
+        "Brace your abdominals and let the bar hang with your arms straight.",
+        "Pull the bar to your belly button, driving your elbows past your ribs.",
+        "Lower the bar under control back to arms length and repeat."
+      ],
+      "video": "videos/barbell-bent-over-row-overhand.mp4",
+      "image": "images/barbell-bent-over-row-overhand.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-bent-over-row-overhand",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "33",
+      "slug": "barbell-rack-pull",
+      "name": "Barbell Rack Pull",
+      "aliases": [
+        "Rack Pull",
+        "Rack Pulls",
+        "Barbell Rack Pulls"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A partial deadlift pulled from a raised pin position: heavy back loading without the demand of a full lift from the floor.",
+      "instructions": [
+        "Set the safety pins in a rack at about knee height and load the bar to your working weight.",
+        "Stand with feet hip-width apart, bar over mid-foot, and grip just outside the knees.",
+        "Pull the slack out of the bar, brace the core, and pull the chest up tall with a flat back.",
+        "Drive the floor away with your legs while keeping the bar dragging close to your thighs.",
+        "Stand fully tall by squeezing the glutes and locking out the hips and knees together.",
+        "Lower the bar back to the pins under control, reset your breath, and repeat for clean reps."
+      ],
+      "video": "videos/barbell-rack-pull.mp4",
+      "image": "images/barbell-rack-pull.webp",
+      "legacyIds": [
+        "0074"
+      ],
+      "url": "https://movekit.com/exercises/barbell-rack-pull",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "34",
+      "slug": "barbell-shrug",
+      "name": "Barbell Shrug",
+      "aliases": [
+        "BB Shrug",
+        "Standing Barbell Shrug",
+        "Barbell Trap Shrug",
+        "Barbell Shoulder Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 11.83,
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing two-handed shrug that loads the upper traps: the classic move for trap thickness and a stronger neck-to-shoulder line.",
+      "instructions": [
+        "Stand tall with feet hip-width apart and grip the barbell at the hips with hands shoulder-width apart.",
+        "Pull your shoulders down and back to start in a neutral position with arms fully extended.",
+        "Brace your core and keep the chest up so the torso stays still through the lift.",
+        "Shrug your shoulders straight up toward your ears as high as you can without bending the elbows.",
+        "Pause for a second at the top, squeezing the upper traps hard.",
+        "Lower the bar slowly back to the start over 2 to 3 seconds, keeping tension on the traps."
+      ],
+      "video": "videos/barbell-shrug.mp4",
+      "image": "images/barbell-shrug.webp",
+      "legacyIds": [
+        "0095"
+      ],
+      "url": "https://movekit.com/exercises/barbell-shrug",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "60",
+      "slug": "cable-30-degree-shrug",
+      "name": "Cable 30 Degree Shrug",
+      "aliases": [
+        "Cable Shrug",
+        "Angled Cable Shrug",
+        "Low Pulley Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.0,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A cable shrug with your arms angled outward about 30 degrees to load the upper traps along their natural fiber line.",
+      "instructions": [
+        "Set both cables at the lowest pulley setting and attach a separate handle to each.",
+        "Stand centered between the low pulleys and grip one handle in each hand with arms straight.",
+        "Keep your torso upright with your arms angled outward about 30 degrees, keeping a flat back and braced core.",
+        "Let your shoulders relax down so the cable pulls your traps into a stretch.",
+        "Shrug both shoulders toward your ears while keeping your arms angled outward and your elbows nearly straight.",
+        "Lower the weight back down under control over 2 to 3 seconds and repeat for high reps."
+      ],
+      "video": "videos/cable-30-degree-shrug.mp4",
+      "image": "images/cable-30-degree-shrug.webp",
+      "legacyIds": [
+        "0220"
+      ],
+      "url": "https://movekit.com/exercises/cable-30-degree-shrug",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "601",
+      "slug": "cable-seated-single-arm-row",
+      "name": "Seated Single-Arm Cable Row",
+      "aliases": [
+        "One-Arm Seated Cable Row",
+        "Unilateral Seated Cable Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A seated cable row done one arm at a time with a D-handle on a low pulley, building the lats and upper back.",
+      "instructions": [
+        "Attach a single D-handle to the low pulley of the seated row station, pick a light to moderate load, and sit on the bench facing the weight stack.",
+        "Place both feet on the footplates with your knees bent, and rest your free hand on your thigh.",
+        "Reach forward with the working arm, grip the handle with your palm facing in, and let the arm extend forward and down to the handle at about lower-rib height with your torso upright or leaning only slightly forward.",
+        "Exhale and pull the handle toward your lower ribs, driving the elbow back alongside your torso while keeping it close to your side.",
+        "Squeeze the shoulder blade toward your spine for a brief pause, keeping your chest facing forward and your shoulder from rolling ahead.",
+        "Inhale and extend the arm slowly back to the start, then complete all reps on the working side and repeat on the other side."
+      ],
+      "video": "videos/cable-seated-single-arm-row.mp4",
+      "image": "images/cable-seated-single-arm-row.webp",
+      "legacyIds": [
+        "0214"
+      ],
+      "url": "https://movekit.com/exercises/cable-seated-single-arm-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "245",
+      "slug": "chest-supported-dumbbell-row",
+      "name": "Chest-Supported Dumbbell Row",
+      "aliases": [
+        "Chest-Supported DB Row",
+        "Prone Incline Dumbbell Row",
+        "Prone Dumbbell Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "An incline dumbbell row that supports the chest while training the mid-back and lats with less demand on the lower back.",
+      "instructions": [
+        "Set an adjustable bench to roughly 45 degrees and pick up two dumbbells.",
+        "Lie face down on the pad with your chest supported and your arms hanging.",
+        "Hold the dumbbells with palms facing each other and neutral wrists.",
+        "Retract your shoulder blades and pull your elbows behind your body.",
+        "Stop when your elbows reach or just pass the line of your torso.",
+        "Lower the dumbbells slowly to full arm extension and repeat."
+      ],
+      "video": "videos/chest-supported-dumbbell-row.mp4",
+      "image": "images/chest-supported-dumbbell-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/chest-supported-dumbbell-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "246",
+      "slug": "chest-supported-t-bar-row",
+      "name": "Chest-Supported T-Bar Row",
+      "aliases": [
+        "Prone T-Bar Row",
+        "Lying T-Bar Row",
+        "Chest-Supported T-Bar Row Machine"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.03,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A plate-loaded T-bar row taken from a prone chest pad, so the mid back and lats pull without a free hinge.",
+      "instructions": [
+        "Load plates onto the T-bar row post and set the chest pad height.",
+        "Lie chest down on the pad with your feet flat on the platform.",
+        "Take the handles with a neutral or overhand grip and straighten your arms.",
+        "Brace your abdominals and pull your shoulder blades together.",
+        "Row the handles back until your elbows pass the line of your torso.",
+        "Lower the load under control to a full stretch and repeat."
+      ],
+      "video": "videos/chest-supported-t-bar-row.mp4",
+      "image": "images/chest-supported-t-bar-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/chest-supported-t-bar-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "568",
+      "slug": "dumbbell-farmer-carry",
+      "name": "Dumbbell Farmer Carry",
+      "aliases": [
+        "DB Farmer's Carry",
+        "Farmer's Walk with Dumbbells",
+        "Dumbbell Farmer's Walk",
+        "Two-Dumbbell Farmer Carry"
+      ],
+      "primaryMuscles": [
+        "Forearms",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.53,
+      "met": 6.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A loaded walk with a dumbbell in each hand, training grip, upper traps, and an upright trunk.",
+      "instructions": [
+        "Set a dumbbell outside each foot and hinge down to grip the handles.",
+        "Stand tall, brace the midsection, and pull the shoulders down and back.",
+        "Walk forward with short, even steps, looking ahead rather than down.",
+        "Keep the dumbbells close to the thighs and the ribs stacked over the pelvis.",
+        "Breathe while you walk; do not hold a locked breath the whole distance.",
+        "Stop, hinge, and set the bells down under control when the set ends."
+      ],
+      "video": "videos/dumbbell-farmer-carry.mp4",
+      "image": "images/dumbbell-farmer-carry.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-farmer-carry",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "729",
+      "slug": "dumbbell-high-pull",
+      "name": "Dumbbell High Pull",
+      "aliases": [
+        "DB High Pull",
+        "Strict Dumbbell High Pull",
+        "Two-Dumbbell High Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Back"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 3.92,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing two-dumbbell pull that raises the elbows up and out to train the shoulders and upper trapezius.",
+      "instructions": [
+        "Stand tall facing forward with your feet about hip-width apart and flat on the floor, holding a dumbbell in each hand with an overhand grip.",
+        "Let your arms hang straight so the dumbbells rest in front of your thighs, then brace your core and keep your chest up.",
+        "Shrug your shoulders and start pulling, leading with your elbows as they rise up and out to the sides.",
+        "Keep the dumbbells close to your body as they travel up the front of your torso, with your elbows higher than your hands.",
+        "Stop when the dumbbells reach chest height and your elbows are about level with your shoulders, keeping your torso upright.",
+        "Lower the dumbbells slowly along the same path until your arms are straight in front of your thighs, then reset before the next repetition."
+      ],
+      "video": "videos/dumbbell-high-pull.mp4",
+      "image": "images/dumbbell-high-pull.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-high-pull",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "461",
+      "slug": "dumbbell-neutral-grip-bent-over-row",
+      "name": "Bent Over Two-Dumbbell Row Palms In",
+      "aliases": [
+        "Bent-Over Dumbbell Row Neutral Grip",
+        "Bilateral Neutral-Grip Dumbbell Row",
+        "Two-Dumbbell Neutral-Grip Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing hip-hinge row with a dumbbell in each hand and palms facing in, loading the upper back and lats.",
+      "instructions": [
+        "Stand with a dumbbell in each hand using a neutral grip, palms facing in.",
+        "Hinge at the hips with a slight knee bend until the torso sits just above horizontal.",
+        "Let the dumbbells hang below the shoulders with a flat back and braced abs.",
+        "Pull both elbows back and up until the weights reach the sides of the waist.",
+        "Squeeze the shoulder blades together at the top without shrugging the neck.",
+        "Lower the dumbbells under control to full arm extension and repeat."
+      ],
+      "video": "videos/dumbbell-neutral-grip-bent-over-row.mp4",
+      "image": "images/dumbbell-neutral-grip-bent-over-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-neutral-grip-bent-over-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "119",
+      "slug": "dumbbell-row-bilateral",
+      "name": "Dumbbell Row Bilateral",
+      "aliases": [
+        "Dumbbell Bent-Over Row",
+        "Two-Arm Dumbbell Row",
+        "DB Bent-Over Row",
+        "Double Dumbbell Row"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms",
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.8,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A bent-over two-dumbbell row that hammers the lats, mid-back, and biceps: the workhorse back-thickness builder.",
+      "instructions": [
+        "Stand with a dumbbell in each hand, feet hip-width apart, and a slight bend in the knees.",
+        "Hinge at the hips until your torso is nearly parallel to the floor, keeping the back flat and the knees slightly bent.",
+        "Let both dumbbells hang straight down beneath the shoulders, palms facing each other.",
+        "Pull both dumbbells up to the ribs at the same time, driving the elbows back toward the ceiling.",
+        "Squeeze the shoulder blades together at the top with the dumbbells touching the lower-rib line.",
+        "Lower both dumbbells under control over 2 to 3 seconds back to the fully extended hanging position."
+      ],
+      "video": "videos/dumbbell-row-bilateral.mp4",
+      "image": "images/dumbbell-row-bilateral.webp",
+      "legacyIds": [
+        "0293"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-row-bilateral",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "120",
+      "slug": "dumbbell-row-unilateral",
+      "name": "Dumbbell Row Unilateral",
+      "aliases": [
+        "Unilateral Bench Dumbbell Row"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.5,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A bench-supported single-arm dumbbell row: the classic back-thickness builder for the lats, mid-back, and biceps.",
+      "instructions": [
+        "Place one knee and one hand on a flat bench, with the free foot planted out to the side for balance.",
+        "Set the back flat and parallel to the floor, with the hips and shoulders square to the bench.",
+        "Hold a dumbbell in the free hand with the arm hanging straight down and the palm facing the bench.",
+        "Pull the dumbbell up to the ribs by driving the elbow back toward the ceiling, keeping the elbow tucked.",
+        "Squeeze the shoulder blade in toward the spine at the top, with the dumbbell at the lower-rib line.",
+        "Lower the dumbbell under control over 2 to 3 seconds back to the fully extended hanging position."
+      ],
+      "video": "videos/dumbbell-row-unilateral.mp4",
+      "image": "images/dumbbell-row-unilateral.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-row-unilateral",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "125",
+      "slug": "dumbbell-seated-shrug",
+      "name": "Dumbbell Seated Shrug",
+      "aliases": [
+        "Seated Dumbbell Shrug",
+        "Seated DB Shrug",
+        "Seated Trap Shrug",
+        "Dumbbell Shrug Seated"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A seated shrug variation that isolates the upper traps without leg drive: clean trap volume for any pull or shoulder day.",
+      "instructions": [
+        "Sit upright on a flat bench with a dumbbell in each hand and your feet planted on the floor.",
+        "Let your arms hang straight down beside your hips with palms facing your thighs.",
+        "Brace your core and sit tall with your chest up and chin neutral.",
+        "Shrug your shoulders straight up toward your ears, lifting the dumbbells without bending the elbows.",
+        "Squeeze the traps hard at the top of the shrug for a one-second pause.",
+        "Lower the dumbbells back down slowly and feel the traps stretch before the next rep."
+      ],
+      "video": "videos/dumbbell-seated-shrug.mp4",
+      "image": "images/dumbbell-seated-shrug.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-seated-shrug",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "126",
+      "slug": "dumbbell-shrug",
+      "name": "Dumbbell Shrug",
+      "aliases": [
+        "DB Shrug",
+        "Standing Dumbbell Shrug",
+        "Dumbbell Trap Shrug",
+        "Two-Dumbbell Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.87,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "The standing shrug with two dumbbells: the most accessible trap exercise in any program and a staple of pull-day work.",
+      "instructions": [
+        "Stand tall with a dumbbell in each hand at your sides and your feet shoulder-width apart.",
+        "Let your arms hang straight down with palms facing your thighs and core braced.",
+        "Keep your chest up, chin neutral, and shoulders relaxed in the starting position.",
+        "Shrug your shoulders straight up toward your ears as high as they will go without bending the elbows.",
+        "Pause and squeeze the traps hard at the top of the shrug for one full second.",
+        "Lower the dumbbells back down under control and feel the stretch before the next rep."
+      ],
+      "video": "videos/dumbbell-shrug.mp4",
+      "image": "images/dumbbell-shrug.webp",
+      "legacyIds": [
+        "0406"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-shrug",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "469",
+      "slug": "dumbbell-single-arm-upright-row",
+      "name": "Dumbbell Single Arm Upright Row",
+      "aliases": [
+        "Dumbbell One-Arm Upright Row",
+        "One-Arm Dumbbell Upright Row",
+        "Single-Arm DB Upright Row",
+        "Unilateral Dumbbell Upright Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A standing one-arm vertical pull that leads with the elbow to load the side delts and upper traps.",
+      "instructions": [
+        "Stand with your feet about shoulder-width apart holding one dumbbell in an overhand grip.",
+        "Let the weight hang in front of the working thigh with a slight bend in the elbow.",
+        "Keep the torso still and the free arm relaxed at your side.",
+        "Lead with the elbow and pull the dumbbell up along the body.",
+        "Stop when the elbow rises above shoulder height and the dumbbell reaches the upper chest, with the elbow higher than the wrist.",
+        "Lower under control to the hang, finish the set, then switch arms."
+      ],
+      "video": "videos/dumbbell-single-arm-upright-row.mp4",
+      "image": "images/dumbbell-single-arm-upright-row.webp",
+      "legacyIds": [
+        "0363"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-single-arm-upright-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "141",
+      "slug": "dumbbell-upright-row",
+      "name": "Dumbbell Upright Row",
+      "aliases": [
+        "DB Upright Row",
+        "Two-Arm Dumbbell Upright Row",
+        "Standing Dumbbell Upright Row",
+        "Bilateral Dumbbell Upright Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing vertical pull with two dumbbells: trains the side shoulders and upper traps in one accessory lift.",
+      "instructions": [
+        "Stand tall with a dumbbell in each hand resting in front of your thighs and palms facing your body.",
+        "Set your feet shoulder-width apart with knees soft and core lightly braced.",
+        "Keep your chest up and your shoulders pulled back and down before starting the pull.",
+        "Pull both dumbbells straight up along the front of your body by leading with your elbows.",
+        "Stop the pull when the dumbbells reach about shoulder height, with your elbows above your shoulders and beside your head.",
+        "Lower the dumbbells slowly back down along the same path until your arms are fully extended."
+      ],
+      "video": "videos/dumbbell-upright-row.mp4",
+      "image": "images/dumbbell-upright-row.webp",
+      "legacyIds": [
+        "0437"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-upright-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "606",
+      "slug": "ez-bar-upright-row",
+      "name": "EZ-Bar Upright Row",
+      "aliases": [
+        "EZ-Curl Bar Upright Row",
+        "Cambered-Bar Upright Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing pull that raises an EZ bar from the thighs to chest height with the elbows leading, working the shoulders and upper traps.",
+      "instructions": [
+        "Stand tall facing forward with your feet about hip-width apart and hold an EZ bar in front of your thighs with an overhand grip, hands about hip-width apart.",
+        "Let your arms hang straight so the bar rests against the front of your upper thighs, and keep your chest up and your torso upright.",
+        "Exhale and drive your elbows up and out to the sides, letting the bar slide up close to your body.",
+        "Keep lifting until the bar reaches about chest height, with your elbows level with your shoulders and slightly higher than your hands.",
+        "Hold the top position briefly while your torso stays upright and your legs stay still.",
+        "Inhale and lower the bar along the same path until your arms are straight and the bar rests on your upper thighs again."
+      ],
+      "video": "videos/ez-bar-upright-row.mp4",
+      "image": "images/ez-bar-upright-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/ez-bar-upright-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "283",
+      "slug": "hammer-strength-iso-lateral-row",
+      "name": "Hammer Strength Iso-Lateral Row",
+      "aliases": [
+        "HS Iso-Lateral Row",
+        "Iso-Lateral Row Machine",
+        "Plate-Loaded Iso-Lateral Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Biceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A chest-supported plate-loaded row with independent arms, pulling horizontally into the lats and mid back.",
+      "instructions": [
+        "Load both weight horns and set the seat so the handles line up with your chest.",
+        "Sit with your chest firmly against the pad and your feet braced on the machine's raised foot supports.",
+        "Take a handle in each hand with your arms fully extended.",
+        "Draw your shoulder blades back and down to start the pull.",
+        "Row both handles toward your ribs until your elbows pass your torso.",
+        "Extend your arms slowly back to the stretched position and repeat."
+      ],
+      "video": "videos/hammer-strength-iso-lateral-row.mp4",
+      "image": "images/hammer-strength-iso-lateral-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hammer-strength-iso-lateral-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "609",
+      "slug": "hammer-strength-single-arm-iso-lateral-row",
+      "name": "Single-Arm Hammer Strength Iso-Lateral Row",
+      "aliases": [
+        "One-Arm Hammer Strength Iso-Lateral Row",
+        "Unilateral Iso-Lateral Machine Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "Train one side at a time on a chest-supported, plate-loaded row that targets the lats and mid-back with a guided pulling path.",
+      "instructions": [
+        "Load the machine, adjust the seat, and sit with your chest against the pad and both feet on the platforms.",
+        "Hold the moving handle with your working hand and the bent grip beside the chest pad with your other hand.",
+        "Extend the working arm forward, brace your trunk, and set your shoulders level without lifting your chest off the pad.",
+        "Pull the handle toward the side of your ribs by driving the working elbow back, keeping your torso and the other arm still.",
+        "Pause briefly with the handle in front of your torso, your wrist straight and your working shoulder down.",
+        "Return along the same path until the working arm is extended, finish the set, and repeat on the other side."
+      ],
+      "video": "videos/hammer-strength-single-arm-iso-lateral-row.mp4",
+      "image": "images/hammer-strength-single-arm-iso-lateral-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hammer-strength-single-arm-iso-lateral-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "285",
+      "slug": "hang-clean",
+      "name": "Hang Clean",
+      "aliases": [
+        "Hang Squat Clean",
+        "Full Hang Clean",
+        "Barbell Hang Clean"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Hamstrings",
+        "Back",
+        "Core",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "Explosive barbell pull from the hang that finishes with the bar racked across the front of the shoulders.",
+      "instructions": [
+        "Set your feet at hip to shoulder width and grip the bar just outside your thighs with a double overhand grip.",
+        "Stand tall with the bar against the front of the thighs, chest up and lats engaged.",
+        "Hold the bar at the front of the thighs with your arms straight and torso upright, ready to start the pull.",
+        "Bend the hips and knees to lower the bar to around knee level, then drive the floor away and extend the knees and hips violently, keeping the bar close to your body.",
+        "Shrug the traps and pull your elbows up and around the bar as you drop under it.",
+        "Catch the bar racked on the front of the shoulders in a deep squat, stand up, then lower it back to the hang."
+      ],
+      "video": "videos/hang-clean.mp4",
+      "image": "images/hang-clean.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hang-clean",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "286",
+      "slug": "hang-power-clean",
+      "name": "Hang Power Clean",
+      "aliases": [
+        "Power Clean from the Hang",
+        "Hang Clean Power",
+        "HPC"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Shoulders",
+        "Core",
+        "Calves",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "Hang clean caught in a partial squat, so the bar is racked on the shoulders without dropping to parallel.",
+      "instructions": [
+        "Take a clean grip just outside your thighs and stand tall with the bar against the front of the legs.",
+        "Brace your trunk and pull your shoulder blades back so the lats hold the bar close.",
+        "Hinge slightly at the hips with a soft knee bend and a neutral back, sliding the bar down to mid-thigh close to your legs.",
+        "Drive through the whole foot and extend the knees and hips explosively into the bar.",
+        "Shrug and pull your elbows up and out, then whip them around the bar as you drop into a quarter squat.",
+        "Stand out of the partial catch with the bar racked, then return it to the hang under control."
+      ],
+      "video": "videos/hang-power-clean.mp4",
+      "image": "images/hang-power-clean.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hang-power-clean",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "287",
+      "slug": "hang-snatch",
+      "name": "Hang Snatch",
+      "aliases": [
+        "Snatch from the Hang",
+        "Hang Power Snatch",
+        "Barbell Hang Power Snatch"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Hamstrings",
+        "Back",
+        "Core",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.6,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "Wide-grip barbell snatch started from the hang and received overhead in one continuous pull.",
+      "instructions": [
+        "Take a wide snatch grip so the bar sits in the hip crease when you stand tall.",
+        "Stand up with the bar, brace your trunk hard and set your shoulders over the bar.",
+        "Hinge at the hips and lower the bar under control to your chosen hang position above the knees.",
+        "Drive through the whole foot and extend the hips and knees violently, keeping the bar against the legs.",
+        "Shrug, pull your elbows high and outside, and pull yourself down under the bar.",
+        "Receive the bar overhead with locked elbows, stand up, then return it to the hang."
+      ],
+      "video": "videos/hang-snatch.mp4",
+      "image": "images/hang-snatch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hang-snatch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "152",
+      "slug": "inverted-row",
+      "name": "Inverted Row",
+      "aliases": [
+        "Inverted Rows",
+        "Fixed-Bar Inverted Row",
+        "Bar Inverted Row"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.08,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A bodyweight horizontal row pulled from under a fixed bar: the foundational pull for any back or pull-day program.",
+      "instructions": [
+        "Set a barbell in a squat rack at about hip height.",
+        "Lie on your back under the bar and grip it with hands slightly wider than shoulder-width, palms facing forward.",
+        "Walk your feet out and lift your hips so your body forms a straight line from your heels to your head.",
+        "Pull your chest up to the bar by driving your elbows down and back, keeping your core braced.",
+        "Touch the bar with your chest and hold for a count, squeezing your shoulder blades together at the top.",
+        "Lower yourself slowly back to a full-arm hang over 2 to 3 seconds, then start the next rep."
+      ],
+      "video": "videos/inverted-row.mp4",
+      "image": "images/inverted-row.webp",
+      "legacyIds": [
+        "0499"
+      ],
+      "url": "https://movekit.com/exercises/inverted-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "170",
+      "slug": "kettlebell-shrug",
+      "name": "Kettlebell Shrug",
+      "aliases": [
+        "KB Shrug",
+        "Standing Kettlebell Shrug",
+        "Kettlebell Trap Shrug",
+        "Double Kettlebell Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.27,
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing shrug with two kettlebells that isolates the upper traps through a clean vertical lift.",
+      "instructions": [
+        "Stand tall with feet hip-width apart and a kettlebell in each hand hanging at your sides.",
+        "Pull your shoulder blades back and down to set a tall, neutral starting position.",
+        "Lift both shoulders straight up toward your ears without bending the elbows.",
+        "Pause briefly at the top with the traps fully contracted, keeping the chin neutral.",
+        "Lower the kettlebells slowly back to the start by letting the shoulders drop under control.",
+        "Repeat for the full set, keeping the lift purely vertical without rolling the shoulders."
+      ],
+      "video": "videos/kettlebell-shrug.mp4",
+      "image": "images/kettlebell-shrug.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-shrug",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "327",
+      "slug": "pendlay-row",
+      "name": "Pendlay Row",
+      "aliases": [
+        "Dead-Stop Barbell Row",
+        "Explosive Barbell Row",
+        "Pendlay-Style Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Core",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A barbell row reset on the floor each rep, pulled explosively from a dead stop to the abdomen.",
+      "instructions": [
+        "Set a loaded barbell on the floor directly in front of your shins.",
+        "Bend forward at the hips until your back is almost level above the bar.",
+        "Take a double overhand grip just outside your knees.",
+        "Brace your abdominals and set your shoulder blades before pulling.",
+        "Pull the bar explosively to your belly button, driving your elbows back.",
+        "Return the bar to the floor, let it settle, then start the next rep."
+      ],
+      "video": "videos/pendlay-row.mp4",
+      "image": "images/pendlay-row.webp",
+      "legacyIds": [
+        "3017"
+      ],
+      "url": "https://movekit.com/exercises/pendlay-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "802",
+      "slug": "prone-i-raises",
+      "name": "Prone I Raises",
+      "aliases": [
+        "Prone I Raise",
+        "Floor Prone I Lift",
+        "Lying Prone I Raise"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.07,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A face-down arm raise: lift both straight arms overhead a few inches off the floor to train the upper back and shoulders.",
+      "instructions": [
+        "Lie face down on the floor or a mat with your legs straight and together and your forehead resting down.",
+        "Reach both arms overhead in line with your body, with straight elbows and palms facing each other.",
+        "Draw your shoulder blades back and slightly down while your chest and hips stay on the floor.",
+        "Raise both arms a few inches off the floor, keeping the elbows straight, and pause briefly at the top.",
+        "Keep your head, chest and hips still and keep breathing while the arms are lifted.",
+        "Lower your arms slowly back to the floor, then reset before the next repetition."
+      ],
+      "video": "videos/prone-i-raises.mp4",
+      "image": "images/prone-i-raises.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/prone-i-raises",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "803",
+      "slug": "prone-swimmers",
+      "name": "Prone Swimmers",
+      "aliases": [
+        "Prone Swimmer",
+        "Floor Swimmer",
+        "Prone Arm Swimmers"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius",
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.33,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Prone Swimmers is a floor exercise where you lie face down and sweep both arms in wide arcs from overhead to the hips.",
+      "instructions": [
+        "Start by lying on your stomach, either on a mat or directly on the ground, keeping both legs extended and slightly apart, with your forehead pointing down toward the surface.",
+        "Reach both arms straight overhead along the floor with your palms down, about shoulder-width apart.",
+        "Sweep both arms down and out in wide arcs, pulling the shoulder blades down your back, until the hands reach the sides of your hips, bending the elbows and turning the palms up as the hands approach the hips.",
+        "Once both hands are near your hips, reverse the direction of the movement.",
+        "Return both arms overhead together, straightening the elbows and turning the palms down, in a smooth, controlled motion while your legs and torso stay still.",
+        "Finish with both arms reaching overhead on the floor, then rest your head down before the next set."
+      ],
+      "video": "videos/prone-swimmers.mp4",
+      "image": "images/prone-swimmers.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/prone-swimmers",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "824",
+      "slug": "prone-w-hold",
+      "name": "Prone W Hold (retraction + external rotation)",
+      "aliases": [
+        "Prone Scapular W Hold",
+        "Face-Down W Raise Hold",
+        "Prone External Rotation W Hold"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A floor-based hold that lifts both arms off the ground to train the shoulder blade retractors and rear shoulder muscles.",
+      "instructions": [
+        "Lie face down on the floor with your legs straight and apart and your toes resting on the ground.",
+        "Rest both arms on the floor beside your head with the elbows bent, and keep your face toward the floor so your neck stays in line with your upper back.",
+        "Brace your abdominals, then draw your shoulder blades back and down before you move your arms.",
+        "Slowly lift both arms off the floor and open them out to the sides, keeping the elbows bent and turning the arms outward as they rise.",
+        "Hold the raised position for 5 to 10 seconds with your shoulder blades squeezed and your legs and torso resting on the floor.",
+        "Lower your arms slowly to the starting position beside your head, relax, and repeat for 2 to 4 repetitions."
+      ],
+      "video": "videos/prone-w-hold.mp4",
+      "image": "images/prone-w-hold.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/prone-w-hold",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "804",
+      "slug": "prone-w-raises",
+      "name": "Prone W Raises",
+      "aliases": [
+        "Prone W Raise",
+        "Floor Prone W Lift",
+        "Lying Prone W Raise"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Shoulders",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.33,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A face-down bodyweight raise that lifts the bent arms in a W to train the mid back and rear shoulders.",
+      "instructions": [
+        "Lie face down on the floor with your legs straight and together, toes on the floor, and your forehead resting down so your neck stays long.",
+        "Extend both arms outward at your sides so they form a W shape, bending the elbows and keeping the palms facing down toward the ground at a low height.",
+        "Draw your shoulder blades back and down while your chest and hips stay on the floor.",
+        "Lift both arms together, keeping your elbows bent so your arms stay in a W.",
+        "Pause briefly at the top with your shoulder blades squeezed, keeping your shoulders away from your ears and your head and chest down.",
+        "Lower both arms slowly with your elbows still bent, then reset your shoulder blades for the next repetition."
+      ],
+      "video": "videos/prone-w-raises.mp4",
+      "image": "images/prone-w-raises.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/prone-w-raises",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "512",
+      "slug": "prone-y-t-raises",
+      "name": "Prone Y-T Raises",
+      "aliases": [
+        "Prone YT Raise",
+        "YT Raise",
+        "Scapular Y-T Raise"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 11.2,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A floor scapular series that lifts both arms into a Y, then a T, to train the lower traps and rear delts.",
+      "instructions": [
+        "Lie face down with the legs long and the forehead toward the floor.",
+        "Brace the trunk so the lower back stays quiet.",
+        "Reach both arms overhead at about 45 degrees to form a Y, thumbs up.",
+        "Lift the arms a few inches by drawing the shoulder blades down and back, then lower.",
+        "Move the arms out to the sides to form a T, thumbs still up, and lift again.",
+        "Lower with control and keep cycling Y and T without shrugging the ears."
+      ],
+      "video": "videos/prone-y-t-raises.mp4",
+      "image": "images/prone-y-t-raises.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/prone-y-t-raises",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "805",
+      "slug": "reverse-snow-angel",
+      "name": "Reverse Snow Angel",
+      "aliases": [
+        "Prone Snow Angel",
+        "Lying Reverse Snow Angel",
+        "Floor Reverse Snow Angel"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.5,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Lie face down and sweep both arms in a wide arc from your hips to overhead to train the upper back and shoulder blade control.",
+      "instructions": [
+        "Lie face down on the floor with your legs straight and slightly apart, and your hands beside your thighs with the fingertips pointing toward your feet.",
+        "Squeeze your shoulder blades together, then lift your arms, head and chest slightly off the floor, with your eyes on the floor.",
+        "Sweep both arms out to the sides in a wide arc, keeping them long and the elbows nearly straight.",
+        "Continue the arc until your arms reach overhead and extend forward beyond your head.",
+        "Reverse the arc with control, sweeping your arms back out to the sides while your shoulder blades stay squeezed.",
+        "Finish with your hands beside your thighs, then start the next repetition or lower your chest to rest."
+      ],
+      "video": "videos/reverse-snow-angel.mp4",
+      "image": "images/reverse-snow-angel.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/reverse-snow-angel",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "345",
+      "slug": "seal-row",
+      "name": "Seal Row",
+      "aliases": [
+        "Chest-Supported Barbell Row",
+        "Prone Barbell Row",
+        "Bench Seal Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.47,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Strict barbell row performed face down on a raised bench so the hips and lower back stay out of the lift.",
+      "instructions": [
+        "Raise a flat bench on blocks or plates until a loaded bar clears the floor at arm's length.",
+        "Lie face down with your chest on the pad and your head past the end of the bench.",
+        "Take an overhand grip a little wider than your shoulders and hang the bar with straight arms.",
+        "Pull your shoulder blades together and drive your elbows up until the bar reaches the bench.",
+        "Hold the top for a beat without lifting your chest away from the pad.",
+        "Lower the bar under control to full arm extension and repeat."
+      ],
+      "video": "videos/seal-row.mp4",
+      "image": "images/seal-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seal-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "523",
+      "slug": "seated-shoulder-rolls-scapular-retraction",
+      "name": "Seated Scapular Retraction",
+      "aliases": [
+        "Scapular Retraction",
+        "Scapular Squeeze"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.04,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A seated scapular squeeze that draws the shoulder blades together without shrugging the shoulders toward the ears.",
+      "instructions": [
+        "Sit tall with the chest facing away from the camera, feet planted, and the elbows bent near the sides.",
+        "Let the shoulders start level and relaxed, not shrugged toward the ears.",
+        "Draw both shoulder blades back and slightly down toward the spine.",
+        "Hold the retracted position briefly without rocking the trunk.",
+        "Release along the same path to the opening pose.",
+        "Repeat the squeeze, keeping the neck long and the elbows at the same angle."
+      ],
+      "video": "videos/seated-shoulder-rolls-scapular-retraction.mp4",
+      "image": "images/seated-shoulder-rolls-scapular-retraction.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-shoulder-rolls-scapular-retraction",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "369",
+      "slug": "smith-machine-bent-over-row",
+      "name": "Smith Machine Bent-Over Row",
+      "aliases": [
+        "Smith Bent-Over Row",
+        "Smith Machine Row",
+        "Guided Bent-Over Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Bent-over row on a Smith machine, where the fixed bar path holds the line while you row to the torso.",
+      "instructions": [
+        "Set the Smith machine bar to the lowest catch height and load it.",
+        "Face the bar and take an overhand grip a little wider than your shoulders.",
+        "Unlock the bar, push your hips back with soft knees, and set a flat back.",
+        "Let the bar hang just below your knees, then pull it up to your lower ribs.",
+        "Squeeze your shoulder blades together at the top and keep the torso still.",
+        "Lower the bar along the rails to straight arms and repeat."
+      ],
+      "video": "videos/smith-machine-bent-over-row.mp4",
+      "image": "images/smith-machine-bent-over-row.webp",
+      "legacyIds": [
+        "1359"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-bent-over-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "771",
+      "slug": "smith-machine-haney-row",
+      "name": "Smith Machine Haney Row",
+      "aliases": [
+        "Smith Haney Row",
+        "Behind-the-Back Smith Machine Row",
+        "Smith Machine Rear-Delt Row"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Back",
+        "Biceps",
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.2,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Stand inside a Smith machine with the bar behind you and row it up toward your lower back to work the traps and rear shoulders.",
+      "instructions": [
+        "Set the Smith bar at about hip height, then step into the frame with your back to the bar and your feet roughly shoulder width apart.",
+        "Reach back, take the bar with both hands just outside your hips, and rotate it to unhook it from the catches.",
+        "Stand tall with a soft bend in the knees, chest up and core braced, so the bar hangs behind your glutes at arm's length.",
+        "Drive your elbows up and back while leaning the torso slightly forward, and raise the bar toward your lower back.",
+        "Squeeze your shoulder blades together at the top and hold for a moment, keeping the rest of your body still.",
+        "Lower the bar under control until your arms are straight and your torso is upright again, then repeat, and rotate the bar to hook it when you finish."
+      ],
+      "video": "videos/smith-machine-haney-row.mp4",
+      "image": "images/smith-machine-haney-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/smith-machine-haney-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "202",
+      "slug": "smith-machine-standing-shrugs",
+      "name": "Smith Machine Standing Shrugs",
+      "aliases": [
+        "Smith Machine Shrugs",
+        "Smith Shrug",
+        "Guided Barbell Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing barbell shrug on the Smith machine that isolates the upper traps: the guided way to load shrugs heavy and safe.",
+      "instructions": [
+        "Set the Smith bar to about mid-thigh height and stand facing the bar with feet shoulder-width apart.",
+        "Grip the bar slightly wider than shoulder width with palms facing the body.",
+        "Unrack the bar by rotating the wrists and stand tall with arms hanging fully extended.",
+        "Brace your core and shrug your shoulders straight up toward your ears as high as you can.",
+        "Pause briefly at the top, squeezing the upper traps for a full beat without rolling the shoulders.",
+        "Lower the bar slowly over 2 to 3 seconds back to the start position before the next rep."
+      ],
+      "video": "videos/smith-machine-standing-shrugs.mp4",
+      "image": "images/smith-machine-standing-shrugs.webp",
+      "legacyIds": [
+        "0767"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-standing-shrugs",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "375",
+      "slug": "snatch-grip-high-pull",
+      "name": "Snatch-Grip High Pull",
+      "aliases": [
+        "High Pull",
+        "Snatch High Pull",
+        "Wide-Grip High Pull"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Quadriceps",
+        "Back"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "Wide-grip barbell pull that finishes with an aggressive shrug and the elbows driving up and out.",
+      "instructions": [
+        "Take a wide snatch grip on the bar and set your feet at shoulder width with the toes turned out slightly.",
+        "Stand tall, brace your trunk and pull your shoulders back so the lats hold the bar close.",
+        "Push the hips back and bend the knees slightly, lowering the bar along the thighs to around knee height before driving upward through the power position.",
+        "Drive through the whole foot and extend the knees and hips explosively.",
+        "Shrug and drive your elbows up and out as the bar rises. On the highest pull shown, your hands rise above your elbows.",
+        "Let the bar settle back down the thighs under control and reset for the next rep."
+      ],
+      "video": "videos/snatch-grip-high-pull.mp4",
+      "image": "images/snatch-grip-high-pull.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/snatch-grip-high-pull",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "376",
+      "slug": "snatch-pull",
+      "name": "Snatch Pull",
+      "aliases": [
+        "Snatch Pulls",
+        "Barbell Snatch Pull",
+        "Oly Snatch Pull"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Back",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "Wide-grip barbell pull trained heavy to build the extension and bar path of the snatch without a catch.",
+      "instructions": [
+        "Set a snatch-width grip with your heels about hip width and the bar over the balls of your feet.",
+        "Push your knees out inside your arms, put your shoulders over the bar and brace your trunk.",
+        "Push through the whole foot and hold your back angle until the bar passes the knees.",
+        "At mid-thigh open the hips violently and drive the legs vertically into the bar.",
+        "Finish with a hard shrug and pull the bar to upper-chest height, bending the elbows up and out and keeping the bar close to the body.",
+        "Lower the bar back down the same path under control and reset your position."
+      ],
+      "video": "videos/snatch-pull.mp4",
+      "image": "images/snatch-pull.webp",
+      "legacyIds": [
+        "0776"
+      ],
+      "url": "https://movekit.com/exercises/snatch-pull",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "629",
+      "slug": "standing-calf-raise-machine-shrug",
+      "name": "Shrug on a standing calf raise machine",
+      "aliases": [
+        "Standing Calf Machine Shrug",
+        "Shoulder Shrug on Calf Raise Machine"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Back"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing shrug on a calf raise machine: the shoulder pads carry the load, so the traps work without any grip.",
+      "instructions": [
+        "Select a weight you can lift with the shoulders alone and step onto the foot platform with your feet about hip-width apart.",
+        "Duck under the shoulder pads and stand tall so a pad rests on top of each shoulder, with your knees straight and your torso upright.",
+        "Let your arms hang straight down at your sides, hands relaxed and not gripping anything, and keep your head neutral.",
+        "Lift both shoulders straight up toward your ears, pressing into the pads, while your arms stay straight and your legs stay locked.",
+        "Hold the top position for about a second and squeeze the traps.",
+        "Lower your shoulders slowly until the pads settle back onto them, then repeat for the planned number of repetitions."
+      ],
+      "video": "videos/standing-calf-raise-machine-shrug.mp4",
+      "image": "images/standing-calf-raise-machine-shrug.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/standing-calf-raise-machine-shrug",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "652",
+      "slug": "suspension-inverted-row",
+      "name": "Suspension Inverted Row",
+      "aliases": [
+        "Suspension Strap Inverted Row",
+        "Suspension Supine Body Row",
+        "Suspended Inverted Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.9,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Suspension Inverted Row: lean back on straight legs and pull your chest toward the handles to train the lats and upper back.",
+      "instructions": [
+        "Anchor the suspension straps securely overhead and hold one handle in each hand.",
+        "Walk your feet toward the anchor point and lean back with your arms straight, your legs straight and your heels on the floor.",
+        "Keep your feet close together and brace your core so your head, hips and heels form one straight line, with your shoulders drawn back and down.",
+        "Pull your elbows back past your torso, close to your sides, until the handles reach the sides of your lower chest and your body rises toward upright.",
+        "Squeeze your shoulder blades together at the top while your chest stays lifted toward the handles.",
+        "Straighten your arms slowly to lower your body back to the starting angle, holding the same straight line, then repeat."
+      ],
+      "video": "videos/suspension-inverted-row.mp4",
+      "image": "images/suspension-inverted-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-inverted-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "657",
+      "slug": "suspension-power-pull",
+      "name": "Suspension Power Pull",
+      "aliases": [
+        "Suspension Strap Power Pull",
+        "Suspension Rotational Single-Arm Row",
+        "Suspended Power Pull"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Core",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Rotation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A standing single-arm suspension pull that combines a controlled lean back with a rotation and a reach from the free arm.",
+      "instructions": [
+        "Anchor the suspension straps to a secure point, shorten the strap, and hold one handle in the working hand with that elbow bent beside your ribs.",
+        "Stand with your feet together and the strap taut, lean back slightly, and reach the other arm diagonally up toward the anchor with the elbow straight.",
+        "Brace your core and lower your body back along a straight line, straightening the working arm toward the strap while your feet stay planted.",
+        "Rotate your chest open as you lean back and sweep the other arm out and down to the side, stopping with your body on a long diagonal and your legs still together.",
+        "Start the pull from the shoulder blade, draw the working elbow in toward your side, and pull your body back up while you turn your chest back toward the strap.",
+        "Sweep the other arm back overhead, finish upright with the handle near your ribs, and repeat before switching to the other side."
+      ],
+      "video": "videos/suspension-power-pull.mp4",
+      "image": "images/suspension-power-pull.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-power-pull",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "660",
+      "slug": "suspension-shoulder-scarecrow",
+      "name": "Suspension Shoulder Scarecrow",
+      "aliases": [
+        "Suspension Strap Scarecrow",
+        "Suspension External Rotation Row",
+        "Suspended Shoulder Scarecrow"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Biceps",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.8,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Suspension straps shoulder exercise that combines a wide-elbow row with external rotation, lifting the forearms vertical while leaning back on the straps.",
+      "instructions": [
+        "Stand facing the anchor with your feet together and hold one suspension handle in each hand with an overhand grip, palms down.",
+        "Walk your feet toward the anchor and lean back until your arms are straight and reaching toward it, keeping one straight line from heels to head with the straps taut.",
+        "Draw your elbows out and back to shoulder height until they bend to about 90 degrees, letting your body rise toward upright as you pull.",
+        "Keeping the elbows high and the bend fixed, turn your forearms up until they are vertical with your hands beside your head, finishing with your body close to upright.",
+        "Pause at the top with your shoulder blades squeezed together and your shoulders away from your ears, then turn the forearms back down until they point toward the anchor.",
+        "Straighten your arms slowly to lower back into the straight-arm lean with your heels planted, then begin the next repetition."
+      ],
+      "video": "videos/suspension-shoulder-scarecrow.mp4",
+      "image": "images/suspension-shoulder-scarecrow.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-shoulder-scarecrow",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "676",
+      "slug": "suspension-t-fly",
+      "name": "Suspension T Fly",
+      "aliases": [
+        "Suspension Strap T Fly",
+        "Suspension Rear Delt T-Fly",
+        "Suspended T Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.27,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Build rear-shoulder and upper-back strength with a controlled suspension-strap fly that opens both arms into a T.",
+      "instructions": [
+        "Adjust both suspension straps to a medium length, position yourself so you are looking toward the anchor point, and grip one handle in each hand with your palms turned inward toward one another.",
+        "Walk your feet forward and lean back with your arms extended in front of your shoulders, the straps taut, and your body straight from head to heels.",
+        "Brace your core, set your shoulders away from your ears, and allow your elbows to bend as your arms open.",
+        "Open both arms sideways in a wide arc, drawing your body upward until your upper arms form a T at shoulder height.",
+        "Squeeze your shoulder blades together briefly while keeping your shoulders down and your trunk aligned.",
+        "Bring the handles forward along the same wide path, lowering your body back into the lean with control while keeping tension on the straps."
+      ],
+      "video": "videos/suspension-t-fly.mp4",
+      "image": "images/suspension-t-fly.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-t-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "677",
+      "slug": "suspension-w-fly",
+      "name": "Suspension W Fly",
+      "aliases": [
+        "Suspension Strap W Fly",
+        "Suspension W-Raise",
+        "Suspended W Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Back"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.33,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing suspension straps pull where you open bent arms into a W to train the rear shoulders and upper back.",
+      "instructions": [
+        "Stand upright with your feet together and hold a handle in each hand, with the straps hanging from the anchor above you.",
+        "Bend both elbows and bring your hands up beside your head, with your elbows raised in front of you and close together.",
+        "Keep your torso tall and your head in line with your spine, and hold enough tension that the straps stay taut.",
+        "Open your arms out to the sides, driving the elbows apart and back until your arms form a W, with your upper arms sloping down from the shoulders and your forearms angled up and out.",
+        "Squeeze your shoulder blades together at the end of the opening, keeping the straps taut.",
+        "Bring the handles back in along the same path until your hands are beside your head again, controlling the return so the straps never go slack."
+      ],
+      "video": "videos/suspension-w-fly.mp4",
+      "image": "images/suspension-w-fly.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-w-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "554",
+      "slug": "trap-bar-carry",
+      "name": "Trap Bar Carry",
+      "aliases": [
+        "Hex Bar Carry",
+        "Hex Bar Walk",
+        "Trap Bar Farmer Walk"
+      ],
+      "primaryMuscles": [
+        "Forearms",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.42,
+      "met": 6.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A loaded walk inside a hexagonal trap bar, training grip, upper traps, and an upright trunk.",
+      "instructions": [
+        "Step inside a loaded trap bar with the feet about hip-width apart.",
+        "Hinge, grip both raised handles, brace the midsection, and stand tall.",
+        "Set the shoulders down and slightly back before the first step.",
+        "Walk forward with short, even steps, looking ahead rather than down.",
+        "Keep the frame from swinging and the ribs stacked over the pelvis.",
+        "Stop, hinge, and set the bar down under control when the set ends."
+      ],
+      "video": "videos/trap-bar-carry.mp4",
+      "image": "images/trap-bar-carry.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/trap-bar-carry",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "396",
+      "slug": "trap-bar-shrug",
+      "name": "Trap Bar Shrug",
+      "aliases": [
+        "Hex Bar Shrug",
+        "Trap Bar Shrugs",
+        "Neutral-Grip Trap Bar Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Neutral grip shrug with a trap bar, loading the upper trapezius through straight scapular elevation.",
+      "instructions": [
+        "Set the trap bar on rack safeties just below waist height and load it.",
+        "Step inside the frame and take the handles with a neutral grip.",
+        "Stand tall with a neutral spine and let the bar hang at arm's length.",
+        "Lift your shoulders straight up toward your ears with the elbows kept straight.",
+        "Hold the top for a beat and keep your head from pushing forward.",
+        "Lower the shoulders under control to a full hang and repeat."
+      ],
+      "video": "videos/trap-bar-shrug.mp4",
+      "image": "images/trap-bar-shrug.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/trap-bar-shrug",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "845",
+      "slug": "wall-angel-test",
+      "name": "Wall Angel Test",
+      "aliases": [
+        "Standing Wall Angels",
+        "Wall Angel Shoulder Mobility",
+        "Back-to-Wall Arm Slides"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.0,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A standing wall check of shoulder and upper-back mobility: slide both arms up from a W to overhead without losing contact.",
+      "instructions": [
+        "Stand with your feet about hip-width apart and your heels close to the base of the wall, then rest your buttocks, upper back and head against it.",
+        "Draw your belly button in, pull your ribs down and tuck your chin slightly so the back of your head touches the wall.",
+        "Bend your elbows and place your arms on the wall in a W: upper arms out to the sides near shoulder height, forearms vertical, elbows and the backs of your hands touching the wall.",
+        "Slide both arms up the wall at the same pace, keeping elbows and hands in contact, until your hands meet above your head.",
+        "Hold the top position briefly while your head, ribs and buttocks stay on the wall.",
+        "Slide your arms back down the same path to the W position and repeat."
+      ],
+      "video": "videos/wall-angel-test.mp4",
+      "image": "images/wall-angel-test.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wall-angel-test",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "407",
+      "slug": "wide-grip-seated-cable-row",
+      "name": "Wide-Grip Seated Cable Row",
+      "aliases": [
+        "Wide-Grip Cable Row",
+        "Wide Bar Seated Row",
+        "Wide-Grip Seated Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Biceps",
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Seated cable row taken on a wide bar, pulling to the upper abdomen with the elbows away from the ribs.",
+      "instructions": [
+        "Attach a wide bar to a seated row station and set the load.",
+        "Sit with your feet on the plate, knees slightly bent, and take an overhand grip outside shoulder width.",
+        "Sit tall, brace your abs and pull your shoulder blades down away from your ears.",
+        "Row the bar to your upper abdomen with the elbows traveling out and back.",
+        "Squeeze the shoulder blades together for a beat with the torso still.",
+        "Extend the arms slowly to a full stretch without rounding your back and repeat."
+      ],
+      "video": "videos/wide-grip-seated-cable-row.mp4",
+      "image": "images/wide-grip-seated-cable-row.webp",
+      "legacyIds": [
+        "0218"
+      ],
+      "url": "https://movekit.com/exercises/wide-grip-seated-cable-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

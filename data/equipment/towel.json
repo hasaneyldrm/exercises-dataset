@@ -1,0 +1,365 @@
+{
+  "equipment": "Towel",
+  "slug": "towel",
+  "count": 8,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "819",
+      "slug": "elbow-flexion-extension-range-of-motion",
+      "name": "Elbow Flexion / Extension Range of Motion",
+      "aliases": [
+        "Active Elbow ROM",
+        "Elbow Bending and Straightening ROM",
+        "Elbow Flexion and Extension Mobility"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Towel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A supine, towel-supported elbow bend and straighten that moves the working arm through its comfortable range with no load.",
+      "instructions": [
+        "Lie on your back on the floor with your knees bent and your feet flat, and rest the hand of your other arm on your stomach.",
+        "Fold a small towel and slide it under the upper arm of the working side, just above the elbow, with the arm resting along your side and the palm turned up.",
+        "Keeping the upper arm on the towel, bend the elbow and bring your hand up so the forearm points toward the ceiling.",
+        "Keep bending until your hand reaches your shoulder, without lifting the shoulder or the upper arm.",
+        "Straighten the elbow slowly, lowering your hand back toward the floor until the arm is as long as you can comfortably make it.",
+        "Let the arm settle at your side, then repeat the bend and straighten for your planned repetitions and switch to the other side if you need both."
+      ],
+      "video": "videos/elbow-flexion-extension-range-of-motion.mp4",
+      "image": "images/elbow-flexion-extension-range-of-motion.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/elbow-flexion-extension-range-of-motion",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "505",
+      "slug": "open-book-rotation",
+      "name": "Open Book Rotation",
+      "aliases": [
+        "Side-Lying Thoracic Rotation",
+        "Open Book Stretch",
+        "Open Book Rotation Stretch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Towel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A side-lying thoracic rotation that opens the top arm across the body while the stacked knees stay down.",
+      "instructions": [
+        "Lie on your side with hips and knees bent and a folded towel under your head.",
+        "Stack both arms in front of the chest at about shoulder height.",
+        "Keep the knees glued together so the pelvis stays on its side.",
+        "Sweep the top arm in a wide arc across the chest and open toward the floor behind you.",
+        "Keep the head resting on the towel as the chest turns up.",
+        "Return the top hand to the bottom hand and repeat, then switch sides."
+      ],
+      "video": "videos/open-book-rotation.mp4",
+      "image": "images/open-book-rotation.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/open-book-rotation",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "506",
+      "slug": "open-book-rotations",
+      "name": "Open Book Rotations",
+      "aliases": [
+        "Open Book Thoracic Rotation",
+        "Towel-Supported Open Book Rotation"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Towel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A floor-based side-lying open book, rotating the top arm while the head stays supported and stacked knees stay on the floor.",
+      "instructions": [
+        "Lie on your side on the floor with hips and knees bent and a folded towel under your head.",
+        "Reach both arms forward at chest height with the palms together.",
+        "Pin the stacked knees to the floor so the pelvis cannot roll.",
+        "Sweep the top arm in a wide arc toward the opposite side as the chest opens.",
+        "Keep your head resting on the folded towel as the top arm opens and returns.",
+        "Return the top hand to the bottom hand and repeat, then switch sides."
+      ],
+      "video": "videos/open-book-rotations.mp4",
+      "image": "images/open-book-rotations.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/open-book-rotations",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "630",
+      "slug": "timed-side-hop-test",
+      "name": "Timed Side Hop Test",
+      "aliases": [
+        "Lateral Side-Hop Test",
+        "Timed Lateral Hop Test"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Towel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.8,
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A single-leg hop test in which you jump sideways back and forth over two parallel floor markers for a set time, then compare the legs.",
+      "instructions": [
+        "Set two folded towels flat and parallel on the floor a short distance apart, and stand on the working leg just outside one of them, facing forward.",
+        "Bend the knee of the other leg so its foot stays lifted off the floor, and hold your elbows bent with your hands loose near hip height.",
+        "On the start signal, push off the working foot and hop sideways across both towels.",
+        "Land on the same foot just past the far towel with a slight bend in the knee and hip, keeping your chest facing forward and the other foot lifted.",
+        "Rebound straight back across both towels to land outside the first one, letting your arms move out to the sides for balance, and keep hopping side to side until time is up.",
+        "Come to a stop on the working leg, set the other foot down, rest, and repeat the test on the other side."
+      ],
+      "video": "videos/timed-side-hop-test.mp4",
+      "image": "images/timed-side-hop-test.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/timed-side-hop-test",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "552",
+      "slug": "towel-doorframe-row",
+      "name": "Towel Doorframe Row",
+      "aliases": [
+        "Doorway Row",
+        "Towel Row",
+        "Door Row",
+        "Towel Door Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Trapezius",
+        "Forearms"
+      ],
+      "equipment": [
+        "Towel",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing row on a towel looped over a door: lean back, then pull the chest toward the fists.",
+      "instructions": [
+        "Loop a strong towel over the top of a closed door and grip one tail in each hand.",
+        "Walk the feet to the door base and lean back until the arms are long and the body is one line.",
+        "Brace the trunk so the hips do not sag.",
+        "Pull the chest toward the fists by driving the elbows back and squeezing the shoulder blades.",
+        "Lower until the arms are straight without losing the lean.",
+        "Repeat, keeping the feet planted and the towel taut."
+      ],
+      "video": "videos/towel-doorframe-row.mp4",
+      "image": "images/towel-doorframe-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/towel-doorframe-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "696",
+      "slug": "towel-hang",
+      "name": "Towel Hang",
+      "aliases": [
+        "Double Towel Dead Hang",
+        "Two-Towel Pull-Up Bar Hang"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Towel",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.23,
+      "met": 3.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A straight-arm hang from a pull-up bar while gripping one towel in each hand, held for time to train grip and forearm endurance.",
+      "instructions": [
+        "Drape two towels over a pull-up bar about shoulder-width apart.",
+        "Stand under the bar between the towels and grip one towel in each hand, closing your fist around the fabric just below the bar.",
+        "Bend your knees and lift your feet off the floor so your weight hangs from the towels, keeping your legs together and your feet behind you.",
+        "Let your arms straighten fully overhead, with your torso upright, your head between your arms and your shoulders settled down.",
+        "Squeeze both towels hard and hold your body as still as you can while your arms stay straight.",
+        "Breathe evenly and keep the same straight-arm hang, without pulling up, until your target time is reached, then bring your feet back to stable floor or box support before releasing the towels."
+      ],
+      "video": "videos/towel-hang.mp4",
+      "image": "images/towel-hang.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/towel-hang",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "553",
+      "slug": "towel-isometric-curls",
+      "name": "Towel Isometric Curls",
+      "aliases": [
+        "Isometric Towel Curl",
+        "Towel Bicep Curl",
+        "Seated Towel Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Towel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A seated isometric biceps hold with a towel looped around one foot, both hands pulling against that foot without a curl rep.",
+      "instructions": [
+        "Sit tall with one knee bent and the other leg extended, and loop a long towel around the sole of the bent leg's foot.",
+        "Grip one towel end in each fist with the elbows bent about ninety degrees.",
+        "Brace the trunk and keep the upper arms close to the ribs.",
+        "Pull on the towel as if curling, while the looped foot resists the pull.",
+        "Hold the contraction without letting the elbows travel or the spine round.",
+        "Breathe steadily, then ease the pull and reset the grip before the next hold."
+      ],
+      "video": "videos/towel-isometric-curls.mp4",
+      "image": "images/towel-isometric-curls.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/towel-isometric-curls",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "393",
+      "slug": "towel-slide-leg-curl",
+      "name": "Towel Slide Leg Curl",
+      "aliases": [
+        "Towel Hamstring Curl",
+        "Supine Towel Leg Curl",
+        "Heel Slide Leg Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Towel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.04,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A supine bridge with the heels on towels, sliding them toward the hips and back out under hamstring control.",
+      "instructions": [
+        "Lie on your back with a folded towel under each heel on a smooth floor.",
+        "Bend your knees slightly and rest your arms on the floor beside you.",
+        "Press through your heels and lift your hips until your body forms a line.",
+        "Slide both heels in toward your glutes while keeping the hips high.",
+        "Push the heels back out slowly until the legs are almost straight.",
+        "Hold the hips up throughout and repeat for the prescribed reps."
+      ],
+      "video": "videos/towel-slide-leg-curl.mp4",
+      "image": "images/towel-slide-leg-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/towel-slide-leg-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

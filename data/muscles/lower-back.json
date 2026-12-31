@@ -1,0 +1,815 @@
+{
+  "muscle": "Lower Back",
+  "slug": "lower-back",
+  "count": 18,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "211",
+      "slug": "back-extension",
+      "name": "Back Extension",
+      "aliases": [
+        "Hyperextension",
+        "Bodyweight Back Extension",
+        "45-Degree Back Extension",
+        "45-Degree Hyperextension"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.07,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A supported hip hinge on a 45-degree bench that trains the spinal erectors, glutes and hamstrings with no added load.",
+      "instructions": [
+        "Set the hip pad of a 45-degree back extension bench just below your pelvis.",
+        "Step onto the platform and lock both ankles under the roller pad with your legs straight.",
+        "Cross your arms over your chest, brace your abdominals, and align your head, spine and hips.",
+        "Hinge at the hips and lower your torso until you feel the hamstrings lengthen.",
+        "Squeeze the glutes and extend the hips until your body forms a straight line.",
+        "Hold the top position briefly, lower under control, and repeat for the prescribed reps."
+      ],
+      "video": "videos/back-extension.mp4",
+      "image": "images/back-extension.webp",
+      "legacyIds": [
+        "0489"
+      ],
+      "url": "https://movekit.com/exercises/back-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "24",
+      "slug": "barbell-deadlift",
+      "name": "Barbell Deadlift",
+      "aliases": [
+        "Deadlift",
+        "Conventional Deadlift",
+        "BB Deadlift",
+        "Conventional Barbell Deadlift"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Trapezius",
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.53,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "The conventional pull from the floor: the gold-standard hinge that loads the back, glutes, and hamstrings heavier than any other lift.",
+      "instructions": [
+        "Stand with feet hip-width apart, the bar over mid-foot, and shins about an inch from the bar.",
+        "Hinge down and grip the bar just outside the knees with a flat back and chest tall.",
+        "Pull the slack out of the bar, brace your core, and take a big breath into your stomach.",
+        "Push the floor away with your legs while keeping the bar dragging close to your shins.",
+        "Stand fully tall by squeezing the glutes and locking out the hips and knees together.",
+        "Lower the bar by hinging at the hips first, then bending the knees once it passes them."
+      ],
+      "video": "videos/barbell-deadlift.mp4",
+      "image": "images/barbell-deadlift.webp",
+      "legacyIds": [
+        "0032"
+      ],
+      "url": "https://movekit.com/exercises/barbell-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "36",
+      "slug": "barbell-spinal-jefferson-curl",
+      "name": "Barbell Spinal Jefferson Curl",
+      "aliases": [
+        "Barbell Jefferson Curl",
+        "BB Spinal Jefferson Curl",
+        "Jefferson Curl with Barbell"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.0,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A slow loaded spinal flexion with a light barbell: a controlled mobility drill that strengthens the back through full forward bending.",
+      "instructions": [
+        "Stand on the floor holding a light barbell at the front of your hips with arms extended.",
+        "Tuck your chin to your chest and slowly start rolling the spine downward one segment at a time.",
+        "Continue rolling forward through the upper back, then the mid-back, then the lower back.",
+        "Allow the bar to drift down toward the feet with a soft bend in the knees, keeping the bar close to the body.",
+        "Pause briefly at the bottom in a deep forward fold with the spine fully rounded.",
+        "Reverse the motion by stacking up segment by segment from the lower back back to the head."
+      ],
+      "video": "videos/barbell-spinal-jefferson-curl.mp4",
+      "image": "images/barbell-spinal-jefferson-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-spinal-jefferson-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "228",
+      "slug": "bird-dog",
+      "name": "Bird Dog",
+      "aliases": [
+        "Bird Dogs",
+        "Quadruped Bird Dog",
+        "Bird Dog Reach and Tuck"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A quadruped core drill that extends one arm and the opposite leg while the trunk resists rotation and extension.",
+      "instructions": [
+        "Kneel on the floor and set each hand below its shoulder and each knee below its hip.",
+        "Brace your abdominals and set your spine flat with your neck in line with your back.",
+        "Reach one leg back and straighten the knee until the leg is roughly parallel to the floor.",
+        "At the same time reach the opposite arm forward to shoulder height, keeping the hips level.",
+        "Hold briefly while resisting any rotation through the pelvis.",
+        "Bend the working elbow beside your head and draw the opposite knee beneath your hip without touching down, then reach out again. Switch sides after the set."
+      ],
+      "video": "videos/bird-dog.mp4",
+      "image": "images/bird-dog.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bird-dog",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "55",
+      "slug": "bodyweight-spinal-jefferson-curl",
+      "name": "Bodyweight Spinal Jefferson Curl",
+      "aliases": [
+        "Bodyweight Jefferson Curl",
+        "Standing Roll-Down",
+        "Unweighted Jefferson Curl"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A slow, segmented forward fold that mobilizes the entire spine: the gymnastics-staple flexibility drill for stiff backs.",
+      "instructions": [
+        "Stand tall on a flat surface with feet hip-width apart and arms hanging in front of your thighs.",
+        "Tuck your chin to your chest and start rolling down slowly, one vertebra at a time.",
+        "Continue folding forward through the upper back, then mid-back, then lower back as you descend.",
+        "Let your arms hang relaxed in front of your shins and reach for the floor without straining.",
+        "Pause briefly at the bottom, feeling the stretch through the entire back of the body.",
+        "Reverse the motion by rolling back up segment by segment until you stand fully tall again."
+      ],
+      "video": "videos/bodyweight-spinal-jefferson-curl.mp4",
+      "image": "images/bodyweight-spinal-jefferson-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bodyweight-spinal-jefferson-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "580",
+      "slug": "cat-camel",
+      "name": "Cat-Camel",
+      "aliases": [
+        "Cat Cow",
+        "Cat-Cow Stretch",
+        "Cat Camel Stretch"
+      ],
+      "primaryMuscles": [
+        "Lower Back",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10.07,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A quadruped spinal mobility drill that moves from a gentle arch to a rounded back and returns to the arch.",
+      "instructions": [
+        "Kneel on the floor with your knees under your hips and your hands under your shoulders.",
+        "Start with a gentle arch through your low back and your head slightly lifted.",
+        "Exhale and round the whole spine toward the ceiling, tucking the pelvis and dropping the chin.",
+        "Hold the rounded position briefly while the arms stay straight and the hands stay planted.",
+        "Inhale and reverse: tilt the pelvis forward, let the belly drop, and lift the chest.",
+        "From the gentle arch, round your back again to repeat the cycle."
+      ],
+      "video": "videos/cat-camel.mp4",
+      "image": "images/cat-camel.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cat-camel",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "263",
+      "slug": "dumbbell-back-extension",
+      "name": "Dumbbell Back Extension",
+      "aliases": [
+        "Weighted Back Extension",
+        "DB Back Extension",
+        "45-Degree Dumbbell Back Extension",
+        "Loaded Hyperextension"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A loaded back extension on a 45-degree bench, holding a dumbbell in each hand below and in front of the torso to add resistance to the hip hinge.",
+      "instructions": [
+        "Set the hip pad of a 45-degree bench just below your pelvis and lock your ankles under the roller.",
+        "Take a dumbbell in each hand and hold them below and in front of your torso with your elbows bent.",
+        "Brace your abdominals and set your head, spine and hips in one straight line.",
+        "Hinge at the hips and lower your torso until you feel the hamstrings lengthen.",
+        "Drive the hips into the pad and extend until your body forms a straight line.",
+        "Pause at the top, lower under control, and repeat for the prescribed reps."
+      ],
+      "video": "videos/dumbbell-back-extension.mp4",
+      "image": "images/dumbbell-back-extension.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-back-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "134",
+      "slug": "dumbbell-spinal-jefferson-curl",
+      "name": "Dumbbell Spinal Jefferson Curl",
+      "aliases": [
+        "Dumbbell Jefferson Curl",
+        "DB Jefferson Curl",
+        "Jefferson Curl with Dumbbell",
+        "DB Spinal Jefferson Curl"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A standing rolldown holding a dumbbell in each hand: a slow, segmental spinal flexion drill used to build hamstring and lower-back mobility.",
+      "instructions": [
+        "Stand on the floor with feet hip-width apart and a light dumbbell held in each hand.",
+        "Stand tall, brace lightly, and tuck your chin toward your chest before starting the curl.",
+        "Begin rolling your spine down one segment at a time, starting from the top of the neck.",
+        "Continue rolling down through the upper back, mid-back, and lower back until the dumbbells reach ankle level.",
+        "Hold briefly at the bottom with your knees bent and the dumbbells hanging freely near your ankles, above the floor.",
+        "Roll back up the same way you came down, restacking the spine one segment at a time until standing tall."
+      ],
+      "video": "videos/dumbbell-spinal-jefferson-curl.mp4",
+      "image": "images/dumbbell-spinal-jefferson-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-spinal-jefferson-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "138",
+      "slug": "dumbbell-superman",
+      "name": "Dumbbell Superman",
+      "aliases": [
+        "Weighted Superman",
+        "Loaded Superman",
+        "DB Superman",
+        "Weighted Superman Extension"
+      ],
+      "primaryMuscles": [
+        "Lower Back",
+        "Glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Wall"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A loaded version of the floor superman, lifting the chest, arms, and legs together while holding a dumbbell in each hand to train the lower back.",
+      "instructions": [
+        "Lie face-down on the floor with your legs straight, your feet against the wall, and arms extended overhead holding a light dumbbell in each hand.",
+        "Keep your head slightly above the floor and gaze straight down to keep the neck in line.",
+        "Brace your core and squeeze your glutes before starting the lift.",
+        "Lift your chest, arms, and straight legs off the floor together, raising the dumbbells overhead as your feet slide up along the wall.",
+        "Hold the top position for one to two seconds, squeezing your lower back and glutes hard.",
+        "Lower your chest, arms, and legs back down to the floor under control with your feet returning to the base of the wall, then reset before the next rep."
+      ],
+      "video": "videos/dumbbell-superman.mp4",
+      "image": "images/dumbbell-superman.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-superman",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "172",
+      "slug": "kettlebell-spinal-jefferson-curl",
+      "name": "Kettlebell Spinal Jefferson Curl",
+      "aliases": [
+        "Kettlebell Jefferson Curl",
+        "KB Jefferson Curl",
+        "Jefferson Curl with Kettlebell"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A slow segmental spinal flexion with a light kettlebell that builds end-range loaded mobility through the back.",
+      "instructions": [
+        "Stand on the floor holding a light kettlebell with both hands in front of your thighs.",
+        "Tuck your chin to your chest and begin rolling your spine down one vertebra at a time.",
+        "Let the kettlebell travel down toward the floor as the spine flexes through its full range.",
+        "Reach the deepest comfortable stretch with knees mostly straight, not locked out.",
+        "Reverse the motion by stacking the spine back up from the lower back to the head.",
+        "Finish standing tall with the kettlebell in front of the thighs and reset before the next rep."
+      ],
+      "video": "videos/kettlebell-spinal-jefferson-curl.mp4",
+      "image": "images/kettlebell-spinal-jefferson-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-spinal-jefferson-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "178",
+      "slug": "machine-45-degree-back-extension",
+      "name": "Machine 45 Degree Back Extension",
+      "aliases": [
+        "Angled Back Extension Machine",
+        "45-Degree Back Extension Machine"
+      ],
+      "primaryMuscles": [
+        "Lower Back",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A 45 degree hyperextension that strengthens the lower back, glutes, and hamstrings through a clean hip hinge.",
+      "instructions": [
+        "Set the pad height so the top edge sits just below your hip crease and step onto the foot platform.",
+        "Plant your feet firmly on the foot platform and cross your arms over your chest.",
+        "Brace your core and hold a straight line from head to heels at the starting position.",
+        "Hinge forward at the hips, lowering your torso toward the floor with a flat back.",
+        "Stop when you feel a stretch in the hamstrings and your torso is roughly parallel to the floor.",
+        "Drive your hips into the pad and squeeze your glutes to return to the straight starting line."
+      ],
+      "video": "videos/machine-45-degree-back-extension.mp4",
+      "image": "images/machine-45-degree-back-extension.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-45-degree-back-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "502",
+      "slug": "machine-back-extension",
+      "name": "Machine Back Extension",
+      "aliases": [
+        "Selectorized Seated Back Extension",
+        "Seated Back Extension Machine",
+        "Selectorized Back Extension",
+        "Back Extension Machine"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.04,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated selectorized extension that presses the torso back into a roller pad to train the spinal erectors.",
+      "instructions": [
+        "Sit in the back-extension machine with both feet planted on the footplate.",
+        "Set the roller pad across the upper back at shoulder height and take the handles.",
+        "Start with a slight forward lean, hips heavy on the seat and ribs stacked.",
+        "Press backward into the pad by extending the spine until the torso is upright or just past.",
+        "Pause without cranking into a hard hyperextension at the top.",
+        "Return forward under control and repeat without bouncing the stack."
+      ],
+      "video": "videos/machine-back-extension.mp4",
+      "image": "images/machine-back-extension.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-back-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "621",
+      "slug": "prone-press-up-spinal-extension",
+      "name": "Spinal Extension Mobility (prone press-up)",
+      "aliases": [
+        "McKenzie Prone Press-Up",
+        "Prone Lumbar Extension Press-Up"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A prone press-up that lifts the chest with straight arms to move the lower back into extension while the hips stay down.",
+      "instructions": [
+        "Lie face down on a mat with your legs extended and together, your toes tucked under and your heels raised.",
+        "Bend your elbows and place both hands flat on the mat beside your chest, under your shoulders, with your head low.",
+        "Press through your palms and straighten your arms to lift your chest off the mat, letting your lower back arch.",
+        "Keep your hips, pelvis and thighs on the mat and your legs relaxed as you rise, and look forward without cranking your neck back.",
+        "Pause for one to two seconds at the top, with your arms extended only as far as your pelvis can stay down.",
+        "Bend your elbows to lower your chest slowly back to the mat, and settle into the starting position before the next repetition."
+      ],
+      "video": "videos/prone-press-up-spinal-extension.mp4",
+      "image": "images/prone-press-up-spinal-extension.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/prone-press-up-spinal-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "803",
+      "slug": "prone-swimmers",
+      "name": "Prone Swimmers",
+      "aliases": [
+        "Prone Swimmer",
+        "Floor Swimmer",
+        "Prone Arm Swimmers"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius",
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.33,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Prone Swimmers is a floor exercise where you lie face down and sweep both arms in wide arcs from overhead to the hips.",
+      "instructions": [
+        "Start by lying on your stomach, either on a mat or directly on the ground, keeping both legs extended and slightly apart, with your forehead pointing down toward the surface.",
+        "Reach both arms straight overhead along the floor with your palms down, about shoulder-width apart.",
+        "Sweep both arms down and out in wide arcs, pulling the shoulder blades down your back, until the hands reach the sides of your hips, bending the elbows and turning the palms up as the hands approach the hips.",
+        "Once both hands are near your hips, reverse the direction of the movement.",
+        "Return both arms overhead together, straightening the elbows and turning the palms down, in a smooth, controlled motion while your legs and torso stay still.",
+        "Finish with both arms reaching overhead on the floor, then rest your head down before the next set."
+      ],
+      "video": "videos/prone-swimmers.mp4",
+      "image": "images/prone-swimmers.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/prone-swimmers",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "759",
+      "slug": "seated-barbell-good-morning",
+      "name": "Seated Barbell Good Morning",
+      "aliases": [
+        "Seated Good Morning",
+        "Bench Barbell Good Morning",
+        "Seated BB Good Morning"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.03,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A barbell hip hinge done seated on a flat bench, with the bar on the upper back, that loads the lower back, glutes and hamstrings.",
+      "instructions": [
+        "Sit at the end of a flat bench with a barbell across your upper back and hold it with both hands outside your shoulders.",
+        "Place your feet on the floor with your legs apart and extended forward, knees slightly bent, both heels down and the forefeet raised.",
+        "Sit tall, lift your chest, brace your core and set your lower back in a slight arch before you move.",
+        "Hinge forward at the hips, keeping the bar on your upper back and your hips on the bench, and lower your torso only as far as you can keep your back extended.",
+        "Reverse the movement by extending your hips and raising your torso, holding the same back position all the way up.",
+        "Return to the upright seated position with your chest up, then reset your brace before the next repetition."
+      ],
+      "video": "videos/seated-barbell-good-morning.mp4",
+      "image": "images/seated-barbell-good-morning.webp",
+      "legacyIds": [
+        "0090"
+      ],
+      "url": "https://movekit.com/exercises/seated-barbell-good-morning",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "356",
+      "slug": "single-leg-back-extension",
+      "name": "Single-Leg Back Extension",
+      "aliases": [
+        "Single-Leg 45-Degree Back Extension",
+        "Single-Leg Roman Chair Back Extension",
+        "One-Leg Back Extension"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Lower Back"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A single-leg 45-degree back extension with one ankle braced under the roller. The working hip drives the lift while the spine stays neutral.",
+      "instructions": [
+        "Set the hip pad of a 45-degree back extension bench just below your pelvis.",
+        "Anchor one leg under the ankle roller with that foot flat on the platform, and rest the other leg unhooked on top of the ankle roller.",
+        "Hold your hands together in front of your chest, brace your abdominals, and line up your head, spine and hips.",
+        "Hinge at the hips and lower your torso until you feel the hamstrings of the working leg lengthen.",
+        "Drive the working hip into the pad and extend until your body forms a straight line.",
+        "Pause at the top, lower with the same tempo, then repeat and switch legs."
+      ],
+      "video": "videos/single-leg-back-extension.mp4",
+      "image": "images/single-leg-back-extension.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-leg-back-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "836",
+      "slug": "sit-and-reach-test",
+      "name": "Sit-and-Reach Test",
+      "aliases": [
+        "Seated Hamstring Reach Test",
+        "Floor Sit and Reach",
+        "Sit and Reach Flexibility Test"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.03,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A seated flexibility test: reach both hands toward your toes with straight legs to check hamstring and lower back range.",
+      "instructions": [
+        "Sit on the floor with both legs straight out in front of you, feet close together and toes pointing up.",
+        "Rest both hands on your shins or knees, keep your knees straight and your thighs on the floor.",
+        "Drop your chin slightly and reach both hands forward above your legs, folding from the hips and letting the spine round.",
+        "Reach toward your toes with both hands at the same level, moving slowly with no bouncing or jerking.",
+        "Hold the furthest point you can reach with straight knees for one to two seconds.",
+        "Roll back up slowly, bringing your hands back through the air to your shins, and return to the starting seated position."
+      ],
+      "video": "videos/sit-and-reach-test.mp4",
+      "image": "images/sit-and-reach-test.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/sit-and-reach-test",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "204",
+      "slug": "supermans",
+      "name": "Supermans",
+      "aliases": [
+        "Superman",
+        "Superman Raise",
+        "Superman Extension"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.67,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A prone bodyweight extension that strengthens the lower back, glutes, and rear chain: the floor-friendly low-back exercise.",
+      "instructions": [
+        "Lie face-down on a mat with your arms extended overhead and your legs straight behind you.",
+        "Brace your core and squeeze your glutes to set tension before lifting anything off the floor.",
+        "Lift your arms, chest, and legs off the floor at the same time.",
+        "Hold the top position for a full 1 to 2 seconds, squeezing the lower back and glutes tight.",
+        "Lower everything back to the floor slowly over 2 to 3 seconds, keeping the neck in line with the spine.",
+        "Repeat for 10 to 15 reps, prioritizing a smooth lift and squeeze over how high you go."
+      ],
+      "video": "videos/supermans.mp4",
+      "image": "images/supermans.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/supermans",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

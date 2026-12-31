@@ -1,0 +1,4720 @@
+{
+  "muscle": "Core",
+  "slug": "core",
+  "count": 106,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "1",
+      "slug": "abdominals-stretch-variation-four",
+      "name": "Abdominals Stretch Variation Four",
+      "aliases": [
+        "Stability Ball Ab Stretch",
+        "Stability Ball Abdominal Stretch",
+        "Ball Back Extension Stretch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Stability Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A stability-ball abdominal stretch that supports the spine through a controlled supine back extension.",
+      "instructions": [
+        "Sit just in front of a large stability ball with your feet planted about hip-width apart.",
+        "Lean back and position the ball beneath your lower-to-mid back while keeping your knees bent.",
+        "Let your upper back follow the curve of the ball as you extend the torso and open the front of the abdomen.",
+        "Keep both feet grounded and breathe slowly while the ball supports the extended position.",
+        "Use your core to bring the torso back toward neutral without rolling abruptly off the ball.",
+        "Reset the ball under your back before repeating each controlled extension."
+      ],
+      "video": "videos/abdominals-stretch-variation-four.mp4",
+      "image": "images/abdominals-stretch-variation-four.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/abdominals-stretch-variation-four",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "2",
+      "slug": "abdominals-stretch-variation-one",
+      "name": "Abdominals Stretch Variation One",
+      "aliases": [
+        "Cobra Pose",
+        "Cobra Stretch",
+        "Rising Cobra Stretch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A floor-based ab stretch that rises from forearm support into a cobra-style press-up to open the front of the core.",
+      "instructions": [
+        "Lie face down with your legs extended, forearms on the floor, elbows beneath the shoulders, and palms planted.",
+        "Press through your hands and begin lifting your chest as your elbows move away from the floor.",
+        "Continue straightening your arms into a comfortable cobra-style position while keeping your hips and thighs grounded.",
+        "Draw your shoulders down away from your ears and breathe slowly into the stretch across the abdomen.",
+        "Bend your elbows to lower with control until your forearms return to the floor.",
+        "Repeat through the same smooth forearm-to-extended-arm path without forcing the height."
+      ],
+      "video": "videos/abdominals-stretch-variation-one.mp4",
+      "image": "images/abdominals-stretch-variation-one.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/abdominals-stretch-variation-one",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "3",
+      "slug": "abdominals-stretch-variation-three",
+      "name": "Abdominals Stretch Variation Three",
+      "aliases": [
+        "Standing Oblique Stretch",
+        "Overhead Side Bend Stretch",
+        "Standing Lateral Spine Stretch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A standing one-arm overhead side bend that lengthens the obliques and opens the side of the core.",
+      "instructions": [
+        "Stand with your feet shoulder-width apart and reach one arm straight up overhead.",
+        "Bend your torso gently away from the raised arm as that arm reaches over the top of your head.",
+        "Keep both hips and your chest facing forward so the movement stays a side bend rather than a twist.",
+        "Hold the position for 15 to 30 seconds, breathing slowly and lengthening through the raised arm.",
+        "Return to upright with control and lower the arm before changing sides.",
+        "Repeat with the opposite arm overhead, increasing the lean gradually as the obliques warm up."
+      ],
+      "video": "videos/abdominals-stretch-variation-three.mp4",
+      "image": "images/abdominals-stretch-variation-three.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/abdominals-stretch-variation-three",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "4",
+      "slug": "abdominals-stretch-variation-two",
+      "name": "Abdominals Stretch Variation Two",
+      "aliases": [
+        "Standing Overhead Abdominal Stretch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A standing bilateral arm sweep to overhead that opens the front of the torso as you reach tall.",
+      "instructions": [
+        "Stand tall with your feet hip-width apart and both arms relaxed at your sides.",
+        "Sweep both arms outward to the sides and upward together until they reach overhead.",
+        "Clasp your hands above your head and keep your torso upright.",
+        "Reach both hands upward and breathe steadily while keeping your feet planted and hips controlled.",
+        "Release your hands as both arms sweep down to your sides.",
+        "Repeat the bilateral overhead sweep smoothly, using only a comfortable range."
+      ],
+      "video": "videos/abdominals-stretch-variation-two.mp4",
+      "image": "images/abdominals-stretch-variation-two.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/abdominals-stretch-variation-two",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "788",
+      "slug": "alternating-heel-touch",
+      "name": "Alternating Heel Touch",
+      "aliases": [
+        "Heel Touches",
+        "Side Heel Taps",
+        "Penguin Crunches"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.6,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A floor core exercise: lift your shoulders and reach each hand toward the same-side heel in turn, working the abs and obliques.",
+      "instructions": [
+        "Start by resting on your back on a mat or a padded surface, bending both knees and planting your soles on the ground with a gap roughly matching the width of your hips.",
+        "Rest your arms along your sides with the palms down and pull your belly button toward your spine to brace your core.",
+        "Lift your head and shoulders slightly off the floor, keep your chin gently tucked, and hold this height for the whole set.",
+        "Bend sideways through the working side and reach that hand toward the heel on the same side, using your obliques to drive the movement.",
+        "Return to the center without lowering your shoulders, then bend to the other side and reach for that heel.",
+        "Keep alternating at a steady pace, exhaling as you reach, then lower your head and shoulders to the floor when the set ends."
+      ],
+      "video": "videos/alternating-heel-touch.mp4",
+      "image": "images/alternating-heel-touch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/alternating-heel-touch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "16",
+      "slug": "band-wood-chopper",
+      "name": "Band Wood Chopper",
+      "aliases": [
+        "Banded Wood Chopper",
+        "Band Woodchopper",
+        "Resistance Band Wood Chop",
+        "Standing Band Chop"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.33,
+      "met": 4.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A horizontal band chop that trains rotational power through the obliques and the entire core for sport-ready strength.",
+      "instructions": [
+        "Anchor a band at shoulder height beside you and stand perpendicular to the anchor.",
+        "Grip the handle with both hands and step away until the band has tension across your body.",
+        "Pull the handle across your body away from the anchor at chest-to-shoulder height, rotating through the torso.",
+        "Keep both feet planted as you rotate through the trunk to load the obliques explosively.",
+        "Slowly return to the starting position over 2 to 3 seconds, fighting the band's pull the whole way.",
+        "Complete 8 to 12 reps per side, then switch the anchor and work the opposite direction."
+      ],
+      "video": "videos/band-wood-chopper.mp4",
+      "image": "images/band-wood-chopper.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-wood-chopper",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "224",
+      "slug": "battle-ropes",
+      "name": "Battle Ropes",
+      "aliases": [
+        "Battle Rope",
+        "Battling Ropes",
+        "Rope Waves"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Trapezius",
+        "Glutes",
+        "Quadriceps",
+        "Triceps"
+      ],
+      "equipment": [
+        "Battle Ropes"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.8,
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Anchored rope waves driven from an athletic stance, holding vigorous intensity while arms, trunk and hips all work.",
+      "instructions": [
+        "Anchor the rope at its midpoint and take one end in each hand.",
+        "Stand facing the anchor with feet hip to shoulder width and knees softly bent.",
+        "Hinge slightly at the hips, brace your trunk and let your arms hang ready.",
+        "Drive both hands up and down together to send continuous waves down the rope.",
+        "Keep the wave alive for the full work interval instead of pausing between reps.",
+        "Set the rope down and recover actively before the next interval starts."
+      ],
+      "video": "videos/battle-ropes.mp4",
+      "image": "images/battle-ropes.webp",
+      "legacyIds": [
+        "0128"
+      ],
+      "url": "https://movekit.com/exercises/battle-ropes",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "579",
+      "slug": "bear-crawl",
+      "name": "Bear Crawl",
+      "aliases": [
+        "Bear Crawls",
+        "Bear Walk",
+        "Bear Crawling"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Quadriceps",
+        "Glutes",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio",
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 10.04,
+      "met": 6.5,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A quadruped crawl with the knees hovering just off the floor, travelling by stepping opposite hand and opposite foot together.",
+      "instructions": [
+        "Start on all fours with the wrists under the shoulders and the knees under the hips.",
+        "Tuck the toes, brace the trunk, and lift both knees several inches off the floor.",
+        "Keep the back flat and the hips level with the shoulders.",
+        "Step the working hand and opposite foot forward together a short, even distance.",
+        "Step the other hand and its opposite foot forward next, keeping the knees hovering.",
+        "Continue the contralateral crawl for the desired distance or time, then reverse."
+      ],
+      "video": "videos/bear-crawl.mp4",
+      "image": "images/bear-crawl.webp",
+      "legacyIds": [
+        "3360"
+      ],
+      "url": "https://movekit.com/exercises/bear-crawl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "594",
+      "slug": "bench-dragon-flag",
+      "name": "Dragon Flag (bench-anchored)",
+      "aliases": [
+        "Bench-Anchored Dragon Flag",
+        "Flat Bench Dragon Flag"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Back"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.33,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Train advanced core control with a rigid-body raise and lowering cycle on a bench, using an overhead grip for support.",
+      "instructions": [
+        "Lie faceup along a flat bench with your head at one end and your legs straight.",
+        "Reach both arms behind your head and grip the bench edges beside your head with your elbows bent.",
+        "Brace your trunk, squeeze your glutes, and extend your legs together with your toes pointed.",
+        "Raise your body as one straight unit until your legs point vertically upward, supporting your weight through your upper back and shoulders.",
+        "Lower your body toward the bench without bending your hips or knees, bringing your hips back onto the pad while keeping your extended legs elevated.",
+        "Pull against the bench and raise your body back to vertical along the same path, keeping your legs together before starting the next repetition."
+      ],
+      "video": "videos/bench-dragon-flag.mp4",
+      "image": "images/bench-dragon-flag.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bench-dragon-flag",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "718",
+      "slug": "bent-over-broomstick-twist",
+      "name": "Bent Over Broomstick Twist",
+      "aliases": [
+        "Bent-Over Stick Twist",
+        "Bent-Over Dowel Twist",
+        "Hinged Broomstick Rotation"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Dowel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.5,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A hip-hinged trunk rotation with a stick across the shoulders that trains the obliques to turn while the torso stays folded forward.",
+      "instructions": [
+        "Stand with your feet about shoulder-width apart and your knees slightly bent, and rest a broomstick across the back of your shoulders.",
+        "Hold the stick with a hand on each side of your body and hinge forward at the hips so your torso tips well ahead of vertical with your back long.",
+        "Brace your abs, then rotate your ribcage to one side so the stick tilts, one end rising and the other dropping toward the floor.",
+        "Keep your hips facing the same way and your hinge angle unchanged while you turn, then pause briefly at the end of the rotation.",
+        "Turn back through the center until the stick is level across your shoulders again, then rotate to the other side in the same way.",
+        "Alternate sides under control, and after your last repetition come back to center and stand up out of the hinge."
+      ],
+      "video": "videos/bent-over-broomstick-twist.mp4",
+      "image": "images/bent-over-broomstick-twist.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bent-over-broomstick-twist",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "438",
+      "slug": "bicycle-crunches",
+      "name": "Bicycle Crunches",
+      "aliases": [
+        "Bicycle Crunch",
+        "Bicycle Twisting Crunch",
+        "Elbow-to-Knee Crunch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core",
+        "Rotation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.0,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A floor core drill that brings each elbow toward the opposite knee as one leg extends, with a tabletop reset between sides.",
+      "instructions": [
+        "Lie face up with both hands behind the head.",
+        "Keep the lower back on the floor and lift the head and upper shoulders only slightly.",
+        "Brace your abs before you rotate.",
+        "Rotate the trunk and draw one knee in as the opposite elbow comes toward that knee.",
+        "Extend the other leg long as you twist.",
+        "Return to tabletop with your hips and knees bent about 90 degrees before switching sides, and keep your hands light on your head."
+      ],
+      "video": "videos/bicycle-crunches.mp4",
+      "image": "images/bicycle-crunches.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bicycle-crunches",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "228",
+      "slug": "bird-dog",
+      "name": "Bird Dog",
+      "aliases": [
+        "Bird Dogs",
+        "Quadruped Bird Dog",
+        "Bird Dog Reach and Tuck"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A quadruped core drill that extends one arm and the opposite leg while the trunk resists rotation and extension.",
+      "instructions": [
+        "Kneel on the floor and set each hand below its shoulder and each knee below its hip.",
+        "Brace your abdominals and set your spine flat with your neck in line with your back.",
+        "Reach one leg back and straighten the knee until the leg is roughly parallel to the floor.",
+        "At the same time reach the opposite arm forward to shoulder height, keeping the hips level.",
+        "Hold briefly while resisting any rotation through the pelvis.",
+        "Bend the working elbow beside your head and draw the opposite knee beneath your hip without touching down, then reach out again. Switch sides after the set."
+      ],
+      "video": "videos/bird-dog.mp4",
+      "image": "images/bird-dog.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bird-dog",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "595",
+      "slug": "body-saw",
+      "name": "Body Saw",
+      "aliases": [
+        "Slider Body Saw",
+        "Forearm Plank Body Saw"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Slider"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.33,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Body Saw is a forearm plank exercise in which the feet slide backward and forward, challenging core bracing and shoulder stability.",
+      "instructions": [
+        "Place your toes on separate sliders and set your forearms on the floor with your elbows directly under your shoulders.",
+        "Extend your legs with your feet close together, point your hands forward, and align your head with your spine.",
+        "Brace your core and squeeze your glutes to form a straight line from your head to your heels.",
+        "Press through your forearms and keep your elbows planted as you slide your feet and body backward.",
+        "Stop when your shoulders are behind your elbows, or sooner if your hips sag or your lower back starts to arch.",
+        "Pull through your forearms to slide forward until your shoulders return over your elbows, then repeat."
+      ],
+      "video": "videos/body-saw.mp4",
+      "image": "images/body-saw.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/body-saw",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "54",
+      "slug": "bodyweight-russian-twist",
+      "name": "Bodyweight Russian Twist",
+      "aliases": [
+        "Seated Oblique Twist",
+        "Bodyweight Twist",
+        "No-Weight Russian Twist"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A seated rotational core exercise that twists side to side: the most recognizable oblique builder in any ab program.",
+      "instructions": [
+        "Sit on the floor with your knees bent and your feet flat on the ground in front of you.",
+        "Lean back slightly while keeping your chest lifted, and brace your core.",
+        "Lift your feet a few inches off the floor and balance on your sit bones with your shins sloping down toward your feet.",
+        "Hold your hands apart in front of your chest and rotate your torso to one side under control.",
+        "Keep your hands near your chest throughout the twist, feeling the oblique on that side contract.",
+        "Rotate smoothly to the other side, alternating for the prescribed reps without dropping the feet."
+      ],
+      "video": "videos/bodyweight-russian-twist.mp4",
+      "image": "images/bodyweight-russian-twist.webp",
+      "legacyIds": [
+        "0687"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-russian-twist",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "59",
+      "slug": "burpee",
+      "name": "Burpee",
+      "aliases": [
+        "Burpees",
+        "No-Jump Burpee",
+        "Squat Thrust Burpee"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.07,
+      "met": 8.0,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A bodyweight squat thrust into a push-up, followed by a rise onto the toes with an overhead reach.",
+      "instructions": [
+        "Stand tall with feet shoulder-width apart, arms relaxed at your sides, and core braced.",
+        "Bend at the hips and knees and place both palms on the floor ahead of your feet.",
+        "Send your feet back in quick succession and begin lowering into the push-up as they reach the rear position.",
+        "Lower your chest close to the floor, then push through both palms and begin drawing your knees back in.",
+        "Bring both feet forward under your hips and lift your hands from the floor.",
+        "Stand up, reach both arms overhead as you rise onto your toes, then lower your heels and reset."
+      ],
+      "video": "videos/burpee.mp4",
+      "image": "images/burpee.webp",
+      "legacyIds": [
+        "1160"
+      ],
+      "url": "https://movekit.com/exercises/burpee",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "444",
+      "slug": "cable-chop",
+      "name": "Cable Chop",
+      "aliases": [
+        "High Cable Chop",
+        "Diagonal Cable Chop",
+        "High-to-Low Cable Chop"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A standing diagonal cable pull across the body, with both hands sharing a handle and the obliques highlighted through the turn.",
+      "instructions": [
+        "Set the cable above shoulder height and stand sideways to the stack.",
+        "Hold one handle with both hands and take a comfortably wide stance.",
+        "Brace the trunk with the hands near the high-pulley side.",
+        "Turn smoothly while guiding the handle down across the body.",
+        "Finish near the opposite hip without pulling the shoulders upward.",
+        "Control the return to the high starting position before repeating."
+      ],
+      "video": "videos/cable-chop.mp4",
+      "image": "images/cable-chop.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-chop",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "446",
+      "slug": "cable-pallof-press",
+      "name": "Cable Pallof Press",
+      "aliases": [
+        "Standing Cable Anti-Rotation Press",
+        "Single-Handle Cable Pallof Press"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A standing anti-rotation drill: hold a chest-height cable side-on and press it out without letting the torso turn.",
+      "instructions": [
+        "Set a single handle on a cable pulley at mid-chest height.",
+        "Stand side-on to the stack, take the handle in both hands, and hold it at the center of the chest.",
+        "Step out until the cable is taut, with the feet about hip-width and the knees slightly bent.",
+        "Brace the trunk so the shoulders and hips face straight ahead.",
+        "Press the handle straight out until the elbows are extended, without letting the torso turn.",
+        "Pause, then bring the handle back to the chest under control, finish the set, and switch sides."
+      ],
+      "video": "videos/cable-pallof-press.mp4",
+      "image": "images/cable-pallof-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-pallof-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "77",
+      "slug": "cable-side-bend",
+      "name": "Cable Side Bend",
+      "aliases": [
+        "Standing Cable Side Bend",
+        "Cable Oblique Side Bend",
+        "Cable Lateral Flexion",
+        "Oblique Cable Side Bend"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A standing cable side bend that loads the obliques against constant tension for a stronger, more defined waist.",
+      "instructions": [
+        "Set the pulley to the lowest position and attach a single handle, then stand sideways to the cable stack.",
+        "Grip the handle with the hand closest to the stack and stand tall with feet hip-width apart.",
+        "Let your free hand hang beside your thigh and start upright with the handle held at your side.",
+        "Bend sideways away from the stack by contracting the obliques on the far side of your body.",
+        "Pause at the end of the bend with a hard oblique squeeze, keeping the hips square and chest tall.",
+        "Return slowly to the start over 2 seconds, then repeat for 12 to 15 reps before switching sides."
+      ],
+      "video": "videos/cable-side-bend.mp4",
+      "image": "images/cable-side-bend.webp",
+      "legacyIds": [
+        "0222"
+      ],
+      "url": "https://movekit.com/exercises/cable-side-bend",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "81",
+      "slug": "cable-standing-low-to-high-wood-chopper",
+      "name": "Cable Standing Low To High Wood Chopper",
+      "aliases": [
+        "Low-to-High Wood Chopper",
+        "Low-to-High Cable Chop",
+        "Reverse Wood Chopper",
+        "Low-to-High Cable Woodchopper"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.0,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A standing low-to-high cable chop that builds rotational power through the obliques and full midsection.",
+      "instructions": [
+        "Set the pulley to the lowest position and attach a single handle, then stand sideways to the cable stack.",
+        "Grip the handle with both hands and stand with feet shoulder-width apart, knees slightly bent.",
+        "Brace your core and start with the handle near the hip closest to the stack, arms extended.",
+        "Rotate your torso and pull the handle up and across your body to shoulder-to-head height on the opposite side.",
+        "Keep both feet planted as you rotate, finishing with arms extended diagonally at shoulder-to-head height.",
+        "Reverse the path slowly back to the starting position over 2 to 3 seconds, then repeat for 10 reps per side."
+      ],
+      "video": "videos/cable-standing-low-to-high-wood-chopper.mp4",
+      "image": "images/cable-standing-low-to-high-wood-chopper.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-standing-low-to-high-wood-chopper",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "84",
+      "slug": "cable-wood-chopper",
+      "name": "Cable Wood Chopper",
+      "aliases": [
+        "Standing Cable Wood Chopper",
+        "Chest-Height Cable Wood Chopper"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A chest-height cable rotation that trains the obliques to drive the handle across the body from a high anchor.",
+      "instructions": [
+        "Anchor the cable above shoulder height and grip the handle with both hands in front of your chest.",
+        "Step out into a wide, athletic stance with feet planted and your knees softly bent.",
+        "Brace your core, then pull the handle across your body at chest height, away from the machine.",
+        "Drive the rotation with your trunk, letting your back foot pivot naturally as your hips turn.",
+        "Pause for a beat at the end of the rotation with arms straight and core locked, feeling the obliques under load.",
+        "Return the handle slowly back to the start position at chest height toward the machine, then repeat for reps."
+      ],
+      "video": "videos/cable-wood-chopper.mp4",
+      "image": "images/cable-wood-chopper.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-wood-chopper",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "244",
+      "slug": "captains-chair-knee-raise",
+      "name": "Captain's Chair Knee Raise",
+      "aliases": [
+        "Chair Knee Raise",
+        "Vertical Knee Raise",
+        "VKR"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A supported hanging knee raise from a captain's chair station, lifting both knees forward to work the abdominals.",
+      "instructions": [
+        "Step into a captain's chair station and place your forearms on the pads with your back against the rest.",
+        "Grip the handles, let your legs hang straight down and take the weight off your feet.",
+        "Brace your abdominals and press your lower back lightly into the pad.",
+        "Raise both knees forward together, keeping your back supported against the pad.",
+        "Pause briefly at the top with both knees near hip height and your abdominals braced.",
+        "Lower the legs slowly back to a straight hang and repeat without swinging."
+      ],
+      "video": "videos/captains-chair-knee-raise.mp4",
+      "image": "images/captains-chair-knee-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/captains-chair-knee-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "580",
+      "slug": "cat-camel",
+      "name": "Cat-Camel",
+      "aliases": [
+        "Cat Cow",
+        "Cat-Cow Stretch",
+        "Cat Camel Stretch"
+      ],
+      "primaryMuscles": [
+        "Lower Back",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10.07,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A quadruped spinal mobility drill that moves from a gentle arch to a rounded back and returns to the arch.",
+      "instructions": [
+        "Kneel on the floor with your knees under your hips and your hands under your shoulders.",
+        "Start with a gentle arch through your low back and your head slightly lifted.",
+        "Exhale and round the whole spine toward the ceiling, tucking the pelvis and dropping the chin.",
+        "Hold the rounded position briefly while the arms stay straight and the hands stay planted.",
+        "Inhale and reverse: tilt the pelvis forward, let the belly drop, and lift the chest.",
+        "From the gentle arch, round your back again to repeat the cycle."
+      ],
+      "video": "videos/cat-camel.mp4",
+      "image": "images/cat-camel.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cat-camel",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "567",
+      "slug": "crunches",
+      "name": "Crunches",
+      "aliases": [
+        "Crunch",
+        "Flat Floor Crunch",
+        "Regular Crunch",
+        "Abdominal Crunch",
+        "Floor Crunch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A short-range supine trunk curl that lifts the shoulder blades while the lower back stays on the floor.",
+      "instructions": [
+        "Lie on your back with your knees bent and your feet flat, heels about a foot from your hips.",
+        "Place your hands behind your head with the elbows open.",
+        "Press the lower back gently into the floor and brace the abdominals.",
+        "Exhale and curl the rib cage toward the pelvis until the shoulder blades lift off the mat.",
+        "Pause with the lumbar spine still in contact with the floor.",
+        "Inhale and lower under control without dropping the head between reps."
+      ],
+      "video": "videos/crunches.mp4",
+      "image": "images/crunches.webp",
+      "legacyIds": [
+        "0274"
+      ],
+      "url": "https://movekit.com/exercises/crunches",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "255",
+      "slug": "dead-bug",
+      "name": "Dead Bug",
+      "aliases": [
+        "Dead Bugs",
+        "Supine Dead Bug",
+        "Unweighted Dead Bug"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.97,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A supine anti-extension core drill that lowers one arm and the opposite leg while the lower back stays pinned down.",
+      "instructions": [
+        "Lie on your back on a mat with your arms reaching straight toward the ceiling.",
+        "Lift your feet so your hips and knees are both bent to ninety degrees.",
+        "Press your lower back gently into the floor and brace your abdominals.",
+        "Exhale and lower one arm overhead while extending the opposite leg toward the floor.",
+        "Stop just short of the floor while the lower back stays flat, then inhale and return.",
+        "Repeat with the opposite arm and leg, alternating for the prescribed reps."
+      ],
+      "video": "videos/dead-bug.mp4",
+      "image": "images/dead-bug.webp",
+      "legacyIds": [
+        "0276"
+      ],
+      "url": "https://movekit.com/exercises/dead-bug",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "453",
+      "slug": "dead-bug-weighted",
+      "name": "Dead Bug (Weighted)",
+      "aliases": [
+        "Weighted Dead Bug",
+        "Dumbbell Dead Bug",
+        "Loaded Dead Bug",
+        "Dead Bug with Dumbbells"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 10.33,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A loaded dead bug that holds two dumbbells overhead while opposite limbs extend with the low back pinned.",
+      "instructions": [
+        "Lie on your back holding a light dumbbell in each hand, arms straight toward the ceiling.",
+        "Lift both feet so the hips and knees are bent to 90 degrees and the shins are level.",
+        "Press the lower back into the floor and brace the abdominals.",
+        "Exhale and lower one dumbbell overhead while extending the opposite leg toward the floor.",
+        "Stop just short of the floor while the lumbar spine stays flat, then return both limbs.",
+        "Repeat on the other diagonal, keeping both feet off the ground between reps."
+      ],
+      "video": "videos/dead-bug-weighted.mp4",
+      "image": "images/dead-bug-weighted.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dead-bug-weighted",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "258",
+      "slug": "decline-crunch",
+      "name": "Decline Crunch",
+      "aliases": [
+        "Decline Crunches",
+        "Decline Bench Crunch",
+        "Decline Ab Crunch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A partial-range trunk curl on a decline bench that lifts the back from the pad and loads the abdominals against gravity.",
+      "instructions": [
+        "Set a decline bench to a moderate angle and hook your feet under the roller pads.",
+        "Lie back with your knees bent and your lower back resting on the bench.",
+        "Lightly cradle the back of your head with both hands and avoid pulling on your neck.",
+        "Exhale and curl your shoulder blades off the bench by shortening the abdominals.",
+        "Stop at the top of the curl with your upper and lower back lifted from the pad, keeping your pelvis on the bench.",
+        "Inhale and lower slowly to the start without resting at the bottom."
+      ],
+      "video": "videos/decline-crunch.mp4",
+      "image": "images/decline-crunch.webp",
+      "legacyIds": [
+        "0277"
+      ],
+      "url": "https://movekit.com/exercises/decline-crunch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "260",
+      "slug": "decline-sit-up",
+      "name": "Decline Sit-Up",
+      "aliases": [
+        "Decline Bench Sit-Up",
+        "Decline Board Sit-Up",
+        "Angled Sit-Up"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.07,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A partial torso curl on a decline bench, raising the head and shoulders while keeping the pelvis supported.",
+      "instructions": [
+        "Set a decline bench and secure both feet under the padded roller.",
+        "Lie back with your knees bent and your hands resting against the sides and back of your head.",
+        "Tuck your chin lightly toward your chest to protect the neck.",
+        "Exhale and curl your torso up until your chest travels toward your thighs.",
+        "Pause briefly at the top with your abdominals tight.",
+        "Lower yourself back to the bench under control and repeat."
+      ],
+      "video": "videos/decline-sit-up.mp4",
+      "image": "images/decline-sit-up.webp",
+      "legacyIds": [
+        "0282"
+      ],
+      "url": "https://movekit.com/exercises/decline-sit-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "604",
+      "slug": "dip-bar-knee-raise",
+      "name": "Dip-Bar Knee Raise",
+      "aliases": [
+        "Parallel Bar Knee Raise",
+        "Parallel Dip Bar Knee Raise"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Build core and hip flexor control with dip-bar knee raises while straight-arm support engages your shoulders and triceps.",
+      "instructions": [
+        "Stand between the dip bars and grip one bar with each hand.",
+        "Lift into a support with straight arms, an upright torso, and your legs extended together.",
+        "Set your shoulders down and brace your abdomen before moving your legs.",
+        "Draw both knees toward your chest by bending your hips and knees, keeping your feet together and avoiding swing.",
+        "Pause briefly at the top with your torso upright and your arms still straight.",
+        "Lower under control by straightening your hips and knees until your legs return to the extended starting position."
+      ],
+      "video": "videos/dip-bar-knee-raise.mp4",
+      "image": "images/dip-bar-knee-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dip-bar-knee-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "457",
+      "slug": "dumbbell-decline-crunch-behind-head",
+      "name": "Dumbbell Decline Crunch (Behind Head)",
+      "aliases": [
+        "Weighted Decline Crunch",
+        "Decline Crunch with Dumbbell",
+        "Decline Bench Weighted Crunch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.04,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A short abdominal curl on a decline bench while both hands hold a dumbbell behind the head and the legs remain secured.",
+      "instructions": [
+        "Secure the legs under the decline bench rollers.",
+        "Support a manageable dumbbell with both hands behind the head.",
+        "Keep the pelvis settled on the pad and the neck aligned with the trunk.",
+        "Curl the upper back away from the bench by shortening the abdominal wall.",
+        "Pause within the small crunch range without sitting fully upright.",
+        "Lower under control while keeping the dumbbell steady."
+      ],
+      "video": "videos/dumbbell-decline-crunch-behind-head.mp4",
+      "image": "images/dumbbell-decline-crunch-behind-head.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-decline-crunch-behind-head",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "731",
+      "slug": "dumbbell-renegade-row",
+      "name": "Dumbbell Renegade Row",
+      "aliases": [
+        "Renegade Row",
+        "Plank Dumbbell Row",
+        "DB Renegade Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Biceps",
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull",
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.87,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A plank-position dumbbell row that trains the back and core together as you row one dumbbell at a time without twisting.",
+      "instructions": [
+        "Put two dumbbells on the floor, shoulder-width apart, and step back into a high plank with one hand gripping each handle.",
+        "Stack your hands under your shoulders with the arms straight and extend your legs behind you with the feet planted apart at about the width of the dumbbells.",
+        "Brace your core and squeeze your glutes so your head, hips and heels form one straight line, and hold the hips and shoulders level with the floor.",
+        "Press the planted hand into its dumbbell and row the other dumbbell toward your ribs, driving the elbow up and back close to your body.",
+        "Pause briefly with the elbow past your torso, then lower the dumbbell under control to the floor beneath your shoulder.",
+        "Reset the plank with both dumbbells on the floor, then row the other dumbbell the same way and alternate sides for the set."
+      ],
+      "video": "videos/dumbbell-renegade-row.mp4",
+      "image": "images/dumbbell-renegade-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-renegade-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "121",
+      "slug": "dumbbell-russian-twist",
+      "name": "Dumbbell Russian Twist",
+      "aliases": [
+        "Weighted Russian Twist",
+        "DB Russian Twist",
+        "Dumbbell Oblique Twist",
+        "Seated Dumbbell Russian Twist"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A seated rotational core exercise with a dumbbell: trains the obliques and abs through controlled twisting under load.",
+      "instructions": [
+        "Sit on the floor with the knees bent and hold a single dumbbell with both hands at the chest.",
+        "Lean the torso back to about a 45 degree angle and lift both feet a few inches off the floor.",
+        "Brace the core hard and stack the ribs over the hips, with the chest lifted and the back flat.",
+        "Rotate your torso to one side, keeping the dumbbell elevated in front of your chest.",
+        "Pause briefly at the side with the obliques engaged, then rotate to the other side under control.",
+        "Continue alternating side to side for the full set, keeping the feet lifted and the core braced."
+      ],
+      "video": "videos/dumbbell-russian-twist.mp4",
+      "image": "images/dumbbell-russian-twist.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-russian-twist",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "127",
+      "slug": "dumbbell-side-bend",
+      "name": "Dumbbell Side Bend",
+      "aliases": [
+        "Standing Dumbbell Side Bend",
+        "DB Side Bend",
+        "Oblique Side Bend with Dumbbell",
+        "Two-Dumbbell Side Bend"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A standing side bend with two dumbbells that trains the obliques against gravity, a simple, focused side-trunk lift.",
+      "instructions": [
+        "Stand tall with a dumbbell in each hand and your arms hanging down by your sides.",
+        "Set your feet shoulder-width apart with knees soft and core lightly braced.",
+        "Keep your chest up and gaze forward through the entire set.",
+        "Bend slowly to the working side, lowering that side's dumbbell along your thigh until you feel a stretch in the opposite-side obliques.",
+        "Pause briefly at the bottom of the bend without rotating the torso forward or back.",
+        "Pull yourself back up to a fully upright position by squeezing the opposite-side obliques, then repeat for reps before switching sides."
+      ],
+      "video": "videos/dumbbell-side-bend.mp4",
+      "image": "images/dumbbell-side-bend.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-side-bend",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "466",
+      "slug": "dumbbell-side-plank",
+      "name": "Dumbbell Side Plank",
+      "aliases": [
+        "Weighted Side Plank",
+        "Side Plank with Dumbbell",
+        "Loaded Side Plank",
+        "DB Side Plank"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Glutes"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.6,
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": true,
+      "description": "A straight-arm side plank with one dumbbell in the top hand, training the obliques to resist side bending under load.",
+      "instructions": [
+        "Set up on your side with your feet stacked and your bottom palm flat on the floor. Extend your supporting arm with your wrist under your shoulder.",
+        "Hold one dumbbell in your top hand in front of your torso. Brace your abs and glutes and lift your hips until your body forms a straight line.",
+        "Raise the dumbbell above your top shoulder and hold it there.",
+        "Keep the shoulders and hips stacked without rotating forward or back.",
+        "Hold the line, breathing steadily, without letting the hips drop.",
+        "Lower under control, switch sides, and repeat."
+      ],
+      "video": "videos/dumbbell-side-plank.mp4",
+      "image": "images/dumbbell-side-plank.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-side-plank",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "132",
+      "slug": "dumbbell-situp",
+      "name": "Dumbbell Situp",
+      "aliases": [
+        "Dumbbell Sit-Up",
+        "Weighted Sit-Up",
+        "Weighted Dumbbell Sit-Up",
+        "Sit-Up with Dumbbell"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.04,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A straight-leg situp with a dumbbell held above the body on extended arms, a simple way to add resistance to bodyweight ab work.",
+      "instructions": [
+        "Lie on your back with your legs straight, heels on the floor and toes pointing upward.",
+        "Hold a dumbbell above your chest with both hands, keeping both arms extended toward the ceiling.",
+        "Brace your core and tuck your chin slightly toward your chest before starting the rep.",
+        "Curl your torso up until your upper body is raised but still reclined, keeping your legs straight and arms extended upward.",
+        "Pause briefly at the top, keeping both arms extended and the dumbbell above your upper body the whole time.",
+        "Lower yourself back down slowly under control until your shoulder blades touch the floor."
+      ],
+      "video": "videos/dumbbell-situp.mp4",
+      "image": "images/dumbbell-situp.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-situp",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "472",
+      "slug": "dumbbell-suitcase-carry",
+      "name": "Dumbbell Suitcase Carry",
+      "aliases": [
+        "DB Suitcase Carry",
+        "One-Arm Dumbbell Suitcase Carry",
+        "Single-Arm Dumbbell Carry",
+        "Dumbbell One-Arm Carry"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Trapezius",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.27,
+      "met": 6.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": true,
+      "description": "A one-sided loaded walk with a dumbbell hanging at the hip, training the trunk to resist side bending.",
+      "instructions": [
+        "Pick up one heavy dumbbell in a firm grip and stand tall with the arm hanging at your side.",
+        "Brace your abs so the shoulders and hips stay level.",
+        "Keep the free arm relaxed and the eyes forward.",
+        "Walk a set distance with even, controlled steps.",
+        "Do not lean toward the weight or hike the loaded shoulder.",
+        "Set the dumbbell down, switch hands, and walk back."
+      ],
+      "video": "videos/dumbbell-suitcase-carry.mp4",
+      "image": "images/dumbbell-suitcase-carry.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-suitcase-carry",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "474",
+      "slug": "dumbbell-turkish-get-up",
+      "name": "Turkish Get-Up (Dumbbell)",
+      "aliases": [
+        "Dumbbell Turkish Get-Up",
+        "DB Turkish Get-Up",
+        "TGU with Dumbbell",
+        "Dumbbell TGU"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Core",
+        "Mobility"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "Floor-to-stand sequence performed with one dumbbell locked out overhead through every transition.",
+      "instructions": [
+        "Lie on your back with one dumbbell pressed straight up and the same-side knee bent, foot flat.",
+        "Extend the free arm on the floor at about 45 degrees and look at the dumbbell as you start the roll.",
+        "Roll onto the free elbow, then post onto that hand while the overhead arm stays locked.",
+        "Bridge the hips, sweep the straight leg back to a half-kneeling stance, and lift the posted hand.",
+        "Stand up from the lunge without letting the dumbbell drift off the shoulder stack.",
+        "Reverse every step to the floor, then switch sides on the next set."
+      ],
+      "video": "videos/dumbbell-turkish-get-up.mp4",
+      "image": "images/dumbbell-turkish-get-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-turkish-get-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "476",
+      "slug": "dumbbell-windmill",
+      "name": "Dumbbell Windmill",
+      "aliases": [
+        "DB Windmill",
+        "Standing Dumbbell Windmill",
+        "One-Arm Overhead Windmill with Dumbbell",
+        "Windmill with Dumbbell"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge",
+        "Rotation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "Overhead hinge that keeps one dumbbell stacked while the free hand reaches down the outer edge of the leg.",
+      "instructions": [
+        "Stand with the feet apart and hold one dumbbell overhead with a slight bend in your elbow.",
+        "Keep both feet planted, with the toes on the loaded side angled outward and the other foot pointing more forward. Set the overhead shoulder.",
+        "Push the hip on the loaded side back and let the free hand slide down the outer edge of the near leg.",
+        "Hinge and rotate only as far as the overhead arm stays stacked and the spine stays long.",
+        "Drive the hip forward to stand while the dumbbell stays over the shoulder.",
+        "Reset the feet and switch sides after the set."
+      ],
+      "video": "videos/dumbbell-windmill.mp4",
+      "image": "images/dumbbell-windmill.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-windmill",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "144",
+      "slug": "elbow-side-plank",
+      "name": "Elbow Side Plank",
+      "aliases": [
+        "Side Plank",
+        "Forearm Side Plank",
+        "Side Bridge"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": true,
+      "description": "An isometric side hold on the forearm that trains the obliques and lateral core: the foundation of side-plank progressions.",
+      "instructions": [
+        "Lie on your side with your forearm flat on the floor and your elbow stacked directly under your shoulder.",
+        "Stack your feet on top of each other and engage your core to create tension through your whole body.",
+        "Lift your hips off the floor until your body forms a straight line from your head to your feet.",
+        "Rest your top hand along the outside of your upper thigh for balance.",
+        "Hold the position with steady breathing, keeping your hips lifted and your shoulders square.",
+        "Lower your hips back down with control after the target time, then switch sides and repeat."
+      ],
+      "video": "videos/elbow-side-plank.mp4",
+      "image": "images/elbow-side-plank.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/elbow-side-plank",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "734",
+      "slug": "floor-l-sit",
+      "name": "Floor L-Sit",
+      "aliases": [
+        "Floor L-Sit Hold",
+        "Ground L-Sit",
+        "Bodyweight Floor L-Sit"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.8,
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A floor-based static hold: press through straight arms to lift the hips and hold both straight legs out in front of you.",
+      "instructions": [
+        "Sit on the floor with both legs straight out in front of you and your feet together.",
+        "Set both palms flat against the ground next to your hips, fingertips aimed ahead of you, and straighten your arms fully so the elbows are locked.",
+        "Push the floor away and draw your shoulders down, away from your ears, so your chest stays up and your torso stays upright.",
+        "Brace your abs and tighten your thighs, then press through straight arms until your hips lift off the floor.",
+        "Raise both legs until they hover level with the floor, keep your knees straight and your legs together, and hold for five to 30 seconds while you breathe steadily.",
+        "Lower your legs and hips back to the floor under control, then release your hands."
+      ],
+      "video": "videos/floor-l-sit.mp4",
+      "image": "images/floor-l-sit.webp",
+      "legacyIds": [
+        "3419"
+      ],
+      "url": "https://movekit.com/exercises/floor-l-sit",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "794",
+      "slug": "flutter-kick",
+      "name": "Flutter Kicks",
+      "aliases": [
+        "Supine Flutter Kicks",
+        "Lying Flutter Kicks",
+        "Alternating Leg Flutter"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.7,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "Flutter kicks are an alternating leg exercise done lying on your back that trains the abs and thigh muscles without equipment.",
+      "instructions": [
+        "Lie on your back with your legs straight and your arms resting down alongside your hips, with your head, shoulders and upper back lifted slightly off the floor.",
+        "Brace your abs and press your lower back toward the floor.",
+        "Lift both legs off the floor with the knees straight and the toes pointed.",
+        "Kick one leg up while the other leg lowers toward the floor, keeping both knees straight.",
+        "Swap legs and keep alternating at a steady, controlled pace while your lower back stays down.",
+        "After the set, bring both legs together, lower them to the floor and relax your abs."
+      ],
+      "video": "videos/flutter-kick.mp4",
+      "image": "images/flutter-kick.webp",
+      "legacyIds": [
+        "0459"
+      ],
+      "url": "https://movekit.com/exercises/flutter-kick",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "278",
+      "slug": "front-plank",
+      "name": "Front Plank on Elbows",
+      "aliases": [
+        "Plank",
+        "Forearm Plank on Elbows",
+        "Forearm Plank",
+        "Front Elbow Plank"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Glutes",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.27,
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "Isometric forearm hold that keeps a straight line from head to heels while the trunk resists extension.",
+      "instructions": [
+        "Lie face down on the floor with your elbows directly under your shoulders and your palms flat on the floor.",
+        "Tuck your toes under and set your feet about hip width apart.",
+        "Brace your abdominals and squeeze your glutes so the trunk becomes one rigid segment.",
+        "Push through the forearms and toes to lift your hips and knees clear of the floor.",
+        "Hold the straight head-to-heel line while breathing steadily, keeping the neck long and the ribs down.",
+        "Lower your knees and hips back to the floor under control to finish the set."
+      ],
+      "video": "videos/front-plank.mp4",
+      "image": "images/front-plank.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/front-plank",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "149",
+      "slug": "hand-plank",
+      "name": "Hand Plank",
+      "aliases": [
+        "High Plank",
+        "Straight-Arm Plank",
+        "Plank on Hands"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A high plank held on straight arms: a foundational isometric for the abs, shoulders, and full-body bracing.",
+      "instructions": [
+        "Start on all fours with your hands flat on the floor directly under your shoulders.",
+        "Step both feet back one at a time until your legs are straight and your body is in a long line.",
+        "Press the floor away to spread your shoulder blades and keep a slight rounding through the upper back.",
+        "Squeeze your glutes and brace your abs to stop your hips from sagging or piking up.",
+        "Hold the position with steady breathing, eyes looking down between your hands to keep a neutral neck.",
+        "Lower your knees back to the floor with control after the target time and rest before the next set."
+      ],
+      "video": "videos/hand-plank.mp4",
+      "image": "images/hand-plank.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hand-plank",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "150",
+      "slug": "hanging-knee-raises",
+      "name": "Hanging Knee Raises",
+      "aliases": [
+        "Hanging Knee Raise",
+        "Hanging Knee Tucks",
+        "Bar Knee Raise"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.27,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A bar-hung knee raise that trains the abs and hip flexors: the entry point to hanging core work.",
+      "instructions": [
+        "Hang from a pull-up bar with hands shoulder-width apart and arms fully extended overhead.",
+        "Engage your shoulders by pulling them slightly down and back to keep your body stable.",
+        "Bend your knees and pull them up toward your chest by curling your hips under, not just lifting the legs.",
+        "Squeeze your abs hard at the top with your knees pulled high and your pelvis tilted up.",
+        "Lower your legs slowly back down over 2 to 3 seconds until you reach a dead hang again.",
+        "Repeat without swinging, letting the bar still completely between reps if needed."
+      ],
+      "video": "videos/hanging-knee-raises.mp4",
+      "image": "images/hanging-knee-raises.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hanging-knee-raises",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "682",
+      "slug": "hanging-leg-raise",
+      "name": "Hanging Leg Raise",
+      "aliases": [
+        "Straight-Leg Hanging Raise",
+        "Bar Hanging Leg Raise"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Hang from a pull-up bar and raise both straight legs together toward the bar before lowering under control to a dead hang.",
+      "instructions": [
+        "Hang from a pull-up bar with an overhand grip, arms straight, and the feet off the floor.",
+        "Brace the trunk so the body does not swing.",
+        "Keep both legs straight and raise them together in front of you, curling the pelvis so the feet rise toward the bar.",
+        "Pause when the thighs are near the torso without throwing the head back.",
+        "Lower the legs under control to the hang.",
+        "Reset the brace before the next raise."
+      ],
+      "video": "videos/hanging-leg-raise.mp4",
+      "image": "images/hanging-leg-raise.webp",
+      "legacyIds": [
+        "0472"
+      ],
+      "url": "https://movekit.com/exercises/hanging-leg-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "737",
+      "slug": "hanging-oblique-side-crunch",
+      "name": "Hanging Oblique Side Crunch",
+      "aliases": [
+        "Hanging Side Knee Raise",
+        "Hanging Oblique Knee Crunch",
+        "Hanging Side Crunch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 10.0,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A hanging core exercise: from a dead hang, you draw bent knees up toward one side, then the other, to work the obliques.",
+      "instructions": [
+        "Grip the bar with an overhand grip, hands about shoulder-width apart, and hang with your arms straight and your feet off the floor.",
+        "Keep your legs together and brace your abs so your body hangs still and in one line before the first rep.",
+        "Bend your knees and hips and draw both knees up toward one side of your ribcage, shortening that side of your waist.",
+        "Pause briefly with your thighs near hip height and your knees pointing to that side, keeping your torso steady.",
+        "Lower your legs under control back to the straight hang without swinging.",
+        "Lift toward the other side in the same way, and keep alternating sides for the planned reps."
+      ],
+      "video": "videos/hanging-oblique-side-crunch.mp4",
+      "image": "images/hanging-oblique-side-crunch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hanging-oblique-side-crunch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "738",
+      "slug": "hanging-straight-leg-raise",
+      "name": "Hanging Straight-Leg Raise",
+      "aliases": [
+        "Hanging Straight-Leg Raises",
+        "Strict Hanging Leg Raise",
+        "Hanging Toes-to-Front Leg Raise"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.13,
+      "met": 4.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A hanging core exercise: lift both straight legs in front of you from a dead hang on a pull-up bar, then lower them with control.",
+      "instructions": [
+        "Stand under the bar, take an overhand grip with both hands, and hang with your arms straight and your feet off the floor.",
+        "Press your legs together, lock your knees, and brace your abs so your body hangs still in one line.",
+        "Tilt your pelvis up slightly and lift both straight legs in front of you, keeping the knees locked.",
+        "Stop when your legs reach about hip height or a little higher, with your torso leaning back only slightly.",
+        "Pause briefly, then lower your legs slowly, keeping your abs tight and avoiding any swing.",
+        "Return to the straight hanging position with your legs together and your arms extended before you start the next repetition."
+      ],
+      "video": "videos/hanging-straight-leg-raise.mp4",
+      "image": "images/hanging-straight-leg-raise.webp",
+      "legacyIds": [
+        "0474",
+        "0475"
+      ],
+      "url": "https://movekit.com/exercises/hanging-straight-leg-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "739",
+      "slug": "hanging-windshield-wipers",
+      "name": "Hanging Windshield Wipers",
+      "aliases": [
+        "Hanging Windshield Wiper",
+        "Bar Windshield Wipers",
+        "Hanging Bar Wipers"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Back"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core",
+        "Rotation"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 3.63,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A hanging core exercise in which you sweep straight, joined legs from side to side while gripping a pull-up bar.",
+      "instructions": [
+        "Grip a pull-up bar with an overhand grip, hands about shoulder width apart, and hang with your arms straight.",
+        "Squeeze your legs together and lift them straight until they point up past the bar, with your hips folded.",
+        "Keeping your knees straight and your upper body steady, rotate your legs together toward one side until they are level with your hips.",
+        "Keep the legs joined and your arms steady while they travel, so the swing comes from the hips and trunk.",
+        "Use your abs and obliques to bring the legs back up through the center until they point straight up again.",
+        "Rotate to the other side to the same height, return to the center, and repeat for the planned reps."
+      ],
+      "video": "videos/hanging-windshield-wipers.mp4",
+      "image": "images/hanging-windshield-wipers.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hanging-windshield-wipers",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "485",
+      "slug": "hip-circles",
+      "name": "Hip Circles",
+      "aliases": [
+        "Standing Hip Circles",
+        "Hip Circle Warm-Up"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Adductors"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Standing mobility drill that draws large circles with the pelvis while the feet stay planted.",
+      "instructions": [
+        "Stand with the feet hip-width apart and the toes slightly out.",
+        "Place both hands on the hips and stand tall through the trunk.",
+        "Push the hips forward, then circle them to the side, back, and other side.",
+        "Keep the feet flat and the knees almost straight.",
+        "Make the circle as large as you can without twisting from the waist.",
+        "Reverse direction after the assigned number of turns."
+      ],
+      "video": "videos/hip-circles.mp4",
+      "image": "images/hip-circles.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hip-circles",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "611",
+      "slug": "hollow-body-hold",
+      "name": "Hollow Body Hold",
+      "aliases": [
+        "Hollow Hold",
+        "Gymnastics Hollow Body Hold"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Lower Back",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 16.0,
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A floor core hold with legs extended low and arms reaching overhead, built to train trunk control through isometric tension.",
+      "instructions": [
+        "Lie on your back with your knees bent, your feet flat on the floor and your arms crossed over your chest.",
+        "Draw your belly in, press your lower back into the floor and curl your head and shoulders slightly off the ground.",
+        "Lift your feet and extend both legs straight, keeping them together, until they hover at a low angle above the floor.",
+        "Keep your lower back down as you reach both arms up and back past your head, with your head and shoulders still lifted.",
+        "Hold this long curved shape with steady breathing and pointed toes, and end the hold as soon as your lower back starts to lift.",
+        "Bring your arms back across your chest, then bend your knees and lower your feet to the floor, keeping your head and shoulders curled up."
+      ],
+      "video": "videos/hollow-body-hold.mp4",
+      "image": "images/hollow-body-hold.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hollow-body-hold",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "740",
+      "slug": "hollow-rocks",
+      "name": "Hollow Rocks",
+      "aliases": [
+        "Hollow Body Rock",
+        "Hollow Body Rocks",
+        "Gymnastics Hollow Rock"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Adductors"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.47,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A floor core drill: hold a hollow body shape and rock gently back and forth with straight legs and arms overhead.",
+      "instructions": [
+        "Lie on your back on a mat with your legs straight and together and your arms extended overhead beside your ears.",
+        "Press your lower back into the floor and squeeze your abs, glutes and inner thighs to lock in a hollow shape.",
+        "Lift your shoulders and both straight legs off the floor so your body forms a shallow curve, keeping your head neutral.",
+        "Rock back onto your upper back so your legs rise higher and your arms reach back overhead.",
+        "Rock forward onto your tailbone so your chest lifts, your arms point toward the ceiling and your legs lower while staying off the floor.",
+        "Repeat in small, controlled arcs without letting your hands or feet touch the floor, then lower your legs, shoulders and arms to the mat to finish."
+      ],
+      "video": "videos/hollow-rocks.mp4",
+      "image": "images/hollow-rocks.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hollow-rocks",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "741",
+      "slug": "hyperextension-bench-sit-up",
+      "name": "Hyperextension Bench Sit Up",
+      "aliases": [
+        "Roman Chair Sit-Up",
+        "Hyperextension Sit-Up",
+        "45-Degree Back Extension Bench Sit-Up"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.5,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A sit-up done on a hyperextension bench with ankles anchored, lowering the torso past horizontal and curling back up.",
+      "instructions": [
+        "Set the hip pad so it supports your hips and upper thighs, then sit on it with your knees bent.",
+        "Hook your ankles under the rollers with your feet on the footplate and your legs together.",
+        "Place your hands behind your head, sit tall, and brace your abs.",
+        "Lean back under control, keeping your hips on the pad, until your torso passes horizontal and your shoulders drop below your hips.",
+        "Curl your ribs toward your hips and lift your torso, tightening your thighs as you rise and leading with the abs rather than pulling on your head.",
+        "Finish sitting tall with your ribs over your hips, then reset your brace and begin the next repetition."
+      ],
+      "video": "videos/hyperextension-bench-sit-up.mp4",
+      "image": "images/hyperextension-bench-sit-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hyperextension-bench-sit-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "745",
+      "slug": "kettlebell-racked-carry",
+      "name": "Kettlebell Racked Carry",
+      "aliases": [
+        "Single-Arm Kettlebell Rack Carry",
+        "KB Front-Rack Carry",
+        "Kettlebell Rack Walk"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Shoulders",
+        "Trapezius",
+        "Glutes"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.13,
+      "met": 6.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": true,
+      "description": "Walk upright with one kettlebell held in the rack position, bracing the abs and obliques to resist leaning toward the load.",
+      "instructions": [
+        "Clean one kettlebell into the rack position on the working side, with the elbow bent and the hand close to your collarbone.",
+        "Let the other arm hang relaxed at your side and keep your feet close together under your hips.",
+        "Stand tall, brace your abs, squeeze your glutes and set the shoulders down and back before you move.",
+        "Take a short step forward with a heel-to-toe stride, keeping your eyes ahead and your path in a straight line.",
+        "Keep walking with alternating steps, holding the torso upright without leaning toward or away from the loaded side, and breathe steadily.",
+        "Stop after your planned distance or time, lower the kettlebell with control, then switch the working side and repeat."
+      ],
+      "video": "videos/kettlebell-racked-carry.mp4",
+      "image": "images/kettlebell-racked-carry.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-racked-carry",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "491",
+      "slug": "kettlebell-suitcase-carry",
+      "name": "Kettlebell Suitcase Carry",
+      "aliases": [
+        "KB Suitcase Carry",
+        "Kettlebell Suitcase Walk",
+        "Single-Arm Kettlebell Carry"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Trapezius",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 2.67,
+      "met": 6.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": true,
+      "description": "A one-sided loaded walk with a kettlebell hanging at the hip, training the trunk to resist side bending.",
+      "instructions": [
+        "Deadlift one kettlebell in a firm grip and stand tall with the arm hanging at your side.",
+        "Brace your abs so the shoulders and hips stay level.",
+        "Keep the free arm relaxed and the eyes forward.",
+        "Walk a set distance with even, controlled steps.",
+        "Do not lean toward the weight or hike the loaded shoulder.",
+        "Set the kettlebell down, switch hands, and walk back."
+      ],
+      "video": "videos/kettlebell-suitcase-carry.mp4",
+      "image": "images/kettlebell-suitcase-carry.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-suitcase-carry",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "299",
+      "slug": "kettlebell-turkish-get-up",
+      "name": "Kettlebell Turkish Get-Up",
+      "aliases": [
+        "KB Turkish Get-Up",
+        "Kettlebell Get-Up",
+        "Turkish Get-Up with Kettlebell",
+        "TGU"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Hamstrings",
+        "Trapezius",
+        "Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Core",
+        "Mobility"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "Full-body sequence from lying to standing and back, holding a kettlebell overhead until you bend the elbow at the finish.",
+      "instructions": [
+        "Lie on your back and press the kettlebell straight up over the shoulder with a firm grip.",
+        "Bend the knee on the loaded side and plant that foot, with the free arm out at forty-five degrees.",
+        "Drive through the planted foot, roll toward the free side, and press through the planted free hand to raise your torso.",
+        "Lift your hips and sweep the straight leg back underneath you into a half-kneeling position.",
+        "Bring your torso upright in half-kneeling, then drive through the front foot and bring the rear foot forward to stand tall with the kettlebell overhead.",
+        "Reverse every step in order to return to the floor and finish the repetition."
+      ],
+      "video": "videos/kettlebell-turkish-get-up.mp4",
+      "image": "images/kettlebell-turkish-get-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-turkish-get-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "176",
+      "slug": "kettlebell-windmill",
+      "name": "Kettlebell Windmill",
+      "aliases": [
+        "KB Windmill",
+        "Single-Arm Kettlebell Windmill",
+        "Overhead Kettlebell Windmill"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge",
+        "Rotation"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.8,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "An overhead kettlebell hinge that trains shoulder stability, oblique strength, and hip mobility in one demanding move.",
+      "instructions": [
+        "Stand with feet wider than shoulder width and press a kettlebell straight overhead with one arm.",
+        "Turn your front foot out about 45 degrees before you hinge. Keep your gaze on the overhead kettlebell as you lower.",
+        "Push your hips toward the side of the locked-out arm while keeping the bell straight up.",
+        "Hinge sideways and reach the lower hand down the inside of the front leg toward the floor.",
+        "Pause at the deepest position with the bell stacked over the shoulder and the back leg straight.",
+        "Reverse the hinge by driving the hips back under the kettlebell to return to standing."
+      ],
+      "video": "videos/kettlebell-windmill.mp4",
+      "image": "images/kettlebell-windmill.webp",
+      "legacyIds": [
+        "0554"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-windmill",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "301",
+      "slug": "kneeling-cable-crunch",
+      "name": "Kneeling Cable Crunch",
+      "aliases": [
+        "Cable Crunch",
+        "Cable Rope Kneeling Crunch",
+        "Kneeling Rope Crunch",
+        "High Cable Crunch",
+        "Rope Crunch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core",
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Kneeling spinal flexion against a high cable, loading the abdominals through a controlled crunch.",
+      "instructions": [
+        "Attach a rope to the high pulley and select a load you can control for ten to fifteen reps.",
+        "Kneel a couple of feet from the stack and hold the rope ends beside your head.",
+        "Set your hips over your knees and take the slack out of the cable so the abdominals are under tension.",
+        "Crunch the ribcage down toward the pelvis, rounding the spine and keeping the elbows fixed.",
+        "Pause at the shortest position and squeeze the abdominals hard.",
+        "Return to the start under control without letting the weight stack touch down."
+      ],
+      "video": "videos/kneeling-cable-crunch.mp4",
+      "image": "images/kneeling-cable-crunch.webp",
+      "legacyIds": [
+        "0175"
+      ],
+      "url": "https://movekit.com/exercises/kneeling-cable-crunch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "685",
+      "slug": "l-sit-hold-parallel-bars",
+      "name": "L-Sit Hold (parallel bars)",
+      "aliases": [
+        "Parallel Bars L-Sit",
+        "Dip Bar L-Sit Hold"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.4,
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "Build core and straight-arm support strength with a parallel-bar L-sit hold, keeping both legs straight, together, and horizontal.",
+      "instructions": [
+        "Support your body between the parallel bars on straight arms, gripping one bar with each hand and placing your hands about shoulder-width apart, with both feet off the floor and both legs extended forward.",
+        "Maintain the straight-arm support by pressing down through both hands, keeping your shoulders away from your ears.",
+        "Brace your trunk, keep your torso upright, and look forward with your head slightly raised.",
+        "Maintain both legs extended forward at about hip height, keeping your knees straight and your feet together.",
+        "Hold the position with your hips between your hands, your elbows extended, and your legs level with the floor.",
+        "Maintain the hold with both legs elevated and both hands gripping the bars."
+      ],
+      "video": "videos/l-sit-hold-parallel-bars.mp4",
+      "image": "images/l-sit-hold-parallel-bars.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/l-sit-hold-parallel-bars",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "686",
+      "slug": "l-sit-pull-up",
+      "name": "L-Sit Pull-Up",
+      "aliases": [
+        "L-Hang Pull-Up",
+        "Strict L-Sit Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms",
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Pair a strict pull-up with a straight-leg L-sit hold to train back strength, core endurance, grip and total-body control in one advanced movement.",
+      "instructions": [
+        "Grip a pull-up bar with both hands pronated and slightly wider than shoulder-width, then hang with your arms straight.",
+        "Brace your abdomen and raise your straight, joined legs in front of you until your thighs are about parallel to the floor.",
+        "Keep your legs together and extended, your feet clear of the floor, and your torso braced without swinging.",
+        "Pull your shoulder blades down, drive your elbows toward your sides, and lift your chin toward the bar while allowing your torso to recline.",
+        "Hold your legs straight in front of you as you reach the top, and stop when your lats are fully contracted.",
+        "Lower under control until your arms are straight again, maintaining the L-sit throughout before repeating or releasing the bar."
+      ],
+      "video": "videos/l-sit-pull-up.mp4",
+      "image": "images/l-sit-pull-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/l-sit-pull-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "687",
+      "slug": "lying-straight-leg-raise",
+      "name": "Lying Leg Raise, straight legs",
+      "aliases": [
+        "Supine Straight-Leg Raise",
+        "Floor Straight-Leg Raise"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Adductors"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.8,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A supine straight-leg raise that trains abdominal control and hip flexor strength through a slow lift to vertical and a hovering return.",
+      "instructions": [
+        "Lie face up on the floor with your legs straight and together, arms alongside your body, and palms down.",
+        "Rest your head and shoulders on the floor and brace your abdomen to keep your pelvis steady.",
+        "Flex your ankles and lift your heels a short distance so your legs hover above the floor.",
+        "Raise both legs together without bending your knees until they point straight up over your hips.",
+        "Lower the legs together at a controlled pace while keeping your torso and arms still.",
+        "Finish with your heels just above the floor, maintaining the abdominal brace before the next repetition."
+      ],
+      "video": "videos/lying-straight-leg-raise.mp4",
+      "image": "images/lying-straight-leg-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/lying-straight-leg-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "181",
+      "slug": "machine-crunch",
+      "name": "Machine Crunch",
+      "aliases": [
+        "Ab Crunch Machine",
+        "Seated Crunch Machine",
+        "Abdominal Crunch Machine",
+        "Crunch Machine"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A seated, loaded crunch that isolates the upper abs through a fixed flexion path: the gym's progressive answer to bodyweight crunches.",
+      "instructions": [
+        "Sit on the machine and adjust the seat so your back rests against the support pad and the overhead handles are within reach.",
+        "Grip the overhead handles with both hands and rest your lower legs against the padded roller, keeping your feet off the floor.",
+        "Brace your core and curl your ribcage down toward your hips, keeping the motion in the abs.",
+        "Pause briefly at the bottom of the curl, squeezing the abs hard before reversing the motion.",
+        "Return slowly to the start over 2 to 3 seconds, keeping tension on the abs the entire way up.",
+        "Repeat for 10 to 15 controlled reps, never letting the weight stack slam back to rest between reps."
+      ],
+      "video": "videos/machine-crunch.mp4",
+      "image": "images/machine-crunch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-crunch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "703",
+      "slug": "medicine-ball-slam",
+      "name": "Medicine Ball Slam",
+      "aliases": [
+        "Med Ball Slam",
+        "Overhead Medicine Ball Slam",
+        "Ball Slam"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Quadriceps",
+        "Glutes"
+      ],
+      "equipment": [
+        "Medicine Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.27,
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A full-body explosive move: raise a medicine ball overhead, slam it into the floor, then pick it up and repeat.",
+      "instructions": [
+        "Stand tall with your feet about hip-width apart and hold the medicine ball overhead in both hands, arms straight and heels slightly lifted.",
+        "Brace your core, then bring the ball down in front of you as you hinge forward at the hips and bend your knees.",
+        "Throw the ball into the floor just ahead of your feet, driving it down hard with your abs and lats.",
+        "Let the ball come to rest on the floor, then reach down with both hands and sink into a squat to grasp it near the floor.",
+        "Bring the ball up to your chest and keep your chest up and your lower back flat.",
+        "Stand up by extending your hips and knees, and raise the ball overhead to return to the start."
+      ],
+      "video": "videos/medicine-ball-slam.mp4",
+      "image": "images/medicine-ball-slam.webp",
+      "legacyIds": [
+        "1354"
+      ],
+      "url": "https://movekit.com/exercises/medicine-ball-slam",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "753",
+      "slug": "modified-side-plank-top-leg-lift",
+      "name": "Modified Side Plank With Top-Leg Lift",
+      "aliases": [
+        "Kneeling Side Plank Leg Lift",
+        "Modified Side Plank Hip Abduction",
+        "Knee Side Plank Top-Leg Raise"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core",
+        "Hip Abduction"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": true,
+      "description": "A kneeling side plank in which you raise and lower the straight top leg, training the obliques and hip abductors.",
+      "instructions": [
+        "Lie on your side on a mat with the bottom knee bent and resting on the floor, and the top leg straight and extended in line with your body.",
+        "Support your upper body on the lower arm, directly beneath your shoulder, and rest the top hand on your hip.",
+        "Brace your core and lift your hips off the floor until your shoulders, hips and bottom knee are stacked in one line.",
+        "Raise the straight top leg out to the side until it is roughly parallel to the floor, keeping the knee straight and the hips stacked.",
+        "Lower the top leg slowly back to its low starting position without letting the hips drop.",
+        "Repeat for the set, lower your hips to the floor, then switch sides and repeat."
+      ],
+      "video": "videos/modified-side-plank-top-leg-lift.mp4",
+      "image": "images/modified-side-plank-top-leg-lift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/modified-side-plank-top-leg-lift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "193",
+      "slug": "mountain-climber",
+      "name": "Mountain Climber",
+      "aliases": [
+        "Mountain Climbers",
+        "Running Plank",
+        "High Plank Knee Drives"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core",
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "met": 8.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A high-tempo plank-position knee drive that trains the core and spikes the heart rate: the universal HIIT finisher.",
+      "instructions": [
+        "Set up in a high-plank position with your hands directly under your shoulders and arms locked out.",
+        "Brace your core hard and squeeze your glutes to keep your hips level with your shoulders.",
+        "Drive the working knee toward your chest, keeping the foot off the floor at the front of the motion.",
+        "Snap the working leg back as you drive the other knee forward in a smooth, alternating rhythm.",
+        "Keep the hips low and the shoulders stacked over the wrists the entire set.",
+        "Continue for 20 to 40 seconds at a controlled pace, prioritizing form over raw speed."
+      ],
+      "video": "videos/mountain-climber.mp4",
+      "image": "images/mountain-climber.webp",
+      "legacyIds": [
+        "0630"
+      ],
+      "url": "https://movekit.com/exercises/mountain-climber",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "505",
+      "slug": "open-book-rotation",
+      "name": "Open Book Rotation",
+      "aliases": [
+        "Side-Lying Thoracic Rotation",
+        "Open Book Stretch",
+        "Open Book Rotation Stretch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Towel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A side-lying thoracic rotation that opens the top arm across the body while the stacked knees stay down.",
+      "instructions": [
+        "Lie on your side with hips and knees bent and a folded towel under your head.",
+        "Stack both arms in front of the chest at about shoulder height.",
+        "Keep the knees glued together so the pelvis stays on its side.",
+        "Sweep the top arm in a wide arc across the chest and open toward the floor behind you.",
+        "Keep the head resting on the towel as the chest turns up.",
+        "Return the top hand to the bottom hand and repeat, then switch sides."
+      ],
+      "video": "videos/open-book-rotation.mp4",
+      "image": "images/open-book-rotation.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/open-book-rotation",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "506",
+      "slug": "open-book-rotations",
+      "name": "Open Book Rotations",
+      "aliases": [
+        "Open Book Thoracic Rotation",
+        "Towel-Supported Open Book Rotation"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Towel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A floor-based side-lying open book, rotating the top arm while the head stays supported and stacked knees stay on the floor.",
+      "instructions": [
+        "Lie on your side on the floor with hips and knees bent and a folded towel under your head.",
+        "Reach both arms forward at chest height with the palms together.",
+        "Pin the stacked knees to the floor so the pelvis cannot roll.",
+        "Sweep the top arm in a wide arc toward the opposite side as the chest opens.",
+        "Keep your head resting on the folded towel as the top arm opens and returns.",
+        "Return the top hand to the bottom hand and repeat, then switch sides."
+      ],
+      "video": "videos/open-book-rotations.mp4",
+      "image": "images/open-book-rotations.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/open-book-rotations",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "325",
+      "slug": "pallof-press",
+      "name": "Pallof Press",
+      "aliases": [
+        "Band Pallof Press",
+        "Band Anti-Rotation Press",
+        "Standing Pallof Press"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "In this standing anti-rotation drill, grip a resistance band with both hands, stand side-on to its anchor, and press it out while keeping your torso square.",
+      "instructions": [
+        "Anchor a resistance band at chest height.",
+        "Stand side-on to the anchor and grip the band in both hands with your fingers laced.",
+        "Step away until the band is under tension and set your feet about hip-width apart.",
+        "Pull the band in to the center of your chest and brace your abs hard.",
+        "Press the band straight out and pause briefly without letting your torso turn.",
+        "Return the band to your chest under control, finish the set, then turn around and face the other way."
+      ],
+      "video": "videos/pallof-press.mp4",
+      "image": "images/pallof-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/pallof-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "688",
+      "slug": "pilates-mermaid",
+      "name": "Mermaid",
+      "aliases": [
+        "Pilates Side Bend Mermaid",
+        "Seated Mermaid Stretch"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility",
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.73,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A seated Pilates side stretch that lengthens the obliques and lats while developing spinal mobility, shoulder reach and pelvic control.",
+      "instructions": [
+        "Sit with both knees bent and your legs folded to one side, one shin in front of your body and the other leg behind you, with your feet resting on the mat.",
+        "Place one hand on the mat a comfortable distance from your hip, then sit tall and reach the other arm toward the ceiling.",
+        "Inhale to lengthen through your crown and reaching fingers, keeping your chest open and both sit bones heavy.",
+        "Exhale and bend directly toward the supporting hand, letting that elbow soften as the reaching arm arcs over your head.",
+        "Stop before the sit bone under your reaching arm lifts or your chest turns toward the floor, then inhale into the stretched side of your ribs.",
+        "Exhale, press lightly through the supporting hand and return to a tall seat, then repeat in the opposite direction with the arms reversed."
+      ],
+      "video": "videos/pilates-mermaid.mp4",
+      "image": "images/pilates-mermaid.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/pilates-mermaid",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "799",
+      "slug": "plank-reach",
+      "name": "Plank Reach-Out",
+      "aliases": [
+        "Plank Forward Reach",
+        "Alternating Plank Reach",
+        "High Plank Reach-Out"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.0,
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": true,
+      "description": "A forearm plank in which you reach one arm forward at a time, training the core to resist twisting and sagging.",
+      "instructions": [
+        "Start by resting your weight on your forearms, placing each elbow right beneath its shoulder, with your hands clasped or pressed together on the ground ahead of you.",
+        "Stretch your legs out behind you, resting on the balls of your feet with your feet kept near each other, until your head, hips and heels line up in a single straight line.",
+        "Brace your abs, squeeze your glutes and keep your neck in line with your spine, eyes on the floor.",
+        "Slowly reach one arm straight forward with the hand open, no higher than shoulder level, while your hips and shoulders stay square to the floor.",
+        "Pause briefly at full reach, then bring the arm back along the same path and return the hand to the start beside the other hand.",
+        "Repeat with the other arm, alternating sides and holding the plank line steady until you finish your repetitions."
+      ],
+      "video": "videos/plank-reach.mp4",
+      "image": "images/plank-reach.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/plank-reach",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "800",
+      "slug": "plank-shoulder-tap",
+      "name": "Plank Shoulder Tap",
+      "aliases": [
+        "High Plank Shoulder Taps",
+        "Alternating Plank Shoulder Taps",
+        "Plank Taps"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Glutes",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 3.33,
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": true,
+      "description": "A high plank in which you tap each shoulder with the opposite hand while the hips stay still, training anti-rotation core control.",
+      "instructions": [
+        "Start in a high plank with your arms straight, hands flat on the floor directly under your shoulders, and your toes on the floor with your feet close together.",
+        "Brace your core and squeeze your glutes so your body forms one straight line from head to heels, with your eyes on the floor just ahead of your hands.",
+        "Shift a little weight onto the supporting arm and lift the other hand off the floor.",
+        "Bring the lifted hand up and across to touch the opposite shoulder while your hips stay level and face the floor.",
+        "Pause briefly at the tap, then place the hand back on the floor in its starting spot without letting your hips rock.",
+        "Settle into the starting plank with both hands down, then repeat with the other hand, breathing steadily throughout."
+      ],
+      "video": "videos/plank-shoulder-tap.mp4",
+      "image": "images/plank-shoulder-tap.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/plank-shoulder-tap",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "510",
+      "slug": "press-sit-up",
+      "name": "Press Sit-Up",
+      "aliases": [
+        "Sit-Up to Press",
+        "Barbell Sit-Up Press",
+        "Sit-Up Overhead Press"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A floor sit-up holding a barbell at the chest, then pressing it overhead as the torso curls up into a reclined position.",
+      "instructions": [
+        "Lie on your back with knees bent and both feet anchored under a plate or similar stop.",
+        "Hold a light barbell at the chest with an overhand grip.",
+        "Brace the trunk and keep the bar stacked over the chest.",
+        "Sit up by curling the ribs toward the thighs.",
+        "Press the bar toward the ceiling as you curl your torso off the floor. Finish with your arms nearly straight above your chest and your torso still reclined.",
+        "Lower the bar to the chest as you roll the torso back to the floor."
+      ],
+      "video": "videos/press-sit-up.mp4",
+      "image": "images/press-sit-up.webp",
+      "legacyIds": [
+        "0071"
+      ],
+      "url": "https://movekit.com/exercises/press-sit-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "514",
+      "slug": "quadruped-thoracic-rotation",
+      "name": "Quadruped Thoracic Rotation",
+      "aliases": [
+        "Quadruped Hand-to-Head Rotation",
+        "Quadruped Rotation",
+        "Quadruped T-Spine Rotation"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Mobility"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A hands-and-knees mobility drill that rotates the mid-back while one hand stays planted and the other tracks the elbow.",
+      "instructions": [
+        "Kneel on all fours with the knees under the hips and one hand planted under the same-side shoulder.",
+        "Place the free hand on the back of the head with that elbow tucked down toward the planted arm.",
+        "Brace the trunk so the hips stay level and stacked over the knees.",
+        "Rotate the ribcage and lift the moving elbow toward the ceiling, letting the head follow.",
+        "Pause when the chest opens without the hips rolling or the planted arm collapsing.",
+        "Reverse the same path until the elbow tucks again, then repeat before switching sides."
+      ],
+      "video": "videos/quadruped-thoracic-rotation.mp4",
+      "image": "images/quadruped-thoracic-rotation.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/quadruped-thoracic-rotation",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "515",
+      "slug": "reverse-crunch",
+      "name": "Reverse Crunch",
+      "aliases": [
+        "Reverse Crunches",
+        "Reverse Ab Curl",
+        "Hip Curl"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.47,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A supine abdominal curl that rolls the hips off the floor and brings the bent knees up and over the chest.",
+      "instructions": [
+        "Lie face up on a mat with your arms alongside your torso, palms down near your hips, for balance.",
+        "Lift your feet and raise the knees until they sit directly over the hips, still bent about ninety degrees.",
+        "Brace the abdominals and press the lower back toward the mat before the first repetition.",
+        "Exhale and roll the hips toward the ribcage so the knees travel toward the head.",
+        "Pause at the top with your knees bent, without swinging the legs.",
+        "Inhale and lower the hips back until the pelvis and spine rest on the mat, keeping the feet off the floor."
+      ],
+      "video": "videos/reverse-crunch.mp4",
+      "image": "images/reverse-crunch.webp",
+      "legacyIds": [
+        "0872"
+      ],
+      "url": "https://movekit.com/exercises/reverse-crunch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "517",
+      "slug": "rkc-plank",
+      "name": "RKC Plank",
+      "aliases": [
+        "Hardstyle Plank",
+        "Max Tension Plank",
+        "High-Tension Plank"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 4.8,
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A high-tension forearm plank that braces the whole body for a short hold instead of a long, relaxed one.",
+      "instructions": [
+        "Set a forearm plank with the elbows under the chest and the body in one line from head to heels.",
+        "Keep the forearms parallel and rest your closed fists separately in front of the elbows.",
+        "Squeeze the legs together, lock the knees, and tuck the pelvis by squeezing the glutes.",
+        "Pull the elbows toward the toes and the toes toward the elbows without letting either end slide.",
+        "Breathe while holding that tension for a short effort, about ten to twenty seconds.",
+        "Release, reset the line, and repeat rather than hanging on in a sagging plank."
+      ],
+      "video": "videos/rkc-plank.mp4",
+      "image": "images/rkc-plank.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/rkc-plank",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "624",
+      "slug": "roman-chair-45-degree-side-bend",
+      "name": "45° Roman Chair Side Bend (oblique hyperextension)",
+      "aliases": [
+        "45-Degree Back Extension Side Bend",
+        "Roman Chair Oblique Side Bend"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10.04,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "Side bend on a 45 degree Roman chair with locked feet and hands behind the head, working the obliques without a twist.",
+      "instructions": [
+        "Set the bench to about 45 degrees and lie sideways on it, with the side of your hip resting on the pad and your legs straight and together.",
+        "Place both feet on the foot plate and lock your ankles under the roller pad so your hips cannot slide.",
+        "Put both hands behind your head with the elbows wide, keep your chest facing forward and brace your midsection.",
+        "Lower your torso sideways toward the floor by bending at the waist, stopping when you feel a stretch along the working side.",
+        "Exhale and lift your torso back up in a smooth arc, using the side of your waist, until your body is in one line with your legs.",
+        "Pause briefly at the top without leaning past that line, then lower slowly for the next rep and switch to the other side after the last one."
+      ],
+      "video": "videos/roman-chair-45-degree-side-bend.mp4",
+      "image": "images/roman-chair-45-degree-side-bend.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/roman-chair-45-degree-side-bend",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "827",
+      "slug": "rotational-medicine-ball-throw",
+      "name": "Rotational Medicine Ball Throw",
+      "aliases": [
+        "Med Ball Rotational Wall Throw",
+        "Side Med Ball Scoop Toss",
+        "Rotational Med Ball Pass"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Adductors",
+        "Quadriceps",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.67,
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A standing, side-on medicine ball throw into a wall that builds rotational power through the hips, core and shoulders.",
+      "instructions": [
+        "Stand side-on to a solid wall, about 4 to 6 feet away, with your feet wider than shoulder-width apart and your knees bent.",
+        "Hold a light medicine ball in both hands low at the hip farthest from the wall, with long arms, a slight forward lean and your eyes on the wall.",
+        "Load by sitting into the hips and turning your torso a little away from the wall, keeping the ball close to your body.",
+        "Drive your hips toward the wall, let the torso and arms follow, and pivot on the back foot so the back heel lifts.",
+        "Extend both arms toward the wall and release the ball with both hands at about chest height, throwing through the wall rather than at it.",
+        "Catch the rebound with both hands, bring the ball back to the hip, and settle into the starting stance before the next rep. Switch sides after the set."
+      ],
+      "video": "videos/rotational-medicine-ball-throw.mp4",
+      "image": "images/rotational-medicine-ball-throw.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/rotational-medicine-ball-throw",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "522",
+      "slug": "seated-pelvic-tilt-anterior-posterior",
+      "name": "Seated Pelvic Tilt (Anterior / Posterior)",
+      "aliases": [
+        "Pelvic Tilt",
+        "Seated Pelvic Rock",
+        "Anterior-Posterior Pelvic Tilt"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 12.71,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A seated rock of the pelvis between an arched and a tucked sit, teaching anterior and posterior pelvic control.",
+      "instructions": [
+        "Sit toward the back of a chair with both feet planted and the hands resting on the thighs.",
+        "Keep the upper body and shoulders quiet so the motion stays at the pelvis.",
+        "Roll the pelvis forward so you sit through the sitting bones and the low back gently arches.",
+        "Pause in that anterior tilt without turning it into a big backbend.",
+        "Roll the pelvis backward so the tail tucks and the low back flattens.",
+        "Move slowly between the two positions and repeat."
+      ],
+      "video": "videos/seated-pelvic-tilt-anterior-posterior.mp4",
+      "image": "images/seated-pelvic-tilt-anterior-posterior.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-pelvic-tilt-anterior-posterior",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "829",
+      "slug": "seated-thoracic-rotation-test",
+      "name": "Seated Trunk Rotation (thoracic rotation range)",
+      "aliases": [
+        "Seated T-Spine Rotation Test",
+        "Chair Thoracic Rotation Mobility",
+        "Seated Upper-Back Rotation Test"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.75,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A seated mobility drill that turns the upper body to each side from a folding chair, using only bodyweight and the chair back.",
+      "instructions": [
+        "Sit tall on a stable chair with your hips on the seat, your knees apart and both feet flat on the floor.",
+        "Bring both forearms in front of your belly with the hands relaxed, and stack your ears, shoulders and hips.",
+        "Turn your upper body toward the chair back while your hips and knees stay still, and let your head follow last.",
+        "Reach back and hold the top corner of the backrest with one hand and the side edge below it with the other to guide the turn, keeping the movement a rotation and not a bend.",
+        "Unwind to the front, then turn the other way as far as you can control, with one hand resting behind you on top of the chair back and the other arm across your front.",
+        "Return to the starting position with your forearms in front of your belly, and repeat the turn to each side."
+      ],
+      "video": "videos/seated-thoracic-rotation-test.mp4",
+      "image": "images/seated-thoracic-rotation-test.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-thoracic-rotation-test",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "527",
+      "slug": "selectorized-torso-rotation-machine",
+      "name": "Selectorized Torso Rotation Machine",
+      "aliases": [
+        "Rotary Torso Machine",
+        "Torso Rotation Machine",
+        "Oblique Rotation Machine",
+        "Twist Machine"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.0,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A selectorized rotation station that loads the obliques while the hands stay on fixed handles and the lower body turns.",
+      "instructions": [
+        "Kneel between the side pads on the rotating padded platform. Let your feet hang off the back.",
+        "Grip the two vertical handles at chest height and set a tall, still upper body.",
+        "Select a load that lets you turn without yanking the handles or lifting the knees.",
+        "Keep the hands, chest, and head facing the same way while the hips and knees rotate to one side.",
+        "Pause at the end of a controlled turn, then rotate the lower body back to the starting position.",
+        "Repeat the same turn and return for all your reps on this side. Keep your shoulders and arms still."
+      ],
+      "video": "videos/selectorized-torso-rotation-machine.mp4",
+      "image": "images/selectorized-torso-rotation-machine.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/selectorized-torso-rotation-machine",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "576",
+      "slug": "sit-up",
+      "name": "Sit-Up",
+      "aliases": [
+        "Situp",
+        "Floor Sit-Up"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.87,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A full-range supine trunk curl that sits the torso up from the floor with the knees bent.",
+      "instructions": [
+        "Lie on your back with the knees bent and the feet on the floor.",
+        "Start with your elbows bent, then reach toward your ankles as you sit up.",
+        "Brace the abdominals and keep the neck from yanking the head forward.",
+        "Curl the trunk off the floor, then continue until the torso is near upright.",
+        "Pause briefly at the top without using a jerk to finish the sit.",
+        "Lower slowly to the start without thumping the spine into the floor."
+      ],
+      "video": "videos/sit-up.mp4",
+      "image": "images/sit-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/sit-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "837",
+      "slug": "sit-up-hold",
+      "name": "Sit-Up Hold (abdominal endurance)",
+      "aliases": [
+        "Isometric Sit-Up Hold",
+        "Half Sit-Up Hold",
+        "Static Crunch Endurance Hold"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.33,
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A static ab hold: sit with knees bent and feet flat, lean back, reach forward and hold the angle to build abdominal endurance.",
+      "instructions": [
+        "Take a seat on the ground, bend both knees, and plant your soles against the ground, keeping them side by side.",
+        "Reach both arms straight out in front of you at chest height, hands open.",
+        "Brace your abdominals and lean your torso back a short way until your abs take the load.",
+        "Keep your feet on the floor and your arms reaching forward and slightly upward, and hold the lean without rocking.",
+        "Breathe steadily and keep the same torso angle for the planned hold time.",
+        "Ease your torso forward to a slightly reclined seated position, with your arms still extended forward, to finish."
+      ],
+      "video": "videos/sit-up-hold.mp4",
+      "image": "images/sit-up-hold.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/sit-up-hold",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "365",
+      "slug": "ski-erg",
+      "name": "Ski Erg",
+      "aliases": [
+        "SkiErg",
+        "Ski Ergometer",
+        "Nordic Ski Machine"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Core",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Chest",
+        "Quadriceps",
+        "Glutes",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Standing double-pole pulls on a ski ergometer, hinging at the hips to drive both handles down beside the lower thighs.",
+      "instructions": [
+        "Stand about eighteen to twenty-four inches from the flywheel with your feet shoulder-width apart.",
+        "Take a handle in each hand and raise them high overhead with the elbows nearly straight.",
+        "Brace your core and start the drive by hinging forward at the hips while the handles are still high.",
+        "Push the hips back into a hinge and drive both handles down alongside your thighs.",
+        "Finish with your knees bent and the handles beside your lower thighs near knee height, thumbs pointing toward your thighs.",
+        "Stand back up and lift the arms into the next stroke, taking about twice as long as the drive."
+      ],
+      "video": "videos/ski-erg.mp4",
+      "image": "images/ski-erg.webp",
+      "legacyIds": [
+        "2142"
+      ],
+      "url": "https://movekit.com/exercises/ski-erg",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "767",
+      "slug": "slider-mountain-climber",
+      "name": "Slider Mountain Climber",
+      "aliases": [
+        "Slider Mountain Climbers",
+        "Glider Mountain Climber",
+        "Sliding Mountain Climber"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Slider"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core",
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 3.4,
+      "met": 8.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A plank-based core drill where you slide each knee toward your chest in turn with your feet on sliders.",
+      "instructions": [
+        "Place a slider under the ball of each foot on a smooth floor and take a high plank with your hands under your shoulders and your arms straight.",
+        "Line up your head, hips and heels, and brace your core before you move.",
+        "Slide one foot forward along the floor, keeping it on the slider, and draw that knee toward your chest while the other leg stays long behind you.",
+        "Slide that foot back to the start and draw the opposite knee forward in the same way.",
+        "Keep alternating legs at a steady, controlled pace with your hands planted, your hips level and your upper body still.",
+        "Finish by sliding both legs back into the straight plank, then lower your knees to the floor and take the sliders off."
+      ],
+      "video": "videos/slider-mountain-climber.mp4",
+      "image": "images/slider-mountain-climber.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/slider-mountain-climber",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "768",
+      "slug": "slider-pike",
+      "name": "Slider Pike",
+      "aliases": [
+        "Glider Pike",
+        "Sliding Plank Pike",
+        "Slider Ab Pike"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Slider"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.8,
+      "met": 4.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A slider core exercise: from a high plank, lift the hips into an inverted V as your feet glide in, then slide back out.",
+      "instructions": [
+        "Place a slider under the balls of each foot and set your hands on the floor under your shoulders, arms straight, in a high plank.",
+        "Keep your feet close together and your legs straight, with your body in one line from head to heels.",
+        "Brace your core and start lifting your hips straight up, letting your feet glide toward your hands.",
+        "Keep your arms and legs straight and your head between your arms as your body folds into an inverted V.",
+        "Stop at the top with your hips as the highest point of your body and your legs still straight.",
+        "Slowly slide your feet back out, lowering your hips until you are back in the plank, then repeat."
+      ],
+      "video": "videos/slider-pike.mp4",
+      "image": "images/slider-pike.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/slider-pike",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "774",
+      "slug": "stability-ball-rollout",
+      "name": "Stability-Ball Rollout",
+      "aliases": [
+        "Swiss Ball Rollout",
+        "Exercise Ball Ab Rollout",
+        "Stability Ball Forearm Rollout"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Stability Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.6,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A kneeling core exercise where you roll a stability ball forward on your forearms and pull it back under control.",
+      "instructions": [
+        "Kneel on the floor behind a stability ball with your knees together and your feet behind you.",
+        "Place both hands side by side on top of the ball and straighten your arms so your torso leans toward it.",
+        "Tighten your abdominals, keep your back long and keep your head in line with your spine.",
+        "Press into the ball and roll it forward slowly, letting your elbows bend until your forearms rest on top of it.",
+        "Stop when your body forms one long slanted line from knees to head, before your hips drop.",
+        "Pull the ball back with your forearms, straightening your arms as you rise, until your hands are on top of the ball again."
+      ],
+      "video": "videos/stability-ball-rollout.mp4",
+      "image": "images/stability-ball-rollout.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/stability-ball-rollout",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "775",
+      "slug": "standing-broomstick-twist",
+      "name": "Standing Broomstick Twist",
+      "aliases": [
+        "Standing Stick Twist",
+        "Standing Dowel Torso Twist",
+        "Broomstick Oblique Twist"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Dowel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.08,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A standing trunk rotation with a broomstick across the upper back that trains the obliques and abs without added load.",
+      "instructions": [
+        "Stand tall with your feet about shoulder-width apart, knees soft and weight even on both feet.",
+        "Rest a broomstick or dowel across your upper back, below the neck, and hold each end with an overhand grip, hands wide and elbows out to the sides.",
+        "Lift your chest, brace your abs lightly and keep the stick level with the floor.",
+        "Rotate your torso to one side, turning from the waist and letting your head follow, while your hips face forward and your feet stay planted.",
+        "Pause briefly at the end of your range, then turn back through the center in a slow, controlled arc.",
+        "Rotate to the other side the same way, return to the center facing forward and repeat for your reps."
+      ],
+      "video": "videos/standing-broomstick-twist.mp4",
+      "image": "images/standing-broomstick-twist.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/standing-broomstick-twist",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "692",
+      "slug": "standing-cable-chop",
+      "name": "Standing Cable Chop",
+      "aliases": [
+        "High-to-Low Standing Cable Wood Chop",
+        "Standing High-Pulley Cable Chop"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Quadriceps",
+        "Glutes"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "Pull a high cable handle on a diagonal from head height on the machine side to outside the far hip, turning the trunk to work the obliques and abs.",
+      "instructions": [
+        "Attach a single D-handle to the top pulley of a cable machine and select a load you can move with control.",
+        "Stand side-on to the machine with the pulley high on your near side, step out until the cable is taut, and set your feet wider than shoulder-width with soft knees.",
+        "Reach up and wrap both hands around the handle at about head height on the machine side, with the far arm crossing your body almost straight and the near elbow bent.",
+        "Brace your trunk and pull the handle down and across your body on a diagonal, turning your chest and hips away from the machine while your torso stays tall.",
+        "Shift your weight onto the far leg as you turn, bending that knee, straightening the near leg and letting its foot pivot, and stop with your arms extended and your hands outside the far hip at waist height.",
+        "Reverse the path slowly, turning back toward the machine until the handle returns to head height, then finish the set and repeat with the other side facing the stack."
+      ],
+      "video": "videos/standing-cable-chop.mp4",
+      "image": "images/standing-cable-chop.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/standing-cable-chop",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "806",
+      "slug": "standing-knee-raises",
+      "name": "Standing Knee Raises",
+      "aliases": [
+        "Standing Knee Drives",
+        "Standing High-Knee March",
+        "Alternating Standing Knee Lift"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.2,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A bodyweight standing move: drive one knee up toward hip height, lower it, and alternate sides with hands on your hips.",
+      "instructions": [
+        "Stand tall with your feet together, your hands on your hips and your eyes facing forward.",
+        "Brace your abs and stack your ribs over your pelvis before you move.",
+        "Shift your weight onto one foot and drive the opposite knee up in front of you until the thigh is near hip height and the lower leg hangs down.",
+        "Keep your chest tall and your torso still as the knee rises, without leaning back.",
+        "Lower the raised foot under control and set it down beside the other foot.",
+        "Repeat with the other knee, alternating sides for your planned reps or time."
+      ],
+      "video": "videos/standing-knee-raises.mp4",
+      "image": "images/standing-knee-raises.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/standing-knee-raises",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "807",
+      "slug": "standing-oblique-crunch",
+      "name": "Standing Oblique Crunch",
+      "aliases": [
+        "Standing Side Crunch",
+        "Standing Elbow-to-Knee Side Crunch",
+        "Standing Lateral Crunch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.07,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A bodyweight standing core move that brings knee and opposite elbow together with a cross-body crunch, working the obliques and abs.",
+      "instructions": [
+        "Stand tall with your feet about hip-width apart, knees soft and your weight even over both feet.",
+        "Bring both hands up beside your head with the palms near your ears and the elbows wide.",
+        "Brace your core and shift your weight onto one leg.",
+        "Lift the other knee in front of you while you twist and crunch across your body, so the opposite elbow and knee move toward each other.",
+        "Move slowly and stop when the elbow and knee are close, whether or not they touch, keeping your chest up and your spine neutral.",
+        "Lower the foot to the floor, return to standing tall, and repeat on the other side, alternating legs."
+      ],
+      "video": "videos/standing-oblique-crunch.mp4",
+      "image": "images/standing-oblique-crunch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/standing-oblique-crunch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "838",
+      "slug": "star-side-plank",
+      "name": "Gluteus Medius Plank (Star Plank)",
+      "aliases": [
+        "Star Side Plank",
+        "Side Plank Leg Lift Hold",
+        "Side Plank Star Hold"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core",
+        "Hip Abduction"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.87,
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": true,
+      "description": "A straight-arm side plank with the top arm and leg lifted, training the obliques and gluteus medius in a bodyweight hold.",
+      "instructions": [
+        "Lie on one side on a mat with both legs straight and your feet stacked, and place the bottom hand flat on the floor directly under your shoulder.",
+        "Press through the hand and the outer edge of the bottom foot to lift your hips until the supporting arm is straight and your body forms one diagonal line.",
+        "Brace your abdominals, keep your head in line with your spine and keep your hips stacked.",
+        "Reach the top arm straight up toward the ceiling.",
+        "Raise the top leg straight up and away from the bottom leg without moving your torso or hips, then hold with steady breathing for the planned time.",
+        "Lower the top leg and arm, bring your hips back to the mat, and repeat on the other side."
+      ],
+      "video": "videos/star-side-plank.mp4",
+      "image": "images/star-side-plank.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/star-side-plank",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "777",
+      "slug": "stir-the-pot",
+      "name": "Stir the Pot",
+      "aliases": [
+        "Stability Ball Stir the Pot",
+        "Swiss Ball Stir the Pot",
+        "Ball Plank Circles"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Glutes"
+      ],
+      "equipment": [
+        "Stability Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.33,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Stir the Pot is a forearm plank on a stability ball where you draw small circles with your forearms to challenge the core.",
+      "instructions": [
+        "Kneel behind a stability ball and rest both forearms on top of it, with your fists close together in front of you and your elbows under your shoulders.",
+        "Step your feet back, set them about hip-width apart, and rise onto your toes so your knees leave the floor.",
+        "Squeeze your glutes and legs and brace your abs until your body forms one straight line from head to heels, with your neck in line with your spine.",
+        "Press your forearms into the ball and push it in a slow, small circle in one direction, keeping your hips and legs still.",
+        "Finish your reps in that direction, then circle the other way at the same pace, keeping your torso from twisting.",
+        "Bring the ball back to the center, lower your knees to the floor, and rest before the next set."
+      ],
+      "video": "videos/stir-the-pot.mp4",
+      "image": "images/stir-the-pot.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/stir-the-pot",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "637",
+      "slug": "suspension-atomic-push-up",
+      "name": "Suspension Atomic Push-Up",
+      "aliases": [
+        "Suspension Strap Atomic Push-Up",
+        "Suspension Push-Up to Knee Tuck",
+        "Suspended Atomic Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.4,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A suspended push-up with the feet in suspension strap foot cradles, followed by a two-knee tuck that adds an abdominal challenge to each rep.",
+      "instructions": [
+        "Anchor the suspension straps overhead and set the foot cradles a short way off the floor.",
+        "Face the floor, place both feet together in the cradles and set your hands on the floor shoulder-width apart under your shoulders, fingers pointing forward.",
+        "Straighten your arms into a high plank, brace your abs and glutes, and keep your body in one line from head to heels.",
+        "Bend your elbows and lower your chest toward the floor with the torso rigid, then press back up to straight arms.",
+        "With your hands planted and arms straight, draw both knees together toward your chest, lifting your hips while your feet stay in the cradles.",
+        "Extend your legs back to the plank with control, then start the next rep with a push-up."
+      ],
+      "video": "videos/suspension-atomic-push-up.mp4",
+      "image": "images/suspension-atomic-push-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-atomic-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "639",
+      "slug": "suspension-body-saw",
+      "name": "Suspension Body Saw",
+      "aliases": [
+        "Suspension Strap Body Saw",
+        "Suspended Plank Saw",
+        "Suspended Body Saw"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Back"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.6,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A forearm plank with both feet in suspension straps, gliding the body over the forearms to train trunk and shoulder control.",
+      "instructions": [
+        "Hang the suspension straps from a secure anchor, set the foot cradles low, and check that both straps are even.",
+        "Face away from the anchor, place both feet in the cradles, and lower onto your forearms with elbows under shoulders and hands flat on the floor ahead of you.",
+        "Lift your hips into a forearm plank with legs together and a straight line from head to heels, then brace your abs and squeeze your glutes.",
+        "Press your forearms into the floor and glide your body forward so the shoulders travel ahead of the elbows, keeping the legs and trunk in one line.",
+        "Stop at a short range you can control, keeping ribs and pelvis steady and breathing normally.",
+        "Press the forearms down and pull the body back past the starting plank so the shoulders travel behind the elbows, then glide forward again at the same smooth pace and repeat."
+      ],
+      "video": "videos/suspension-body-saw.mp4",
+      "image": "images/suspension-body-saw.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-body-saw",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "670",
+      "slug": "suspension-high-plank",
+      "name": "Suspension High Plank",
+      "aliases": [
+        "Suspension Strap High Plank",
+        "Suspension Feet-in-Straps Plank",
+        "Suspended High Plank"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "An isometric straight-arm plank with both hands on the floor and both feet held in suspension strap foot cradles, the body fixed in one line.",
+      "instructions": [
+        "Adjust the straps so the foot cradles hang at about mid-calf height, then kneel facing away from the anchor with your hands on the floor under your shoulders.",
+        "Set one foot and then the other into the foot cradles so the straps hang straight down to your feet, keeping your legs close together.",
+        "Brace your trunk, lift your knees off the floor and straighten your legs until your shoulders, hips and ankles sit in one line.",
+        "Keep your arms straight with your hands roughly under your shoulders and fingers spread, and press the floor away so your shoulders do not sink or shrug.",
+        "Hold the position with your hips level, legs straight and together, neck neutral and eyes on the floor, breathing steadily throughout.",
+        "Bend your knees to lower them to the floor under control, then take your feet out of the cradles one at a time."
+      ],
+      "video": "videos/suspension-high-plank.mp4",
+      "image": "images/suspension-high-plank.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-high-plank",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "672",
+      "slug": "suspension-knee-tuck",
+      "name": "Suspension Knee Tuck",
+      "aliases": [
+        "Suspension Strap Knee Tuck",
+        "Suspended Crunch",
+        "Suspended Knee Tuck"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.47,
+      "met": 4.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A suspended core exercise: with both feet in suspension strap foot cradles in a plank, you draw the knees toward the chest and extend back out.",
+      "instructions": [
+        "Anchor the suspension straps securely overhead and let the foot cradles hang low, within easy reach of your feet.",
+        "Place both feet in the cradles, then set your hands on the floor directly under your shoulders with your arms straight and your fingers pointing forward.",
+        "Lift into a high plank with your head, spine and legs in one line, your feet together, and your abs and glutes braced.",
+        "Exhale and draw both knees forward under your hips, bending your knees and hips together so your hips rise and your back curls.",
+        "Stop when your knees are well forward of your hips, toward your chest, keeping your arms straight and your shoulders over your hands.",
+        "Inhale and extend your legs back to the plank in a slow, controlled motion, keeping your feet together, then repeat."
+      ],
+      "video": "videos/suspension-knee-tuck.mp4",
+      "image": "images/suspension-knee-tuck.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-knee-tuck",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "654",
+      "slug": "suspension-kneeling-rollout",
+      "name": "Suspension Kneeling Rollout",
+      "aliases": [
+        "Suspension Strap Kneeling Ab Rollout",
+        "Suspension Kneeling Fallout",
+        "Suspended Kneeling Rollout"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A kneeling suspension straps rollout where you reach the handles forward and overhead, then pull back up with the abs.",
+      "instructions": [
+        "Set suspension straps to an anchor point, kneel on a mat facing it, and take one handle in each hand with an overhand grip.",
+        "Place your hips over your knees, hold the handles out in front of your lower chest with your arms nearly straight, and tilt your torso slightly forward with your abs braced.",
+        "Keep your abs braced and lean your whole body forward over your knees as your arms stay nearly straight and the handles travel ahead of you.",
+        "Keep reaching until your arms are extended overhead and your body forms a long diagonal line from knees to head, then stop before your lower back starts to arch.",
+        "Exhale and pull with your abs to bring your body back up, without letting your hips sag or your lower back drop.",
+        "Finish with your hips over your knees, arms nearly straight and the handles in front of your torso, then reset your brace before the next repetition."
+      ],
+      "video": "videos/suspension-kneeling-rollout.mp4",
+      "image": "images/suspension-kneeling-rollout.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-kneeling-rollout",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "674",
+      "slug": "suspension-mountain-climber",
+      "name": "Suspension Mountain Climber",
+      "aliases": [
+        "Suspension Strap Mountain Climber",
+        "Suspension Feet-in-Straps Mountain Climber",
+        "Suspended Mountain Climber"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "Alternate knee drives from a hand plank with both feet in suspension strap foot cradles, working the core while the straps move.",
+      "instructions": [
+        "Set both suspension straps to the same length so the foot cradles hang about six inches above the floor.",
+        "Kneel facing away from the anchor point, place one foot in each cradle, and set your palms on the floor under your shoulders.",
+        "Lift your knees and extend your legs behind you into a suspended hand plank, with arms straight and core braced.",
+        "Bend one knee and drive it forward toward your chest while the other leg stays extended behind you, keeping both feet in the cradles.",
+        "Straighten that leg back as you bring the other knee forward, alternating at a smooth pace while your arms and torso stay still.",
+        "After the last repetition, extend both legs, lower your knees to the floor, and take your feet out of the cradles."
+      ],
+      "video": "videos/suspension-mountain-climber.mp4",
+      "image": "images/suspension-mountain-climber.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-mountain-climber",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "656",
+      "slug": "suspension-pike",
+      "name": "Suspension Pike",
+      "aliases": [
+        "Suspension Strap Pike",
+        "Suspended Plank Pike",
+        "Suspended Pike"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.2,
+      "met": 4.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Lift from a suspended hand plank into an inverted V with straight legs to train the core, hip control and shoulder stability.",
+      "instructions": [
+        "Secure both feet in the suspension strap foot cradles with the tops of the feet pressing down and the toes pointed away from the shins.",
+        "Place both hands flat on the floor shoulder-width apart beneath the shoulders, with the fingers pointing forward.",
+        "Straighten the arms and legs, bring the feet together, and brace the core to form a straight plank with the head in line with the spine.",
+        "Exhale and lift the hips toward the ceiling while drawing the suspended feet toward the hands, keeping the knees straight and the feet together.",
+        "Pause at the top in an inverted V, keeping the arms straight and the spine rigid without arching the back.",
+        "Inhale and lower the hips slowly until the body returns to a straight plank, without letting the feet swing or the hips sag."
+      ],
+      "video": "videos/suspension-pike.mp4",
+      "image": "images/suspension-pike.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-pike",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "658",
+      "slug": "suspension-resisted-rotation",
+      "name": "Suspension Resisted Rotation",
+      "aliases": [
+        "Suspension Strap Anti-Rotation",
+        "Suspension Standing Pallof Rotation",
+        "Suspended Resisted Rotation"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.8,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A standing suspension core exercise: press a single handle forward from the chest, then lean away and rotate the trunk toward the anchor.",
+      "instructions": [
+        "Anchor the suspension straps securely, set the straps to mid-length, and stand sideways to the anchor point.",
+        "Take one handle in both hands, one hand over the other, and hold it at the center of your chest.",
+        "Set your feet close together with one leg crossed in front of the other so the legs touch, and keep them planted for every repetition.",
+        "Lean slightly away from the anchor until the strap is taut, with your torso upright and your elbows bent.",
+        "Press your hands forward, away from your chest, then let your trunk lean back and turn so your hands swing toward the anchor and your chest and head face it.",
+        "Draw your hands back to your chest and turn your trunk away from the anchor, using your abdominal muscles to keep the strap taut, then repeat and switch sides."
+      ],
+      "video": "videos/suspension-resisted-rotation.mp4",
+      "image": "images/suspension-resisted-rotation.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-resisted-rotation",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "675",
+      "slug": "suspension-side-plank",
+      "name": "Suspension Side Plank",
+      "aliases": [
+        "Suspension Strap Side Plank",
+        "Suspension Feet-in-Straps Side Plank",
+        "Suspended Side Plank"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Lower Back",
+        "Glutes"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": true,
+      "description": "An isometric side plank with both feet in suspension straps and the lower forearm on the floor, training the obliques and shoulder under instability.",
+      "instructions": [
+        "Anchor the suspension straps overhead and set the strap length so the handles sit at a height where both feet can rest in them while you lie on your side.",
+        "Lie on your side and slide both feet into the handles, one foot in each handle, with the top foot hovering above the bottom foot.",
+        "Rest the lower forearm on the floor with the elbow bent directly under the shoulder, and rest the top hand on the top hip.",
+        "Press the feet down into the handles and lift the hips until the body forms a straight line from head to feet.",
+        "Hold this position with the shoulder packed, the neck in line with the spine and the hips neither sagging nor rotating.",
+        "Lower the hips to the floor when the hold ends, free the feet from the handles and repeat on the other side."
+      ],
+      "video": "videos/suspension-side-plank.mp4",
+      "image": "images/suspension-side-plank.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-side-plank",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "707",
+      "slug": "teaser",
+      "name": "Teaser",
+      "aliases": [
+        "Pilates Teaser",
+        "Full Pilates Teaser",
+        "V-Sit Pilates Teaser"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Adductors",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.87,
+      "met": 4.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A Pilates core exercise: roll up from lying to a balanced V-sit with legs straight, then lower back down one vertebra at a time.",
+      "instructions": [
+        "Lie on your back with your legs straight, together and lifted off the floor, and your arms extended overhead beside your ears.",
+        "Exhale and sweep your arms up toward the ceiling as you lift your head and start curling your upper back off the floor.",
+        "Keep curling up one vertebra at a time, reaching your arms forward over your legs, until you balance on your sit bones in a V shape.",
+        "Hold the top position with your legs straight and together, your chest lifted and your arms parallel to your legs.",
+        "Inhale, then roll back down slowly through the spine, letting your arms travel back overhead as your back returns to the floor.",
+        "Finish with your back on the floor, your arms extended overhead and your legs still straight, together and lifted, ready for the next repetition."
+      ],
+      "video": "videos/teaser.mp4",
+      "image": "images/teaser.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/teaser",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "392",
+      "slug": "toes-to-bar",
+      "name": "Toes-to-Bar",
+      "aliases": [
+        "TTB",
+        "Toes 2 Bar",
+        "T2B"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Forearms",
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.67,
+      "met": 4.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Hanging from a bar, you raise your legs, bending your knees as you lift, until the toes touch the bar, then lower them.",
+      "instructions": [
+        "Grip a pull-up bar slightly wider than shoulder width and hang with the arms straight.",
+        "Pull your shoulder blades down and back into an active hang and point your toes.",
+        "Push your palms into the bar so your head travels slightly behind your arms.",
+        "Brace hard and raise your legs in front of you, bending your knees and keeping the ribs down.",
+        "Finish by driving the toes up to touch the bar between your hands.",
+        "Lower the legs under control to the hang without letting the body swing."
+      ],
+      "video": "videos/toes-to-bar.mp4",
+      "image": "images/toes-to-bar.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/toes-to-bar",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "577",
+      "slug": "turkish-get-up",
+      "name": "Turkish Get-Up",
+      "aliases": [
+        "The Get-Up"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Hamstrings",
+        "Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Core",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A scripted sequence from lying to standing and back, with a kettlebell locked out overhead the whole way.",
+      "instructions": [
+        "Lie on your back and press the kettlebell straight up over the shoulder with a firm grip.",
+        "Bend the knee on the loaded side and plant that foot, with the free arm out on the floor.",
+        "Drive through the planted foot and roll up onto the forearm, then post onto the hand.",
+        "Lift the hips and sweep the straight leg back into a half-kneeling stance.",
+        "Bring your torso upright in half kneeling, then drive through the front foot to stand tall with the kettlebell overhead.",
+        "Reverse every step in order to return to the floor and finish the repetition."
+      ],
+      "video": "videos/turkish-get-up.mp4",
+      "image": "images/turkish-get-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/turkish-get-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "844",
+      "slug": "upper-quarter-y-balance-test",
+      "name": "Upper Quarter Y-Balance Test",
+      "aliases": [
+        "UQYBT",
+        "Y-Balance Upper Quarter Test",
+        "Push-Up Plank Y-Reach Test"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.42,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Hold a plank on one support arm and slide a block along each of three rails with the other hand to test upper body stability and reach.",
+      "instructions": [
+        "Start in a plank with one hand on the center platform of the Y-Balance test kit and the other hand on the first sliding block, about shoulder width apart, and your feet close together on your toes.",
+        "Brace your abdominals and keep your body in one line from head to heels, with your hips level.",
+        "Shift your weight onto the support hand, lift the other hand, and slide the block out along the first rail with your fingertips, keeping the support arm steady.",
+        "Stop at your furthest controlled reach, then bring the reach hand back past the platform toward the second rail without planting it.",
+        "Repeat the reach along the second rail, which passes in front of the support hand, then along the third rail, which passes behind it, reaching under your torso and moving from the second rail to the third without returning to the platform in between.",
+        "Finish with both hands on the platform in the starting plank and settle your body before the next trial."
+      ],
+      "video": "videos/upper-quarter-y-balance-test.mp4",
+      "image": "images/upper-quarter-y-balance-test.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/upper-quarter-y-balance-test",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "399",
+      "slug": "v-up",
+      "name": "V-Up",
+      "aliases": [
+        "V-Ups",
+        "Jackknife Sit-Up",
+        "Bent-Knee V-Up"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.27,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Supine core rep that lifts the torso and legs together, bending the knees as the body folds into a V shape.",
+      "instructions": [
+        "Lie on your back with your arms extended overhead and your legs straight.",
+        "Point your toes, brace your abdominals and lift your head and feet just off the floor.",
+        "Exhale and curl your shoulders up as you raise your legs, bending your knees as you lift.",
+        "Reach your hands toward your shins at the top so the body forms a V.",
+        "Inhale and lower your torso and legs together under control.",
+        "Stop with your head and feet just above the floor to keep tension, then start the next rep."
+      ],
+      "video": "videos/v-up.mp4",
+      "image": "images/v-up.webp",
+      "legacyIds": [
+        "0507"
+      ],
+      "url": "https://movekit.com/exercises/v-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "783",
+      "slug": "wall-handstand-hold",
+      "name": "Wall Handstand Hold",
+      "aliases": [
+        "Back-to-Wall Handstand Hold",
+        "Wall-Supported Handstand Hold",
+        "Wall Handstand"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A static back-to-wall handstand: hands on the floor, arms locked, feet together on the wall and the body held in one straight line.",
+      "instructions": [
+        "Stand facing the wall, fold forward and place both hands flat on the floor about shoulder-width apart, fingers spread and pointing toward the wall.",
+        "Lock your elbows, press the floor away and shift your weight forward over your hands, pushing your shoulders up toward your ears.",
+        "Kick up with control, one leg after the other, until both feet rest against the wall.",
+        "Bring your legs together, straighten your knees and point your toes, then squeeze your glutes and brace your abdominals so your body forms one straight line from hands to feet.",
+        "Hold the position with your arms locked and your head between your arms, breathing steadily, for your target time.",
+        "Lower one foot at a time back to the floor with control, then stand up slowly before your next set."
+      ],
+      "video": "videos/wall-handstand-hold.mp4",
+      "image": "images/wall-handstand-hold.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wall-handstand-hold",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "561",
+      "slug": "weighted-parallel-bar-straight-leg-raise",
+      "name": "Weighted Parallel-Bar Straight-Leg Raise",
+      "aliases": [
+        "Parallel Bar Straight-Leg Raise",
+        "Weighted Dip-Station Leg Raise",
+        "Straight-Leg Raise on Parallel Bars",
+        "Weighted Parallel Bar Leg Lift"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Dip Bars"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A straight-leg raise from a straight-arm hold on parallel bars, with a dumbbell clamped between the feet as extra load.",
+      "instructions": [
+        "Lock the elbows on a pair of parallel bars and lift the feet off the floor.",
+        "Clamp a dumbbell vertically between the arches of your feet, with one head above your insteps and the other below your soles.",
+        "Brace the trunk and keep the shoulders packed down, not shrugged.",
+        "Keep the knees straight and raise both legs together until the feet approach head height.",
+        "Pause without swinging or letting the pelvis tuck behind the bars.",
+        "Lower the legs under control until they hang, then reset the brace."
+      ],
+      "video": "videos/weighted-parallel-bar-straight-leg-raise.mp4",
+      "image": "images/weighted-parallel-bar-straight-leg-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/weighted-parallel-bar-straight-leg-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

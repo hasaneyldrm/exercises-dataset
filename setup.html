@@ -1,1715 +1,2766 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Developer Setup · ExerciseDB</title>
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#F6F7F8" />
+  <title>Developer Setup | Exercises Dataset</title>
+  <meta name="description" content="Integrate Exercises Dataset into your fitness app: JSON/CSV/SQL exports, 13-language packs, starter code, and coding agent prompt." />
+  <meta property="og:title" content="Developer Setup | Exercises Dataset" />
+  <meta property="og:description" content="Starter code, browser SQL export, 13-language packs, and coding agent prompt for Exercises Dataset." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hasaneyldrm.github.io/exercises-dataset/setup.html" />
+  <meta property="og:image" content="https://hasaneyldrm.github.io/exercises-dataset/images/barbell-bench-press.webp" />
+  <meta property="og:image:alt" content="Exercises Dataset: 3D exercise animations powered by MoveKit." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://hasaneyldrm.github.io/exercises-dataset/images/barbell-bench-press.webp" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%230B0F14'/%3E%3Cpolygon points='50,19 78.5,33.2 50,47.4 21.5,33.2' fill='%23FFFFFF'/%3E%3Cpolygon points='20.6,35.1 48.9,49.3 48.9,79.3 20.6,65.1' fill='%23FFFFFF'/%3E%3Cpolygon points='79.4,35.1 79.4,65.1 51.1,79.3 51.1,49.3' fill='%23FFFFFF'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&amp;family=Sora:wght@400;500;600;700&amp;display=swap" />
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("exds_theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+          var themeMeta = document.querySelector('meta[name="theme-color"]');
+          if (themeMeta) themeMeta.setAttribute("content", "#0B0F14");
+        }
+      } catch (err) {}
+    })();
+  </script>
   <style>
-    /* ── Design Tokens ──────────────────────────────── */
+    /* ==== Shared MoveKit storefront system (keep in sync with index.html) ==== */
     :root {
-      --accent:         #ff4f00;
-      --accent-muted:   rgba(255,79,0,0.09);
-      --bg-base:        #f4f4f5;
-      --bg-surface:     #ffffff;
-      --bg-elevated:    #f0f0f1;
-      --border:         #e4e4e7;
-      --border-hover:   #c4c4c7;
-      --text-primary:   #111111;
-      --text-secondary: #71717a;
-      --text-tertiary:  #a1a1aa;
-      --radius-sm:  6px;
-      --radius-md:  10px;
-      --radius-lg:  14px;
-      --radius-xl:  18px;
-      --nav-w: 210px;
+      color-scheme: light;
+      --bg: #F6F7F8;
+      --fg: #0B0F14;
+      --card: #FFFFFF;
+      --media-bg: #F0F1F3;
+      --muted: #F0F1F3;
+      --muted-hover: #E5E8EC;
+      --muted-fg: #55606D;
+      --border: #E6E8EB;
+      --border-strong: #D0D5DC;
+      --primary: #0B0F14;
+      --primary-fg: #FFFFFF;
+      --primary-hover: #1D2430;
+      --success: #16A34A;
+      --glass: rgba(246, 247, 248, 0.88);
+      --ring: rgba(11, 15, 20, 0.1);
+      --backdrop: rgba(11, 15, 20, 0.42);
+      --shadow-card: 0 1px 2px rgba(11, 15, 20, 0.04), 0 14px 32px -14px rgba(11, 15, 20, 0.16);
+      --shadow-pop: 0 2px 6px rgba(11, 15, 20, 0.05), 0 24px 56px -16px rgba(11, 15, 20, 0.24);
+      --radius-card: 16px;
+      --radius-pill: 9999px;
+      --font-sans: "Sora", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
     }
 
-    /* ── Reset ──────────────────────────────────────── */
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #0B0F14;
+      --fg: #F4F6F8;
+      --card: #121720;
+      --media-bg: #E9EBEE;
+      --muted: #1A222E;
+      --muted-hover: #242E3D;
+      --muted-fg: #98A4B3;
+      --border: #222B38;
+      --border-strong: #323E50;
+      --primary: #FFFFFF;
+      --primary-fg: #0B0F14;
+      --primary-hover: #E6E8EB;
+      --glass: rgba(11, 15, 20, 0.82);
+      --ring: rgba(244, 246, 248, 0.16);
+      --backdrop: rgba(0, 0, 0, 0.6);
+      --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.3), 0 14px 32px -14px rgba(0, 0, 0, 0.6);
+      --shadow-pop: 0 2px 6px rgba(0, 0, 0, 0.3), 0 24px 56px -16px rgba(0, 0, 0, 0.7);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    [hidden] { display: none !important; }
+
+    html {
+      scrollbar-gutter: stable;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    }
+
+    html.modal-open { overflow: hidden; }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
-      background: var(--bg-base);
-      color: var(--text-primary);
+      margin: 0;
       min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: var(--font-sans);
       font-size: 14px;
-      line-height: 1.6;
-    }
-    a { color: inherit; text-decoration: none; }
-    code {
-      font-family: 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace;
-      font-size: 12px;
-      background: var(--bg-elevated);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 1px 5px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
     }
 
-    /* ── Header ─────────────────────────────────────── */
+    main { flex: 1; }
+
+    a { color: inherit; }
+
+    button, input, select { font-family: inherit; }
+
+    code { font-family: var(--font-mono); font-size: 0.92em; }
+
+    :focus-visible {
+      outline: 2px solid var(--fg);
+      outline-offset: 2px;
+    }
+
+    ::selection { background: var(--ring); }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding-inline: 24px;
+    }
+
+    .ico {
+      width: 16px;
+      height: 16px;
+      flex: none;
+      display: block;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .ico-solid { fill: currentColor; stroke: none; }
+
+    [dir="rtl"] .ico-flip { transform: scaleX(-1); }
+
+    .skip-link {
+      position: absolute;
+      top: -64px;
+      inset-inline-start: 12px;
+      z-index: 100;
+      padding: 9px 14px;
+      border-radius: var(--radius-pill);
+      background: var(--primary);
+      color: var(--primary-fg);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .skip-link:focus { top: 10px; }
+
+    /* Header */
     .site-header {
-      background: var(--bg-surface);
-      border-bottom: 1px solid var(--border);
-      height: 52px;
-      display: flex;
-      align-items: center;
-      padding: 0 24px;
-      gap: 20px;
       position: sticky;
       top: 0;
-      z-index: 100;
-    }
-    .site-logo {
-      font-size: 17px;
-      font-weight: 700;
-      letter-spacing: -0.4px;
-      color: var(--text-primary);
-    }
-    .site-logo span { color: var(--accent); }
-    .back-link {
-      display: flex;
-      align-items: center;
-      gap: 5px;
-      font-size: 13px;
-      color: var(--text-secondary);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 4px 11px;
-      margin-left: auto;
-      transition: color .15s, border-color .15s;
-    }
-    .back-link:hover { color: var(--text-primary); border-color: var(--border-hover); }
-    .back-link svg { flex-shrink: 0; }
-    .header-divider {
-      width: 1px; height: 20px;
-      background: var(--border);
-    }
-    .header-label {
-      font-size: 13px;
-      color: var(--text-secondary);
-    }
-
-    /* ── Shell ───────────────────────────────────────── */
-    .page-shell {
-      display: grid;
-      grid-template-columns: var(--nav-w) 1fr;
-      max-width: 1160px;
-      margin: 0 auto;
-      padding: 0 16px;
-      gap: 0;
-      min-height: calc(100vh - 52px);
-    }
-
-    /* ── Left Nav ────────────────────────────────────── */
-    .page-nav {
-      position: sticky;
-      top: 52px;
-      height: calc(100vh - 52px);
-      overflow-y: auto;
-      padding: 32px 0 32px 0;
-      border-right: 1px solid var(--border);
-    }
-    .nav-group-label {
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: .06em;
-      text-transform: uppercase;
-      color: var(--text-tertiary);
-      padding: 0 16px 8px 16px;
-    }
-    .nav-link {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 13px;
-      padding: 7px 16px;
-      border-radius: 0 var(--radius-md) var(--radius-md) 0;
-      color: var(--text-secondary);
-      transition: color .15s, background .15s;
-      cursor: pointer;
-      border-left: 2px solid transparent;
-      margin-right: 12px;
-    }
-    .nav-link:hover { color: var(--text-primary); background: var(--bg-elevated); }
-    .nav-link.active {
-      color: var(--accent);
-      background: var(--accent-muted);
-      border-left-color: var(--accent);
-      font-weight: 500;
-    }
-    .nav-link svg { opacity: .5; flex-shrink: 0; }
-    .nav-link.active svg { opacity: 1; }
-    .nav-spacer { height: 20px; }
-
-    /* ── Main Content ────────────────────────────────── */
-    .page-content {
-      padding: 48px 0 80px 48px;
-      max-width: 820px;
-    }
-
-    /* ── Section ─────────────────────────────────────── */
-    .section {
-      margin-bottom: 72px;
-    }
-    .section-header {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      margin-bottom: 6px;
-    }
-    .section-num {
-      width: 30px; height: 30px;
-      background: var(--accent);
-      color: #fff;
-      font-size: 14px;
-      font-weight: 700;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-    .section-title {
-      font-size: 22px;
-      font-weight: 700;
-      letter-spacing: -0.4px;
-    }
-    .section-desc {
-      font-size: 14px;
-      color: var(--text-secondary);
-      margin-bottom: 24px;
-      padding-left: 44px;
-      max-width: 620px;
-      line-height: 1.65;
-    }
-    .section-body { padding-left: 44px; }
-
-    /* ── DB Tabs ─────────────────────────────────────── */
-    .tab-bar {
-      display: flex;
-      gap: 2px;
+      z-index: 50;
+      height: 60px;
+      background: var(--glass);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
-      margin-bottom: 24px;
     }
-    .tab-btn {
-      font-size: 13px;
-      font-weight: 500;
-      padding: 8px 16px;
-      background: none;
-      border: none;
-      border-bottom: 2px solid transparent;
-      margin-bottom: -1px;
-      color: var(--text-secondary);
-      cursor: pointer;
-      transition: color .15s, border-color .15s;
-      white-space: nowrap;
-    }
-    .tab-btn:hover { color: var(--text-primary); }
-    .tab-btn.active { color: var(--accent); border-bottom-color: var(--accent); }
 
-    /* ── Steps ───────────────────────────────────────── */
-    .step-list { display: flex; flex-direction: column; gap: 28px; }
-    .step {
-      display: flex;
+    .header-inner {
+      height: 100%;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
       gap: 16px;
     }
-    .step-num {
-      width: 24px; height: 24px;
-      background: var(--accent);
-      color: #fff;
-      font-size: 12px;
-      font-weight: 700;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      margin-top: 1px;
-    }
-    .step-body { flex: 1; min-width: 0; }
-    .step-title { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
-    .step-desc { font-size: 13px; color: var(--text-secondary); margin-bottom: 10px; line-height: 1.6; }
 
-    /* ── Code Block ──────────────────────────────────── */
-    .code-block {
-      position: relative;
-      background: #1a1a1a;
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-    }
-    .code-pre {
-      font-family: 'SF Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace;
-      font-size: 12px;
-      line-height: 1.75;
-      color: #e4e4e7;
-      padding: 16px 20px;
-      overflow-x: auto;
-      white-space: pre;
-      tab-size: 2;
-    }
-    .copy-btn {
-      position: absolute;
-      top: 10px;
-      right: 10px;
-      font-size: 11px;
-      font-weight: 500;
-      padding: 4px 10px;
-      background: rgba(255,255,255,0.10);
-      color: #a1a1aa;
-      border: 1px solid rgba(255,255,255,0.12);
-      border-radius: var(--radius-sm);
-      cursor: pointer;
-      transition: background .15s, color .15s;
-    }
-    .copy-btn:hover { background: rgba(255,255,255,0.18); color: #fff; }
-    .copy-btn.copied { color: #4ade80; border-color: rgba(74,222,128,0.3); }
-
-    /* ── Generate Button ─────────────────────────────── */
-    .generate-btn {
+    .brand {
+      justify-self: start;
       display: inline-flex;
       align-items: center;
-      gap: 7px;
-      background: var(--accent);
-      color: #fff;
-      font-size: 13px;
-      font-weight: 600;
-      padding: 9px 18px;
-      border: none;
-      border-radius: var(--radius-md);
-      cursor: pointer;
-      transition: opacity .15s;
-    }
-    .generate-btn:hover { opacity: .88; }
-    .generate-btn:disabled { opacity: .5; cursor: not-allowed; }
-    .generate-status {
-      font-size: 12px;
-      color: var(--text-secondary);
-      margin-left: 12px;
+      gap: 9px;
+      color: var(--fg);
+      text-decoration: none;
+      white-space: nowrap;
+      border-radius: 10px;
     }
 
-    /* ── URL Input ───────────────────────────────────── */
-    .url-input-row {
+    .mk-logo {
+      width: 30px;
+      height: 30px;
+      flex: none;
+      display: block;
+    }
+
+    html[data-theme="dark"] .mk-logo circle { fill: #FFFFFF; }
+    html[data-theme="dark"] .mk-logo polygon { fill: #0B0F14; }
+
+    .brand-name {
+      font-weight: 700;
+      font-size: 16.5px;
+      letter-spacing: -0.025em;
+    }
+
+    .brand-badge {
+      padding: 3px 8px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border);
+      background: var(--muted);
+      color: var(--muted-fg);
+      font-size: 10.5px;
+      font-weight: 600;
+      line-height: 1.3;
+      letter-spacing: 0.02em;
+    }
+
+    .main-nav {
       display: flex;
       align-items: center;
-      gap: 10px;
-      margin-bottom: 20px;
-      background: var(--bg-surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 8px 14px;
+      gap: 2px;
     }
-    .url-label {
-      font-size: 12px;
+
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      height: 34px;
+      padding: 0 13px;
+      border-radius: var(--radius-pill);
+      color: var(--muted-fg);
+      font-size: 13.5px;
+      font-weight: 500;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-pill:hover { background: var(--muted); color: var(--fg); }
+
+    .nav-pill.is-active {
+      background: var(--muted);
+      color: var(--fg);
       font-weight: 600;
-      color: var(--text-tertiary);
+    }
+
+    .header-actions {
+      justify-self: end;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .icon-btn {
+      width: 36px;
+      height: 36px;
+      flex: none;
+      display: inline-grid;
+      place-items: center;
+      padding: 0;
+      border: 1px solid transparent;
+      border-radius: var(--radius-pill);
+      background: transparent;
+      color: var(--muted-fg);
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .icon-btn:hover { background: var(--muted); color: var(--fg); }
+
+    .icon-btn .ico { width: 17px; height: 17px; }
+
+    .theme-toggle .icon-sun { display: none; }
+    html[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+    html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+
+    .mobile-pill, .menu-btn { display: none; }
+
+    .mobile-pill {
+      align-items: center;
+      height: 32px;
+      padding: 0 13px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-strong);
+      background: var(--card);
+      color: var(--fg);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
       white-space: nowrap;
     }
-    .url-input {
-      flex: 1;
-      border: none;
-      outline: none;
-      font-family: 'SF Mono', 'Fira Code', Consolas, monospace;
-      font-size: 13px;
-      color: var(--text-primary);
-      background: transparent;
-    }
-    .url-input::placeholder { color: var(--text-tertiary); }
 
-    /* ── API Endpoint Cards ──────────────────────────── */
-    .endpoint-list { display: flex; flex-direction: column; gap: 24px; }
-    .endpoint-card {
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      background: var(--bg-surface);
+    .mobile-menu {
+      position: absolute;
+      top: 100%;
+      inset-inline: 0;
+      padding: 8px 12px 0;
     }
-    .endpoint-header {
+
+    .mobile-menu-sheet {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding: 8px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      background: var(--card);
+      box-shadow: var(--shadow-pop);
+    }
+
+    .menu-link {
       display: flex;
       align-items: center;
-      gap: 10px;
-      padding: 12px 16px;
-      border-bottom: 1px solid var(--border);
-      background: var(--bg-elevated);
-    }
-    .method-badge {
-      font-size: 11px;
-      font-weight: 700;
-      padding: 2px 7px;
-      border-radius: var(--radius-sm);
-      background: #dcfce7;
-      color: #166534;
-      letter-spacing: .04em;
-    }
-    .endpoint-path {
-      font-family: 'SF Mono', 'Fira Code', Consolas, monospace;
-      font-size: 13px;
-      font-weight: 500;
-      color: var(--text-primary);
-    }
-    .endpoint-desc {
-      font-size: 12px;
-      color: var(--text-secondary);
-      margin-left: auto;
-    }
-    .endpoint-body { position: relative; }
-    .endpoint-body .code-block { border-radius: 0; }
-
-    /* ── LLM Section ─────────────────────────────────── */
-    .llm-selectors {
-      display: flex;
+      justify-content: space-between;
       gap: 12px;
-      margin-bottom: 20px;
-      flex-wrap: wrap;
-    }
-    .selector-group { display: flex; flex-direction: column; gap: 5px; }
-    .selector-label { font-size: 11px; font-weight: 600; color: var(--text-tertiary); text-transform: uppercase; letter-spacing: .06em; }
-    .selector-tabs { display: flex; gap: 2px; }
-    .selector-btn {
-      font-size: 12px;
+      height: 44px;
+      padding: 0 12px;
+      border-radius: 10px;
+      color: var(--fg);
+      font-size: 15px;
       font-weight: 500;
-      padding: 5px 12px;
-      background: var(--bg-elevated);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      color: var(--text-secondary);
-      cursor: pointer;
-      transition: all .15s;
+      text-decoration: none;
     }
-    .selector-btn:hover { border-color: var(--border-hover); color: var(--text-primary); }
-    .selector-btn.active { background: var(--accent-muted); border-color: var(--accent); color: var(--accent); font-weight: 600; }
 
-    .llm-prompt-wrap {
-      position: relative;
-    }
-    .llm-prompt-box {
-      width: 100%;
-      min-height: 380px;
-      font-family: 'SF Mono', 'Fira Code', Consolas, monospace;
-      font-size: 12px;
-      line-height: 1.75;
-      background: #1a1a1a;
-      color: #e4e4e7;
-      border: none;
-      border-radius: var(--radius-lg);
-      padding: 20px;
-      resize: vertical;
-      outline: none;
-      tab-size: 2;
-    }
-    .llm-actions {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-top: 12px;
-    }
-    .copy-prompt-btn {
+    .menu-link:hover { background: var(--muted); }
+    .menu-link.is-active { background: var(--muted); font-weight: 600; }
+    .menu-link .ico { color: var(--muted-fg); width: 14px; height: 14px; }
+
+    .mobile-menu-sheet .btn { margin-top: 6px; height: 44px; font-size: 14.5px; }
+
+    /* Buttons */
+    .btn {
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 7px;
-      background: var(--accent);
-      color: #fff;
-      font-size: 13px;
+      height: 38px;
+      padding: 0 16px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-pill);
+      background: var(--card);
+      color: var(--fg);
+      font-size: 13.5px;
       font-weight: 600;
-      padding: 9px 18px;
-      border: none;
-      border-radius: var(--radius-md);
+      line-height: 1;
+      text-decoration: none;
+      white-space: nowrap;
       cursor: pointer;
-      transition: opacity .15s;
-    }
-    .copy-prompt-btn:hover { opacity: .88; }
-    .copy-prompt-btn.copied { background: #16a34a; }
-    .llm-hint {
-      font-size: 12px;
-      color: var(--text-tertiary);
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
     }
 
-/* ── Media Note ──────────────────────────────────── */
-    .media-note {
-      display: flex;
-      align-items: flex-start;
-      gap: 8px;
-      margin-top: 12px;
-      padding: 10px 14px;
-      background: var(--bg-elevated);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      font-size: 13px;
-      color: var(--text-secondary);
-      line-height: 1.55;
-    }
-    .media-note code { font-size: 11px; }
+    .btn:hover { background: var(--muted); }
 
-    /* ── Misc helpers ────────────────────────────────── */
-    .inline-badge {
+    .btn:disabled { opacity: 0.45; cursor: default; }
+    .btn:disabled:hover { background: var(--card); }
+
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: var(--primary-fg);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      border-color: var(--primary-hover);
+    }
+
+    .btn-sm { height: 34px; padding: 0 14px; font-size: 13px; }
+
+    .btn.is-copied { color: var(--success); }
+
+    /* Reserve the same space with or without the count. */
+    .star-link { inline-size: 190px; padding-inline: 8px; }
+    .star-link:hover .ico { fill: currentColor; }
+    .star-count {
+      padding: 4px 6px;
+      border-radius: var(--radius-pill);
+      background: var(--muted);
       font-size: 11px;
-      font-weight: 600;
-      padding: 2px 7px;
-      border-radius: var(--radius-sm);
-      background: var(--accent-muted);
-      color: var(--accent);
+      font-variant-numeric: tabular-nums;
     }
-    .divider { height: 1px; background: var(--border); margin: 48px 0; }
+    .star-link:hover .star-count { background: var(--muted-hover); }
 
-    /* ── Scrollbar ───────────────────────────────────── */
-    ::-webkit-scrollbar { width: 6px; height: 6px; }
-    ::-webkit-scrollbar-track { background: transparent; }
-    ::-webkit-scrollbar-thumb { background: var(--border-hover); border-radius: 3px; }
+    .link-btn {
+      padding: 0;
+      border: 0;
+      background: none;
+      color: var(--fg);
+      font-size: 12.5px;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      cursor: pointer;
+    }
 
-    /* ── Responsive ──────────────────────────────────── */
-    @media (max-width: 768px) {
-      .page-shell { grid-template-columns: 1fr; }
-      .page-nav { display: none; }
-      .page-content { padding: 32px 0 60px 0; }
-      .section-body { padding-left: 0; }
-      .section-desc { padding-left: 0; }
+    /* Page head */
+    .page-head { padding-top: 24px; }
+
+    .page-title {
+      margin: 0 0 4px;
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+    }
+
+    .subtitle {
+      margin: 0 0 16px;
+      color: var(--muted-fg);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .subtitle .nw { white-space: nowrap; }
+
+    /* Pill select */
+    .select-pill {
+      position: relative;
+      flex: none;
+      display: inline-flex;
+      align-items: center;
+      min-width: 0;
+      height: 44px;
+      padding-inline-start: 14px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-pill);
+      background: var(--card);
+      color: var(--fg);
+      cursor: pointer;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .select-pill:focus-within {
+      border-color: var(--fg);
+      box-shadow: 0 0 0 3px var(--ring);
+    }
+
+    .select-lead {
+      flex: none;
+      display: inline-flex;
+      align-items: center;
+      color: var(--muted-fg);
+      font-size: 12.5px;
+      font-weight: 500;
+      pointer-events: none;
+    }
+
+    .select-pill select {
+      -webkit-appearance: none;
+      appearance: none;
+      min-width: 0;
+      width: 100%;
+      max-width: 190px;
+      height: 100%;
+      margin: 0;
+      padding-block: 0;
+      padding-inline: 8px 32px;
+      border: 0;
+      border-radius: inherit;
+      outline: 0;
+      background: transparent;
+      color: inherit;
+      font-size: 13.5px;
+      font-weight: 500;
+      text-overflow: ellipsis;
+      cursor: pointer;
+    }
+
+    .select-pill select option { background: var(--card); color: var(--fg); }
+
+    .select-pill .chev {
+      position: absolute;
+      inset-inline-end: 12px;
+      top: 50%;
+      width: 14px;
+      height: 14px;
+      margin-top: -7px;
+      color: var(--muted-fg);
+      pointer-events: none;
+    }
+
+    /* Code blocks */
+    .code-card {
+      min-width: 0;
+      max-width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--bg);
+      overflow: hidden;
+    }
+
+    .code-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 12px;
+      flex-wrap: wrap;
+      min-height: 44px;
+      padding: 6px 8px;
+      padding-inline-start: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .code-label {
+      min-width: 0;
+      color: var(--muted-fg);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      overflow-wrap: anywhere;
+    }
+
+    .code-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2px;
+      min-width: 0;
+      margin-inline-start: -6px;
+    }
+
+    .code-tab {
+      height: 30px;
+      padding: 0 10px;
+      border: 0;
+      border-radius: var(--radius-pill);
+      background: transparent;
+      color: var(--muted-fg);
+      font-size: 12px;
+      font-weight: 500;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+
+    .code-tab:hover { color: var(--fg); }
+
+    .code-tab[aria-selected="true"] {
+      background: var(--card);
+      color: var(--fg);
+      font-weight: 600;
+      box-shadow: inset 0 0 0 1px var(--border);
+    }
+
+    .copy-btn {
+      flex: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 30px;
+      margin-inline-start: auto;
+      padding: 0 11px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-pill);
+      background: var(--card);
+      color: var(--fg);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .copy-btn:hover { background: var(--muted); }
+    .copy-btn .ico { width: 13px; height: 13px; }
+    .copy-btn .icon-check { display: none; }
+    .copy-btn.is-copied { color: var(--success); }
+    .copy-btn.is-copied .icon-copy { display: none; }
+    .copy-btn.is-copied .icon-check { display: block; }
+
+    .code-pre {
+      max-width: 100%;
+      max-height: 300px;
+      margin: 0;
+      padding: 14px;
+      overflow: auto;
+      direction: ltr;
+      text-align: left;
+      white-space: pre;
+      word-break: normal;
+      color: var(--fg);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 1.6;
+      tab-size: 2;
+    }
+
+    .code-pre code { font-size: inherit; }
+
+    /* Upgrade card */
+    .upgrade {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px 32px;
+      flex-wrap: wrap;
+      margin-top: 40px;
+      padding: 24px 28px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      background: var(--card);
+    }
+
+    .upgrade-copy { flex: 1 1 420px; min-width: 0; }
+
+    .upgrade h2 {
+      margin: 0 0 6px;
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.3;
+    }
+
+    .upgrade p {
+      max-width: 720px;
+      margin: 0;
+      color: var(--muted-fg);
+      font-size: 13.5px;
+      line-height: 1.6;
+    }
+
+    .upgrade-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    /* Footer */
+    .site-footer {
+      margin-top: 48px;
+      padding: 24px 0 40px;
+      border-top: 1px solid var(--border);
+      color: var(--muted-fg);
+      font-size: 12.5px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px 40px;
+      flex-wrap: wrap;
+    }
+
+    .footer-note {
+      flex: 1 1 420px;
+      max-width: 660px;
+      min-width: 0;
+      margin: 0;
+      line-height: 1.65;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-content: flex-start;
+      gap: 6px 16px;
+      max-width: 420px;
+    }
+
+    .site-footer a {
+      color: var(--fg);
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .site-footer a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      inset-inline: 16px;
+      bottom: 20px;
+      z-index: 90;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      width: fit-content;
+      max-width: calc(100vw - 32px);
+      margin-inline: auto;
+      padding: 10px 16px;
+      border-radius: var(--radius-pill);
+      background: var(--fg);
+      color: var(--bg);
+      font-size: 13px;
+      font-weight: 500;
+      box-shadow: var(--shadow-pop);
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: opacity 0.18s ease, transform 0.18s ease;
+    }
+
+    .toast.show { opacity: 1; transform: translateY(0); }
+    .toast > .ico { color: var(--success); stroke-width: 2.6; }
+    .toast.is-plain .ico { display: none; }
+    #toastText { overflow-wrap: anywhere; }
+    .star-nudge {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      margin-block: -6px;
+      margin-inline-end: -10px;
+      white-space: nowrap;
+    }
+    .toast.show .star-nudge { pointer-events: auto; }
+    .star-nudge a { padding: 7px 4px; text-underline-offset: 3px; }
+    .star-nudge .icon-btn { color: inherit; }
+    .star-nudge .icon-btn:hover { background: var(--muted-fg); color: var(--card); }
+    .star-nudge :focus-visible { outline-color: currentColor; outline-offset: -2px; }
+
+    @media (max-width: 989px) {
+      .brand-badge { display: none; }
+    }
+
+    @media (max-width: 899px) {
+      .site-header { height: 54px; }
+      .header-inner { display: flex; justify-content: space-between; gap: 10px; }
+      .main-nav, .header-cta, .star-site { display: none; }
+      .star-link, .mobile-pill { height: 38px; }
+      .star-link { inline-size: 102px; gap: 4px; padding-inline: 5px; }
+      .star-link .ico { width: 14px; height: 14px; }
+      .mobile-pill { display: inline-flex; }
+      .menu-btn { display: inline-grid; }
+    }
+
+    @media (min-width: 900px) {
+      .mobile-menu { display: none !important; }
+    }
+
+    @media (max-width: 767px) {
+      .container { padding-inline: 16px; }
+      .page-head { padding-top: 14px; }
+      .page-title { font-size: 24px; }
+      .subtitle { margin-bottom: 12px; font-size: 12.5px; line-height: 1.45; }
+      .upgrade { margin-top: 32px; padding: 20px; }
+      .upgrade-actions, .upgrade-actions .btn { width: 100%; }
+      .site-footer { margin-top: 36px; }
+    }
+
+    @media (max-width: 459px) {
+      .header-inner { padding-inline: 8px; gap: 6px; }
+      .brand { gap: 4px; }
+      .mk-logo { width: 26px; height: 26px; }
+      .brand-name { font-size: 14px; }
+      .header-actions { gap: 3px; }
+      .mobile-pill { padding-inline: 8px; }
+    }
+
+    @media (max-width: 374px) {
+      .brand-name { display: none; }
+    }
+
+    @media (pointer: coarse) {
+      .select-pill select { font-size: 16px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    /* ==== Setup page: fields, tabs and form controls ==== */
+    .subtitle {
+      max-width: 760px;
+    }
+
+    .field-label {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--muted-fg);
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .tab-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+
+    .tab-btn {
+      height: 34px;
+      padding: 0 14px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-pill);
+      background: var(--muted);
+      color: var(--fg);
+      font-size: 13px;
+      font-weight: 500;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+    }
+
+    .tab-btn:hover {
+      background: var(--muted-hover);
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: var(--primary-fg);
+      font-weight: 600;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .field .field-label {
+      margin-bottom: 6px;
+    }
+
+    .text-input {
+      width: 220px;
+      max-width: 100%;
+      height: 40px;
+      padding: 0 14px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-pill);
+      outline: 0;
+      background: var(--card);
+      color: var(--fg);
+      font-size: 13.5px;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .text-input.is-mono {
+      font-family: var(--font-mono);
+    }
+
+    .text-input::placeholder {
+      color: var(--muted-fg); opacity: 1;
+    }
+
+    .text-input:focus {
+      border-color: var(--fg);
+      box-shadow: 0 0 0 3px var(--ring);
+    }
+
+    .field .select-pill {
+      height: 40px; padding-inline-start: 6px;
+    }
+
+    .field .select-pill select {
+      max-width: 260px;
+    }
+
+    .check-field {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      min-height: 40px;
+      color: var(--fg);
+      font-size: 13px;
+      line-height: 1.5;
+      cursor: pointer;
+    }
+
+    .check-field input {
+      flex: none;
+      width: 16px;
+      height: 16px;
+      margin: 0;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    .check-field code {
+      color: var(--muted-fg);
+    }
+
+    .action-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px 12px;
+      margin-top: 14px;
+    }
+
+    @media (max-width: 767px) {
+      .text-input {
+        width: 100%;
+      }
+
+      .field .select-pill {
+        width: 100%;
+      }
+
+      .field .select-pill select {
+        max-width: none;
+      }
+
+      .action-row .btn {
+        flex: 1 1 auto;
+      }
+    }
+
+    @media (pointer: coarse) {
+      .text-input {
+        font-size: 16px;
+      }
+    }
+
+    /* ==== Setup page: one row of four choices, one part on screen at a time. ==== */
+
+    /* One spacing scale (4, 8, 12, 16, 24, 32, 48) and five type sizes:
+       32 title, 15 heading, 14 body, 13 small, 12 labels and code. */
+    :root {
+      --code-bg: #10151C;
+      --code-edge: #10151C;
+      --code-fg: #E6EAF0;
+      --code-muted: #8E9AAA;
+      --code-line: rgba(255, 255, 255, 0.09);
+      --code-btn: rgba(255, 255, 255, 0.07);
+      --code-btn-hover: rgba(255, 255, 255, 0.14);
+      --code-btn-edge: rgba(255, 255, 255, 0.16);
+
+      --box-pad: 24px;   /* panel, licence strip, upgrade block, SQL export box */
+      --col-gap: 32px;   /* between the two columns of every split */
+      --dk-text: 20px;   /* where text starts inside a dark surface, from its outer edge */
+      --dk-ctl: 8px;     /* where a button sits inside a dark surface, from its outer edge */
+      --dk-ctl-h: 32px;  /* buttons and pickers on a dark surface */
+      --tab-h: 36px;
+      --field-h: 40px;
+      --code-lh: 20px;
+    }
+
+    html[data-theme="dark"] {
+      --code-bg: #080B10;
+      --code-edge: #222B38;
+    }
+
+    /* ---- Dark surfaces: address bars, code cards, the id test result ---- */
+    .dk {
+      color-scheme: dark;
+      border: 1px solid var(--code-edge);
+      background: var(--code-bg);
+      color: var(--code-fg);
+    }
+
+    .dk ::selection { background: rgba(255, 255, 255, 0.24); }
+    .dk :focus-visible { outline-color: #FFFFFF; }
+
+    .code-card.dk { border-color: var(--code-edge); border-radius: 12px; background: var(--code-bg); }
+
+    .code-card.dk .code-head {
+      gap: 8px;
+      min-height: calc(var(--dk-ctl-h) + 2 * var(--dk-ctl) - 1px);
+      padding: calc(var(--dk-ctl) - 1px);
+      border-bottom-color: var(--code-line);
+    }
+
+    .code-card.dk .code-label {
+      padding-inline-start: calc(var(--dk-text) - var(--dk-ctl));
+      color: var(--code-muted);
+      font-size: 12px;
+      line-height: 20px;
+    }
+
+    .code-card.dk .code-pre {
+      padding: 16px calc(var(--dk-text) - 1px);
+      color: var(--code-fg);
+      font-size: 12px;
+      line-height: var(--code-lh);
+    }
+
+    .dk .copy-btn {
+      height: var(--dk-ctl-h);
+      padding: 0 12px;
+      border-color: var(--code-btn-edge);
+      background: var(--code-btn);
+      color: var(--code-fg);
+      font-size: 12px;
+    }
+
+    .dk .copy-btn:hover { background: var(--code-btn-hover); }
+    .dk .copy-btn.is-copied { color: #4ADE80; }
+
+    .dk .select-pill {
+      height: var(--dk-ctl-h);
+      padding-inline-start: calc(var(--dk-text) - var(--dk-ctl) - 1px);
+      border-color: var(--code-btn-edge);
+      background: var(--code-btn);
+      color: var(--code-fg);
+    }
+
+    .dk .select-pill:hover { background: var(--code-btn-hover); }
+    .dk .select-pill:focus-within { border-color: var(--code-fg); box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.14); }
+    .dk .select-pill .select-lead, .dk .select-pill .chev { color: var(--code-muted); }
+    .dk .select-pill select { padding-inline: 6px 30px; font-size: 13px; }
+    .dk .select-pill .chev { inset-inline-end: 12px; }
+    .dk .select-pill select option { background: #161C25; color: #E6EAF0; }
+
+    /* An address on a dark bar, with its copy button */
+    .addr {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+      min-height: calc(var(--dk-ctl-h) + 2 * var(--dk-ctl));
+      padding: calc(var(--dk-ctl) - 1px);
+      padding-inline-start: calc(var(--dk-text) - 1px);
+      border-radius: 12px;
+    }
+
+    .addr-url {
+      flex: 1 1 auto;
+      min-width: 0;
+      padding-block: calc((var(--dk-ctl-h) - var(--code-lh)) / 2);
+      overflow: hidden;
+      color: var(--code-fg);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: var(--code-lh);
+      overflow-wrap: anywhere;
+      text-decoration: none;
+      direction: ltr;
+    }
+
+    a.addr-url:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+    .addr .copy-btn { margin-inline-start: 0; }
+
+    /* ---- Light controls ---- */
+    .field-label { margin-bottom: 8px; font-size: 12px; line-height: 16px; }
+    .field .field-label { margin-bottom: 8px; }
+
+    .tab-row { gap: 8px; margin: 0; }
+    .tab-btn { height: var(--tab-h); padding: 0 14px; font-size: 13px; }
+
+    .text-input { height: var(--field-h); padding: 0 15px; font-size: 13px; }
+
+    .select-pill .select-lead { font-size: 12px; }
+    .select-pill select { font-size: 13px; }
+
+    /* ---- Page head ---- */
+    .page-head .page-title { margin-bottom: 8px; }
+    .page-head .subtitle { max-width: none; margin-bottom: 24px; }
+
+    /* ---- The four choices ---- */
+    .picks {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .pick {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+      min-width: 0;
+      padding: 16px;
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      background: transparent;
+      color: var(--fg);
+      font: inherit;
+      text-align: start;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .pick:hover { background: var(--card); }
+
+    .pick-title {
+      padding-inline-end: 28px;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 20px;
+      letter-spacing: -0.015em;
+    }
+
+    /* Every description breaks into two even lines, so the four cards read as one row */
+    .pick-desc {
+      max-width: 14em;
+      color: var(--muted-fg);
+      font-size: 13px;
+      line-height: 20px;
+      text-wrap: balance;
+    }
+
+    .pick-dot {
+      position: absolute;
+      top: 18px;
+      inset-inline-end: 16px;
+      width: 16px;
+      height: 16px;
+      border: 1.5px solid var(--border-strong);
+      border-radius: 50%;
+      background: var(--card);
+      transition: border-color 0.15s ease, border-width 0.15s ease;
+    }
+
+    .pick:hover .pick-dot { border-color: var(--muted-fg); }
+
+    .pick[aria-pressed="true"] {
+      border-color: var(--fg);
+      background: var(--card);
+    }
+
+    .pick[aria-pressed="true"] .pick-dot { border: 5px solid var(--fg); }
+
+    /* ---- The panel for the chosen part ---- */
+    .panel {
+      position: relative;
+      min-width: 0;
+      padding: var(--box-pad);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      background: var(--card);
+      /* An address that opens a part keeps the four choices in view */
+      scroll-margin-top: 100vh;
+    }
+
+    .panel-lede {
+      max-width: 720px;
+      margin: 0 0 24px;
+      color: var(--muted-fg);
+      font-size: 14px;
+      line-height: 22px;
+    }
+
+    .sub-title {
+      margin: 0 0 4px;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 20px;
+      letter-spacing: -0.015em;
+    }
+
+    .sub-text {
+      margin: 0;
+      color: var(--muted-fg);
+      font-size: 13px;
+      line-height: 20px;
+    }
+
+    /* A row: a name and a line about it on the left, its dark bar on the right.
+       The first line on the left sits on the same line as the text in the bar. */
+    .rows { margin: 0; padding: 0; list-style: none; }
+
+    .row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 730px);
+      align-items: start;
+      gap: 12px var(--col-gap);
+      padding: 16px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .row > :first-child { padding-top: calc(var(--dk-ctl) + (var(--dk-ctl-h) - var(--code-lh)) / 2); }
+
+    /* ---- Starter code ---- */
+    .starter .addr { margin-bottom: 12px; }
+    /* Between 8 and 12 lines of code, so the panel moves at most a few lines between stacks */
+    .starter .code-pre {
+      min-height: calc(8 * var(--code-lh) + 32px);
+      max-height: calc(12 * var(--code-lh) + 32px);
+    }
+
+    /* ---- Coding agent prompt ---- */
+    .agent-top { margin-bottom: 16px; }
+
+    .head-picks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .code-pre.wrap { white-space: pre-wrap; overflow-wrap: anywhere; }
+    .prompt .code-pre { max-height: calc(18 * var(--code-lh) + 32px); }
+
+    .agent-extras { margin-top: 24px; }
+    .agent-extras > .row:first-child { padding-top: 24px; }
+    .agent-extras > .row:last-child { padding-bottom: 0; }
+    .agent-extras .code-pre { max-height: calc(10 * var(--code-lh) + 32px); }
+
+    /* ---- Data files ---- */
+    .file-list > .row:first-child { padding-top: 0; border-top: 0; }
+
+    .file-name {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--fg);
+      font-family: var(--font-mono);
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 20px;
+      text-decoration: underline;
+      text-decoration-color: var(--border-strong);
+      text-underline-offset: 4px;
+    }
+
+    .file-name:hover { text-decoration-color: currentColor; }
+    .file-name .ico { width: 14px; height: 14px; color: var(--muted-fg); }
+    .file-name + .sub-text { margin-top: 4px; }
+
+    .lang-pick { margin-top: 12px; }
+    .lang-pick .select-pill { height: var(--field-h); padding-inline-start: 15px; }
+    .lang-pick select { min-width: 180px; }
+
+    .sql {
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      scroll-margin-top: 76px;
+    }
+
+    .sql-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 730px);
+      align-items: start;
+      gap: 12px var(--col-gap);
+    }
+
+    .sql-row > :first-child { padding-top: calc(var(--dk-ctl) + (var(--dk-ctl-h) - var(--code-lh)) / 2); }
+    /* Centred on the same line as the bars above */
+    .sql-toggle { justify-self: end; margin-top: calc(var(--dk-ctl) + (var(--dk-ctl-h) - 38px) / 2); }
+    .sql-toggle .chev { width: 14px; height: 14px; transition: transform 0.15s ease; }
+    .sql-toggle[aria-expanded="true"] .chev { transform: rotate(180deg); }
+
+    .sql-body {
+      display: grid;
+      grid-template-columns: minmax(0, 400px) minmax(0, 1fr);
+      gap: 24px var(--col-gap);
+      margin-top: 16px;
+      padding: var(--box-pad);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--bg);
+    }
+
+    .sql-form { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+    .sql-form .text-input { width: 100%; }
+    .sql-form .select-pill { width: 100%; height: var(--field-h); padding-inline-start: 0; }
+    .sql-form .select-pill select { max-width: none; padding-inline: 15px 36px; }
+    .sql-form .select-pill .chev { inset-inline-end: 14px; }
+    .sql-form .check-field { align-items: flex-start; min-height: 0; font-size: 13px; line-height: 20px; }
+    .sql-form .check-field input { margin-top: 2px; }
+    .sql-form .check-field code { font-size: 12px; }
+    .sql-form .action-row { margin-top: 8px; gap: 8px; }
+
+    /* The preview fills the height of the form beside it */
+    .sql-out { display: flex; flex-direction: column; min-width: 0; }
+    .sql-out .code-card { flex: 1 1 auto; display: flex; flex-direction: column; }
+    .sql-out .code-pre { flex: 1 1 0; height: auto; min-height: calc(8 * var(--code-lh) + 32px); max-height: none; }
+
+    /* ---- Id map ---- */
+    .migrate-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 400px) minmax(0, 1fr);
+      gap: 24px var(--col-gap);
+    }
+
+    .migrate-side { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
+
+    .map-summary { margin: 0; font-size: 14px; line-height: 22px; }
+    .map-summary a { display: inline-block; margin-top: 8px; color: var(--fg); font-size: 13px; font-weight: 600; line-height: 20px; text-underline-offset: 3px; }
+
+    .migrate-side .text-input { width: 100%; }
+
+    .lookup-out {
+      min-height: calc(var(--dk-ctl-h) + 2 * var(--dk-ctl));
+      margin: 8px 0 0;
+      padding: calc((var(--dk-ctl-h) + 2 * var(--dk-ctl) - var(--code-lh)) / 2 - 1px) calc(var(--dk-text) - 1px);
+      border-radius: 12px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: var(--code-lh);
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      direction: ltr;
+      text-align: left;
+    }
+
+    /* The code card runs the full height of the column beside it */
+    .migrate-code { display: flex; flex-direction: column; }
+    .migrate-code .code-pre { flex: 1 1 0; height: auto; min-height: calc(8 * var(--code-lh) + 32px); max-height: none; }
+
+    /* ---- Licence and credit ---- */
+    .licence {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 640px);
+      grid-template-areas: "title credit" "main credit" "note note";
+      align-items: center;
+      column-gap: var(--col-gap);
+      margin-top: 24px;
+      padding: var(--box-pad);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      background: var(--card);
+      scroll-margin-top: 76px;
+    }
+
+    .licence h2 { grid-area: title; align-self: end; margin: 0 0 4px; font-size: 15px; font-weight: 600; line-height: 20px; letter-spacing: -0.015em; }
+    .nw { white-space: nowrap; }
+    .panel-lede, .sub-text, .map-summary, .licence p { text-wrap: pretty; }
+    .licence .lic-main { grid-area: main; align-self: start; margin: 0; font-size: 14px; line-height: 22px; text-wrap: balance; }
+    .licence .addr { grid-area: credit; }
+    .licence .lic-note {
+      grid-area: note;
+      margin: 16px 0 0;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted-fg);
+      font-size: 13px;
+      line-height: 20px;
+    }
+
+    .upgrade { margin-top: 48px; padding: var(--box-pad); }
+
+    /* Touch keyboards zoom the page on inputs under 16px */
+    @media (pointer: coarse) {
+      .text-input, .select-pill select { font-size: 16px; }
+      .dk .select-pill select { font-size: 13px; }
+    }
+
+    @media (max-width: 1100px) {
+      .row, .sql-row { grid-template-columns: minmax(0, 1fr); }
+      .row > :first-child, .sql-row > :first-child { padding-top: 0; }
+      .sql-toggle { justify-self: start; margin-top: 0; }
+      .migrate-grid, .sql-body { grid-template-columns: minmax(0, 1fr); }
+      /* Stacked, a code card sizes to its code again */
+      .sql-out .code-pre, .migrate-code .code-pre { flex: none; min-height: 0; max-height: calc(12 * var(--code-lh) + 32px); }
+      .licence { grid-template-columns: minmax(0, 1fr); grid-template-areas: "title" "main" "credit" "note"; }
+      .licence .addr { margin-top: 16px; }
+    }
+
+    @media (max-width: 767px) {
+      :root {
+        --box-pad: 16px;
+        --dk-ctl-h: 40px;
+        --tab-h: 40px;
+      }
+
+      .page-head .subtitle { margin-bottom: 16px; font-size: 13px; line-height: 20px; }
+
+      /* On a phone the four choices become a short list, like radio buttons */
+      .picks { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+      .pick { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 0 12px; padding: 12px 16px; }
+      .pick-title { grid-column: 2; grid-row: 1; padding-inline-end: 0; }
+      .pick-desc { grid-column: 2; grid-row: 2; max-width: none; }
+      .pick-dot { position: static; grid-column: 1; grid-row: 1; }
+
+      .panel-lede { margin-bottom: 16px; }
+
+      .addr { flex-wrap: wrap; row-gap: 0; }
+      .addr-url { flex-basis: 100%; }
+      .addr .copy-btn { margin-inline-start: auto; }
+
+      .code-head > .select-pill .select-lead { display: none; }
+      .code-head > .select-pill { padding-inline-start: calc(var(--dk-text) - var(--dk-ctl) - 1px - 6px); }
+      .prompt .head-picks { flex-direction: column; flex-basis: 100%; }
+      .prompt .head-picks .select-pill { width: 100%; }
+      .prompt .head-picks .select-pill select { max-width: none; }
+      .starter .code-pre { min-height: 0; max-height: calc(12 * var(--code-lh) + 32px); }
+
+      .row { padding: 16px 0; }
+      .agent-extras > .row:first-child { padding-top: 16px; }
+      .agent-extras { margin-top: 16px; }
+
+      .sql-toggle { justify-self: stretch; }
+      .sql-form .action-row .btn { flex: 1 1 0; }
+
+      /* Inline links get a 40 px tap area without moving the text around them */
+      .file-name { padding-block: 10px; margin-block: -10px; }
+      .map-summary a { padding-block: 10px; margin: -2px 0 -10px; }
+      main .btn { height: 40px; }
+
+      .lookup-out { margin-top: 8px; }
+      .upgrade { margin-top: 32px; }
+    }
+
+    @media (max-width: 767px) {
+      .container { padding-inline: 16px; }
+      .header-inner { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+      .brand { gap: 8px; min-width: 0; }
+      .mk-logo { width: 28px; height: 28px; }
+      .brand-name { font-size: 15px; }
+      .header-actions { gap: 6px; flex: none; }
+      .mobile-pill { height: 32px; padding: 0 11px; font-size: 12.5px; }
+      .icon-btn { width: 34px; height: 34px; }
+    }
+
+    @media (max-width: 560px) {
+      .star-link { display: none; }
     }
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to setup</a>
 
-<!-- Header -->
-<header class="site-header">
-  <div class="site-logo">Exercise<span>DB</span></div>
-  <div class="header-divider"></div>
-  <span class="header-label">Developer Setup</span>
-  <a class="back-link" href="index.html">
-    <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M10 4L6 8l4 4"/>
-    </svg>
-    Back to Browse
-  </a>
-</header>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Exercises Dataset">
+        <svg class="mk-logo" width="30" height="30" viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="50" r="48" fill="#0B0F14"/>
+          <polygon points="50,19 78.5,33.2 50,47.4 21.5,33.2" fill="#FFFFFF"/>
+          <polygon points="20.6,35.1 48.9,49.3 48.9,79.3 20.6,65.1" fill="#FFFFFF"/>
+          <polygon points="79.4,35.1 79.4,65.1 51.1,79.3 51.1,49.3" fill="#FFFFFF"/>
+        </svg>
+        <span class="brand-name">Exercises Dataset</span>
+        <span class="brand-badge">3D by MoveKit</span>
+      </a>
 
-<!-- Shell -->
-<div class="page-shell">
+      <nav class="main-nav" aria-label="Primary">
+        <a class="nav-pill" href="./">Library</a>
+        <a class="nav-pill is-active" href="./setup.html" aria-current="page">Setup</a>
+        <a class="nav-pill" href="https://movekit.com/?utm_source=github&utm_medium=pages&utm_campaign=hasaneyldrm-exercises-dataset" target="_blank" rel="noopener">MoveKit.com</a>
+      </nav>
 
-  <!-- Left Nav -->
-  <nav class="page-nav" id="page-nav">
-    <div class="nav-group-label">Contents</div>
-    <a class="nav-link active" href="#db-setup" data-section="db-setup">
-      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-        <ellipse cx="8" cy="4" rx="6" ry="2.5"/>
-        <path d="M2 4v3c0 1.38 2.69 2.5 6 2.5s6-1.12 6-2.5V4"/>
-        <path d="M2 7v3c0 1.38 2.69 2.5 6 2.5s6-1.12 6-2.5V7"/>
-        <path d="M2 10v2c0 1.38 2.69 2.5 6 2.5s6-1.12 6-2.5v-2"/>
-      </svg>
-      Database Setup
-    </a>
-    <div class="nav-spacer"></div>
-    <a class="nav-link" href="#api-integration" data-section="api-integration">
-      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-        <polyline points="5 4 1 8 5 12"/>
-        <polyline points="11 4 15 8 11 12"/>
-        <line x1="8" y1="2" x2="8" y2="14"/>
-      </svg>
-      API Integration
-    </a>
-    <div class="nav-spacer"></div>
-    <a class="nav-link" href="#ask-llm" data-section="ask-llm">
-      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M14 2H2a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h3l3 2 3-2h3a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1z"/>
-        <path d="M8 6v2M8 10h.01"/>
-      </svg>
-      Ask Your LLM
-    </a>
-  </nav>
-
-  <!-- Main Content -->
-  <main class="page-content">
-
-    <!-- ── SECTION 1: Database Setup ──────────────────── -->
-    <section class="section" id="db-setup">
-      <div class="section-header">
-        <div class="section-num">1</div>
-        <h2 class="section-title">Database Setup</h2>
+      <div class="header-actions">
+        <a class="mobile-pill" href="./">Library</a>
+        <a id="starLink" class="btn btn-sm star-link" href="https://github.com/hasaneyldrm/exercises-dataset" target="_blank" rel="noopener" aria-label="Star on GitHub">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7L12 18l-6.2 3.4 1.2-7-5.1-5 7-1Z"/></svg>
+          <span class="star-label">Star<span class="star-site"> on GitHub</span></span>
+          <span id="starCount" class="star-count" dir="ltr" hidden></span>
+        </a>
+        <button id="themeToggle" class="icon-btn theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+          <svg class="ico icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>
+          <svg class="ico icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm header-cta" href="https://movekit.com/packs?utm_source=github&utm_medium=pages&utm_campaign=hasaneyldrm-exercises-dataset" target="_blank" rel="noopener">Get 1080p Packs</a>
+        <button id="menuToggle" class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+        </button>
       </div>
-      <p class="section-desc">Import all 1,324 exercises into your database in 3 steps. Choose your database engine below.</p>
+    </div>
 
-      <div class="section-body">
-        <!-- DB Tabs -->
-        <div class="tab-bar" id="db-tabs" role="tablist">
-          <button class="tab-btn active" data-db="mssql" role="tab">SQL Server</button>
-          <button class="tab-btn" data-db="postgresql" role="tab">PostgreSQL</button>
-          <button class="tab-btn" data-db="mysql" role="tab">MySQL</button>
-          <button class="tab-btn" data-db="sqlite" role="tab">SQLite</button>
-        </div>
+    <div id="mobileMenu" class="mobile-menu" hidden>
+      <nav class="mobile-menu-sheet" aria-label="Menu">
+        <a class="menu-link" href="./">Library</a>
+        <a class="menu-link is-active" href="./setup.html" aria-current="page">Setup</a>
+        <a class="menu-link" href="https://github.com/hasaneyldrm/exercises-dataset" target="_blank" rel="noopener">GitHub <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        <a class="menu-link" href="https://movekit.com/?utm_source=github&utm_medium=pages&utm_campaign=hasaneyldrm-exercises-dataset" target="_blank" rel="noopener">MoveKit.com <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        <a class="btn btn-primary" href="https://movekit.com/packs?utm_source=github&utm_medium=pages&utm_campaign=hasaneyldrm-exercises-dataset" target="_blank" rel="noopener">Get 1080p Packs</a>
+      </nav>
+    </div>
+  </header>
 
-        <div class="step-list">
-          <!-- Step 1 -->
-          <div class="step">
-            <div class="step-num">1</div>
-            <div class="step-body">
-              <h3 class="step-title">Create Table</h3>
-              <p class="step-desc">Run this in your database client (SSMS, DBeaver, pgAdmin, TablePlus, etc.):</p>
-              <div class="code-block">
-                <button class="copy-btn" id="copy-create-btn">Copy</button>
-                <pre class="code-pre" id="create-table-sql"></pre>
-              </div>
-            </div>
-          </div>
-
-          <!-- Step 2 -->
-          <div class="step">
-            <div class="step-num">2</div>
-            <div class="step-body">
-              <h3 class="step-title">Import Data</h3>
-              <p class="step-desc">Generate a <code>.sql</code> file with all 1,324 INSERT statements. The file is built entirely in your browser — nothing is uploaded to any server.</p>
-              <div style="display:flex;align-items:center;gap:0;">
-                <button class="generate-btn" id="generate-sql-btn">
-                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="14" height="14">
-                    <path d="M8 2v8M5 7l3 3 3-3"/><path d="M2 12h12"/>
-                  </svg>
-                  Generate INSERT SQL
-                </button>
-                <span class="generate-status" id="generate-status"></span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Step 3 -->
-          <div class="step">
-            <div class="step-num">3</div>
-            <div class="step-body">
-              <h3 class="step-title">Media Files</h3>
-              <p class="step-desc">Download the media archives and place them in your web server root or CDN. The <code>image</code> and <code>gif_url</code> columns store relative paths — prepend your base URL in your app.</p>
-              <div class="code-block">
-                <pre class="code-pre">your-server.com/
-├── images/   ← 1,324 JPG thumbnails
-└── videos/   ← 1,324 GIF animations</pre>
-              </div>
-              <div class="media-note">
-                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:1px">
-                  <circle cx="8" cy="8" r="6"/><path d="M8 7v4M8 5.5h.01"/>
-                </svg>
-                The <code>images/</code> and <code>videos/</code> folders are already included in the repository. After cloning, just copy them to your server or CDN — no separate download needed.
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+  <main id="main" class="container">
+    <section class="page-head">
+      <h1 class="page-title">Developer setup</h1>
+      <p class="subtitle"><span data-count>849</span> exercises with 13-language instructions, muscles, equipment, and local 360p 3D MP4 previews by MoveKit. Load as JSON, CSV, or browser-generated SQL.</p>
     </section>
 
-    <div class="divider"></div>
+    <div class="picks" role="group" aria-label="Parts of the setup">
+      <button type="button" class="pick" data-pick="code" aria-pressed="true" aria-controls="code">
+        <span class="pick-title" id="pickCodeTitle">Starter code</span>
+        <span class="pick-desc">For Next.js, React Native, Flutter, SwiftUI, Python.</span>
+        <span class="pick-dot" aria-hidden="true"></span>
+      </button>
+      <button type="button" class="pick" data-pick="agent" aria-pressed="false" aria-controls="agent">
+        <span class="pick-title" id="pickAgentTitle">Coding agent prompt</span>
+        <span class="pick-desc">For Claude Code, Cursor or Codex.</span>
+        <span class="pick-dot" aria-hidden="true"></span>
+      </button>
+      <button type="button" class="pick" data-pick="files" aria-pressed="false" aria-controls="files">
+        <span class="pick-title" id="pickFilesTitle">Data files</span>
+        <span class="pick-desc">JSON, CSV spreadsheet, SQL, translations.</span>
+        <span class="pick-dot" aria-hidden="true"></span>
+      </button>
+      <button type="button" class="pick" data-pick="migrate" aria-pressed="false" aria-controls="migrate">
+        <span class="pick-title" id="pickMigrateTitle">Legacy ID map</span>
+        <span class="pick-desc">Map legacy 4-digit IDs to canonical slugs.</span>
+        <span class="pick-dot" aria-hidden="true"></span>
+      </button>
+    </div>
 
-    <!-- ── SECTION 2: API Integration ─────────────────── -->
-    <section class="section" id="api-integration">
-      <div class="section-header">
-        <div class="section-num">2</div>
-        <h2 class="section-title">API Integration</h2>
+    <!-- Starter code -->
+    <section id="code" class="panel starter" aria-labelledby="pickCodeTitle">
+      <div class="addr dk">
+        <code class="addr-url" data-out="jsonUrl">https://cdn.jsdelivr.net/gh/hasaneyldrm/exercises-dataset@main/data/exercises.json</code>
+        <button class="copy-btn" type="button" data-copy="jsonUrl" aria-label="Copy the exercises.json address">
+          <svg class="ico icon-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>
+          <svg class="ico icon-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+          <span data-label>Copy</span>
+        </button>
       </div>
-      <p class="section-desc">Client-side code examples showing how to call your backend API from your app. Enter your API base URL below — all examples update live.</p>
-
-      <div class="section-body">
-        <!-- Base URL Input -->
-        <div class="url-input-row">
-          <span class="url-label">BASE URL</span>
-          <input
-            type="url"
-            class="url-input"
-            id="base-url-input"
-            value="https://api.yourapp.com"
-            placeholder="https://api.yourapp.com"
-            spellcheck="false"
-          />
-        </div>
-
-        <!-- Language Tabs -->
-        <div class="tab-bar" id="lang-tabs" role="tablist">
-          <button class="tab-btn active" data-lang="curl" role="tab">cURL</button>
-          <button class="tab-btn" data-lang="js" role="tab">JavaScript</button>
-          <button class="tab-btn" data-lang="python" role="tab">Python</button>
-          <button class="tab-btn" data-lang="csharp" role="tab">C#</button>
-          <button class="tab-btn" data-lang="java" role="tab">Java</button>
-          <button class="tab-btn" data-lang="php" role="tab">PHP</button>
-          <button class="tab-btn" data-lang="go" role="tab">Go</button>
-        </div>
-
-        <!-- Endpoints -->
-        <div class="endpoint-list">
-
-          <!-- GET /exercises/:id -->
-          <div class="endpoint-card">
-            <div class="endpoint-header">
-              <span class="method-badge">GET</span>
-              <span class="endpoint-path">/exercises/<span style="color:var(--accent)">:id</span></span>
-              <span class="endpoint-desc">Fetch a single exercise by ID</span>
-            </div>
-            <div class="endpoint-body">
-              <div class="code-block">
-                <button class="copy-btn" onclick="copyBlock(this)">Copy</button>
-                <pre class="code-pre api-code" data-endpoint="getOne" id="code-getOne"></pre>
-              </div>
-            </div>
-          </div>
-
-          <!-- GET /exercises?page= -->
-          <div class="endpoint-card">
-            <div class="endpoint-header">
-              <span class="method-badge">GET</span>
-              <span class="endpoint-path">/exercises<span style="color:var(--text-tertiary)">?page=1&amp;limit=20</span></span>
-              <span class="endpoint-desc">Paginated list of exercises</span>
-            </div>
-            <div class="endpoint-body">
-              <div class="code-block">
-                <button class="copy-btn" onclick="copyBlock(this)">Copy</button>
-                <pre class="code-pre api-code" data-endpoint="getAll" id="code-getAll"></pre>
-              </div>
-            </div>
-          </div>
-
-          <!-- GET /exercises?category=&body_part= -->
-          <div class="endpoint-card">
-            <div class="endpoint-header">
-              <span class="method-badge">GET</span>
-              <span class="endpoint-path">/exercises<span style="color:var(--text-tertiary)">?category=Strength&amp;body_part=Chest</span></span>
-              <span class="endpoint-desc">Filter by category, body part, equipment</span>
-            </div>
-            <div class="endpoint-body">
-              <div class="code-block">
-                <button class="copy-btn" onclick="copyBlock(this)">Copy</button>
-                <pre class="code-pre api-code" data-endpoint="getFiltered" id="code-getFiltered"></pre>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <div class="divider"></div>
-
-    <!-- ── SECTION 3: Ask Your LLM ─────────────────────── -->
-    <section class="section" id="ask-llm">
-      <div class="section-header">
-        <div class="section-num">3</div>
-        <h2 class="section-title">Ask Your LLM</h2>
-      </div>
-      <p class="section-desc">
-        Don't want to write a backend from scratch? Copy this prompt into ChatGPT, Claude, Gemini, or any LLM — it contains everything needed to generate a complete, production-ready API in one shot.
-      </p>
-
-      <div class="section-body">
-        <div class="llm-selectors">
-          <div class="selector-group">
-            <div class="selector-label">Framework</div>
-            <div class="selector-tabs" id="framework-tabs">
-              <button class="selector-btn active" data-fw="express">Express.js</button>
-              <button class="selector-btn" data-fw="fastapi">FastAPI</button>
-              <button class="selector-btn" data-fw="aspnet">ASP.NET Core</button>
-              <button class="selector-btn" data-fw="spring">Spring Boot</button>
-              <button class="selector-btn" data-fw="laravel">Laravel</button>
-              <button class="selector-btn" data-fw="gin">Gin (Go)</button>
-            </div>
-          </div>
-          <div class="selector-group">
-            <div class="selector-label">Database</div>
-            <div class="selector-tabs" id="llm-db-tabs">
-              <button class="selector-btn active" data-llmdb="postgresql">PostgreSQL</button>
-              <button class="selector-btn" data-llmdb="mysql">MySQL</button>
-              <button class="selector-btn" data-llmdb="mssql">SQL Server</button>
-              <button class="selector-btn" data-llmdb="sqlite">SQLite</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="llm-prompt-wrap">
-          <textarea class="llm-prompt-box" id="llm-prompt" readonly spellcheck="false"></textarea>
-        </div>
-        <div class="llm-actions">
-          <button class="copy-prompt-btn" id="copy-prompt-btn">
-            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="4" y="4" width="9" height="11" rx="1.5"/>
-              <path d="M11 4V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1"/>
-            </svg>
-            Copy Prompt
+      <div class="code-card dk">
+        <div class="code-head">
+          <label class="select-pill">
+            <span class="select-lead">Stack</span>
+            <select data-choice="stack" aria-label="Stack">
+              <option value="ts">TypeScript / Next.js</option>
+              <option value="rn">React Native / Expo</option>
+              <option value="flutter">Flutter</option>
+              <option value="swift">SwiftUI</option>
+              <option value="python">Python</option>
+              <option value="curl">cURL</option>
+            </select>
+            <svg class="ico chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </label>
+          <button class="copy-btn" type="button" data-copy="starter">
+            <svg class="ico icon-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>
+            <svg class="ico icon-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+            <span data-label>Copy code</span>
           </button>
-          <span class="llm-hint">Paste into ChatGPT, Claude, Gemini, or any LLM</span>
+        </div>
+        <pre class="code-pre" data-out="starter" tabindex="0" aria-label="Starter code"></pre>
+      </div>
+    </section>
+
+    <!-- Coding agent prompt, with the MCP connection and the skill command -->
+    <section id="agent" class="panel prompt" aria-labelledby="pickAgentTitle" hidden>
+      <p class="panel-lede">Paste it into Claude Code, Cursor, Codex or another coding agent. It tells the agent where the data is and how to add the exercises and videos to your project.</p>
+      <div class="agent-top">
+        <span class="field-label" id="agentLabel">Agent</span>
+        <div class="tab-row" data-choice="agent" role="group" aria-labelledby="agentLabel">
+          <button class="tab-btn active" type="button" data-value="claude" aria-pressed="true">Claude Code</button>
+          <button class="tab-btn" type="button" data-value="cursor" aria-pressed="false">Cursor</button>
+          <button class="tab-btn" type="button" data-value="codex" aria-pressed="false">Codex / ChatGPT</button>
+          <button class="tab-btn" type="button" data-value="generic" aria-pressed="false">Other agent</button>
+        </div>
+      </div>
+      <div class="code-card dk">
+        <div class="code-head">
+          <div class="head-picks">
+            <label class="select-pill">
+              <span class="select-lead">Stack</span>
+              <select data-choice="stack" aria-label="Stack">
+                <option value="ts">TypeScript / Next.js</option>
+                <option value="rn">React Native / Expo</option>
+                <option value="flutter">Flutter</option>
+                <option value="swift">SwiftUI</option>
+                <option value="python">Python</option>
+                <option value="curl">cURL</option>
+              </select>
+              <svg class="ico chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </label>
+            <label class="select-pill">
+              <span class="select-lead">Database</span>
+              <select data-choice="promptDatabase" aria-label="Database">
+                <option value="none">Any</option>
+                <option value="postgres">PostgreSQL</option>
+                <option value="sqlite">SQLite</option>
+                <option value="mysql">MySQL</option>
+                <option value="mssql">SQL Server</option>
+              </select>
+              <svg class="ico chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </label>
+            <label class="select-pill">
+              <span class="select-lead">Moving from</span>
+              <select data-choice="promptSource" aria-label="Moving from">
+                <option value="none">None</option>
+                <option value="legacy">Legacy 4-digit IDs (1,324 archive)</option>
+              </select>
+              <svg class="ico chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </label>
+          </div>
+          <button class="copy-btn" type="button" data-copy="prompt">
+            <svg class="ico icon-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>
+            <svg class="ico icon-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+            <span data-label>Copy prompt</span>
+          </button>
+        </div>
+        <pre class="code-pre wrap" data-out="prompt" tabindex="0" aria-label="Prompt"></pre>
+      </div>
+
+      <div class="agent-extras rows">
+        <div id="mcp" class="row">
+          <div>
+            <h2 class="sub-title">MCP connection</h2>
+            <p class="sub-text">Lets Claude, ChatGPT or Cursor search the catalogue directly.</p>
+          </div>
+          <div class="code-card dk">
+            <div class="code-head">
+              <span class="code-label" data-agent-for>For Claude Code</span>
+              <button class="copy-btn" type="button" data-copy="mcp">
+                <svg class="ico icon-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>
+                <svg class="ico icon-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+                <span data-label>Copy</span>
+              </button>
+            </div>
+            <pre class="code-pre wrap" data-out="mcp" tabindex="0" aria-label="MCP setup"></pre>
+          </div>
+        </div>
+        <div id="skill" class="row">
+          <div>
+            <h2 class="sub-title">Agent skill</h2>
+            <p class="sub-text">The install command for the MoveKit coding agent skill.</p>
+          </div>
+          <div class="addr dk">
+            <code class="addr-url" data-out="skill">npx skills add movekit-dev/agent-skills</code>
+            <button class="copy-btn" type="button" data-copy="skill" aria-label="Copy the skill install command">
+              <svg class="ico icon-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>
+              <svg class="ico icon-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+              <span data-label>Copy</span>
+            </button>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- Data files, translations and the SQL export -->
+    <section id="files" class="panel" aria-labelledby="pickFilesTitle" hidden>
+      <p class="panel-lede">Every file is a plain address. No API key, no account.</p>
+      <ul class="file-list rows">
+        <li class="row">
+          <div>
+            <a class="file-name" data-file-href="json" href="./data/exercises.json" target="_blank" rel="noopener">exercises.json <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            <p class="sub-text">Every exercise as JSON.</p>
+          </div>
+          <div class="addr dk">
+            <code class="addr-url" data-out="jsonUrl">https://cdn.jsdelivr.net/gh/hasaneyldrm/exercises-dataset@main/data/exercises.json</code>
+            <button class="copy-btn" type="button" data-copy="jsonUrl" aria-label="Copy the exercises.json address">
+              <svg class="ico icon-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>
+              <svg class="ico icon-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+              <span data-label>Copy</span>
+            </button>
+          </div>
+        </li>
+        <li class="row">
+          <div>
+            <a class="file-name" data-file-href="csv" href="./data/exercises.csv" download>exercises.csv <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></a>
+            <p class="sub-text">Every exercise as a spreadsheet. Opens in Excel or Google Sheets.</p>
+          </div>
+          <div class="addr dk">
+            <code class="addr-url" data-out="csvUrl">https://cdn.jsdelivr.net/gh/hasaneyldrm/exercises-dataset@main/data/exercises.csv</code>
+            <button class="copy-btn" type="button" data-copy="csvUrl" aria-label="Copy the exercises.csv address">
+              <svg class="ico icon-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>
+              <svg class="ico icon-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+              <span data-label>Copy</span>
+            </button>
+          </div>
+        </li>
+        <li class="row">
+          <div>
+            <a class="file-name" data-file-href="taxonomies" href="./data/taxonomies.json" target="_blank" rel="noopener">taxonomies.json <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            <p class="sub-text">Muscles, equipment, difficulty levels and movement patterns.</p>
+          </div>
+          <div class="addr dk">
+            <code class="addr-url" data-out="taxonomiesUrl">https://cdn.jsdelivr.net/gh/hasaneyldrm/exercises-dataset@main/data/taxonomies.json</code>
+            <button class="copy-btn" type="button" data-copy="taxonomiesUrl" aria-label="Copy the taxonomies.json address">
+              <svg class="ico icon-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>
+              <svg class="ico icon-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+              <span data-label>Copy</span>
+            </button>
+          </div>
+        </li>
+        <li class="row" id="translations">
+          <div>
+            <h2 class="sub-title">Translations</h2>
+            <p class="sub-text">Exercise names and descriptions in 12 more languages.</p>
+            <div class="lang-pick">
+              <label class="select-pill">
+                <span class="select-lead">Language</span>
+                <select data-choice="packLocale" data-locales aria-label="Language"></select>
+                <svg class="ico chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </label>
+            </div>
+          </div>
+          <div class="tr-side">
+            <div class="addr dk">
+              <a class="addr-url" data-out="localeUrl" href="https://cdn.jsdelivr.net/gh/hasaneyldrm/exercises-dataset@main/data/i18n/es.json" target="_blank" rel="noopener">https://cdn.jsdelivr.net/gh/hasaneyldrm/exercises-dataset@main/data/i18n/es.json</a>
+              <button class="copy-btn" type="button" data-copy="localeUrl" aria-label="Copy the language pack address">
+                <svg class="ico icon-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>
+                <svg class="ico icon-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+                <span data-label>Copy</span>
+              </button>
+            </div>
+          </div>
+        </li>
+      </ul>
+
+      <div id="sql" class="sql">
+        <div class="sql-row">
+          <div>
+            <h2 class="sub-title">SQL export</h2>
+            <p class="sub-text">A .sql file that creates one table and fills it with every exercise. It is built in your browser. Use a new table name when upgrading from an older schema or exporting a different language.</p>
+          </div>
+          <button id="sqlToggle" class="btn sql-toggle" type="button" aria-expanded="false" aria-controls="sqlBody">
+            <span>Show SQL export</span>
+            <svg class="ico chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+        </div>
+        <div id="sqlBody" class="sql-body" hidden>
+          <div class="sql-form">
+            <div>
+              <span class="field-label" id="dialectLabel">Database</span>
+              <div class="tab-row" data-choice="dialect" role="group" aria-labelledby="dialectLabel">
+                <button class="tab-btn active" type="button" data-value="postgres" aria-pressed="true">PostgreSQL</button>
+                <button class="tab-btn" type="button" data-value="sqlite" aria-pressed="false">SQLite</button>
+                <button class="tab-btn" type="button" data-value="mysql" aria-pressed="false">MySQL</button>
+                <button class="tab-btn" type="button" data-value="mssql" aria-pressed="false">SQL Server</button>
+              </div>
+            </div>
+            <label class="field">
+              <span class="field-label">Table name</span>
+              <input class="text-input is-mono" type="text" value="exercises" maxlength="48" data-input="tableName" autocomplete="off" autocapitalize="off" spellcheck="false" />
+            </label>
+            <div class="field">
+              <label class="field-label" for="sqlLocale">Translated columns</label>
+              <span class="select-pill">
+                <select id="sqlLocale" data-choice="sqlLocale" data-locales="with-english">
+                  <option value="en">English only</option>
+                </select>
+                <svg class="ico chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </span>
+            </div>
+            <label class="check-field">
+              <input type="checkbox" data-check="includeDerived" checked />
+              <span>Extra columns <code>met</code>, <code>mechanic</code>, <code>force_type</code>, <code>is_unilateral</code></span>
+            </label>
+            <div class="action-row">
+              <button class="btn btn-primary" type="button" data-download="sql">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>
+                Download .sql
+              </button>
+              <button class="btn" type="button" data-copy="sql"><span data-label>Copy SQL</span></button>
+            </div>
+          </div>
+          <div class="sql-out">
+            <div class="code-card dk">
+              <div class="code-head">
+                <span class="code-label" data-out="sqlMeta">PostgreSQL · first 5 shown</span>
+              </div>
+              <pre class="code-pre" data-out="sql" tabindex="0" aria-label="SQL preview">Loading the exercise list...</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Legacy ID map -->
+    <section id="migrate" class="panel" aria-labelledby="pickMigrateTitle" hidden>
+      <p class="panel-lede">Look up legacy 4-digit string IDs (1,324 non-contiguous IDs from <code>0001</code> to <code>5201</code>) before migrating saved workout logs. Keep legacy IDs as 4-digit strings and never cast them to integer IDs (652 numeric IDs overlap canonical MoveKit IDs). All 1,324 text-only legacy records remain preserved in <code>legacy/exercises.json</code>.</p>
+      <div class="migrate-grid">
+        <div class="migrate-side">
+          <p class="map-summary">
+            <span data-crosswalk-summary>Loading the legacy crosswalk...</span>
+            An old ID without a match returns nothing; review <code>close</code> matches before replacing saved workout logs.<br />
+            <a data-crosswalk-href href="./legacy/crosswalk.json" target="_blank" rel="noopener">Open legacy/crosswalk.json</a>
+            &nbsp;&middot;&nbsp;
+            <a href="./legacy/exercises.json" target="_blank" rel="noopener">Open legacy/exercises.json</a>
+          </p>
+          <div>
+            <label class="field-label" for="lookupInput">Test an old id</label>
+            <input id="lookupInput" class="text-input is-mono" type="text" data-lookup-input placeholder="e.g. 0025 or barbell bench press" autocomplete="off" autocapitalize="off" spellcheck="false" />
+            <div class="lookup-out dk" data-lookup-result role="status"></div>
+          </div>
+        </div>
+        <div class="code-card dk migrate-code">
+          <div class="code-head">
+            <label class="select-pill">
+              <span class="select-lead">Stack</span>
+              <select data-choice="stack" aria-label="Stack">
+                <option value="ts">TypeScript / Next.js</option>
+                <option value="rn">React Native / Expo</option>
+                <option value="flutter">Flutter</option>
+                <option value="swift">SwiftUI</option>
+                <option value="python">Python</option>
+                <option value="curl">cURL</option>
+              </select>
+              <svg class="ico chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </label>
+            <button class="copy-btn" type="button" data-copy="migration">
+              <svg class="ico icon-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>
+              <svg class="ico icon-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+              <span data-label>Copy code</span>
+            </button>
+          </div>
+          <pre class="code-pre" data-out="migration" tabindex="0" aria-label="Id map code"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Always under the panel -->
+    <section id="licence" class="licence" aria-labelledby="licenceTitle">
+      <h2 id="licenceTitle">Licence and credit</h2>
+      <p class="lic-main">Code, templates, and legacy text are MIT. MoveKit exercise data and 13-language instructions are free for commercial apps under <span class="nw">CC BY 4.0.</span> Keep this credit intact.</p>
+      <div class="addr dk">
+        <code class="addr-url" data-out="attribution">Exercise data © MoveKit (https://movekit.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</code>
+        <button class="copy-btn" type="button" data-copy="attribution" aria-label="Copy the credit line">
+          <svg class="ico icon-copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>
+          <svg class="ico icon-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+          <span data-label>Copy</span>
+        </button>
+      </div>
+      <p class="lic-note">Summary only; the root <a href="https://github.com/hasaneyldrm/exercises-dataset/blob/main/LICENSE" target="_blank" rel="noopener">LICENSE</a> file controls. MoveKit Media Evaluation License (MoveKit Media Exception): watermarked 360p MP4s in <code>videos/</code>, posters in <code>images/</code>, and README previews in <code>previews/</code> are licensed by MoveKit solely for private prototyping, personal learning, and non-commercial evaluation. Commercial and production apps require a license from <a href="https://movekit.com/license?utm_source=github&utm_medium=pages&utm_campaign=hasaneyldrm-exercises-dataset" target="_blank" rel="noopener">movekit.com/license</a>; no commercial/production use, streaming/hotlinking, public display, watermark removal, or AI/ML/pose extraction.</p>
+    </section>
+
+    <section class="upgrade" aria-labelledby="upgradeTitle">
+      <div class="upgrade-copy">
+        <h2 id="upgradeTitle">Clean 3D videos for production</h2>
+        <p>One-time MoveKit packs, from Starter US$<!-- movekit:price-starter -->199<!-- /movekit:price-starter --> to Complete US$<!-- movekit:price-complete -->399<!-- /movekit:price-complete --> (localized by country; API included), unlock clean unwatermarked 1080p H.264 MP4s, print-grade posters, and commercial rights with <code>npx movekit import</code>.</p>
+      </div>
+      <div class="upgrade-actions">
+        <a class="btn btn-primary" href="https://movekit.com/packs?utm_source=github&utm_medium=pages&utm_campaign=hasaneyldrm-exercises-dataset" target="_blank" rel="noopener">Get 1080p Packs</a>
+        <a class="btn" href="./">Browse Library</a>
+      </div>
+    </section>
   </main>
-</div>
-
-<script>
-// ══════════════════════════════════════════════════
-// ── DB SQL Templates ───────────────────────────────
-// ══════════════════════════════════════════════════
-
-const DB_SQL = {
-  mssql: `CREATE TABLE exercises (
-  id                NVARCHAR(10)  PRIMARY KEY,
-  name              NVARCHAR(255) NOT NULL,
-  category          NVARCHAR(100),
-  body_part         NVARCHAR(100),
-  equipment         NVARCHAR(100),
-  instructions_en   NVARCHAR(MAX),
-  instructions_es   NVARCHAR(MAX),
-  instructions_it   NVARCHAR(MAX),
-  instructions_tr   NVARCHAR(MAX),
-  instructions_ru   NVARCHAR(MAX),
-  instructions_zh   NVARCHAR(MAX),
-  instructions_hi   NVARCHAR(MAX),
-  instructions_pl   NVARCHAR(MAX),
-  instructions_ko   NVARCHAR(MAX),
-  muscle_group      NVARCHAR(100),
-  secondary_muscles NVARCHAR(MAX),  -- JSON array stored as string
-  target            NVARCHAR(100),
-  image             NVARCHAR(500),
-  gif_url           NVARCHAR(500),
-  created_at        DATETIME2
-);`,
-  postgresql: `CREATE TABLE exercises (
-  id                VARCHAR(10)  PRIMARY KEY,
-  name              VARCHAR(255) NOT NULL,
-  category          VARCHAR(100),
-  body_part         VARCHAR(100),
-  equipment         VARCHAR(100),
-  instructions_en   TEXT,
-  instructions_es   TEXT,
-  instructions_it   TEXT,
-  instructions_tr   TEXT,
-  instructions_ru   TEXT,
-  instructions_zh   TEXT,
-  instructions_hi   TEXT,
-  instructions_pl   TEXT,
-  instructions_ko   TEXT,
-  muscle_group      VARCHAR(100),
-  secondary_muscles JSONB,
-  target            VARCHAR(100),
-  image             VARCHAR(500),
-  gif_url           VARCHAR(500),
-  created_at        TIMESTAMPTZ
-);`,
-  mysql: `CREATE TABLE exercises (
-  id                VARCHAR(10)  PRIMARY KEY,
-  name              VARCHAR(255) NOT NULL,
-  category          VARCHAR(100),
-  body_part         VARCHAR(100),
-  equipment         VARCHAR(100),
-  instructions_en   TEXT,
-  instructions_es   TEXT,
-  instructions_it   TEXT,
-  instructions_tr   TEXT,
-  instructions_ru   TEXT,
-  instructions_zh   TEXT,
-  instructions_hi   TEXT,
-  instructions_pl   TEXT,
-  instructions_ko   TEXT,
-  muscle_group      VARCHAR(100),
-  secondary_muscles JSON,
-  target            VARCHAR(100),
-  image             VARCHAR(500),
-  gif_url           VARCHAR(500),
-  created_at        DATETIME
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;`,
-  sqlite: `CREATE TABLE exercises (
-  id                TEXT PRIMARY KEY,
-  name              TEXT NOT NULL,
-  category          TEXT,
-  body_part         TEXT,
-  equipment         TEXT,
-  instructions_en   TEXT,
-  instructions_es   TEXT,
-  instructions_it   TEXT,
-  instructions_tr   TEXT,
-  instructions_ru   TEXT,
-  instructions_zh   TEXT,
-  instructions_hi   TEXT,
-  instructions_pl   TEXT,
-  instructions_ko   TEXT,
-  muscle_group      TEXT,
-  secondary_muscles TEXT,  -- JSON array stored as string
-  target            TEXT,
-  image             TEXT,
-  gif_url           TEXT,
-  created_at        TEXT
-);`
-};
-
-// ══════════════════════════════════════════════════
-// ── API Code Templates ─────────────────────────────
-// ══════════════════════════════════════════════════
-
-const API_TEMPLATES = {
-  curl: {
-    getOne: (base) =>
-`# GET single exercise by ID
-curl -s "${base}/exercises/0001"
-
-# Pretty-print the response (Python 3 built-in)
-curl -s "${base}/exercises/0001" | python3 -m json.tool`,
-
-    getAll: (base) =>
-`# GET all exercises — page 1, 20 per page
-curl -s "${base}/exercises?page=1&limit=20"
-
-# Page 2, 50 per page
-curl -s "${base}/exercises?page=2&limit=50"
-
-# Response shape:
-# {
-#   "data": [ ...exercises ],
-#   "total": 1324,
-#   "page": 1,
-#   "limit": 20,
-#   "totalPages": 67
-# }`,
-
-    getFiltered: (base) =>
-`# Filter by category
-curl -s "${base}/exercises?category=Strength&page=1&limit=20"
-
-# Filter by body part
-curl -s "${base}/exercises?body_part=Chest&page=1&limit=20"
-
-# Combine filters
-curl -s "${base}/exercises?category=Strength&body_part=Chest&page=1&limit=20"
-
-# With equipment filter
-curl -s "${base}/exercises?equipment=Barbell&target=Pectorals&page=1&limit=20"`,
-  },
-
-  js: {
-    getOne: (base) =>
-`const BASE_URL = '${base}';
-
-// GET /exercises/:id — fetch a single exercise
-async function getExercise(id) {
-  const res = await fetch(\`\${BASE_URL}/exercises/\${id}\`);
-  if (!res.ok) throw new Error(\`HTTP \${res.status}\`);
-  return res.json();
-}
-
-// Usage
-const exercise = await getExercise('0001');
-console.log(exercise.name);        // "Barbell Bench Press"
-console.log(exercise.category);    // "Strength"
-console.log(exercise.gif_url);     // "videos/0001.gif"`,
-
-    getAll: (base) =>
-`const BASE_URL = '${base}';
-
-// GET /exercises?page=&limit= — paginated list
-async function getExercises({ page = 1, limit = 20 } = {}) {
-  const params = new URLSearchParams({ page, limit });
-  const res = await fetch(\`\${BASE_URL}/exercises?\${params}\`);
-  if (!res.ok) throw new Error(\`HTTP \${res.status}\`);
-  return res.json();
-}
-
-// Usage
-const result = await getExercises({ page: 1, limit: 20 });
-console.log(result.data);       // Array of exercises
-console.log(result.total);      // 1324
-console.log(result.page);       // 1
-console.log(result.totalPages); // 67`,
-
-    getFiltered: (base) =>
-`const BASE_URL = '${base}';
-
-// GET /exercises with filters
-async function getExercisesFiltered({
-  page = 1,
-  limit = 20,
-  category,
-  bodyPart,
-  equipment,
-  target,
-} = {}) {
-  const params = new URLSearchParams({ page, limit });
-  if (category)  params.set('category', category);
-  if (bodyPart)  params.set('body_part', bodyPart);
-  if (equipment) params.set('equipment', equipment);
-  if (target)    params.set('target', target);
-
-  const res = await fetch(\`\${BASE_URL}/exercises?\${params}\`);
-  if (!res.ok) throw new Error(\`HTTP \${res.status}\`);
-  return res.json();
-}
-
-// Usage
-const result = await getExercisesFiltered({
-  category: 'Strength',
-  bodyPart: 'Chest',
-  page: 1,
-  limit: 20,
-});
-console.log(result.data[0].name); // e.g. "Barbell Bench Press"`,
-  },
-
-  python: {
-    getOne: (base) =>
-`import requests
-
-BASE_URL = "${base}"
-
-# GET /exercises/:id — fetch a single exercise
-def get_exercise(exercise_id: str) -> dict:
-    res = requests.get(f"{BASE_URL}/exercises/{exercise_id}")
-    res.raise_for_status()
-    return res.json()
-
-# Usage
-exercise = get_exercise("0001")
-print(exercise["name"])      # Barbell Bench Press
-print(exercise["category"])  # Strength
-print(exercise["gif_url"])   # videos/0001.gif`,
-
-    getAll: (base) =>
-`import requests
-
-BASE_URL = "${base}"
-
-# GET /exercises?page=&limit= — paginated list
-def get_exercises(page: int = 1, limit: int = 20) -> dict:
-    res = requests.get(f"{BASE_URL}/exercises", params={
-        "page": page,
-        "limit": limit,
-    })
-    res.raise_for_status()
-    return res.json()
-
-# Usage
-result = get_exercises(page=1, limit=20)
-print(result["data"])        # list of exercises
-print(result["total"])       # 1324
-print(result["page"])        # 1
-print(result["totalPages"])  # 67`,
-
-    getFiltered: (base) =>
-`import requests
-
-BASE_URL = "${base}"
-
-# GET /exercises with filters
-def get_exercises_filtered(
-    page: int = 1,
-    limit: int = 20,
-    category: str = None,
-    body_part: str = None,
-    equipment: str = None,
-    target: str = None,
-) -> dict:
-    params = {"page": page, "limit": limit}
-    if category:  params["category"]  = category
-    if body_part: params["body_part"] = body_part
-    if equipment: params["equipment"] = equipment
-    if target:    params["target"]    = target
-
-    res = requests.get(f"{BASE_URL}/exercises", params=params)
-    res.raise_for_status()
-    return res.json()
-
-# Usage
-result = get_exercises_filtered(
-    category="Strength",
-    body_part="Chest",
-    page=1,
-    limit=20,
-)
-print(result["data"][0]["name"])  # e.g. Barbell Bench Press`,
-  },
-
-  csharp: {
-    getOne: (base) =>
-`using System.Net.Http.Json;
-
-var client = new HttpClient { BaseAddress = new Uri("${base}") };
-
-// GET /exercises/:id — fetch a single exercise
-async Task<Exercise?> GetExerciseAsync(string id)
-{
-    var res = await client.GetAsync($"/exercises/{id}");
-    res.EnsureSuccessStatusCode();
-    return await res.Content.ReadFromJsonAsync<Exercise>();
-}
-
-// Usage
-var exercise = await GetExerciseAsync("0001");
-Console.WriteLine(exercise?.Name);     // Barbell Bench Press
-Console.WriteLine(exercise?.Category); // Strength
-Console.WriteLine(exercise?.GifUrl);   // videos/0001.gif
-
-// Model
-record Exercise(
-    string Id, string Name, string Category, string BodyPart,
-    string Equipment, string? InstructionsEn, string? InstructionsEs, string? InstructionsIt, string? InstructionsTr, string? InstructionsRu,
-    string MuscleGroup, string[] SecondaryMuscles, string Target,
-    string Image, string GifUrl, string? CreatedAt
-);`,
-
-    getAll: (base) =>
-`using System.Net.Http.Json;
-
-var client = new HttpClient { BaseAddress = new Uri("${base}") };
-
-// GET /exercises?page=&limit= — paginated list
-async Task<PagedResult<Exercise>> GetExercisesAsync(int page = 1, int limit = 20)
-{
-    return await client.GetFromJsonAsync<PagedResult<Exercise>>(
-        $"/exercises?page={page}&limit={limit}"
-    ) ?? throw new Exception("Null response");
-}
-
-// Usage
-var result = await GetExercisesAsync(page: 1, limit: 20);
-Console.WriteLine(result.Total);      // 1324
-Console.WriteLine(result.TotalPages); // 67
-
-// Models
-record Exercise(string Id, string Name, string Category, string BodyPart,
-    string Equipment, string? InstructionsEn, string Target, string GifUrl);
-record PagedResult<T>(T[] Data, int Total, int Page, int Limit, int TotalPages);`,
-
-    getFiltered: (base) =>
-`using System.Net.Http.Json;
-using System.Web;
-
-var client = new HttpClient { BaseAddress = new Uri("${base}") };
-
-// GET /exercises with filters
-async Task<PagedResult<Exercise>> GetExercisesFilteredAsync(
-    int page = 1, int limit = 20,
-    string? category = null, string? bodyPart = null,
-    string? equipment = null, string? target = null)
-{
-    var qs = HttpUtility.ParseQueryString(string.Empty);
-    qs["page"]  = page.ToString();
-    qs["limit"] = limit.ToString();
-    if (category  != null) qs["category"]  = category;
-    if (bodyPart  != null) qs["body_part"] = bodyPart;
-    if (equipment != null) qs["equipment"] = equipment;
-    if (target    != null) qs["target"]    = target;
-
-    return await client.GetFromJsonAsync<PagedResult<Exercise>>(
-        $"/exercises?{qs}"
-    ) ?? throw new Exception("Null response");
-}
-
-// Usage
-var result = await GetExercisesFilteredAsync(
-    category: "Strength", bodyPart: "Chest", page: 1, limit: 20);
-Console.WriteLine(result.Data[0].Name); // e.g. Barbell Bench Press`,
-  },
-
-  java: {
-    getOne: (base) =>
-`import java.net.URI;
-import java.net.http.*;
-
-HttpClient client = HttpClient.newHttpClient();
-String BASE_URL = "${base}";
-
-// GET /exercises/:id — fetch a single exercise
-String getExercise(String id) throws Exception {
-    HttpRequest request = HttpRequest.newBuilder()
-        .uri(URI.create(BASE_URL + "/exercises/" + id))
-        .header("Accept", "application/json")
-        .GET()
-        .build();
-
-    HttpResponse<String> response =
-        client.send(request, HttpResponse.BodyHandlers.ofString());
-
-    if (response.statusCode() != 200)
-        throw new RuntimeException("HTTP " + response.statusCode());
-
-    return response.body(); // parse with Jackson/Gson
-}
-
-// Usage (with Jackson ObjectMapper)
-// ObjectMapper mapper = new ObjectMapper();
-// Map<?,?> exercise = mapper.readValue(getExercise("0001"), Map.class);`,
-
-    getAll: (base) =>
-`import java.net.URI;
-import java.net.http.*;
-
-HttpClient client = HttpClient.newHttpClient();
-String BASE_URL = "${base}";
-
-// GET /exercises?page=&limit= — paginated list
-String getExercises(int page, int limit) throws Exception {
-    String url = BASE_URL + "/exercises?page=" + page + "&limit=" + limit;
-
-    HttpRequest request = HttpRequest.newBuilder()
-        .uri(URI.create(url))
-        .header("Accept", "application/json")
-        .GET()
-        .build();
-
-    HttpResponse<String> response =
-        client.send(request, HttpResponse.BodyHandlers.ofString());
-
-    return response.body();
-    // { "data": [...], "total": 1324, "page": 1, "limit": 20, "totalPages": 67 }
-}
-
-// Usage
-String json = getExercises(1, 20);`,
-
-    getFiltered: (base) =>
-`import java.net.URI;
-import java.net.URLEncoder;
-import java.net.http.*;
-import java.nio.charset.StandardCharsets;
-
-HttpClient client = HttpClient.newHttpClient();
-String BASE_URL = "${base}";
-
-// GET /exercises with filters
-String getExercisesFiltered(
-    int page, int limit,
-    String category, String bodyPart, String equipment
-) throws Exception {
-    StringBuilder url = new StringBuilder(
-        BASE_URL + "/exercises?page=" + page + "&limit=" + limit
-    );
-    if (category  != null)
-        url.append("&category=").append(URLEncoder.encode(category, StandardCharsets.UTF_8));
-    if (bodyPart  != null)
-        url.append("&body_part=").append(URLEncoder.encode(bodyPart, StandardCharsets.UTF_8));
-    if (equipment != null)
-        url.append("&equipment=").append(URLEncoder.encode(equipment, StandardCharsets.UTF_8));
-
-    HttpRequest request = HttpRequest.newBuilder()
-        .uri(URI.create(url.toString()))
-        .header("Accept", "application/json")
-        .GET()
-        .build();
-
-    return client.send(request, HttpResponse.BodyHandlers.ofString()).body();
-}
-
-// Usage
-String json = getExercisesFiltered(1, 20, "Strength", "Chest", null);`,
-  },
-
-  php: {
-    getOne: (base) =>
-`<?php
-
-define('BASE_URL', '${base}');
-
-// GET /exercises/:id — fetch a single exercise
-function getExercise(string $id): array
-{
-    $url  = BASE_URL . '/exercises/' . urlencode($id);
-    $json = file_get_contents($url);
-    if ($json === false) throw new RuntimeException("Request failed");
-    return json_decode($json, true);
-}
-
-// Usage
-$exercise = getExercise('0001');
-echo $exercise['name'];      // Barbell Bench Press
-echo $exercise['category'];  // Strength
-echo $exercise['gif_url'];   // videos/0001.gif`,
-
-    getAll: (base) =>
-`<?php
-
-define('BASE_URL', '${base}');
-
-// GET /exercises?page=&limit= — paginated list
-function getExercises(int $page = 1, int $limit = 20): array
-{
-    $params = http_build_query(['page' => $page, 'limit' => $limit]);
-    $json   = file_get_contents(BASE_URL . '/exercises?' . $params);
-    if ($json === false) throw new RuntimeException("Request failed");
-    return json_decode($json, true);
-}
-
-// Usage
-$result = getExercises(1, 20);
-print_r($result['data']);       // array of exercises
-echo $result['total'];          // 1324
-echo $result['totalPages'];     // 67`,
-
-    getFiltered: (base) =>
-`<?php
-
-define('BASE_URL', '${base}');
-
-// GET /exercises with filters
-function getExercisesFiltered(
-    int $page = 1,
-    int $limit = 20,
-    ?string $category  = null,
-    ?string $bodyPart  = null,
-    ?string $equipment = null,
-    ?string $target    = null
-): array {
-    $params = ['page' => $page, 'limit' => $limit];
-    if ($category)  $params['category']  = $category;
-    if ($bodyPart)  $params['body_part'] = $bodyPart;
-    if ($equipment) $params['equipment'] = $equipment;
-    if ($target)    $params['target']    = $target;
-
-    $json = file_get_contents(BASE_URL . '/exercises?' . http_build_query($params));
-    if ($json === false) throw new RuntimeException("Request failed");
-    return json_decode($json, true);
-}
-
-// Usage
-$result = getExercisesFiltered(1, 20, 'Strength', 'Chest');
-echo $result['data'][0]['name']; // e.g. Barbell Bench Press`,
-  },
-
-  go: {
-    getOne: (base) =>
-`package main
-
-import (
-    "encoding/json"
-    "fmt"
-    "net/http"
-)
-
-const baseURL = "${base}"
-
-// GetExercise fetches a single exercise by ID
-func GetExercise(id string) (map[string]any, error) {
-    resp, err := http.Get(baseURL + "/exercises/" + id)
-    if err != nil {
-        return nil, err
-    }
-    defer resp.Body.Close()
-
-    if resp.StatusCode != 200 {
-        return nil, fmt.Errorf("HTTP %d", resp.StatusCode)
-    }
-
-    var result map[string]any
-    return result, json.NewDecoder(resp.Body).Decode(&result)
-}
-
-// Usage
-func main() {
-    exercise, err := GetExercise("0001")
-    if err != nil { panic(err) }
-    fmt.Println(exercise["name"])     // Barbell Bench Press
-    fmt.Println(exercise["category"]) // Strength
-}`,
-
-    getAll: (base) =>
-`package main
-
-import (
-    "encoding/json"
-    "fmt"
-    "net/http"
-    "net/url"
-    "strconv"
-)
-
-const baseURL = "${base}"
-
-// GetExercises fetches paginated exercises
-func GetExercises(page, limit int) (map[string]any, error) {
-    params := url.Values{
-        "page":  {strconv.Itoa(page)},
-        "limit": {strconv.Itoa(limit)},
-    }
-    resp, err := http.Get(baseURL + "/exercises?" + params.Encode())
-    if err != nil {
-        return nil, err
-    }
-    defer resp.Body.Close()
-
-    var result map[string]any
-    return result, json.NewDecoder(resp.Body).Decode(&result)
-}
-
-// Usage
-func main() {
-    result, err := GetExercises(1, 20)
-    if err != nil { panic(err) }
-    fmt.Println(result["total"])      // 1324
-    fmt.Println(result["totalPages"]) // 67
-}`,
-
-    getFiltered: (base) =>
-`package main
-
-import (
-    "encoding/json"
-    "fmt"
-    "net/http"
-    "net/url"
-    "strconv"
-)
-
-const baseURL = "${base}"
-
-// GetExercisesFiltered fetches exercises with optional filters
-func GetExercisesFiltered(page, limit int, category, bodyPart, equipment string) (map[string]any, error) {
-    params := url.Values{
-        "page":  {strconv.Itoa(page)},
-        "limit": {strconv.Itoa(limit)},
-    }
-    if category  != "" { params.Set("category",  category) }
-    if bodyPart  != "" { params.Set("body_part", bodyPart) }
-    if equipment != "" { params.Set("equipment", equipment) }
-
-    resp, err := http.Get(baseURL + "/exercises?" + params.Encode())
-    if err != nil {
-        return nil, err
-    }
-    defer resp.Body.Close()
-
-    var result map[string]any
-    return result, json.NewDecoder(resp.Body).Decode(&result)
-}
-
-// Usage
-func main() {
-    result, err := GetExercisesFiltered(1, 20, "Strength", "Chest", "")
-    if err != nil { panic(err) }
-    data := result["data"].([]any)
-    fmt.Println(data[0].(map[string]any)["name"]) // e.g. Barbell Bench Press
-}`,
-  },
-};
-
-// ══════════════════════════════════════════════════
-// ── LLM Prompt Templates ───────────────────────────
-// ══════════════════════════════════════════════════
-
-const FRAMEWORK_META = {
-  express:  { name: 'Express.js (Node.js)', lang: 'JavaScript', pkg: 'express, pg / mysql2 / better-sqlite3', run: 'node index.js' },
-  fastapi:  { name: 'FastAPI (Python)',      lang: 'Python',     pkg: 'fastapi, uvicorn, sqlalchemy, psycopg2-binary', run: 'uvicorn main:app --reload' },
-  aspnet:   { name: 'ASP.NET Core (C#)',     lang: 'C#',         pkg: 'Npgsql / MySql.Data / Microsoft.Data.Sqlite', run: 'dotnet run' },
-  spring:   { name: 'Spring Boot (Java)',    lang: 'Java',       pkg: 'spring-web, spring-data-jpa, db driver', run: 'mvn spring-boot:run' },
-  laravel:  { name: 'Laravel (PHP)',         lang: 'PHP',        pkg: 'laravel/laravel, db driver', run: 'php artisan serve' },
-  gin:      { name: 'Gin (Go)',              lang: 'Go',         pkg: 'gin-gonic/gin, database/sql + db driver', run: 'go run main.go' },
-};
-
-const DB_META = {
-  postgresql: { name: 'PostgreSQL' },
-  mysql:      { name: 'MySQL' },
-  mssql:      { name: 'SQL Server' },
-  sqlite:     { name: 'SQLite' },
-};
-
-function buildLlmPrompt(fwKey, dbKey) {
-  const fw = FRAMEWORK_META[fwKey];
-  const db = DB_META[dbKey];
-  const schema = DB_SQL[dbKey];
-
-  return `You are a senior ${fw.lang} developer. Build a complete REST API using ${fw.name} for an exercise/fitness database.
-
-## Dataset Overview
-- 1,324 fitness exercises
-- Fields: id (string, e.g. "0001"), name, category, body_part, equipment, instructions_en (full text), instructions_es (Spanish text), instructions_it (Italian text), instructions_tr (Turkish text), instructions_ru (Russian text), instructions_zh (Chinese text), instructions_hi (Hindi text), instructions_pl (Polish text), instructions_ko (Korean text), instructions_fr (French text), muscle_group, secondary_muscles (JSON array of strings), target, image (relative path like "images/0001.jpg"), gif_url (relative path like "videos/0001.gif"), created_at
-
-## Database Schema (${db.name})
-\`\`\`sql
-${schema}
-\`\`\`
-
-## Required Endpoints
-
-### 1. GET /exercises/:id
-- Return a single exercise by its id
-- Return 404 JSON error if not found: { "error": "Exercise not found" }
-
-### 2. GET /exercises
-Query parameters (all optional):
-- page (integer, default: 1)
-- limit (integer, default: 20, max: 100)
-- category (string, case-insensitive partial match)
-- body_part (string, case-insensitive partial match)
-- equipment (string, case-insensitive partial match)
-- muscle_group (string, case-insensitive partial match)
-- target (string, case-insensitive partial match)
-
-Response format:
-\`\`\`json
-{
-  "data": [ /* array of exercise objects */ ],
-  "total": 1324,
-  "page": 1,
-  "limit": 20,
-  "totalPages": 67
-}
-\`\`\`
-
-### 3. GET /exercises/random
-- Return 1 random exercise object
-
-### 4. GET /categories
-- Return sorted array of unique category strings
-
-### 5. GET /body-parts
-- Return sorted array of unique body_part strings
-
-### 6. GET /equipment
-- Return sorted array of unique equipment strings
-
-## Technical Requirements
-- Read DB connection string from an environment variable
-- Use parameterized queries (never interpolate user input into SQL)
-- Return JSON with Content-Type: application/json
-- Enable CORS for all origins (or read allowed origins from env var \`ALLOWED_ORIGINS\`)
-- Validate page/limit: must be positive integers; reject with 400 if invalid
-- Return 500 with { "error": "Internal server error" } on unexpected errors
-- Log each request: method, path, status code, duration in ms
-
-## Packages to use
-${fw.pkg}
-
-## Deliverables
-1. Complete, runnable source code (not pseudocode — every file needed)
-2. Brief setup instructions:
-   - Install dependencies
-   - Run: \`${fw.run}\`
-
-Write clean, production-quality code. Do not skip error handling.`;
-}
-
-// ══════════════════════════════════════════════════
-// ── State ──────────────────────────────────────────
-// ══════════════════════════════════════════════════
-
-let currentDb   = 'mssql';
-let currentLang = 'curl';
-let currentFw   = 'express';
-let currentLlmDb = 'postgresql';
-let currentBaseUrl = 'https://api.yourapp.com';
-let EXERCISES = null; // lazy-loaded when generate is clicked
-
-// ══════════════════════════════════════════════════
-// ── DB Setup ───────────────────────────────────────
-// ══════════════════════════════════════════════════
-
-const createSqlEl   = document.getElementById('create-table-sql');
-const copyCreateBtn = document.getElementById('copy-create-btn');
-const generateBtn   = document.getElementById('generate-sql-btn');
-const generateStatus = document.getElementById('generate-status');
-
-function switchDbTab(db) {
-  currentDb = db;
-  document.querySelectorAll('#db-tabs .tab-btn').forEach(t => {
-    t.classList.toggle('active', t.dataset.db === db);
-  });
-  createSqlEl.textContent = DB_SQL[db];
-}
-
-function copyToClipboard(text, btn, resetLabel = 'Copy') {
-  navigator.clipboard.writeText(text).then(() => {
-    btn.textContent = 'Copied!';
-    btn.classList.add('copied');
-    setTimeout(() => {
-      btn.textContent = resetLabel;
-      btn.classList.remove('copied');
-    }, 2000);
-  });
-}
-
-function escStr(val, db) {
-  if (val === null || val === undefined) return 'NULL';
-  const s = String(val).replace(/'/g, "''");
-  return db === 'mssql' ? `N'${s}'` : `'${s}'`;
-}
-
-function buildInserts(exercises, db) {
-  const lines = [];
-  const header = db === 'mssql' ? 'BEGIN TRANSACTION;\nGO\n' : 'BEGIN;\n';
-  const footer = db === 'mssql' ? '\nCOMMIT;\nGO' : '\nCOMMIT;';
-  lines.push(header);
-
-  exercises.forEach((ex, i) => {
-    const muscles = JSON.stringify(Array.isArray(ex.secondary_muscles) ? ex.secondary_muscles : []);
-    const instrEn = ex.instructions && ex.instructions.en
-      ? ex.instructions.en
-      : (Array.isArray(ex.instruction_steps) ? ex.instruction_steps.join(' ') : (ex.instructions || ''));
-    const instrEs = ex.instructions && ex.instructions.es ? ex.instructions.es : '';
-    const instrIt = ex.instructions && ex.instructions.it ? ex.instructions.it : '';
-    const instrTr = ex.instructions && ex.instructions.tr ? ex.instructions.tr : '';
-    const instrRu = ex.instructions && ex.instructions.ru ? ex.instructions.ru : '';
-    const instrZh = ex.instructions && ex.instructions.zh ? ex.instructions.zh : '';
-    const instrHi = ex.instructions && ex.instructions.hi ? ex.instructions.hi : '';
-    const instrPl = ex.instructions && ex.instructions.pl ? ex.instructions.pl : '';
-    const instrKo = ex.instructions && ex.instructions.ko ? ex.instructions.ko : '';
-
-    const vals = [
-      escStr(ex.id, db),
-      escStr(ex.name, db),
-      escStr(ex.category, db),
-      escStr(ex.body_part, db),
-      escStr(ex.equipment, db),
-      escStr(instrEn, db),
-      escStr(instrEs, db),
-      escStr(instrIt, db),
-      escStr(instrTr, db),
-      escStr(instrRu, db),
-      escStr(instrZh, db),
-      escStr(instrHi, db),
-      escStr(instrPl, db),
-      escStr(instrKo, db),
-      escStr(ex.muscle_group, db),
-      escStr(muscles, db),
-      escStr(ex.target, db),
-      escStr(ex.image, db),
-      escStr(ex.gif_url, db),
-      escStr(ex.created_at, db),
-    ].join(', ');
-
-    lines.push(`INSERT INTO exercises (id, name, category, body_part, equipment, instructions_en, instructions_es, instructions_it, instructions_tr, instructions_ru, instructions_zh, instructions_hi, instructions_pl, instructions_ko, muscle_group, secondary_muscles, target, image, gif_url, created_at) VALUES (${vals});`);
-
-    if (db === 'mssql' && (i + 1) % 50 === 0 && i + 1 < exercises.length) {
-      lines.push('GO');
-    }
-  });
-
-  lines.push(footer);
-  return lines.join('\n');
-}
-
-async function generateInsertSql() {
-  generateBtn.disabled = true;
-
-  try {
-    if (!EXERCISES) {
-      generateStatus.textContent = 'Loading exercise data…';
-      const res = await fetch('data/exercises.json');
-      if (!res.ok) throw new Error('Could not load exercises.json');
-      EXERCISES = await res.json();
-    }
-
-    generateStatus.textContent = 'Generating…';
-
-    await new Promise(r => setTimeout(r, 10));
-
-    const sql  = buildInserts(EXERCISES, currentDb);
-    const blob = new Blob([sql], { type: 'text/plain;charset=utf-8' });
-    const url  = URL.createObjectURL(blob);
-    const a    = document.createElement('a');
-    a.href     = url;
-    a.download = `exercises_insert_${currentDb}.sql`;
-    a.click();
-    URL.revokeObjectURL(url);
-    generateStatus.textContent = `✓ Downloaded exercises_insert_${currentDb}.sql`;
-  } catch (e) {
-    generateStatus.textContent = 'Error generating file.';
-    console.error(e);
-  }
-
-  generateBtn.disabled = false;
-}
-
-// Wire DB tab events
-document.querySelectorAll('#db-tabs .tab-btn').forEach(tab => {
-  tab.addEventListener('click', () => switchDbTab(tab.dataset.db));
-});
-copyCreateBtn.addEventListener('click', () => copyToClipboard(createSqlEl.textContent, copyCreateBtn));
-generateBtn.addEventListener('click', generateInsertSql);
-
-// Init
-switchDbTab('mssql');
-
-// ══════════════════════════════════════════════════
-// ── API Integration ────────────────────────────────
-// ══════════════════════════════════════════════════
-
-const baseUrlInput = document.getElementById('base-url-input');
-
-function renderApiCode() {
-  const templates = API_TEMPLATES[currentLang];
-  const base = currentBaseUrl || 'https://api.yourapp.com';
-  document.getElementById('code-getOne').textContent      = templates.getOne(base);
-  document.getElementById('code-getAll').textContent      = templates.getAll(base);
-  document.getElementById('code-getFiltered').textContent = templates.getFiltered(base);
-}
-
-function switchLangTab(lang) {
-  currentLang = lang;
-  document.querySelectorAll('#lang-tabs .tab-btn').forEach(t => {
-    t.classList.toggle('active', t.dataset.lang === lang);
-  });
-  renderApiCode();
-}
-
-baseUrlInput.addEventListener('input', () => {
-  currentBaseUrl = baseUrlInput.value.trim() || 'https://api.yourapp.com';
-  renderApiCode();
-});
-
-document.querySelectorAll('#lang-tabs .tab-btn').forEach(tab => {
-  tab.addEventListener('click', () => switchLangTab(tab.dataset.lang));
-});
-
-// Copy button for code blocks
-function copyBlock(btn) {
-  const pre = btn.nextElementSibling;
-  copyToClipboard(pre.textContent, btn);
-}
-
-// Init
-renderApiCode();
-
-// ══════════════════════════════════════════════════
-// ── Ask Your LLM ───────────────────────────────────
-// ══════════════════════════════════════════════════
-
-const llmPromptBox  = document.getElementById('llm-prompt');
-const copyPromptBtn = document.getElementById('copy-prompt-btn');
-
-function renderLlmPrompt() {
-  llmPromptBox.value = buildLlmPrompt(currentFw, currentLlmDb);
-}
-
-document.querySelectorAll('#framework-tabs .selector-btn').forEach(btn => {
-  btn.addEventListener('click', () => {
-    currentFw = btn.dataset.fw;
-    document.querySelectorAll('#framework-tabs .selector-btn').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    renderLlmPrompt();
-  });
-});
-
-document.querySelectorAll('#llm-db-tabs .selector-btn').forEach(btn => {
-  btn.addEventListener('click', () => {
-    currentLlmDb = btn.dataset.llmdb;
-    document.querySelectorAll('#llm-db-tabs .selector-btn').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    renderLlmPrompt();
-  });
-});
-
-copyPromptBtn.addEventListener('click', () => {
-  navigator.clipboard.writeText(llmPromptBox.value).then(() => {
-    copyPromptBtn.textContent = '✓ Copied!';
-    copyPromptBtn.classList.add('copied');
-    setTimeout(() => {
-      copyPromptBtn.innerHTML = `<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="9" height="11" rx="1.5"/><path d="M11 4V3a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1"/></svg> Copy Prompt`;
-      copyPromptBtn.classList.remove('copied');
-    }, 2500);
-  });
-});
-
-// Init
-renderLlmPrompt();
-
-// ══════════════════════════════════════════════════
-// ── Scrollspy ──────────────────────────────────────
-// ══════════════════════════════════════════════════
-
-const sections = document.querySelectorAll('section[id]');
-const navLinks = document.querySelectorAll('.nav-link[data-section]');
-
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      navLinks.forEach(link => {
-        link.classList.toggle('active', link.dataset.section === entry.target.id);
-      });
-    }
-  });
-}, { rootMargin: '-20% 0px -70% 0px', threshold: 0 });
-
-sections.forEach(s => observer.observe(s));
-</script>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+    <span id="toastText"></span>
+    <span id="starNudge" class="star-nudge" hidden>
+      <a href="https://github.com/hasaneyldrm/exercises-dataset" target="_blank" rel="noopener">Star on GitHub</a>
+      <button class="icon-btn" type="button" aria-label="Dismiss star suggestion">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </span>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-note">
+        Summary only; the root <a href="https://github.com/hasaneyldrm/exercises-dataset/blob/main/LICENSE" target="_blank" rel="noopener">LICENSE</a> file controls. Code, templates, and legacy text: <a href="https://github.com/hasaneyldrm/exercises-dataset/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a>. Exercise data and 13-language instructions: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, © MoveKit (https://movekit.com).
+        MoveKit Media (<code>videos/</code>, <code>images/</code>, <code>previews/</code>) is licensed by <a href="https://movekit.com/?utm_source=github&utm_medium=pages&utm_campaign=hasaneyldrm-exercises-dataset" target="_blank" rel="noopener">MoveKit</a> solely for private prototyping, personal learning, and non-commercial evaluation (no commercial/production use, streaming/hotlinking, public display, watermark removal, or AI/ML training; see <a href="https://github.com/hasaneyldrm/exercises-dataset/blob/main/LICENSE" target="_blank" rel="noopener">LICENSE</a> and <a href="https://movekit.com/license?utm_source=github&utm_medium=pages&utm_campaign=hasaneyldrm-exercises-dataset" target="_blank" rel="noopener">movekit.com/license</a>).
+      </p>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="./">Library</a>
+        <a href="./setup.html">Setup</a>
+        <a href="./data/exercises.json" target="_blank" rel="noopener">exercises.json</a>
+        <a href="./data/exercises.csv" target="_blank" rel="noopener">exercises.csv</a>
+        <a href="./data/taxonomies.json" target="_blank" rel="noopener">taxonomies.json</a>
+        <a href="https://github.com/hasaneyldrm/exercises-dataset" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/hasaneyldrm/exercises-dataset/blob/main/LICENSE" target="_blank" rel="noopener">License</a>
+        <a href="https://movekit.com/packs?utm_source=github&utm_medium=pages&utm_campaign=hasaneyldrm-exercises-dataset" target="_blank" rel="noopener">Commercial Packs</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    /* MoveKit Open Exercise Database, setup page core.
+     *
+     * One place for everything the setup page produces: file addresses, starter
+     * code, the id map for people moving from another dataset, the coding-agent
+     * prompt and the SQL export. A page is plain HTML that points at these values
+     * with data attributes; the core fills them in and keeps them current.
+     *
+     *   data-choice="stack"            a group of <button data-value="..."> or a <select>
+     *   data-out="starter"             an element whose text is the current value
+     *   data-copy="starter"            a button that copies the full current value
+     *   data-download="sql"            a button that saves the full SQL file
+     *   data-input="tableName"         a text input bound to a setting
+     *   data-check="includeDerived"    a checkbox bound to a setting
+     *   data-locales                   a <select> that gets one <option> per language
+     *   data-count                     text replaced by the number of exercises
+     *   data-lookup-input / data-lookup-result / data-crosswalk-summary
+     *
+     * Choices: stack, agent, dialect, source, promptDatabase, promptSource,
+     *          sqlLocale, packLocale, file
+     * Values:  jsonUrl, csvUrl, taxonomiesUrl, fileUrl, localeUrl, starter, migration, prompt,
+     *          mcp, skill, sql (preview on screen, full on copy and download),
+     *          sqlMeta, attribution, attributionMarkdown, attributionHtml
+     */
+    (() => {
+      "use strict";
+
+      const CDN = "https://cdn.jsdelivr.net/gh/hasaneyldrm/exercises-dataset@main/data";
+      const LOCAL = "./data";
+      const THEME_KEY = "exds_theme";
+      const SKILL_CMD = "npx skills add movekit-dev/agent-skills";
+      const MCP_URL = "https://movekit.com/mcp/catalog";
+
+      const STACKS = [
+        { id: "ts", name: "TypeScript / Next.js", promptName: "TypeScript / Next.js" },
+        { id: "rn", name: "React Native / Expo", promptName: "React Native / Expo (expo-video)" },
+        { id: "flutter", name: "Flutter", promptName: "Flutter (video_player)" },
+        { id: "swift", name: "SwiftUI", promptName: "SwiftUI (AVPlayer)" },
+        { id: "python", name: "Python", promptName: "Python backend" },
+        { id: "curl", name: "cURL", promptName: "REST / static JSON" }
+      ];
+      const AGENTS = [
+        { id: "claude", name: "Claude Code" },
+        { id: "cursor", name: "Cursor" },
+        { id: "codex", name: "Codex / ChatGPT" },
+        { id: "generic", name: "Other agent" }
+      ];
+      const DIALECTS = [
+        { id: "postgres", name: "PostgreSQL" },
+        { id: "sqlite", name: "SQLite" },
+        { id: "mysql", name: "MySQL" },
+        { id: "mssql", name: "SQL Server" }
+      ];
+      const SOURCES = [
+        { id: "legacy", name: "legacy", file: "../legacy/crosswalk.json", cdnUrl: "https://cdn.jsdelivr.net/gh/hasaneyldrm/exercises-dataset@main/legacy/crosswalk.json", localUrl: "./legacy/crosswalk.json", sample: "0025", hint: "e.g. 0025 or barbell bench press" }
+      ];
+      const FILES = [
+        { id: "json", name: "exercises.json", path: "exercises.json", what: "Every exercise as JSON" },
+        { id: "csv", name: "exercises.csv", path: "exercises.csv", what: "Every exercise as a spreadsheet" },
+        { id: "taxonomies", name: "taxonomies.json", path: "taxonomies.json", what: "Muscles, equipment, difficulty levels and movement patterns" },
+        { id: "i18n", name: "i18n/index.json", path: "i18n/index.json", what: "List of the translated language packs" }
+      ];
+      const ATTRIBUTION = {
+        text: "Exercise data © MoveKit (https://movekit.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+        markdown: "Exercise data by [MoveKit](https://movekit.com), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).",
+        html: '<p>Exercise data by <a href="https://movekit.com" rel="noopener">MoveKit</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener nofollow">CC BY 4.0</a>.</p>'
+      };
+
+      const state = {
+        stack: "ts",
+        agent: "claude",
+        source: "legacy",        // which dataset the visitor is moving from
+        promptDatabase: "none",      // "none" or a dialect id: only then does the prompt mention a database
+        promptSource: "none",        // "none" or a source id: only then does the prompt carry the id map
+        dialect: "postgres",
+        tableName: "exercises",
+        sqlLocale: "en",
+        includeDerived: true,
+        packLocale: "es",
+        file: "json"
+      };
+
+      const data = { exercises: null, exercisesPromise: null, locales: [], localePacks: new Map(), crosswalks: new Map(), count: null };
+      const listeners = new Set();
+      const byId = (list, id) => list.find((x) => x.id === id) || list[0];
+      const nf = (n) => Number(n).toLocaleString("en-US");
+
+      /* ---------- Loading (small files up front, the big one only when SQL is asked for) ---------- */
+
+      async function getJson(path) {
+        const res = await fetch(LOCAL + "/" + path);
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      }
+
+      function loadExercises() {
+        if (!data.exercisesPromise) {
+          data.exercisesPromise = getJson("exercises.json").then((doc) => {
+            data.exercises = Array.isArray(doc) ? doc : (doc.exercises || []);
+            return data.exercises;
+          }).catch((err) => { data.exercisesPromise = null; throw err; });
+        }
+        return data.exercisesPromise;
+      }
+
+      async function loadLocalePack(locale) {
+        if (locale === "en") return null;
+        if (!data.localePacks.has(locale)) data.localePacks.set(locale, await getJson("i18n/" + encodeURIComponent(locale) + ".json"));
+        return data.localePacks.get(locale);
+      }
+
+      async function loadCrosswalk(sourceId) {
+        const src = byId(SOURCES, sourceId);
+        if (!data.crosswalks.has(src.id)) { const r = await fetch(src.localUrl); if (!r.ok) throw new Error("HTTP " + r.status); data.crosswalks.set(src.id, await r.json()); }
+        return data.crosswalks.get(src.id);
+      }
+
+      /* ---------- Addresses ---------- */
+
+      const url = (path) => CDN + "/" + path;
+      const localHref = (path) => LOCAL + "/" + path;
+      const localeUrl = (locale) => url("i18n/" + encodeURIComponent(locale) + ".json");
+
+      /* ---------- Starter code ---------- */
+
+      function starterCode(stackId) {
+        const stack = stackId || state.stack;
+        const catalog = url("exercises.json");
+        if (stack === "ts") {
+          return [
+            "// Prototype directly from this repository (zero SDK needed, 360p watermarked previews)",
+            "type Exercise = { slug: string; video: string; image: string };",
+            'const BASE = "https://cdn.jsdelivr.net/gh/hasaneyldrm/exercises-dataset@main";',
+            'const exercises: Exercise[] = await fetch(`${BASE}/data/exercises.json`).then((r) => r.json());',
+            'const ex = exercises.find((e: Exercise) => e.slug === "kettlebell-swing");',
+            "if (ex) console.log({ slug: ex.slug, videoUrl: `${BASE}/${ex.video}`, posterUrl: `${BASE}/${ex.image}` });",
+            "",
+            "// Production 1080p upgrade (separate step: `npm install movekit` + `npx movekit import --assets-dir public/movekit`)",
+            "// import { createExerciseMediaResolver } from \"movekit\";",
+            "// import importedCatalog from \"./movekit/catalog.json\";",
+            "// const media = createExerciseMediaResolver({ mode: \"local\", catalog: importedCatalog, localBaseUrl: \"/movekit\" });",
+            '// if (media.has("kettlebell-swing")) console.log(media.resolve("kettlebell-swing"));'
+          ].join("\n");
+        }
+        if (stack === "rn") {
+          return [
+            "// npx expo install expo-video && npm install movekit",
+            'import { useVideoPlayer, VideoView } from "expo-video";',
+            "",
+            "// Prototyping with this dataset: pass `${BASE}/${ex.video}` as videoUrl.",
+            "// For production apps, run `npx movekit import` and resolve clean 1080p clips from `./movekit/catalog.json`.",
+            "export function ExerciseDemo({ videoUrl }: { videoUrl: string }) {",
+            "  const player = useVideoPlayer(videoUrl, (p) => {",
+            "    p.loop = true;",
+            "    p.muted = true;",
+            "    p.play();",
+            "  });",
+            "  return <VideoView player={player} style={{ width: '100%', aspectRatio: 16 / 9 }} nativeControls={false} />;",
+            "}"
+          ].join("\n");
+        }
+        if (stack === "flutter") {
+          return [
+            "// pubspec.yaml: http + video_player",
+            "import 'dart:convert';",
+            "import 'package:http/http.dart' as http;",
+            "",
+            "Future<List<dynamic>> loadExercises() async {",
+            "  final res = await http.get(Uri.parse('" + catalog + "'));",
+            "  return jsonDecode(res.body) as List<dynamic>;",
+            "}"
+          ].join("\n");
+        }
+        if (stack === "swift") {
+          return [
+            "import Foundation",
+            "",
+            "struct Exercise: Decodable, Identifiable {",
+            "    let id: String; let slug: String; let name: String",
+            "    let primaryMuscles: [String]; let equipment: [String]",
+            "    let description: String; let instructions: [String]",
+            "    let met: Double; let mechanic: String?; let forceType: String; let isUnilateral: Bool",
+            "    let video: String; let image: String; let attribution: String",
+            "}",
+            "",
+            'let url = URL(string: "' + catalog + '")!',
+            "let (data, _) = try await URLSession.shared.data(from: url)",
+            "let exercises = try JSONDecoder().decode([Exercise].self, from: data)",
+            "print(exercises.count)"
+          ].join("\n");
+        }
+        if (stack === "python") {
+          return [
+            "import json, urllib.request",
+            "",
+            'with urllib.request.urlopen("' + catalog + '") as r:',
+            "    exercises = json.load(r)",
+            'by_slug = {e["slug"]: e for e in exercises}',
+            'print(len(exercises), by_slug["barbell-bench-press"]["video"])'
+          ].join("\n");
+        }
+        return [
+          "# Fetch all exercises (no API key)",
+          "curl -fsSL " + catalog + " | jq 'length'",
+          "",
+          "# Fetch the " + localeName(state.packLocale) + " names",
+          "curl -fsSL " + localeUrl(state.packLocale) + ' | jq \'.exercises["barbell-bench-press"]\''
+        ].join("\n");
+      }
+
+      /* ---------- Moving from another dataset ---------- */
+
+      function migrationCode(stackId, sourceId) {
+        const stack = stackId || state.stack;
+        const src = byId(SOURCES, sourceId || state.source);
+        const map = src.cdnUrl || url(src.file);
+        if (stack === "ts" || stack === "rn") {
+          return [
+            'const crosswalk = await fetch("' + map + '").then((r) => r.json());',
+            "",
+            "// Old " + src.name + " id -> MoveKit exercise. Returns null when there is no match.",
+            "export function toMoveKit(legacyId: string) {",
+            "  const hit = crosswalk.byLegacyId[legacyId];",
+            "  return hit ? { id: hit.movekitId, slug: hit.movekitSlug, confidence: hit.confidence } : null;",
+            "}",
+            "",
+            'console.log(toMoveKit("' + src.sample + '"));'
+          ].join("\n");
+        }
+        if (stack === "flutter") {
+          return [
+            "import 'dart:convert';",
+            "import 'package:http/http.dart' as http;",
+            "",
+            "// Old " + src.name + " id -> MoveKit match with confidence. Returns null when there is no match.",
+            "Future<Map<String, dynamic>?> toMoveKit(String legacyId) async {",
+            "  final res = await http.get(Uri.parse('" + map + "'));",
+            "  final cw = jsonDecode(res.body) as Map<String, dynamic>;",
+            "  final hit = (cw['byLegacyId'] as Map<String, dynamic>)[legacyId] as Map<String, dynamic>?;",
+            "  if (hit == null) return null;",
+            "  return {'id': hit['movekitId'], 'slug': hit['movekitSlug'], 'confidence': hit['confidence']};",
+            "}"
+          ].join("\n");
+        }
+        if (stack === "swift") {
+          return [
+            "import Foundation",
+            "",
+            "struct Crosswalk: Decodable { let byLegacyId: [String: Match] }",
+            "struct Match: Decodable { let movekitId: String; let movekitSlug: String; let confidence: String }",
+            "",
+            'let url = URL(string: "' + map + '")!',
+            "let (data, _) = try await URLSession.shared.data(from: url)",
+            "let crosswalk = try JSONDecoder().decode(Crosswalk.self, from: data)",
+            "",
+            "// Old " + src.name + " id -> MoveKit exercise. nil when there is no match.",
+            'let match = crosswalk.byLegacyId["' + src.sample + '"]',
+            'print(match?.movekitSlug ?? "no match")'
+          ].join("\n");
+        }
+        if (stack === "python") {
+          return [
+            "import json, urllib.request",
+            "",
+            'with urllib.request.urlopen("' + map + '") as r:',
+            "    crosswalk = json.load(r)",
+            "",
+            "# Old " + src.name + " id -> MoveKit exercise. None when there is no match.",
+            "def to_movekit(legacy_id):",
+            '    hit = crosswalk["byLegacyId"].get(legacy_id)',
+            '    return {"id": hit["movekitId"], "slug": hit["movekitSlug"], "confidence": hit["confidence"]} if hit else None',
+            "",
+            'print(to_movekit("' + src.sample + '"))'
+          ].join("\n");
+        }
+        return [
+          "# Old " + src.name + " id -> MoveKit exercise",
+          "curl -fsSL " + map + " | jq '.byLegacyId[\"" + src.sample + "\"]'",
+          "",
+          "# How many old ids have a match, by confidence",
+          "curl -fsSL " + map + " | jq '.confidenceCounts'"
+        ].join("\n");
+      }
+
+      function crosswalkSummary(cw) {
+        const c = cw.confidenceCounts || {};
+        const pct = typeof cw.coveragePercent === "number"
+          ? cw.coveragePercent.toFixed(1)
+          : ((cw.matchedLegacyIds / Math.max(1, cw.sourceCount)) * 100).toFixed(1);
+        return nf(cw.matchedLegacyIds) + " of " + nf(cw.sourceCount) + " legacy IDs matched (" + pct + "%: " +
+          nf(c.exact || 0) + " exact, " + nf(c.alias || 0) + " alias, " + nf(c.close || 0) + " close; " +
+          nf(cw.sourceCount - cw.matchedLegacyIds) + " unmatched).";
+      }
+
+      function lookup(cw, raw) {
+        const q = String(raw || "").trim();
+        if (!q) return [];
+        const direct = Object.hasOwn(cw.byLegacyId, q) ? cw.byLegacyId[q] : null;
+        const rows = direct
+          ? [[q, direct]]
+          : Object.entries(cw.byLegacyId).filter(([id, v]) => {
+              const low = q.toLowerCase();
+              return id.toLowerCase().includes(low) || String(v.legacyName || "").toLowerCase().includes(low) || String(v.movekitSlug || "").includes(low);
+            }).slice(0, 5);
+        return rows.map(([id, v]) => ({ legacyId: id, legacyName: v.legacyName, slug: v.movekitSlug, id: v.movekitId, name: v.movekitName, confidence: v.confidence }));
+      }
+
+      function lookupText(cw, raw) {
+        const q = String(raw || "").trim();
+        const src = byId(SOURCES, state.source);
+        const fmt = (r) => r.legacyId + " (" + r.legacyName + ") -> " + r.slug + " [id " + r.id + ", " + r.confidence + "]";
+        if (!q) {
+          const sample = lookup(cw, src.sample)[0];
+          return sample ? "Example: " + fmt(sample) : "Type an old id or name.";
+        }
+        const hits = lookup(cw, q);
+        return hits.length ? hits.map(fmt).join("\n") : 'No match in this id map for "' + q + '".';
+      }
+
+      /* ---------- AI assistants ---------- */
+
+      function mcpCommand(agentId) {
+        const agent = agentId || state.agent;
+        const config = JSON.stringify({ mcpServers: { movekit: { type: "http", url: MCP_URL } } }, null, 2);
+        if (agent === "claude") return "claude mcp add --transport http movekit " + MCP_URL;
+        if (agent === "codex") return "codex mcp add movekit --url " + MCP_URL;
+        if (agent === "cursor") return "// .cursor/mcp.json\n" + config;
+        return config;
+      }
+
+      function agentPrompt(opts) {
+        const o = Object.assign({ stack: state.stack, agent: state.agent, database: state.promptDatabase, source: state.promptSource, tableName: state.tableName }, opts || {});
+        const stack = byId(STACKS, o.stack);
+        const db = o.database === "none" ? null : byId(DIALECTS, o.database);
+        const catalogUrl = url("exercises.json");
+        const fields = "`id`, `slug`, `name`, `aliases`, `primaryMuscles`, `secondaryMuscles`, `equipment`, `implementsNeeded`, `movementPattern`, `difficulty`, `met`, `mechanic`, `forceType`, `isUnilateral`, `description`, `instructions`, and `legacyIds`";
+        const mcpStep = {
+          claude: "2. Connect the keyless MoveKit MCP catalog with `claude mcp add --transport http movekit " + MCP_URL + "`, or read `" + catalogUrl + "`.",
+          cursor: "2. Add the keyless MoveKit MCP catalog `" + MCP_URL + "` as an HTTP server named `movekit` in `.cursor/mcp.json`, or read `" + catalogUrl + "`.",
+          codex: "2. Connect the keyless MoveKit MCP catalog with `codex mcp add movekit --url " + MCP_URL + "`, or read `" + catalogUrl + "`.",
+          generic: "2. Query the keyless MoveKit MCP catalog at `" + MCP_URL + "` or read `" + catalogUrl + "`."
+        };
+        const dataLine = db
+          ? "- Seed my `" + sanitizeIdent(o.tableName) + "` table in " + db.name + " with " + fields + "."
+          : "- Load the exercises from `" + catalogUrl + "` and store them the way this project already stores data. Keep " + fields + ".";
+        const src = o.source === "none" ? null : byId(SOURCES, o.source);
+        const migLine = src
+          ? "- Preserve existing user workout logs by mapping legacy 4-digit string IDs via " + (src.cdnUrl || url(src.file)) + " (`byLegacyId`). Keep legacy IDs as 4-digit strings and do not cast them to integer IDs."
+          : "- Key all stored exercises on MoveKit's canonical `id` and `slug` fields so upgrading to paid packs requires zero schema changes.";
+        const locLine = "- Support optional localization from " + url("i18n/index.json") + " (" + (data.locales.length || 12) + " additional languages available).";
+        return [
+          "Integrate Exercises Dataset (with MoveKit 3D previews) into my " + stack.promptName + " project" + (db ? " backed by " + db.name : "") + ".",
+          "",
+          "Setup steps to use:",
+          "1. Install the MoveKit coding-agent skill if available: `" + SKILL_CMD + "`",
+          mcpStep[o.agent] || mcpStep.generic,
+          "3. Use `npx movekit import` to pull the 12 free unwatermarked sample clips (or all owned clips when `MOVEKIT_API_KEY` is set).",
+          "",
+          "Implementation requirements:",
+          dataLine,
+          migLine,
+          locLine,
+          "- Prototype using the local 360p watermarked MP4s (`video`) and WebP posters (`image`). For commercial/production builds, run `npx movekit import --assets-dir public/movekit` and resolve clean unwatermarked 1080p clips from `./movekit/catalog.json` via `createExerciseMediaResolver({ mode: \"local\", catalog, localBaseUrl: \"/movekit\" })`. Never ship watermarked previews in commercial production apps.",
+          "- Retain CC BY 4.0 metadata attribution: © MoveKit (https://movekit.com) (https://creativecommons.org/licenses/by/4.0/)."
+        ].join("\n");
+      }
+
+      /* ---------- SQL export ---------- */
+
+      function sanitizeIdent(raw) {
+        const clean = String(raw || "exercises").replace(/[^a-zA-Z0-9_]/g, "_").replace(/^_+/, "").slice(0, 48);
+        return clean || "exercises";
+      }
+
+      function quoteIdent(ident, d) {
+        if (d === "mysql") return "`" + ident + "`";
+        if (d === "mssql") return "[" + ident + "]";
+        return '"' + ident + '"';
+      }
+
+      function sqlStr(val, d) {
+        if (val === null || val === undefined) return "NULL";
+        let escaped = String(val).replace(/\0/g, "");
+        if (d === "mysql") escaped = escaped.replace(/\\/g, "\\\\");
+        escaped = escaped.replace(/'/g, "''");
+        return d === "mssql" ? "N'" + escaped + "'" : "'" + escaped + "'";
+      }
+
+      function sqlIntOrNull(val) {
+        if (val === null || val === undefined || val === "") return "NULL";
+        const n = Number(val);
+        return Number.isInteger(n) ? String(n) : "NULL";
+      }
+
+      function sqlNum(val, fallback) {
+        const n = Number(val);
+        return Number.isFinite(n) ? String(n) : String(fallback);
+      }
+
+      function buildSql(rowsLimit, snap) {
+        const cfg = snap || state;
+        const exercises = data.exercises || [];
+        const tblRaw = sanitizeIdent(cfg.tableName);
+        const d = cfg.dialect;
+        const tbl = quoteIdent(tblRaw, d);
+        const derived = cfg.includeDerived;
+        const locPack = cfg.sqlLocale !== "en" ? data.localePacks.get(cfg.sqlLocale) : null;
+        const type = (pg, my, ms, lite) => (d === "postgres" ? pg : d === "mysql" ? my : d === "mssql" ? ms : lite);
+        const json = type("JSONB NOT NULL", "JSON NOT NULL", "NVARCHAR(MAX) NOT NULL", "TEXT NOT NULL");
+        const real = type("DOUBLE PRECISION NOT NULL", "DOUBLE NOT NULL", "FLOAT NOT NULL", "REAL NOT NULL");
+        const intNull = type("INTEGER", "INT", "INT", "INTEGER");
+        const urlType = d === "mssql" ? "NVARCHAR(500) NOT NULL" : "TEXT NOT NULL";
+
+        const cols = [
+          ["id", type("TEXT PRIMARY KEY", "VARCHAR(32) PRIMARY KEY", "NVARCHAR(32) PRIMARY KEY", "TEXT PRIMARY KEY")],
+          ["slug", type("TEXT NOT NULL UNIQUE", "VARCHAR(160) NOT NULL UNIQUE", "NVARCHAR(160) NOT NULL UNIQUE", "TEXT NOT NULL UNIQUE")],
+          ["name", type("TEXT NOT NULL", "VARCHAR(255) NOT NULL", "NVARCHAR(255) NOT NULL", "TEXT NOT NULL")],
+          ["aliases_json", json],
+          ["primary_muscles_json", json],
+          ["secondary_muscles_json", json],
+          ["equipment_json", json],
+          ["implements_needed", intNull],
+          ["movement_pattern_json", json],
+          ["difficulty", type("TEXT NOT NULL", "VARCHAR(32) NOT NULL", "NVARCHAR(32) NOT NULL", "TEXT NOT NULL")],
+          ["duration_seconds", real]
+        ];
+        if (derived) {
+          cols.push(
+            ["met", real],
+            ["mechanic", type("TEXT", "VARCHAR(32)", "NVARCHAR(32)", "TEXT")],
+            ["force_type", type("TEXT NOT NULL", "VARCHAR(32) NOT NULL", "NVARCHAR(32) NOT NULL", "TEXT NOT NULL")],
+            ["is_unilateral", type("BOOLEAN NOT NULL", "TINYINT(1) NOT NULL", "BIT NOT NULL", "INTEGER NOT NULL")]
+          );
+        }
+        if (locPack) {
+          cols.push(
+            ["localized_name", type("TEXT", "VARCHAR(255)", "NVARCHAR(255)", "TEXT")],
+            ["localized_description", d === "mssql" ? "NVARCHAR(MAX)" : "TEXT"],
+            ["localized_instructions_json", json]
+          );
+        }
+        cols.push(
+          ["description", d === "mssql" ? "NVARCHAR(MAX) NOT NULL" : "TEXT NOT NULL"],
+          ["instructions_json", json],
+          ["legacy_ids_json", json],
+          ["image_path", urlType],
+          ["video_path", urlType],
+          ["movekit_url", urlType],
+          ["attribution", urlType]
+        );
+
+        const header = [
+          "-- Exercises Dataset (" + exercises.length + " exercises, 3D media by MoveKit)",
+          "-- MoveKit Data licensed under CC BY 4.0: © MoveKit (https://movekit.com)",
+          "-- Watermarked video_path and image_path assets are for private prototyping, personal learning, and non-commercial evaluation only (see LICENSE).",
+          "-- Safe to re-run against the same schema and language (existing rows and foreign-key records are preserved).",
+          "-- If upgrading from an older exercises table, or changing/adding a translation language, use a new table name or ALTER TABLE first.",
+          "",
+          d === "mssql" ? "IF OBJECT_ID(N'[" + tblRaw + "]', N'U') IS NULL\nCREATE TABLE " + tbl + " (" : "CREATE TABLE IF NOT EXISTS " + tbl + " (",
+          cols.map(([c, t]) => "  " + c + " " + t).join(",\n"),
+          ");",
+          ""
+        ].join("\n");
+
+        const colNames = cols.map(([c]) => c).join(", ");
+        const slice = rowsLimit ? exercises.slice(0, rowsLimit) : exercises;
+        const inserts = slice.map((ex) => {
+          const vals = [
+            sqlStr(ex.id, d), sqlStr(ex.slug, d), sqlStr(ex.name, d),
+            sqlStr(JSON.stringify(ex.aliases || []), d),
+            sqlStr(JSON.stringify(ex.primaryMuscles || []), d),
+            sqlStr(JSON.stringify(ex.secondaryMuscles || []), d),
+            sqlStr(JSON.stringify(ex.equipment || []), d),
+            sqlIntOrNull(ex.implementsNeeded),
+            sqlStr(JSON.stringify(ex.movementPattern || []), d),
+            sqlStr(ex.difficulty, d),
+            sqlNum(ex.durationSeconds, 0)
+          ];
+          if (derived) {
+            vals.push(
+              sqlNum(ex.met, 4.0),
+              sqlStr(ex.mechanic, d),
+              sqlStr(ex.forceType ?? "other", d),
+              d === "postgres" ? (ex.isUnilateral ? "TRUE" : "FALSE") : (ex.isUnilateral ? "1" : "0")
+            );
+          }
+          if (locPack) {
+            const loc = locPack.exercises && locPack.exercises[ex.slug];
+            vals.push(
+              sqlStr(loc ? loc.name : ex.name, d),
+              sqlStr(loc ? loc.description : "", d),
+              sqlStr(JSON.stringify(loc && loc.instructions ? loc.instructions : (ex.instructions || [])), d)
+            );
+          }
+          vals.push(
+            sqlStr(ex.description || "", d),
+            sqlStr(JSON.stringify(ex.instructions || []), d),
+            sqlStr(JSON.stringify(ex.legacyIds || []), d),
+            sqlStr(ex.image, d),
+            sqlStr(ex.video, d),
+            sqlStr(ex.url, d),
+            sqlStr(ex.attribution || "© MoveKit (https://movekit.com)", d)
+          );
+          if (d === "sqlite") return "INSERT INTO " + tbl + " (" + colNames + ") VALUES (" + vals.join(", ") + ") ON CONFLICT(id) DO NOTHING;";
+          if (d === "postgres") return "INSERT INTO " + tbl + " (" + colNames + ") VALUES (" + vals.join(", ") + ") ON CONFLICT (id) DO NOTHING;";
+          if (d === "mysql") return "INSERT IGNORE INTO " + tbl + " (" + colNames + ") VALUES (" + vals.join(", ") + ");";
+          return "IF NOT EXISTS (SELECT 1 FROM " + tbl + " WHERE id = " + sqlStr(ex.id, d) + ") INSERT INTO " + tbl + " (" + colNames + ") VALUES (" + vals.join(", ") + ");";
+        });
+        const trailer = rowsLimit && exercises.length > rowsLimit
+          ? "\n-- ... " + (exercises.length - rowsLimit) + " more rows are in the downloaded file and in Copy SQL"
+          : "";
+        return header + inserts.join("\n") + trailer + "\n";
+      }
+
+      // Full SQL, snapshotting settings before awaiting async fetches.
+      async function fullSql(snap) {
+        const cfg = snap || {
+          dialect: state.dialect,
+          tableName: state.tableName,
+          includeDerived: state.includeDerived,
+          sqlLocale: state.sqlLocale
+        };
+        await loadExercises();
+        if (cfg.sqlLocale !== "en") await loadLocalePack(cfg.sqlLocale);
+        return buildSql(null, cfg);
+      }
+
+      const sqlFileName = (snap) => {
+        const cfg = snap || state;
+        return "exercises-dataset-" + sanitizeIdent(cfg.tableName) + "-" + cfg.dialect + ".sql";
+      };
+
+      /* ---------- Values a page can show or copy ---------- */
+
+      function localeName(locale) {
+        const hit = data.locales.find((l) => l.locale === locale);
+        return hit ? hit.englishName : locale === "es" ? "Spanish" : locale;
+      }
+
+      const VALUES = {
+        jsonUrl: () => url("exercises.json"),
+        csvUrl: () => url("exercises.csv"),
+        taxonomiesUrl: () => url("taxonomies.json"),
+        fileUrl: () => url(byId(FILES, state.file).path),
+        localeUrl: () => localeUrl(state.packLocale),
+        starter: () => starterCode(),
+        migration: () => migrationCode(),
+        prompt: () => agentPrompt(),
+        mcp: () => mcpCommand(),
+        skill: () => SKILL_CMD,
+        attribution: () => ATTRIBUTION.text,
+        attributionMarkdown: () => ATTRIBUTION.markdown,
+        attributionHtml: () => ATTRIBUTION.html,
+        sql: () => (data.exercises ? buildSql(5) : "Loading the exercise list..."),
+        sqlMeta: () => byId(DIALECTS, state.dialect).name + (data.exercises ? " · " + nf(data.exercises.length) + " rows" : "") +
+          (state.sqlLocale !== "en" ? " · with " + localeName(state.sqlLocale) : "") + " · first 5 shown"
+      };
+      const COPY_LABELS = {
+        jsonUrl: "the address", csvUrl: "the address", taxonomiesUrl: "the address", fileUrl: "the address", localeUrl: "the address",
+        starter: "the code", migration: "the code", prompt: "the prompt", mcp: "the MCP setup", skill: "the command",
+        attribution: "the credit line", attributionMarkdown: "the credit line", attributionHtml: "the credit line", sql: "the full SQL"
+      };
+
+      /* ---------- GitHub stars ---------- */
+
+      const starLink = document.getElementById("starLink");
+      const starCount = document.getElementById("starCount");
+
+      async function loadStars() {
+        const key = "exds_stars";
+        const valid = (count) => Number.isSafeInteger(count) && count > 0;
+        function display(count) {
+          starCount.textContent = count < 10000 ? String(count) : count.toLocaleString("en", { notation: "compact" });
+          starCount.hidden = false;
+          starLink.setAttribute("aria-label", "Star on GitHub, " + count.toLocaleString("en") + (count === 1 ? " star" : " stars"));
+        }
+
+        try {
+          const cached = JSON.parse(localStorage.getItem(key));
+          if (valid(cached?.count) && Number.isFinite(cached.timestamp)) {
+            const age = Date.now() - cached.timestamp;
+            if (age >= 0 && age < 30 * 60 * 1000) return display(cached.count);
+          }
+        } catch (err) { /* Storage may be disabled or corrupt. */ }
+
+        try {
+          const response = await fetch("https://api.github.com/repos/hasaneyldrm/exercises-dataset", {
+            signal: AbortSignal.timeout(4000)
+          });
+          if (response.status !== 200) return;
+          const count = (await response.json()).stargazers_count;
+          if (!valid(count)) return;
+          display(count);
+          try { localStorage.setItem(key, JSON.stringify({ count, timestamp: Date.now() })); } catch (err) {}
+        } catch (err) { /* The link works without a count. */ }
+      }
+      loadStars();
+
+      /* ---------- Toast and clipboard ---------- */
+
+      const toast = document.getElementById("toast");
+      const nudge = document.getElementById("starNudge");
+      const nudgeKey = "exds_star_nudge";
+      let nudgeSeen = false;
+      let toastTimer = 0;
+
+      function offerStar() {
+        if (nudgeSeen) return false;
+        nudgeSeen = true;
+        try { if (localStorage.getItem(nudgeKey)) return false; } catch (err) {}
+        try {
+          if (sessionStorage.getItem(nudgeKey)) return false;
+          sessionStorage.setItem(nudgeKey, "seen");
+        } catch (err) { /* Once per page if storage is blocked. */ }
+        return true;
+      }
+
+      function hideToast() {
+        clearTimeout(toastTimer);
+        toast.classList.remove("show");
+        nudge.hidden = true;
+      }
+
+      function dismissStar() {
+        nudgeSeen = true;
+        try { localStorage.setItem(nudgeKey, "dismissed"); } catch (err) {}
+        if (!nudge.hidden) hideToast();
+      }
+
+      for (const link of [starLink, nudge.querySelector("a")]) {
+        link.addEventListener("click", dismissStar);
+        link.addEventListener("auxclick", (evt) => { if (evt.button === 1) dismissStar(); });
+      }
+      nudge.querySelector("button").addEventListener("click", dismissStar);
+
+      function scheduleHide() {
+        clearTimeout(toastTimer);
+        if (!nudge.hidden && nudge.matches(":hover, :focus-within")) return;
+        toastTimer = setTimeout(hideToast, nudge.hidden ? 2000 : 6000);
+      }
+
+      nudge.addEventListener("pointerenter", scheduleHide);
+      nudge.addEventListener("pointerleave", scheduleHide);
+      nudge.addEventListener("focusin", scheduleHide);
+      nudge.addEventListener("focusout", () => requestAnimationFrame(scheduleHide));
+
+      function showToast(msg, plain, action) {
+        nudge.hidden = !action || !offerStar();
+        document.getElementById("toastText").textContent = nudge.hidden ? msg : action;
+        toast.classList.toggle("is-plain", Boolean(plain));
+        toast.classList.add("show");
+        scheduleHide();
+      }
+
+      function flashCopied(btn) {
+        if (!btn) return;
+        const label = btn.querySelector("[data-label]");
+        if (label && !btn.dataset.orig) btn.dataset.orig = label.textContent;
+        if (label) label.textContent = "Copied";
+        btn.classList.add("is-copied");
+        clearTimeout(btn.copiedTimer);
+        btn.copiedTimer = setTimeout(() => {
+          btn.classList.remove("is-copied");
+          if (label) label.textContent = btn.dataset.orig;
+        }, 1400);
+      }
+
+      function legacyCopy(text) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;padding:0;border:0;opacity:0;";
+        document.body.appendChild(ta);
+        ta.select();
+        let ok = false;
+        try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+        ta.remove();
+        return ok;
+      }
+
+      async function copy(text, label, btn) {
+        let ok = true;
+        try { await navigator.clipboard.writeText(text); } catch (err) { ok = legacyCopy(text); }
+        if (ok) { showToast("Copied " + label, false, "Copied"); flashCopied(btn); }
+        else showToast("Could not copy. Select the text and copy it by hand.", true);
+        return ok;
+      }
+
+      function download(filename, text, mime) {
+        const blob = new Blob([text], { type: (mime || "text/plain") + ";charset=utf-8" });
+        const href = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = href;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(href), 1000);
+        showToast("Downloaded " + filename, false, "Downloaded SQL");
+      }
+
+      /* ---------- Binding a page to the values ---------- */
+
+      const $$ = (sel, root) => [...(root || document).querySelectorAll(sel)];
+
+      function render() {
+        for (const el of $$("[data-out]")) {
+          const fn = VALUES[el.dataset.out];
+          if (!fn) continue;
+          const value = fn();
+          if (el.tagName === "INPUT" || el.tagName === "TEXTAREA") { if (el.value !== value) el.value = value; }
+          else if (el.tagName === "A" && el.dataset.out.endsWith("Url")) { el.href = value; if (!("keepText" in el.dataset)) el.textContent = value; }
+          else if (el.textContent !== value) el.textContent = value;
+        }
+        for (const group of $$("[data-choice]")) {
+          const key = group.dataset.choice;
+          if (group.tagName === "SELECT") { if (group.value !== state[key] && [...group.options].some((o) => o.value === state[key])) group.value = state[key]; continue; }
+          for (const b of $$("[data-value]", group)) {
+            const on = b.dataset.value === String(state[key]);
+            b.classList.toggle("active", on);
+            b.setAttribute("aria-pressed", String(on));
+          }
+        }
+        for (const el of $$("[data-input]")) { const v = state[el.dataset.input]; if (document.activeElement !== el && el.value !== v) el.value = v; }
+        for (const el of $$("[data-check]")) el.checked = Boolean(state[el.dataset.check]);
+        for (const el of $$("[data-source-name]")) el.textContent = byId(SOURCES, state.source).name;
+        for (const el of $$("[data-stack-name]")) el.textContent = byId(STACKS, state.stack).name;
+        for (const el of $$("[data-agent-for]")) el.textContent = state.agent === "generic" ? "For other agents" : "For " + byId(AGENTS, state.agent).name;
+        for (const el of $$("[data-lookup-input]")) el.placeholder = byId(SOURCES, state.source).hint;
+        for (const a of $$("a[data-file-href]")) a.href = localHref(byId(FILES, a.dataset.fileHref).path);
+        for (const a of $$("a[data-crosswalk-href]")) a.href = byId(SOURCES, state.source).localUrl;
+        for (const fn of listeners) fn(state);
+      }
+
+      async function refreshAsync(changed) {
+        const needsSql = $$('[data-out="sql"]').some((el) => el.dataset.wanted === "1");
+        if (needsSql && (!data.exercises || (state.sqlLocale !== "en" && !data.localePacks.has(state.sqlLocale)))) {
+          try { await loadExercises(); await loadLocalePack(state.sqlLocale); render(); }
+          catch (err) { for (const el of $$('[data-out="sql"]')) el.textContent = "Could not load the exercise list (" + err.message + ")."; }
+        }
+        if (!changed || changed.includes("source")) refreshCrosswalk();
+      }
+
+      async function refreshCrosswalk() {
+        const wanted = $$("[data-crosswalk-summary], [data-lookup-result]").some((el) => el.dataset.wanted === "1");
+        if (!wanted) return;
+        const asked = state.source;
+        try {
+          const cw = await loadCrosswalk(asked);
+          if (state.source !== asked) return;
+          for (const el of $$("[data-crosswalk-summary]")) el.textContent = crosswalkSummary(cw);
+          const q = ($$("[data-lookup-input]")[0] || {}).value || "";
+          for (const el of $$("[data-lookup-result]")) el.textContent = lookupText(cw, q);
+        } catch (err) {
+          for (const el of $$("[data-crosswalk-summary]")) el.textContent = "Could not load the id map (" + err.message + ").";
+        }
+      }
+
+      function set(patch) {
+        const changed = Object.keys(patch).filter((k) => state[k] !== patch[k]);
+        if (!changed.length) return;
+        Object.assign(state, patch);
+        render();
+        refreshAsync(changed);
+      }
+
+      function bind() {
+        document.addEventListener("click", (evt) => {
+          const choice = evt.target.closest("[data-choice] [data-value]");
+          if (choice && choice.closest("[data-choice]").tagName !== "SELECT") {
+            set({ [choice.closest("[data-choice]").dataset.choice]: choice.dataset.value });
+            return;
+          }
+          const copyBtn = evt.target.closest("[data-copy]");
+          if (copyBtn) {
+            const key = copyBtn.dataset.copy;
+            if (key === "sql") fullSql().then((sql) => copy(sql, "the full SQL (" + nf(data.exercises.length) + " rows)", copyBtn)).catch(() => showToast("Could not load the exercise list.", true));
+            else if (VALUES[key]) copy(VALUES[key](), COPY_LABELS[key] || "it", copyBtn);
+            return;
+          }
+          const dl = evt.target.closest('[data-download="sql"]');
+          if (dl) {
+            const snap = { dialect: state.dialect, tableName: state.tableName, includeDerived: state.includeDerived, sqlLocale: state.sqlLocale };
+            fullSql(snap).then((sql) => download(sqlFileName(snap), sql, "application/sql")).catch(() => showToast("Could not load the exercise list.", true));
+          }
+        });
+        document.addEventListener("change", (evt) => {
+          const t = evt.target;
+          if (t.matches("select[data-choice]")) set({ [t.dataset.choice]: t.value });
+          if (t.matches("[data-check]")) set({ [t.dataset.check]: t.checked });
+        });
+        document.addEventListener("input", (evt) => {
+          const t = evt.target;
+          if (t.matches("[data-input]")) set({ [t.dataset.input]: t.value });
+          if (t.matches("[data-lookup-input]")) refreshCrosswalk();
+        });
+
+        // Load the heavy files only once the part that needs them is on screen.
+        const lazy = $$('[data-out="sql"], [data-crosswalk-summary], [data-lookup-result]');
+        if ("IntersectionObserver" in window) {
+          const io = new IntersectionObserver((entries) => {
+            let hit = false;
+            for (const e of entries) if (e.isIntersecting && e.target.dataset.wanted !== "1") { e.target.dataset.wanted = "1"; hit = true; }
+            if (hit) refreshAsync();
+          }, { rootMargin: "300px" });
+          lazy.forEach((el) => io.observe(el));
+        } else {
+          lazy.forEach((el) => { el.dataset.wanted = "1"; });
+        }
+      }
+
+      /* ---------- Page chrome: theme, mobile menu ---------- */
+
+      function initChrome() {
+        const root = document.documentElement;
+        const themeToggle = document.getElementById("themeToggle");
+        const menuToggle = document.getElementById("menuToggle");
+        const mobileMenu = document.getElementById("mobileMenu");
+        function applyTheme(theme, persist) {
+          const next = theme === "dark" ? "dark" : "light";
+          root.setAttribute("data-theme", next);
+          if (themeToggle) {
+            themeToggle.setAttribute("aria-pressed", String(next === "dark"));
+            themeToggle.setAttribute("aria-label", next === "dark" ? "Switch to light theme" : "Switch to dark theme");
+          }
+          const meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", next === "dark" ? "#0B0F14" : "#F6F7F8");
+          if (persist) { try { localStorage.setItem(THEME_KEY, next); } catch (err) {} }
+        }
+        applyTheme(root.getAttribute("data-theme"), false);
+        if (themeToggle) themeToggle.addEventListener("click", () => applyTheme(root.getAttribute("data-theme") === "dark" ? "light" : "dark", true));
+        if (!menuToggle || !mobileMenu) return;
+        const setMenu = (open) => {
+          mobileMenu.hidden = !open;
+          menuToggle.setAttribute("aria-expanded", String(open));
+          menuToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+        };
+        menuToggle.addEventListener("click", () => setMenu(mobileMenu.hidden));
+        mobileMenu.addEventListener("click", (evt) => { if (evt.target.closest("a")) setMenu(false); });
+        document.addEventListener("click", (evt) => {
+          if (mobileMenu.hidden || evt.target.closest("#mobileMenu") || evt.target.closest("#menuToggle")) return;
+          setMenu(false);
+        });
+        document.addEventListener("keydown", (evt) => {
+          if (evt.key === "Escape" && !mobileMenu.hidden) { setMenu(false); menuToggle.focus(); }
+        });
+      }
+
+      async function loadSmall() {
+        try {
+          const manifest = await getJson("i18n/index.json");
+          data.locales = manifest.locales || [];
+          data.count = manifest.totalExercises || null;
+          for (const sel of $$("select[data-locales]")) {
+            const withEnglish = sel.dataset.locales === "with-english";
+            for (const loc of data.locales) {
+              const opt = document.createElement("option");
+              opt.value = loc.locale;
+              opt.textContent = withEnglish ? "English + " + loc.nativeName : loc.nativeName + " (" + loc.englishName + ")";
+              sel.appendChild(opt);
+            }
+          }
+          if (data.count) for (const el of $$("[data-count]")) el.textContent = nf(data.count);
+          render();
+        } catch (err) { /* the page still works with its static text */ }
+      }
+
+      function init() {
+        initChrome();
+        bind();
+        render();
+        loadSmall();
+      }
+
+      window.MKSetup = {
+        CDN, MCP_URL, SKILL_CMD, STACKS, AGENTS, DIALECTS, SOURCES, FILES, ATTRIBUTION,
+        state, set, subscribe: (fn) => { listeners.add(fn); return () => listeners.delete(fn); },
+        url, localeUrl, starterCode, migrationCode, mcpCommand, agentPrompt, fullSql, sqlFileName,
+        loadExercises, loadCrosswalk, lookup, copy, download, showToast, render, refresh: refreshAsync, values: VALUES
+      };
+
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+      else init();
+    })();
+  </script>
+
+  <script>
+    /* Layout only: which part is on screen, and the SQL export row inside Data files.
+       Everything else (values, choices, copy, download) is done by the core script above. */
+    (() => {
+      "use strict";
+      const PARTS = ["code", "agent", "files", "migrate"];
+      const picks = [...document.querySelectorAll("[data-pick]")];
+      const sqlToggle = document.getElementById("sqlToggle");
+      const sqlBody = document.getElementById("sqlBody");
+
+      function setSql(open) {
+        sqlBody.hidden = !open;
+        sqlToggle.setAttribute("aria-expanded", String(open));
+        sqlToggle.firstElementChild.textContent = open ? "Hide SQL export" : "Show SQL export";
+      }
+
+      function showPart(id) {
+        for (const p of PARTS) document.getElementById(p).hidden = p !== id;
+        for (const b of picks) b.setAttribute("aria-pressed", String(b.dataset.pick === id));
+      }
+
+      // The address decides what is on screen: #code, #agent, #files, #migrate, and #sql for Data files with the export open.
+      function fromAddress() {
+        let id = ""; try { id = decodeURIComponent(location.hash.slice(1)); } catch (_) { id = ""; }
+        if (id === "sql") { showPart("files"); setSql(true); return; }
+        if (id === "files") setSql(false);
+        if (id === "mcp" || id === "skill") { showPart("agent"); return; }
+        if (id === "translations") { showPart("files"); return; }
+        showPart(PARTS.includes(id) ? id : "code");
+      }
+
+      function go(id) {
+        if (location.hash !== "#" + id) history.pushState(null, "", "#" + id);
+        fromAddress();
+      }
+
+      for (const b of picks) b.addEventListener("click", () => go(b.dataset.pick));
+      sqlToggle.addEventListener("click", () => go(sqlBody.hidden ? "sql" : "files"));
+      window.addEventListener("popstate", fromAddress);
+      window.addEventListener("hashchange", fromAddress);
+      fromAddress();
+      if (location.hash === "#sql") window.addEventListener("load", () => document.getElementById("sql").scrollIntoView());
+    })();
+  </script>
 </body>
 </html>

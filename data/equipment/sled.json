@@ -1,0 +1,109 @@
+{
+  "equipment": "Sled",
+  "slug": "sled",
+  "count": 2,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "366",
+      "slug": "sled-pull",
+      "name": "Sled Pull",
+      "aliases": [
+        "Rope Sled Pull",
+        "Rope Sled Drag",
+        "Sled Rope Pull"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Biceps",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Forearms",
+        "Calves"
+      ],
+      "equipment": [
+        "Sled"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.04,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A hand-over-hand rope pull that brings the sled toward you while you hold a stable, crouched stance.",
+      "instructions": [
+        "Attach a rope to the sled and load the sled with the weight you can move smoothly.",
+        "Stand facing the sled with the rope taut and your feet in a wide, stable stance.",
+        "Sit back into a partial squat and lean forward, with both hands gripping the rope and your trunk braced.",
+        "Keep your hips and knees bent as you start pulling the rope toward you.",
+        "Pull the rope in hand over hand to bring the sled toward you.",
+        "Reset your stance and repeat for the prescribed distance, time, or rounds."
+      ],
+      "video": "videos/sled-pull.mp4",
+      "image": "images/sled-pull.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/sled-pull",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "367",
+      "slug": "sled-push",
+      "name": "Sled Push",
+      "aliases": [
+        "Prowler Push",
+        "Prowler Sled",
+        "Sled Drive"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Sled"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 1.97,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A loaded sled driven forward from an angled athletic stance, powered by repeated hip and knee extension.",
+      "instructions": [
+        "Load the sled with a weight you can keep moving continuously.",
+        "Brace both hands low at the bases of the rear uprights, with your arms reaching down.",
+        "Hinge at your hips so your torso is nearly parallel to the ground and your hips stay high.",
+        "Brace your trunk and keep your spine neutral from head to hips.",
+        "Drive the sled forward by extending one hip and knee at a time in a running stride.",
+        "Keep the sled moving for the prescribed distance or time, then reset."
+      ],
+      "video": "videos/sled-push.mp4",
+      "image": "images/sled-push.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/sled-push",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

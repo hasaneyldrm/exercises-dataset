@@ -1,0 +1,291 @@
+{
+  "equipment": "Pole",
+  "slug": "pole",
+  "count": 6,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "418",
+      "slug": "assisted-pistol-squat",
+      "name": "Pistol Squat (Assisted)",
+      "aliases": [
+        "Assisted Pistol Squat",
+        "Pole-Assisted Pistol Squat",
+        "Supported Pistol Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pole"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.27,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A single-leg squat to depth with the free leg held forward, using a vertical pole only as light balance.",
+      "instructions": [
+        "Stand tall on one leg facing a sturdy vertical pole, with the free leg extended forward and the toes pulled up.",
+        "Grip the pole at about chest height with both hands, using it only as light balance.",
+        "Keep the standing heel down and the chest tall as you sit the hips back and bend the standing knee.",
+        "Lower until the hips are about level with the standing knee.",
+        "Drive through the standing foot to stand back up without yanking on the pole.",
+        "Finish tall on the same leg, then switch sides after the set."
+      ],
+      "video": "videos/assisted-pistol-squat.mp4",
+      "image": "images/assisted-pistol-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/assisted-pistol-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "288",
+      "slug": "hiking",
+      "name": "Hiking",
+      "aliases": [
+        "Trail Hiking",
+        "Hiking with Trekking Poles",
+        "Outdoor Hiking"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Back",
+        "Tibialis"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pole"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Pole-assisted trail walking, where pace and terrain set the cardiovascular demand and uneven ground works the stabilizers.",
+      "instructions": [
+        "Set your poles to a length that lets the elbows sit near ninety degrees.",
+        "Settle into a walking rhythm you could hold for hours before adding terrain.",
+        "Plant the opposite pole as each foot lands to share the load with the arms.",
+        "Shorten your stride and keep the torso upright as the grade steepens.",
+        "Control the descent with bent knees and let the poles take some of the braking.",
+        "Ease the pace over the last stretch and stand tall to recover your breathing."
+      ],
+      "video": "videos/hiking.mp4",
+      "image": "images/hiking.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hiking",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "155",
+      "slug": "kettlebell-assisted-bulgarian-split-squat",
+      "name": "Kettlebell Assisted Bulgarian Split Squat",
+      "aliases": [
+        "KB Assisted Bulgarian Split Squat",
+        "Pole-Assisted Kettlebell Bulgarian Split Squat",
+        "Supported Kettlebell Bulgarian Split Squat",
+        "Assisted Bulgarian Split Squat with Kettlebell"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell",
+        "Bench",
+        "Pole"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A Bulgarian split squat performed with a kettlebell at your side and a support pole for balance, with real glute and quad work.",
+      "instructions": [
+        "Stand a few feet in front of a bench and place the top of one foot back on the bench behind you.",
+        "Hold a light kettlebell by its handle in one hand beside your body, and grip a vertical support pole with the other hand.",
+        "Brace your core and check that your front foot is far enough forward for the knee to bend cleanly.",
+        "Lower straight down by bending both legs until your back knee almost touches the floor.",
+        "Keep the kettlebell hanging beside your body and your torso upright through the full descent.",
+        "Drive through the front heel to stand back up to the starting position and reset for the next rep."
+      ],
+      "video": "videos/kettlebell-assisted-bulgarian-split-squat.mp4",
+      "image": "images/kettlebell-assisted-bulgarian-split-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-assisted-bulgarian-split-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "494",
+      "slug": "leaning-single-arm-dumbbell-lateral-raise",
+      "name": "Leaning Single Arm Lateral Raise",
+      "aliases": [
+        "Leaning Dumbbell Lateral Raise",
+        "One-Arm Leaning Lateral Raise",
+        "Leaning Single-Arm DB Lateral Raise",
+        "Dumbbell Leaning Lateral Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Pole"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A single-arm dumbbell lateral raise done leaning away from a post, which shifts peak resistance to a smaller shoulder angle.",
+      "instructions": [
+        "Stand beside a sturdy post and grip it with the inside hand at about chest height.",
+        "Place both feet near the post and lean away until the working arm hangs clear of the hip.",
+        "Hold one dumbbell in the outside hand with a slight elbow bend and the palm facing in.",
+        "Brace the trunk so only the working arm moves.",
+        "Raise the dumbbell out to the side until the working elbow is above shoulder height.",
+        "Lower slowly into the hang, then finish the set and switch sides."
+      ],
+      "video": "videos/leaning-single-arm-dumbbell-lateral-raise.mp4",
+      "image": "images/leaning-single-arm-dumbbell-lateral-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/leaning-single-arm-dumbbell-lateral-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "773",
+      "slug": "squatted-calf-raise",
+      "name": "Squatted Calf Raise",
+      "aliases": [
+        "Deep-Squat Calf Raise",
+        "Supported Squatted Calf Raise",
+        "Bodyweight Squatted Soleus Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pole"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.47,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bent-knee calf raise performed from a deep squat, with both hands steadying on a vertical pole.",
+      "instructions": [
+        "Stand facing a sturdy vertical pole with your feet about hip-width apart, and grip it with both hands, arms extended, at the height your chest will be once you are squatted down.",
+        "Sit your hips down and back into a deep squat with both feet flat, your chest lifted and your knees tracking over your feet.",
+        "Press evenly through the balls of both feet and raise both heels as high as you can while your knees stay bent.",
+        "Pause for a beat at the top and squeeze your calves.",
+        "Lower both heels slowly until your feet are flat on the floor again, without bouncing.",
+        "Keep the same squat depth and repeat for your planned repetitions, then press up to stand and release the pole."
+      ],
+      "video": "videos/squatted-calf-raise.mp4",
+      "image": "images/squatted-calf-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/squatted-calf-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "780",
+      "slug": "supported-single-leg-hip-airplane",
+      "name": "Supported Single-Leg Hip Airplane",
+      "aliases": [
+        "Assisted Hip Airplane",
+        "Post-Supported Hip Airplane",
+        "Supported Single-Leg Hip Rotation"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pole"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Rotation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.27,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A single-leg hinge held on a post, where you roll the hips open and back to train the glutes, hamstrings and trunk.",
+      "instructions": [
+        "Stand facing a sturdy upright post and place both hands on it at about shoulder height with your elbows bent.",
+        "Shift your weight onto one leg, keep a soft bend in that knee and point it straight over your toes.",
+        "Hinge forward from the hips and extend the other leg straight behind you, toes pointing down, until your torso is angled about halfway down with a flat back.",
+        "Brace your trunk and tighten your glutes, keeping both hands on the post and the free foot off the floor.",
+        "Roll your pelvis and chest open together so the hip of the free leg rises and the leg turns with it, and stop where your back is still flat.",
+        "Roll back at the same slow pace until your hips are level again, repeat for the set, then lower the free foot and switch to the other side."
+      ],
+      "video": "videos/supported-single-leg-hip-airplane.mp4",
+      "image": "images/supported-single-leg-hip-airplane.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/supported-single-leg-hip-airplane",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

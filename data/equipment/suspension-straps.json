@@ -1,0 +1,2267 @@
+{
+  "equipment": "Suspension Straps",
+  "slug": "suspension-straps",
+  "count": 50,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "631",
+      "slug": "suspension-assisted-hip-hinge",
+      "name": "Suspension Assisted Hip Hinge",
+      "aliases": [
+        "Suspension Strap Assisted Hip Hinge",
+        "Suspension Supported Hip Hinge",
+        "Suspended Assisted Hip Hinge"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.67,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A standing hip hinge with both hands on suspension strap handles, folding at the hips with the straps taut.",
+      "instructions": [
+        "Hold one handle in each hand and face the anchor point.",
+        "Step back until the straps are taut, then stand with your feet flat on the floor and your arms straight out in front of you.",
+        "Soften your knees slightly and brace your core so your spine stays long and your head stays in line with it.",
+        "Send your hips straight back and fold forward at the hips, keeping your arms straight and the straps taut, until your torso leans well forward.",
+        "Pause when you feel the back of your thighs working, with your back flat and only a small bend in your knees.",
+        "Push your feet into the floor, drive your hips forward to stand tall and squeeze your glutes, then fold back at the hips for the next repetition."
+      ],
+      "video": "videos/suspension-assisted-hip-hinge.mp4",
+      "image": "images/suspension-assisted-hip-hinge.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-assisted-hip-hinge",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "632",
+      "slug": "suspension-assisted-jump-squat",
+      "name": "Suspension Assisted Jump Squat",
+      "aliases": [
+        "Suspension Strap Jump Squat",
+        "Suspension Squat Jump",
+        "Suspended Assisted Jump Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.27,
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Squat down while holding suspension strap handles for balance, then jump and land softly into the next rep.",
+      "instructions": [
+        "Set the suspension straps anchor high, adjust the handles to about chest height, and stand facing the anchor with the handles held in both hands and your elbows bent.",
+        "Place your feet flat and side by side, lean back slightly until the strap is taut, and keep your chest tall.",
+        "Sit your hips back and down into a deep squat with your heels on the floor, letting your arms extend forward and up along the strap.",
+        "Push the floor away hard, straighten your hips, knees and ankles so both feet leave the floor, and bring your hands back toward your chest while you use the strap for balance only.",
+        "Land on both feet together with your knees bent, absorb the impact through your hips and ankles, and sink straight into the next squat.",
+        "After the last repetition, stand tall and step toward the anchor to take the tension out of the strap before you let go of the handles."
+      ],
+      "video": "videos/suspension-assisted-jump-squat.mp4",
+      "image": "images/suspension-assisted-jump-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-assisted-jump-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "633",
+      "slug": "suspension-assisted-lateral-lunge",
+      "name": "Suspension Assisted Lateral Lunge",
+      "aliases": [
+        "Suspension Strap Lateral Lunge",
+        "Suspension Side Lunge",
+        "Suspended Assisted Lateral Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Adductors",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "Lateral lunge on suspension straps: hold both handles, step wide and sink over one bent knee with the other leg straight.",
+      "instructions": [
+        "Hold a handle in each hand at chest height with your elbows bent, and stand tall with your feet close together.",
+        "Brace your core and keep light tension on the straps so they stay taut.",
+        "Step one foot out to the side into a wide stance, keeping the other foot planted.",
+        "Shift your hips toward the stepping foot and bend that knee, sending the hips back and down until the thigh is close to parallel with the floor.",
+        "Keep the other leg straight and your chest lifted, letting the handles rise toward head height as you sink, and use the straps only for balance.",
+        "Push through the foot of the bent leg to straighten it, bring your feet back together to the standing start, and repeat before working the other side."
+      ],
+      "video": "videos/suspension-assisted-lateral-lunge.mp4",
+      "image": "images/suspension-assisted-lateral-lunge.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-assisted-lateral-lunge",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "634",
+      "slug": "suspension-assisted-reverse-lunge",
+      "name": "Suspension Assisted Reverse Lunge",
+      "aliases": [
+        "Suspension Strap Reverse Lunge",
+        "Suspension Supported Step-Back Lunge",
+        "Suspended Assisted Reverse Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.27,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A reverse lunge with both hands on suspension strap handles for light support, working the quads and glutes one leg at a time.",
+      "instructions": [
+        "Attach the suspension straps to a secure anchor above head height and hold a handle in each hand.",
+        "Face the anchor with your feet together and stand tall, elbows bent, hands near your chest and the straps taut.",
+        "Step one foot straight back and land on the ball of that foot with the heel raised, keeping the other foot planted.",
+        "Bend both knees and lower until the front thigh is close to parallel and the back knee hovers just above the floor, letting your arms extend toward the anchor as your torso leans slightly forward.",
+        "Press through the whole front foot to straighten the front leg and rise, using the straps only for balance.",
+        "Bring the back foot forward to meet the front foot, bend your elbows back to the start position, and repeat, then switch the stepping leg."
+      ],
+      "video": "videos/suspension-assisted-reverse-lunge.mp4",
+      "image": "images/suspension-assisted-reverse-lunge.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-assisted-reverse-lunge",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "635",
+      "slug": "suspension-assisted-single-leg-hinge",
+      "name": "Suspension Assisted Single-Leg Hinge",
+      "aliases": [
+        "Suspension Strap Single-Leg RDL",
+        "Suspension Assisted Single-Leg Deadlift",
+        "Suspended Assisted Single-Leg Hinge"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.6,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A standing single-leg hip hinge with both suspension strap handles held for balance, training the glutes and hamstrings of the standing leg.",
+      "instructions": [
+        "Set the straps to mid length, face the anchor, and hold both handles with straight arms in front of your body, standing tall with your feet close together.",
+        "Take light tension in the straps and shift your weight onto the standing leg, keeping a soft bend in that knee.",
+        "Hinge at the hip of the standing leg, sending your hips back as your torso tips forward and the other leg reaches straight back behind you.",
+        "Keep your arms straight and your spine neutral as you continue until your torso is close to parallel with the floor and the free leg is roughly in line with it.",
+        "Keep both hip bones facing the floor, then press through the heel of the standing foot and squeeze the glute to raise your torso.",
+        "Stand back up to a tall position, letting the toes of the free foot touch down behind you, and repeat all reps before switching to the other side."
+      ],
+      "video": "videos/suspension-assisted-single-leg-hinge.mp4",
+      "image": "images/suspension-assisted-single-leg-hinge.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-assisted-single-leg-hinge",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "636",
+      "slug": "suspension-assisted-single-leg-squat",
+      "name": "Suspension Assisted Single-Leg Squat",
+      "aliases": [
+        "Suspension Strap Pistol Squat",
+        "Suspension Assisted Pistol Squat",
+        "Suspended Assisted Single-Leg Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A single-leg squat on the standing leg, with hands on suspension straps to steady the descent and help the return.",
+      "instructions": [
+        "Secure the suspension straps to a high anchor, face it, and hold a handle in each hand with your elbows bent and your hands in front of your chest.",
+        "Stand on one foot with the standing knee slightly bent, then lift the other leg off the floor and extend it forward in front of you.",
+        "Take light tension on the straps so they stay tight, and keep your chest lifted and your spine long.",
+        "Sit your hips back and down over the standing foot, bending the knee and hip together while the free leg stays out in front and your torso leans forward.",
+        "Lower as deep as you can control with the standing heel flat on the floor and the knee in line with the second toe.",
+        "Drive through the standing foot to rise, pulling on the straps only as much as needed, and finish tall on the standing leg before the next repetition."
+      ],
+      "video": "videos/suspension-assisted-single-leg-squat.mp4",
+      "image": "images/suspension-assisted-single-leg-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-assisted-single-leg-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "637",
+      "slug": "suspension-atomic-push-up",
+      "name": "Suspension Atomic Push-Up",
+      "aliases": [
+        "Suspension Strap Atomic Push-Up",
+        "Suspension Push-Up to Knee Tuck",
+        "Suspended Atomic Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.4,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A suspended push-up with the feet in suspension strap foot cradles, followed by a two-knee tuck that adds an abdominal challenge to each rep.",
+      "instructions": [
+        "Anchor the suspension straps overhead and set the foot cradles a short way off the floor.",
+        "Face the floor, place both feet together in the cradles and set your hands on the floor shoulder-width apart under your shoulders, fingers pointing forward.",
+        "Straighten your arms into a high plank, brace your abs and glutes, and keep your body in one line from head to heels.",
+        "Bend your elbows and lower your chest toward the floor with the torso rigid, then press back up to straight arms.",
+        "With your hands planted and arms straight, draw both knees together toward your chest, lifting your hips while your feet stay in the cradles.",
+        "Extend your legs back to the plank with control, then start the next rep with a push-up."
+      ],
+      "video": "videos/suspension-atomic-push-up.mp4",
+      "image": "images/suspension-atomic-push-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-atomic-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "638",
+      "slug": "suspension-biceps-curl",
+      "name": "Suspension Biceps Curl",
+      "aliases": [
+        "Suspension Strap Biceps Curl",
+        "Suspension Curl",
+        "Suspended Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Suspension straps curl that loads the biceps with bodyweight while the torso stays rigid and the feet remain planted.",
+      "instructions": [
+        "Secure the suspension straps overhead and hold one handle in each hand while facing the anchor.",
+        "Place your feet together, walk them toward the anchor, and lean back with straight arms, taut straps, and your body aligned from head to heels.",
+        "Brace your core, lift your elbows near shoulder height, and keep your wrists neutral.",
+        "Bend both elbows to pull your body toward the handles, bringing your hands in front of your forehead without moving your feet.",
+        "Keep your upper arms lifted and your torso rigid as you reach full elbow flexion.",
+        "Straighten your elbows under control to return to the leaned-back position while maintaining tension on the straps."
+      ],
+      "video": "videos/suspension-biceps-curl.mp4",
+      "image": "images/suspension-biceps-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-biceps-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "639",
+      "slug": "suspension-body-saw",
+      "name": "Suspension Body Saw",
+      "aliases": [
+        "Suspension Strap Body Saw",
+        "Suspended Plank Saw",
+        "Suspended Body Saw"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Back"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.6,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A forearm plank with both feet in suspension straps, gliding the body over the forearms to train trunk and shoulder control.",
+      "instructions": [
+        "Hang the suspension straps from a secure anchor, set the foot cradles low, and check that both straps are even.",
+        "Face away from the anchor, place both feet in the cradles, and lower onto your forearms with elbows under shoulders and hands flat on the floor ahead of you.",
+        "Lift your hips into a forearm plank with legs together and a straight line from head to heels, then brace your abs and squeeze your glutes.",
+        "Press your forearms into the floor and glide your body forward so the shoulders travel ahead of the elbows, keeping the legs and trunk in one line.",
+        "Stop at a short range you can control, keeping ribs and pelvis steady and breathing normally.",
+        "Press the forearms down and pull the body back past the starting plank so the shoulders travel behind the elbows, then glide forward again at the same smooth pace and repeat."
+      ],
+      "video": "videos/suspension-body-saw.mp4",
+      "image": "images/suspension-body-saw.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-body-saw",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "669",
+      "slug": "suspension-burpee",
+      "name": "Suspension Burpee",
+      "aliases": [
+        "Suspension Strap Single-Leg Burpee",
+        "Suspension One-Leg Suspended Burpee",
+        "Suspended Burpee"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric",
+        "Cardio"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.03,
+      "met": 8.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A single-leg burpee with one foot in suspension straps cradle: squat, hop to plank, push up, then jump back to standing.",
+      "instructions": [
+        "Set the suspension straps so the foot cradle hangs at about knee height, stand facing away from the anchor, and place one foot in the foot cradle behind you with the other foot on the floor under your hips.",
+        "Hold your hands up in front of your chest, then bend the grounded knee and hinge forward into a low squat, placing both hands on the floor while the suspended leg trails behind you.",
+        "Hop the grounded foot back until it lines up with the suspended leg, with your hands under your shoulders and your body in one line.",
+        "Bend your elbows to lower your chest toward the floor, then press back up to the high plank without letting your hips sag.",
+        "Hop the grounded foot forward under your hips and return to the low squat with your hands near the floor.",
+        "Drive up through the grounded leg into a jump with your hands up in front of you, land softly on that foot, and repeat; switch feet after the set."
+      ],
+      "video": "videos/suspension-burpee.mp4",
+      "image": "images/suspension-burpee.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-burpee",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "640",
+      "slug": "suspension-chest-fly",
+      "name": "Suspension Chest Fly",
+      "aliases": [
+        "Suspension Strap Chest Fly",
+        "Suspension Pec Fly",
+        "Suspended Chest Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Biceps",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.07,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Open the arms from the front of the chest into a wide T on suspension straps to train the pectorals with a straight, leaning body.",
+      "instructions": [
+        "Extend the straps to a longer setting, turn so your back faces the anchor point, and grip one handle in each hand, keeping the straps passing above your shoulders and just a little higher.",
+        "Hold the handles together in front of your chest with palms facing each other and elbows softly bent, then walk your feet back until your body leans forward on your toes with your feet close together.",
+        "Brace your core and glutes so your body forms one straight line from head to heels, with both straps taut.",
+        "Keep the slight bend in your elbows and open both arms out to the sides in a wide arc, letting your body move forward as the handles spread.",
+        "Stop when you feel a stretch across your chest or your arms reach shoulder level, in a T shape, without letting your hips sag.",
+        "Squeeze your chest to draw the handles back together in front of you in a hugging arc, return to the starting body angle and repeat."
+      ],
+      "video": "videos/suspension-chest-fly.mp4",
+      "image": "images/suspension-chest-fly.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-chest-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "641",
+      "slug": "suspension-chest-press",
+      "name": "Suspension Chest Press",
+      "aliases": [
+        "Suspension Strap Chest Press",
+        "Suspension Push-Up",
+        "Suspended Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.6,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing suspension press facing away from the anchor, lowering the chest toward the handles and pressing back to straight arms.",
+      "instructions": [
+        "Face away from the anchor and take one handle in each hand with an overhand grip, palms facing down.",
+        "Lean forward until the straps are taut, with both feet on their balls and your arms straight, angled forward and down, hands about shoulder-width apart.",
+        "Brace your core and draw your shoulders down so that your head, hips and heels stay in one straight line.",
+        "Inhale and bend your elbows out to the sides, lowering your chest toward the handles as they drift apart.",
+        "Stop when your upper arms are about level with your shoulders and the handles sit beside your chest, keeping your hips in line with your torso.",
+        "Exhale and push through the handles to straighten your arms, letting the handles move back together as you return to the start position without moving your feet."
+      ],
+      "video": "videos/suspension-chest-press.mp4",
+      "image": "images/suspension-chest-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-chest-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "642",
+      "slug": "suspension-chest-stretch",
+      "name": "Suspension Chest Stretch",
+      "aliases": [
+        "Suspension Strap Chest Stretch",
+        "Suspension Pec Opener Stretch",
+        "Suspended Chest Stretch"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.73,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A standing suspension straps stretch that opens the chest and front shoulders from a wide stance with both arms out to the sides.",
+      "instructions": [
+        "Set the straps to a mid length, take one handle in each hand and stand facing away from the anchor point with the straps taut.",
+        "Place your feet wide apart in a staggered stance, with your torso upright and your arms open out to the sides at about shoulder height.",
+        "Keep a soft bend in your elbows and your ribs down, and let the straps hold your arms level with or slightly behind your shoulders.",
+        "Bend the knee of one leg, shift your weight over it and tip your torso forward while your arms stay open, until you feel a moderate stretch across your chest.",
+        "Hold that position and breathe steadily, keeping your shoulders away from your ears and your neck long.",
+        "Press through the bent leg to straighten up, bring your torso back to upright and keep the straps taut."
+      ],
+      "video": "videos/suspension-chest-stretch.mp4",
+      "image": "images/suspension-chest-stretch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-chest-stretch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "643",
+      "slug": "suspension-clock-press",
+      "name": "Suspension Clock Press",
+      "aliases": [
+        "Suspension Strap Clock Press",
+        "Suspension Single-Arm Assisted Archer Press",
+        "Suspended Clock Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A standing suspension press where one elbow bends while the other arm opens to the side, working the chest and trunk.",
+      "instructions": [
+        "Lengthen both straps fully, face away from the anchor and run the straps over your shoulders with one handle in each hand.",
+        "Bring the handles together in front of your chest with your arms extended forward, then walk your feet back toward the anchor until the straps are taut, with your feet close and one slightly ahead.",
+        "Brace your core and lean forward so your body forms one straight line from your heels to your head.",
+        "Inhale and lower your body forward as one elbow bends to about 90 degrees, while the other arm opens out to the side in line with the shoulder and stays extended.",
+        "Exhale and press through the bent arm while the open arm sweeps back, returning both handles together in front of your chest.",
+        "Repeat for the set with the same arm bending each time, then switch which arm bends on the next set."
+      ],
+      "video": "videos/suspension-clock-press.mp4",
+      "image": "images/suspension-clock-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-clock-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "644",
+      "slug": "suspension-crossing-balance-lunge",
+      "name": "Suspension Crossing Balance Lunge",
+      "aliases": [
+        "Suspension Strap Curtsy Lunge",
+        "Suspension Crossover Balance Lunge",
+        "Suspended Crossing Balance Lunge"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.9,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A single-leg suspension lunge in which the free leg crosses diagonally behind the planted leg, training the glutes, quadriceps and balance.",
+      "instructions": [
+        "Set the suspension straps to mid-length, hold one handle in each hand and stand facing the anchor point with the straps taut.",
+        "Keep your elbows bent with the handles in front of your chest, plant the working foot and lift the other knee, opening it out to the side with the foot tucked near the standing shin.",
+        "Bend the working hip and knee to lower yourself while you swing the free leg diagonally behind the working leg toward the other side.",
+        "Sink until the working thigh is close to parallel with the floor, letting the rear toes reach toward or lightly touch the floor without resting weight on them, the torso leaning slightly forward and your core braced.",
+        "Drive through the heel of the working foot and push your hips forward to stand, keeping the working shin close to vertical and sharing your body weight between the straps and the planted leg without pulling yourself up with the arms.",
+        "Return to the starting balance with the free knee opened out to the side and the foot tucked near the standing shin to finish the rep, complete the set on the working side, then switch to the other side."
+      ],
+      "video": "videos/suspension-crossing-balance-lunge.mp4",
+      "image": "images/suspension-crossing-balance-lunge.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-crossing-balance-lunge",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "645",
+      "slug": "suspension-face-pull",
+      "name": "Suspension Face Pull",
+      "aliases": [
+        "Suspension Strap Face Pull",
+        "Suspension High Face Pull",
+        "Suspended Face Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Biceps",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.27,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A suspension pull where you lean back on the straps and draw the handles to your forehead, elbows high, to work the rear shoulders and upper back.",
+      "instructions": [
+        "Stand facing a high anchor with the straps hanging toward you and take one handle in each hand.",
+        "Set your feet with a small gap between them, heels on the floor and toes lifted, then lean back on straight arms until your body forms one straight line at about 45 degrees.",
+        "Brace your trunk and glutes and set your shoulders down and back before the arms move.",
+        "Bend your elbows and lift them up and out to the sides, drawing the handles toward your forehead as your body rises toward upright.",
+        "Finish with your hands beside your forehead and your elbows high and wide, and hold the squeeze between your shoulder blades for a moment.",
+        "Straighten your arms slowly to lower back to the starting lean, keeping your heels planted and your body in one line, then repeat."
+      ],
+      "video": "videos/suspension-face-pull.mp4",
+      "image": "images/suspension-face-pull.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-face-pull",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "646",
+      "slug": "suspension-feet-elevated-push-up",
+      "name": "Suspension Feet-Elevated Push-Up",
+      "aliases": [
+        "Suspension Strap Push-Up",
+        "Suspended Push-Up",
+        "Suspended Feet-Elevated Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.73,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A push-up with both feet in suspension strap foot cradles and hands on the floor, working chest and triceps while the trunk holds one line.",
+      "instructions": [
+        "Anchor the suspension straps overhead and slide both feet into the cradles, with the tops of your feet resting in them and your legs together.",
+        "Place your hands on the floor about shoulder-width apart, directly under your shoulders, with the fingers pointing forward and the arms straight.",
+        "Brace your abs, glutes and thighs so your head, hips and heels form one straight line, with your feet sitting higher than your hands.",
+        "Inhale and bend your elbows to lower your chest toward the floor, moving your torso and legs together as one unit.",
+        "Stop when your chest is just above the floor, keeping your head in line with your spine and the straps steady.",
+        "Exhale and press the floor away until your elbows are straight again, returning to the starting line without swinging the straps."
+      ],
+      "video": "videos/suspension-feet-elevated-push-up.mp4",
+      "image": "images/suspension-feet-elevated-push-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-feet-elevated-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "647",
+      "slug": "suspension-half-kneeling-hip-flexor-stretch",
+      "name": "Suspension Half-Kneeling Hip Flexor Stretch",
+      "aliases": [
+        "Suspension Strap Hip Flexor Stretch",
+        "Suspension Kneeling Hip Flexor Stretch",
+        "Suspended Half-Kneeling Hip Flexor Stretch"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.0,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A supported half-kneeling stretch in which both hands hold suspension strap handles while the hips shift forward to stretch the front of the kneeling-side hip.",
+      "instructions": [
+        "Face the anchor and hold one handle in each hand, reaching the arms forward and slightly up toward the anchor so the straps stay taut.",
+        "Lower the knee of the working side to the floor with the toes of that foot tucked under, and plant the other foot flat in front with that knee bent to about a right angle.",
+        "Step the front foot a little farther forward, keeping the rear knee down, the arms long and the chest tall.",
+        "Brace your abdominals and squeeze the glute on the working side, keeping the pelvis level and the lower back from arching.",
+        "Shift your hips slowly toward the front foot with the torso upright, stopping where you feel a stretch at the front of the working-side hip and thigh, and hold for 15 to 30 seconds.",
+        "Ease the hips back over the rear knee to release, repeat the planned holds, then switch legs and work the other side."
+      ],
+      "video": "videos/suspension-half-kneeling-hip-flexor-stretch.mp4",
+      "image": "images/suspension-half-kneeling-hip-flexor-stretch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-half-kneeling-hip-flexor-stretch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "648",
+      "slug": "suspension-hamstring-curl",
+      "name": "Suspension Hamstring Curl",
+      "aliases": [
+        "Suspension Strap Hamstring Curl",
+        "Suspension Supine Leg Curl",
+        "Suspended Hamstring Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A suspended bridge hamstring curl: heels in suspension strap foot cradles, hips raised, knees bend to draw the heels toward you.",
+      "instructions": [
+        "Set the cradles at about calf height, lie on your back under the anchor point with your arms flat on the floor beside you, palms down, and place both heels in the cradles.",
+        "Press your heels into the cradles, tighten your core and glutes, and lift your hips until your body forms one line from shoulders to heels with your legs straight.",
+        "Keep your feet together and your head, shoulders and arms resting on the floor.",
+        "Bend your knees and draw your heels toward your hips, letting your hips rise slightly as the knees fold.",
+        "Pause briefly with your heels close to your hips, keeping the straps from swinging back and forth.",
+        "Straighten your legs slowly back to the starting line, keeping your hips lifted until you finish the set."
+      ],
+      "video": "videos/suspension-hamstring-curl.mp4",
+      "image": "images/suspension-hamstring-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-hamstring-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "649",
+      "slug": "suspension-hamstring-stretch",
+      "name": "Suspension Hamstring Stretch",
+      "aliases": [
+        "Suspension Strap Hamstring Stretch",
+        "Suspension Standing Hamstring Stretch",
+        "Suspended Hamstring Stretch"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Calves"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch",
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.75,
+      "met": 2.3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A standing hamstring stretch on suspension straps: heel forward, hips back, and both hands on the handles for balance.",
+      "instructions": [
+        "Face the anchor point and take one handle in each hand with your arms reaching forward.",
+        "Step back until the straps carry light tension, then plant your feet about hip-width apart.",
+        "Slide one foot ahead so the heel rests on the floor with the toes pointing up, and keep the other foot flat with the knee bent.",
+        "Lift your chest and keep your spine long, with the front leg nearly straight.",
+        "Send your hips back and down, hinging forward until you feel a gentle pull along the back of the front thigh, and use the handles for balance only.",
+        "Hold for 15 to 30 seconds while breathing steadily, then drive through the flat foot to rise, step the front foot back and repeat on the other side."
+      ],
+      "video": "videos/suspension-hamstring-stretch.mp4",
+      "image": "images/suspension-hamstring-stretch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-hamstring-stretch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "670",
+      "slug": "suspension-high-plank",
+      "name": "Suspension High Plank",
+      "aliases": [
+        "Suspension Strap High Plank",
+        "Suspension Feet-in-Straps Plank",
+        "Suspended High Plank"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "An isometric straight-arm plank with both hands on the floor and both feet held in suspension strap foot cradles, the body fixed in one line.",
+      "instructions": [
+        "Adjust the straps so the foot cradles hang at about mid-calf height, then kneel facing away from the anchor with your hands on the floor under your shoulders.",
+        "Set one foot and then the other into the foot cradles so the straps hang straight down to your feet, keeping your legs close together.",
+        "Brace your trunk, lift your knees off the floor and straighten your legs until your shoulders, hips and ankles sit in one line.",
+        "Keep your arms straight with your hands roughly under your shoulders and fingers spread, and press the floor away so your shoulders do not sink or shrug.",
+        "Hold the position with your hips level, legs straight and together, neck neutral and eyes on the floor, breathing steadily throughout.",
+        "Bend your knees to lower them to the floor under control, then take your feet out of the cradles one at a time."
+      ],
+      "video": "videos/suspension-high-plank.mp4",
+      "image": "images/suspension-high-plank.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-high-plank",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "671",
+      "slug": "suspension-hip-press",
+      "name": "Suspension Hip Press",
+      "aliases": [
+        "Suspension Strap Glute Bridge",
+        "Suspended Hip Bridge",
+        "Suspended Hip Press"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.27,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "Lift your hips from a supine position with both feet supported in suspension strap foot cradles, training the glutes, hamstrings, and trunk control.",
+      "instructions": [
+        "Lie on your back with your knees bent, and place both feet in the suspension strap foot cradles so the loops support them forward of the heels.",
+        "Keep your feet together, point your toes toward your shins, and rest your arms at your sides with your palms flat on the floor.",
+        "Brace your abdomen and squeeze your glutes while keeping your head, shoulders, and upper back on the floor.",
+        "Exhale and press through both supported feet to lift your hips until your shoulders, hips, and knees form a straight line.",
+        "Pause briefly without arching your lower back, and keep your knees bent and the straps still.",
+        "Inhale and slowly lower your hips to the starting position while maintaining control."
+      ],
+      "video": "videos/suspension-hip-press.mp4",
+      "image": "images/suspension-hip-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-hip-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "650",
+      "slug": "suspension-i-raise",
+      "name": "Suspension I Raise",
+      "aliases": [
+        "Suspension Strap I Raise",
+        "Suspension Overhead I-Deltoid Fly",
+        "Suspended I Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.27,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Lean back on suspension straps, then raise straight arms overhead as you come upright to finish in a narrow I.",
+      "instructions": [
+        "Set the suspension straps on a secure anchor overhead, then hold one handle in each hand with your hands close together.",
+        "Stand facing the anchor with your feet together and flat on the floor, then walk back until the straps are taut and your arms are straight in front of you, then step toward the anchor so your feet sit ahead of your hips and shoulders and your body reclines back.",
+        "Lean back with your knees straight and your body in one line from heels to head, and brace your core.",
+        "Raise both arms forward and up with the elbows straight, letting your body rise toward upright as the handles travel overhead.",
+        "Finish upright with your arms overhead beside your head and your hands close together, forming a narrow I, without arching your lower back.",
+        "Lower your arms under control as you lean back again until the straps are taut and your arms point toward the anchor, then repeat."
+      ],
+      "video": "videos/suspension-i-raise.mp4",
+      "image": "images/suspension-i-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-i-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "651",
+      "slug": "suspension-inverted-biceps-curl",
+      "name": "Suspension Inverted Biceps Curl",
+      "aliases": [
+        "Suspension Strap Inverted Curl",
+        "Suspension Supine Underhand Biceps Curl",
+        "Suspended Inverted Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.47,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Suspension straps curl done on your back, where you bend the elbows to pull your chest up toward the handles.",
+      "instructions": [
+        "Secure the suspension straps to a stable anchor and adjust the straps so the handles hang at a height your straight arms can reach while your torso is lifted off the floor.",
+        "Lie face up beneath the anchor with your chest below the handles, then grip one handle in each hand with your arms straight up from your shoulders.",
+        "Plant both feet flat on the floor, close together, with your knees bent, and lift your hips until your torso is nearly horizontal and your body forms one line from shoulders to knees.",
+        "Brace your core, then bend your elbows to pull your chest up toward your hands, keeping your elbows pointing up toward the anchor.",
+        "Continue until your hands are beside your head and your elbows are bent at roughly a right angle, keeping your hips lifted and your feet planted, and pause briefly.",
+        "Straighten your elbows slowly to lower your torso back to the start with your arms straight up, holding the same body line throughout."
+      ],
+      "video": "videos/suspension-inverted-biceps-curl.mp4",
+      "image": "images/suspension-inverted-biceps-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-inverted-biceps-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "652",
+      "slug": "suspension-inverted-row",
+      "name": "Suspension Inverted Row",
+      "aliases": [
+        "Suspension Strap Inverted Row",
+        "Suspension Supine Body Row",
+        "Suspended Inverted Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.9,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Suspension Inverted Row: lean back on straight legs and pull your chest toward the handles to train the lats and upper back.",
+      "instructions": [
+        "Anchor the suspension straps securely overhead and hold one handle in each hand.",
+        "Walk your feet toward the anchor point and lean back with your arms straight, your legs straight and your heels on the floor.",
+        "Keep your feet close together and brace your core so your head, hips and heels form one straight line, with your shoulders drawn back and down.",
+        "Pull your elbows back past your torso, close to your sides, until the handles reach the sides of your lower chest and your body rises toward upright.",
+        "Squeeze your shoulder blades together at the top while your chest stays lifted toward the handles.",
+        "Straighten your arms slowly to lower your body back to the starting angle, holding the same straight line, then repeat."
+      ],
+      "video": "videos/suspension-inverted-row.mp4",
+      "image": "images/suspension-inverted-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-inverted-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "653",
+      "slug": "suspension-inverted-shoulder-press",
+      "name": "Suspension Inverted Shoulder Press",
+      "aliases": [
+        "Suspension Strap Pike Push-Up",
+        "Suspension Inverted Pike Press",
+        "Suspended Inverted Shoulder Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.8,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Press from an inverted position with both feet supported by suspension straps, building shoulder and triceps strength with strict body control.",
+      "instructions": [
+        "Begin inverted with both feet secured in the suspension strap foot cradles and both hands on the floor slightly wider than shoulder width with your fingers spread.",
+        "Hold the inverted position with your legs together and extended, your hips stacked over your shoulders, and your elbows bent.",
+        "Brace your core and glutes, keep your neck neutral, and hold your legs still so the straps remain vertical.",
+        "Bend your elbows and lower the crown of your head toward the floor between your hands.",
+        "Press through both palms and extend your elbows, keeping your torso rigid and your legs together as your head rises.",
+        "Finish with your hips over your hands and your elbows still bent, then lower again with the same control."
+      ],
+      "video": "videos/suspension-inverted-shoulder-press.mp4",
+      "image": "images/suspension-inverted-shoulder-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-inverted-shoulder-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "672",
+      "slug": "suspension-knee-tuck",
+      "name": "Suspension Knee Tuck",
+      "aliases": [
+        "Suspension Strap Knee Tuck",
+        "Suspended Crunch",
+        "Suspended Knee Tuck"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.47,
+      "met": 4.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A suspended core exercise: with both feet in suspension strap foot cradles in a plank, you draw the knees toward the chest and extend back out.",
+      "instructions": [
+        "Anchor the suspension straps securely overhead and let the foot cradles hang low, within easy reach of your feet.",
+        "Place both feet in the cradles, then set your hands on the floor directly under your shoulders with your arms straight and your fingers pointing forward.",
+        "Lift into a high plank with your head, spine and legs in one line, your feet together, and your abs and glutes braced.",
+        "Exhale and draw both knees forward under your hips, bending your knees and hips together so your hips rise and your back curls.",
+        "Stop when your knees are well forward of your hips, toward your chest, keeping your arms straight and your shoulders over your hands.",
+        "Inhale and extend your legs back to the plank in a slow, controlled motion, keeping your feet together, then repeat."
+      ],
+      "video": "videos/suspension-knee-tuck.mp4",
+      "image": "images/suspension-knee-tuck.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-knee-tuck",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "654",
+      "slug": "suspension-kneeling-rollout",
+      "name": "Suspension Kneeling Rollout",
+      "aliases": [
+        "Suspension Strap Kneeling Ab Rollout",
+        "Suspension Kneeling Fallout",
+        "Suspended Kneeling Rollout"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A kneeling suspension straps rollout where you reach the handles forward and overhead, then pull back up with the abs.",
+      "instructions": [
+        "Set suspension straps to an anchor point, kneel on a mat facing it, and take one handle in each hand with an overhand grip.",
+        "Place your hips over your knees, hold the handles out in front of your lower chest with your arms nearly straight, and tilt your torso slightly forward with your abs braced.",
+        "Keep your abs braced and lean your whole body forward over your knees as your arms stay nearly straight and the handles travel ahead of you.",
+        "Keep reaching until your arms are extended overhead and your body forms a long diagonal line from knees to head, then stop before your lower back starts to arch.",
+        "Exhale and pull with your abs to bring your body back up, without letting your hips sag or your lower back drop.",
+        "Finish with your hips over your knees, arms nearly straight and the handles in front of your torso, then reset your brace before the next repetition."
+      ],
+      "video": "videos/suspension-kneeling-rollout.mp4",
+      "image": "images/suspension-kneeling-rollout.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-kneeling-rollout",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "655",
+      "slug": "suspension-kneeling-triceps-extension",
+      "name": "Suspension Kneeling Triceps Extension",
+      "aliases": [
+        "Suspension Strap Kneeling Triceps Press",
+        "Suspension Kneeling Skullcrusher",
+        "Suspended Kneeling Triceps Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A kneeling suspension straps exercise that isolates the triceps by bending and straightening the elbows from a straight body line.",
+      "instructions": [
+        "Anchor the suspension straps at a secure point above head height, set both handles to the same length and place a mat under your knees.",
+        "Kneel on the mat facing away from the anchor and hold one handle in each hand with an overhand grip.",
+        "Straighten your arms in front of you at about shoulder height, lean slightly forward from the knees until the straps are taut and brace your core.",
+        "Bend your elbows to lower your upper body forward, letting your head pass between your hands until they sit near your forehead.",
+        "Keep your elbows pointing forward and your upper arms still, so only the elbows move and your body stays in one line from knees to shoulders.",
+        "Straighten your elbows to push your body back to the start with your arms extended in front of you, and squeeze your triceps at the top."
+      ],
+      "video": "videos/suspension-kneeling-triceps-extension.mp4",
+      "image": "images/suspension-kneeling-triceps-extension.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-kneeling-triceps-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "673",
+      "slug": "suspension-lunge",
+      "name": "Suspension Lunge",
+      "aliases": [
+        "Suspension Strap Bulgarian Split Squat",
+        "Suspension Rear-Foot-Suspended Lunge",
+        "Suspended Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 4.8,
+      "met": 6.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A single-leg lunge facing away from the anchor, with the top of the rear foot in suspension straps foot cradle as the standing leg lowers and rises.",
+      "instructions": [
+        "Stand facing away from the anchor point and place the top of one foot in the foot cradle behind you, toes pointing down.",
+        "Start tall on the standing leg with that foot flat, the suspended knee bent and slightly in front of the standing knee and its shin behind you; let one arm hang at your side and reach the other forward at chest height.",
+        "Brace your trunk, then bend the standing hip and knee to lower slowly, sitting the hips down and slightly back as the strap lets the suspended foot travel backward.",
+        "As you lower, switch the arms: swing the hanging arm forward and bend it so the fist rises to about chin height, while the forward arm drops back beside the hip for balance.",
+        "Stop when the front thigh is about parallel to the floor and the rear knee is close to the floor, with the standing foot flat, your weight over its heel and the torso leaning slightly forward.",
+        "Press down through the standing heel to rise back to tall standing with the suspended knee finishing slightly in front of the standing knee, then finish your reps and repeat with the other side working."
+      ],
+      "video": "videos/suspension-lunge.mp4",
+      "image": "images/suspension-lunge.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-lunge",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "674",
+      "slug": "suspension-mountain-climber",
+      "name": "Suspension Mountain Climber",
+      "aliases": [
+        "Suspension Strap Mountain Climber",
+        "Suspension Feet-in-Straps Mountain Climber",
+        "Suspended Mountain Climber"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "Alternate knee drives from a hand plank with both feet in suspension strap foot cradles, working the core while the straps move.",
+      "instructions": [
+        "Set both suspension straps to the same length so the foot cradles hang about six inches above the floor.",
+        "Kneel facing away from the anchor point, place one foot in each cradle, and set your palms on the floor under your shoulders.",
+        "Lift your knees and extend your legs behind you into a suspended hand plank, with arms straight and core braced.",
+        "Bend one knee and drive it forward toward your chest while the other leg stays extended behind you, keeping both feet in the cradles.",
+        "Straighten that leg back as you bring the other knee forward, alternating at a smooth pace while your arms and torso stay still.",
+        "After the last repetition, extend both legs, lower your knees to the floor, and take your feet out of the cradles."
+      ],
+      "video": "videos/suspension-mountain-climber.mp4",
+      "image": "images/suspension-mountain-climber.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-mountain-climber",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "656",
+      "slug": "suspension-pike",
+      "name": "Suspension Pike",
+      "aliases": [
+        "Suspension Strap Pike",
+        "Suspended Plank Pike",
+        "Suspended Pike"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.2,
+      "met": 4.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Lift from a suspended hand plank into an inverted V with straight legs to train the core, hip control and shoulder stability.",
+      "instructions": [
+        "Secure both feet in the suspension strap foot cradles with the tops of the feet pressing down and the toes pointed away from the shins.",
+        "Place both hands flat on the floor shoulder-width apart beneath the shoulders, with the fingers pointing forward.",
+        "Straighten the arms and legs, bring the feet together, and brace the core to form a straight plank with the head in line with the spine.",
+        "Exhale and lift the hips toward the ceiling while drawing the suspended feet toward the hands, keeping the knees straight and the feet together.",
+        "Pause at the top in an inverted V, keeping the arms straight and the spine rigid without arching the back.",
+        "Inhale and lower the hips slowly until the body returns to a straight plank, without letting the feet swing or the hips sag."
+      ],
+      "video": "videos/suspension-pike.mp4",
+      "image": "images/suspension-pike.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-pike",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "657",
+      "slug": "suspension-power-pull",
+      "name": "Suspension Power Pull",
+      "aliases": [
+        "Suspension Strap Power Pull",
+        "Suspension Rotational Single-Arm Row",
+        "Suspended Power Pull"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Core",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Rotation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A standing single-arm suspension pull that combines a controlled lean back with a rotation and a reach from the free arm.",
+      "instructions": [
+        "Anchor the suspension straps to a secure point, shorten the strap, and hold one handle in the working hand with that elbow bent beside your ribs.",
+        "Stand with your feet together and the strap taut, lean back slightly, and reach the other arm diagonally up toward the anchor with the elbow straight.",
+        "Brace your core and lower your body back along a straight line, straightening the working arm toward the strap while your feet stay planted.",
+        "Rotate your chest open as you lean back and sweep the other arm out and down to the side, stopping with your body on a long diagonal and your legs still together.",
+        "Start the pull from the shoulder blade, draw the working elbow in toward your side, and pull your body back up while you turn your chest back toward the strap.",
+        "Sweep the other arm back overhead, finish upright with the handle near your ribs, and repeat before switching to the other side."
+      ],
+      "video": "videos/suspension-power-pull.mp4",
+      "image": "images/suspension-power-pull.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-power-pull",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "658",
+      "slug": "suspension-resisted-rotation",
+      "name": "Suspension Resisted Rotation",
+      "aliases": [
+        "Suspension Strap Anti-Rotation",
+        "Suspension Standing Pallof Rotation",
+        "Suspended Resisted Rotation"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.8,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A standing suspension core exercise: press a single handle forward from the chest, then lean away and rotate the trunk toward the anchor.",
+      "instructions": [
+        "Anchor the suspension straps securely, set the straps to mid-length, and stand sideways to the anchor point.",
+        "Take one handle in both hands, one hand over the other, and hold it at the center of your chest.",
+        "Set your feet close together with one leg crossed in front of the other so the legs touch, and keep them planted for every repetition.",
+        "Lean slightly away from the anchor until the strap is taut, with your torso upright and your elbows bent.",
+        "Press your hands forward, away from your chest, then let your trunk lean back and turn so your hands swing toward the anchor and your chest and head face it.",
+        "Draw your hands back to your chest and turn your trunk away from the anchor, using your abdominal muscles to keep the strap taut, then repeat and switch sides."
+      ],
+      "video": "videos/suspension-resisted-rotation.mp4",
+      "image": "images/suspension-resisted-rotation.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-resisted-rotation",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "659",
+      "slug": "suspension-reverse-biceps-curl",
+      "name": "Suspension Reverse Biceps Curl",
+      "aliases": [
+        "Suspension Strap Reverse Curl",
+        "Suspension Pronated-Grip Curl",
+        "Suspended Reverse Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.5,
+      "met": 3.1,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Build biceps and forearm strength with a palms-down suspension curl, using a rigid inclined body position and adjustable bodyweight resistance.",
+      "instructions": [
+        "Secure the suspension straps to an overhead anchor, then stand facing it with your feet together and hold one handle in each hand.",
+        "Turn your palms down, straighten your arms in front of your face, and lean back until the straps are taut.",
+        "Brace your core, keep your head, torso, and legs in one line, and set your elbows near shoulder height.",
+        "Curl both handles toward the front of your forehead by bending your elbows, keeping your upper arms still and your palms facing down.",
+        "Stop with your hands in front of your forehead, keep your wrists straight, and maintain tension in the straps.",
+        "Straighten your elbows slowly to return to the leaned-back starting position, keeping your body rigid and your feet planted."
+      ],
+      "video": "videos/suspension-reverse-biceps-curl.mp4",
+      "image": "images/suspension-reverse-biceps-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-reverse-biceps-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "555",
+      "slug": "suspension-row",
+      "name": "Suspension Row",
+      "aliases": [
+        "Suspension Strap Row",
+        "Inverted Suspension Row",
+        "Suspended Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A suspension inverted row: lean back from overhead straps, then pull the chest to the handles with a rigid plank.",
+      "instructions": [
+        "Face the overhead anchor and grip one handle in each hand with a neutral grip.",
+        "Walk the feet forward until the body is a straight line leaning back, arms long.",
+        "Brace the trunk so the hips do not sag or pike.",
+        "Pull the chest toward the handles by driving the elbows back along the ribs.",
+        "Pause with the shoulder blades squeezed, without shrugging toward the ears.",
+        "Lower until the elbows straighten, then reset the plank before the next pull."
+      ],
+      "video": "videos/suspension-row.mp4",
+      "image": "images/suspension-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "660",
+      "slug": "suspension-shoulder-scarecrow",
+      "name": "Suspension Shoulder Scarecrow",
+      "aliases": [
+        "Suspension Strap Scarecrow",
+        "Suspension External Rotation Row",
+        "Suspended Shoulder Scarecrow"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Biceps",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.8,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Suspension straps shoulder exercise that combines a wide-elbow row with external rotation, lifting the forearms vertical while leaning back on the straps.",
+      "instructions": [
+        "Stand facing the anchor with your feet together and hold one suspension handle in each hand with an overhand grip, palms down.",
+        "Walk your feet toward the anchor and lean back until your arms are straight and reaching toward it, keeping one straight line from heels to head with the straps taut.",
+        "Draw your elbows out and back to shoulder height until they bend to about 90 degrees, letting your body rise toward upright as you pull.",
+        "Keeping the elbows high and the bend fixed, turn your forearms up until they are vertical with your hands beside your head, finishing with your body close to upright.",
+        "Pause at the top with your shoulder blades squeezed together and your shoulders away from your ears, then turn the forearms back down until they point toward the anchor.",
+        "Straighten your arms slowly to lower back into the straight-arm lean with your heels planted, then begin the next repetition."
+      ],
+      "video": "videos/suspension-shoulder-scarecrow.mp4",
+      "image": "images/suspension-shoulder-scarecrow.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-shoulder-scarecrow",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "675",
+      "slug": "suspension-side-plank",
+      "name": "Suspension Side Plank",
+      "aliases": [
+        "Suspension Strap Side Plank",
+        "Suspension Feet-in-Straps Side Plank",
+        "Suspended Side Plank"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Lower Back",
+        "Glutes"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "met": 3.8,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": true,
+      "description": "An isometric side plank with both feet in suspension straps and the lower forearm on the floor, training the obliques and shoulder under instability.",
+      "instructions": [
+        "Anchor the suspension straps overhead and set the strap length so the handles sit at a height where both feet can rest in them while you lie on your side.",
+        "Lie on your side and slide both feet into the handles, one foot in each handle, with the top foot hovering above the bottom foot.",
+        "Rest the lower forearm on the floor with the elbow bent directly under the shoulder, and rest the top hand on the top hip.",
+        "Press the feet down into the handles and lift the hips until the body forms a straight line from head to feet.",
+        "Hold this position with the shoulder packed, the neck in line with the spine and the hips neither sagging nor rotating.",
+        "Lower the hips to the floor when the hold ends, free the feet from the handles and repeat on the other side."
+      ],
+      "video": "videos/suspension-side-plank.mp4",
+      "image": "images/suspension-side-plank.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-side-plank",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "661",
+      "slug": "suspension-single-arm-biceps-curl",
+      "name": "Suspension Single-Arm Biceps Curl",
+      "aliases": [
+        "Suspension Strap Single-Arm Curl",
+        "Suspension One-Arm Biceps Curl",
+        "Suspended Single-Arm Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A one-arm suspension curl done side-on to a high anchor, bending the working elbow to bring the handle above the working shoulder.",
+      "instructions": [
+        "Set the straps to a high anchor and stand side-on to it, holding one handle in the hand on the side nearest the anchor and resting your free hand on your hip.",
+        "Take a wide stance with the working-side leg straight and angled out toward the anchor and the other knee bent.",
+        "Lean away from the anchor until the strap is taut and the working arm is nearly straight, reaching up and out along the strap line.",
+        "Brace your trunk and bend the working elbow to draw the handle in toward the working shoulder, keeping the upper arm raised out to the side.",
+        "Stop when the forearm is close to vertical and the hand sits just above and outside the working shoulder, with your torso pulled nearer the anchor and more upright and both feet staying in place.",
+        "Straighten the elbow slowly to lower back into the lean until the arm is nearly straight, repeat for the set, then switch to work the other side."
+      ],
+      "video": "videos/suspension-single-arm-biceps-curl.mp4",
+      "image": "images/suspension-single-arm-biceps-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-single-arm-biceps-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "662",
+      "slug": "suspension-single-arm-chest-press",
+      "name": "Suspension Single-Arm Chest Press",
+      "aliases": [
+        "Suspension Strap Single-Arm Chest Press",
+        "Suspension One-Arm Chest Press",
+        "Suspended Single-Arm Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 4.93,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "Press one suspension handle with one arm as your chest, triceps and front shoulder work while your trunk resists rotation.",
+      "instructions": [
+        "Secure the suspension straps, grip one handle in your working hand and stand facing away from the anchor.",
+        "Take a split stance with your front foot flat and back heel raised, then walk forward until the strap is taut.",
+        "Lean forward with your body aligned, your working arm extended forward and down with the handle below chest height, your wrist neutral and your free hand by your hip.",
+        "Brace your trunk, bend the working elbow and lower your chest toward your hand without turning your hips or shoulders.",
+        "Lower until your upper arm angles back and down with your elbow trailing your torso, then press through the handle and straighten the elbow to return to the starting lean without rotating.",
+        "Keep the strap taut through every repetition, then change hands and repeat on the other side."
+      ],
+      "video": "videos/suspension-single-arm-chest-press.mp4",
+      "image": "images/suspension-single-arm-chest-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-single-arm-chest-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "663",
+      "slug": "suspension-single-arm-row",
+      "name": "Suspension Single-Arm Row",
+      "aliases": [
+        "Suspension Strap Single-Arm Row",
+        "Suspension One-Arm Row",
+        "Suspended Single-Arm Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Trapezius",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A one-arm horizontal pull on suspension straps that works the back while the core holds the body straight.",
+      "instructions": [
+        "Anchor the trainer high and stand facing it with your feet together and flat on the floor.",
+        "Grip one handle with the working hand and rest the other hand across the front of your upper abdomen.",
+        "Lean back until the working arm is straight and reaching toward the anchor and the strap is tight, keeping head, torso and legs in one line.",
+        "Brace your core, keep your shoulders and hips facing the anchor, and draw the working shoulder blade back.",
+        "Bend the working elbow and pull your body upright until the handle is beside your chest and the elbow has passed your side.",
+        "Lower with control by straightening the arm and leaning back to the start, then finish your reps and switch sides."
+      ],
+      "video": "videos/suspension-single-arm-row.mp4",
+      "image": "images/suspension-single-arm-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-single-arm-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "664",
+      "slug": "suspension-single-leg-chest-press",
+      "name": "Suspension Single-Leg Chest Press",
+      "aliases": [
+        "Suspension Strap Single-Leg Chest Press",
+        "Suspension One-Leg Chest Press",
+        "Suspended Single-Leg Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.07,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A single-leg suspension press that trains the chest, shoulders and triceps while challenging balance and trunk control.",
+      "instructions": [
+        "Face away from the anchor and hold one suspension handle in each hand with your palms facing down.",
+        "Step forward until the straps are taut, then lean forward with a slight bend in your elbows and a straight body line while balancing on the ball of your planted foot.",
+        "Balance on one foot, bend the other knee, and hold that foot behind you with your core braced and pelvis level.",
+        "Bend your elbows and lower your chest between the handles until your hands are beside your chest, keeping your lifted foot clear of the floor.",
+        "Press both handles forward until your arms are nearly straight, keeping your torso rigid and your pelvis square.",
+        "Complete your set, then stand upright, place the lifted foot down, and change the supporting leg for the next set."
+      ],
+      "video": "videos/suspension-single-leg-chest-press.mp4",
+      "image": "images/suspension-single-leg-chest-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-single-leg-chest-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "665",
+      "slug": "suspension-split-fly",
+      "name": "Suspension Split Fly",
+      "aliases": [
+        "Suspension Strap Split Fly",
+        "Suspension Alternating Vertical Fly",
+        "Suspended Split Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Suspension straps shoulder and upper back exercise: pull up from a straight-bodied lean as one arm sweeps overhead and the other sweeps down toward the hip.",
+      "instructions": [
+        "Stand facing the anchor with your feet together and one handle in each hand.",
+        "Lean back on your heels until both straps are taut, with your body in one straight line from head to heels and both hands together at about shoulder height, arms extended toward the anchor.",
+        "Brace your trunk, keep your elbows close to straight and draw your shoulders down away from your ears.",
+        "Pull your body up toward vertical as one arm sweeps up overhead and the other sweeps down until that hand is at about hip height in front of you.",
+        "Hold the top position briefly, standing nearly upright on flat feet with one handle above your head and the other in front of your hip.",
+        "Lower yourself back into the lean under control as both hands return together in front of your shoulders, then switch which arm rises on the next rep."
+      ],
+      "video": "videos/suspension-split-fly.mp4",
+      "image": "images/suspension-split-fly.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-split-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "666",
+      "slug": "suspension-sprinter-start",
+      "name": "Suspension Sprinter Start",
+      "aliases": [
+        "Suspension Strap Sprinter Start",
+        "Suspension Leaning Sprinter Drive",
+        "Suspended Sprinter Start"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.0,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Suspension lunge-to-knee-drive: step one foot back, then drive that knee up to hip height while leaning on the handles.",
+      "instructions": [
+        "Face away from the anchor point, hold both handles at chest height with the elbows bent, and lean forward until the straps are taut.",
+        "Plant the standing foot firmly, brace your core and keep your glutes tight before you move.",
+        "Step the working leg back and land on the ball of that foot, bending the front knee into a deep staggered stance with your chest leaning over the front thigh.",
+        "Push through the front foot and drive the knee of the working leg forward and up to about hip height as the standing leg extends.",
+        "Pause briefly on one leg with the handles still at your chest and the strap tension steady.",
+        "Lower the working foot back into the staggered stance under control, repeat for the planned reps, then switch the working leg."
+      ],
+      "video": "videos/suspension-sprinter-start.mp4",
+      "image": "images/suspension-sprinter-start.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-sprinter-start",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "556",
+      "slug": "suspension-squat",
+      "name": "Suspension Squat",
+      "aliases": [
+        "Suspension Strap Squat",
+        "Suspension Assisted Squat",
+        "Suspended Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A squat facing an overhead anchor, hands on suspension handles, using the straps for balance rather than as a pull.",
+      "instructions": [
+        "Face the overhead anchor and grip one handle in each hand with light tension on the straps.",
+        "Stand with the feet about shoulder-width apart and the chest tall.",
+        "Sit the hips back and down as if onto a chair, knees tracking over the toes.",
+        "Keep the elbows soft so the arms do not pull you out of the squat.",
+        "Drive through the feet to stand, hips and knees extending together.",
+        "Reset the brace at the top, then repeat without yanking on the handles."
+      ],
+      "video": "videos/suspension-squat.mp4",
+      "image": "images/suspension-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "667",
+      "slug": "suspension-squat-row",
+      "name": "Suspension Squat Row",
+      "aliases": [
+        "Suspension Strap Squat to Row",
+        "Suspension Squat and Row",
+        "Suspended Squat Row"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Biceps",
+        "Shoulders",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Suspension straps exercise that pairs a supported squat with a two-handed row, rowing the handles to the ribs as you stand.",
+      "instructions": [
+        "Face the anchor point, hold a handle in each hand, and stand with your feet side by side and flat on the floor.",
+        "Lean back until both straps are taut and your body forms a straight line from heels to shoulders, elbows bent behind you and the handles at your lower ribs.",
+        "Brace your abdominals, then push your hips back and down into a squat while letting your arms straighten toward the anchor.",
+        "Lower into a deep squat with your hips below your knees, keeping your heels down, your arms fully extended and your torso leaning back against the straps.",
+        "Drive through your feet to stand, and as you rise pull the handles back toward your ribs, drawing your elbows past your torso and squeezing your shoulder blades together.",
+        "Finish back in the straight, leaned-back line with the handles at your ribs, then lower into the next squat."
+      ],
+      "video": "videos/suspension-squat-row.mp4",
+      "image": "images/suspension-squat-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-squat-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "668",
+      "slug": "suspension-standing-triceps-extension",
+      "name": "Suspension Standing Triceps Extension",
+      "aliases": [
+        "Suspension Strap Triceps Extension",
+        "Suspension Standing Skullcrusher",
+        "Suspended Standing Triceps Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Chest",
+        "Back"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.07,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing suspension triceps exercise: lean forward on the handles, bend the elbows to bring your hands toward your forehead, then press back to straight arms.",
+      "instructions": [
+        "Stand facing the suspension strap handles and take one handle in each hand with your palms facing down.",
+        "Place your feet together and flat on the floor behind the handles, then lean forward onto them with straight arms reaching out just below shoulder height.",
+        "Brace your abs and squeeze your glutes so your body forms one straight line from your head to your heels.",
+        "Bend your elbows slowly so your body tips further forward and your head moves toward the gap between your hands, keeping your feet in place.",
+        "Stop when your hands reach your forehead and your elbows are deeply bent, with your body still straight from head to heels.",
+        "Press into the handles to straighten your elbows and push your body back to the more upright start position, then repeat."
+      ],
+      "video": "videos/suspension-standing-triceps-extension.mp4",
+      "image": "images/suspension-standing-triceps-extension.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-standing-triceps-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "676",
+      "slug": "suspension-t-fly",
+      "name": "Suspension T Fly",
+      "aliases": [
+        "Suspension Strap T Fly",
+        "Suspension Rear Delt T-Fly",
+        "Suspended T Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.27,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Build rear-shoulder and upper-back strength with a controlled suspension-strap fly that opens both arms into a T.",
+      "instructions": [
+        "Adjust both suspension straps to a medium length, position yourself so you are looking toward the anchor point, and grip one handle in each hand with your palms turned inward toward one another.",
+        "Walk your feet forward and lean back with your arms extended in front of your shoulders, the straps taut, and your body straight from head to heels.",
+        "Brace your core, set your shoulders away from your ears, and allow your elbows to bend as your arms open.",
+        "Open both arms sideways in a wide arc, drawing your body upward until your upper arms form a T at shoulder height.",
+        "Squeeze your shoulder blades together briefly while keeping your shoulders down and your trunk aligned.",
+        "Bring the handles forward along the same wide path, lowering your body back into the lean with control while keeping tension on the straps."
+      ],
+      "video": "videos/suspension-t-fly.mp4",
+      "image": "images/suspension-t-fly.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-t-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "677",
+      "slug": "suspension-w-fly",
+      "name": "Suspension W Fly",
+      "aliases": [
+        "Suspension Strap W Fly",
+        "Suspension W-Raise",
+        "Suspended W Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Back"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.33,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing suspension straps pull where you open bent arms into a W to train the rear shoulders and upper back.",
+      "instructions": [
+        "Stand upright with your feet together and hold a handle in each hand, with the straps hanging from the anchor above you.",
+        "Bend both elbows and bring your hands up beside your head, with your elbows raised in front of you and close together.",
+        "Keep your torso tall and your head in line with your spine, and hold enough tension that the straps stay taut.",
+        "Open your arms out to the sides, driving the elbows apart and back until your arms form a W, with your upper arms sloping down from the shoulders and your forearms angled up and out.",
+        "Squeeze your shoulder blades together at the end of the opening, keeping the straps taut.",
+        "Bring the handles back in along the same path until your hands are beside your head again, controlling the return so the straps never go slack."
+      ],
+      "video": "videos/suspension-w-fly.mp4",
+      "image": "images/suspension-w-fly.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-w-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "678",
+      "slug": "suspension-y-raise",
+      "name": "Suspension Y Raise",
+      "aliases": [
+        "Suspension Strap Y Raise",
+        "Suspension Y-Deltoid Fly",
+        "Suspended Y Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.23,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A suspension-strap raise that targets the shoulders and lower trapezius while the core maintains a straight body line.",
+      "instructions": [
+        "Face the anchor and hold one suspension handle in each hand with your arms extended in front of your shoulders.",
+        "Place your feet close together, lean your straight body away from the anchor, and keep the straps taut.",
+        "Brace your core and keep your elbows nearly straight, your ribs down, and your shoulders away from your ears.",
+        "Raise your arms upward and outward while pulling your body toward an upright position, finishing with your hands above and outside your shoulders in a Y.",
+        "Pause briefly with your body tall and both arms extended, without bending your elbows or arching your back.",
+        "Lower your arms forward with control as you lean back to the starting position, keeping the straps taut."
+      ],
+      "video": "videos/suspension-y-raise.mp4",
+      "image": "images/suspension-y-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-y-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

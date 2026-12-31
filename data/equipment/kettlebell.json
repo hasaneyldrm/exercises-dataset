@@ -1,0 +1,2196 @@
+{
+  "equipment": "Kettlebell",
+  "slug": "kettlebell",
+  "count": 48,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "722",
+      "slug": "bottoms-up-kettlebell-press",
+      "name": "Bottoms-Up Kettlebell Press",
+      "aliases": [
+        "Bottoms-Up KB Press",
+        "Single-Arm Bottoms-Up Kettlebell Press",
+        "Upside-Down Kettlebell Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.57,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A one-arm standing press with the kettlebell held upside down, building shoulder stability, grip and full-body tension.",
+      "instructions": [
+        "Stand tall with your feet about hip-width apart, legs straight and your weight even on both feet.",
+        "Grip the kettlebell handle in one fist with the bell upside down above your hand, and hold it in the rack position with your fist near your shoulder and your elbow bent close to your ribs.",
+        "Let the other arm hang relaxed at your side, then squeeze the handle hard and keep your wrist straight so the bell stays balanced over your forearm.",
+        "Press the kettlebell straight up, keeping the bell steady above your fist, until your arm is fully extended overhead.",
+        "Hold the top position briefly with your torso upright and your ribs down, without leaning away from the working side.",
+        "Lower the kettlebell by drawing your elbow back down toward your ribs until you are back in the rack position, then repeat and switch to the other side after your set."
+      ],
+      "video": "videos/bottoms-up-kettlebell-press.mp4",
+      "image": "images/bottoms-up-kettlebell-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bottoms-up-kettlebell-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "455",
+      "slug": "double-kettlebell-clean-and-press",
+      "name": "Kettlebell Clean & Press (Double)",
+      "aliases": [
+        "Double Kettlebell Clean and Press",
+        "Double KB Clean and Press",
+        "Two-Kettlebell Clean and Press",
+        "Bilateral Kettlebell Clean and Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Hinge",
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 14.93,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A two-kettlebell clean from a hang between your legs into the rack, followed by a full overhead press.",
+      "instructions": [
+        "With the feet apart, hinge forward and hold a kettlebell in each hand between your legs, arms straight.",
+        "Drive the hips forward and pull each bell into a rack on the forearm, close to the chest.",
+        "Pause in the rack with the wrists straight and the trunk braced.",
+        "Press both kettlebells overhead until your arms are nearly straight.",
+        "Lower the bells under control back to the rack.",
+        "Lower the kettlebells back down between your legs into the hinge and repeat the clean and press for each rep."
+      ],
+      "video": "videos/double-kettlebell-clean-and-press.mp4",
+      "image": "images/double-kettlebell-clean-and-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/double-kettlebell-clean-and-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "571",
+      "slug": "goblet-squat-prying-hold",
+      "name": "Goblet Squat Prying Hold",
+      "aliases": [
+        "Kettlebell Goblet Squat Hold with Hip Pry",
+        "Kettlebell Hip-Opener Squat Hold",
+        "Goblet Squat Pry Hold"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Squat",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 3.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "Deep goblet squat held at the bottom while the elbows pry the knees out and the hips shift.",
+      "instructions": [
+        "Hold a kettlebell by the horns at the chest with the elbows tucked.",
+        "Set the feet wide enough that you can sit between them with both heels down.",
+        "Squat to the deepest position you can keep the torso tall.",
+        "Place the elbows inside the knees and gently press the knees out.",
+        "Shift the hips slightly side to side without standing up.",
+        "Keep the kettlebell against the chest and the heels glued to the floor."
+      ],
+      "video": "videos/goblet-squat-prying-hold.mp4",
+      "image": "images/goblet-squat-prying-hold.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/goblet-squat-prying-hold",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "736",
+      "slug": "hand-to-hand-kettlebell-swing",
+      "name": "Hand-to-Hand Kettlebell Swing",
+      "aliases": [
+        "Hand-to-Hand KB Swing",
+        "Alternating Hand-to-Hand Kettlebell Swing",
+        "Kettlebell Swing Hand Switch"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Forearms",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 3.53,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "Swing one kettlebell with a hip hinge and pass it from hand to hand at the top of each rep.",
+      "instructions": [
+        "Stand with your feet turned slightly outward and a little wider than hip width, with one kettlebell on the floor between them.",
+        "Hinge at the hips with a flat back, grip the handle with one hand and let the other arm trail out to the side.",
+        "Hike the kettlebell back between your thighs with the arm close to the body, keeping your back flat and your weight over the heels.",
+        "Drive your hips forward and stand tall so the bell floats up to about chest height on a straight arm.",
+        "As the bell hangs weightless at the top, bring the free hand to the handle, let go with the holding hand and take the bell in the other hand.",
+        "Let the bell fall in the new hand, hinge back to send it between your thighs and repeat; after the last rep, let the swing die down and set the bell on the floor between your feet."
+      ],
+      "video": "videos/hand-to-hand-kettlebell-swing.mp4",
+      "image": "images/hand-to-hand-kettlebell-swing.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hand-to-hand-kettlebell-swing",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "154",
+      "slug": "kettlebell-alternating-curtsy-lunge",
+      "name": "Kettlebell Alternating Curtsy Lunge",
+      "aliases": [
+        "Alternating Curtsy Lunge with Kettlebell",
+        "KB Curtsy Lunge",
+        "Kettlebell Crossover Lunge"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A loaded crossover lunge that targets the glute medius and inner-leg stabilizers: a sharp tool for glute-focused programs.",
+      "instructions": [
+        "Hold a kettlebell at chest height in a goblet grip with both hands cupping the horns.",
+        "Stand tall with your feet hip-width apart and your core braced.",
+        "Step one foot diagonally back and across behind your front leg, like you're starting a curtsy.",
+        "Lower your back knee toward the floor by bending both legs, keeping the front knee tracking over the front foot.",
+        "Drive through the heel of your front foot to push back up to the start, returning the back leg to neutral.",
+        "Alternate sides each rep, keeping your torso upright and the kettlebell tight to your chest throughout."
+      ],
+      "video": "videos/kettlebell-alternating-curtsy-lunge.mp4",
+      "image": "images/kettlebell-alternating-curtsy-lunge.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-alternating-curtsy-lunge",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "155",
+      "slug": "kettlebell-assisted-bulgarian-split-squat",
+      "name": "Kettlebell Assisted Bulgarian Split Squat",
+      "aliases": [
+        "KB Assisted Bulgarian Split Squat",
+        "Pole-Assisted Kettlebell Bulgarian Split Squat",
+        "Supported Kettlebell Bulgarian Split Squat",
+        "Assisted Bulgarian Split Squat with Kettlebell"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell",
+        "Bench",
+        "Pole"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A Bulgarian split squat performed with a kettlebell at your side and a support pole for balance, with real glute and quad work.",
+      "instructions": [
+        "Stand a few feet in front of a bench and place the top of one foot back on the bench behind you.",
+        "Hold a light kettlebell by its handle in one hand beside your body, and grip a vertical support pole with the other hand.",
+        "Brace your core and check that your front foot is far enough forward for the knee to bend cleanly.",
+        "Lower straight down by bending both legs until your back knee almost touches the floor.",
+        "Keep the kettlebell hanging beside your body and your torso upright through the full descent.",
+        "Drive through the front heel to stand back up to the starting position and reset for the next rep."
+      ],
+      "video": "videos/kettlebell-assisted-bulgarian-split-squat.mp4",
+      "image": "images/kettlebell-assisted-bulgarian-split-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-assisted-bulgarian-split-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "156",
+      "slug": "kettlebell-bench-press",
+      "name": "Kettlebell Bench Press",
+      "aliases": [
+        "KB Bench Press",
+        "Double Kettlebell Bench Press",
+        "Two-Kettlebell Bench Press",
+        "Kettlebell Flat Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Kettlebell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A flat-bench press performed with kettlebells: the off-center load that challenges chest, triceps, and shoulder stability.",
+      "instructions": [
+        "Sit on a flat bench with two kettlebells resting on your thighs, gripping the handles with palms facing in.",
+        "Lie back on the bench while using your knees to kick the kettlebells up to a racked position at your shoulders.",
+        "Set your back with your shoulder blades pulled down and squeezed together against the bench.",
+        "Press both kettlebells straight up to full arm extension, rotating the palms slightly inward at the top.",
+        "Lower the kettlebells slowly back to the racked position with the bells resting against your forearms.",
+        "Pause briefly at the bottom, then press back up explosively for the next rep."
+      ],
+      "video": "videos/kettlebell-bench-press.mp4",
+      "image": "images/kettlebell-bench-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "157",
+      "slug": "kettlebell-calf-raise",
+      "name": "Kettlebell Calf Raise",
+      "aliases": [
+        "KB Calf Raise",
+        "Standing Kettlebell Calf Raise",
+        "Kettlebell Loaded Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.53,
+      "met": 2.9,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing calf raise loaded with two kettlebells: direct calf isolation for any leg-day finisher block.",
+      "instructions": [
+        "Stand tall with your feet hip-width apart, holding a kettlebell in each hand with your arms down at your sides.",
+        "Place both feet flat on the floor with the balls of your feet and heels in contact with the ground.",
+        "Brace your core and keep your knees soft but straight throughout the entire rep.",
+        "Press up onto the balls of your feet by squeezing your calves and lifting your heels as high as possible.",
+        "Pause for a count at the top with the calves fully contracted and your weight balanced.",
+        "Lower your heels slowly back to the floor over 2 to 3 seconds for a deep stretch, then drive back up."
+      ],
+      "video": "videos/kettlebell-calf-raise.mp4",
+      "image": "images/kettlebell-calf-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-calf-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "158",
+      "slug": "kettlebell-curl",
+      "name": "Kettlebell Curl",
+      "aliases": [
+        "KB Curl",
+        "Standing Kettlebell Curl",
+        "Double Kettlebell Curl",
+        "Kettlebell Bicep Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.87,
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing biceps curl performed simultaneously with two kettlebells, one in each hand.",
+      "instructions": [
+        "Stand tall with your feet hip-width apart, holding a kettlebell in each hand by the handle, palms facing forward.",
+        "Let the bells hang naturally below your wrists with your arms fully extended at your sides.",
+        "Brace your core and keep your elbows pinned to your ribs throughout the rep.",
+        "Curl both kettlebells up toward your shoulders by bending only at the elbows.",
+        "Squeeze the biceps hard at the top with the bells hanging below your wrists for a clean contraction.",
+        "Lower the kettlebells slowly back to full arm extension over 2 to 3 seconds, then start the next rep."
+      ],
+      "video": "videos/kettlebell-curl.mp4",
+      "image": "images/kettlebell-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "742",
+      "slug": "kettlebell-deadlift",
+      "name": "Kettlebell Deadlift",
+      "aliases": [
+        "KB Deadlift",
+        "Two-Hand Kettlebell Deadlift",
+        "Single-Kettlebell Deadlift"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Back",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.79,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A two-handed hip hinge that lifts one kettlebell from the floor to standing, training the glutes and hamstrings.",
+      "instructions": [
+        "Stand with your feet about hip-width apart and the kettlebell on the floor, centered between your feet.",
+        "Push your hips back and bend your knees slightly to lower your torso until you can reach the handle.",
+        "Grip the handle with both hands, keep your arms straight and your chest up, hold a neutral spine and brace your core.",
+        "Press your feet into the floor and drive your hips forward to lift the kettlebell as you rise.",
+        "Finish standing tall with your legs straight and your glutes squeezed, the kettlebell hanging in front of your thighs on straight arms.",
+        "Push your hips back and bend your knees to lower the kettlebell to the floor under control, keeping your spine neutral, then reset for the next repetition."
+      ],
+      "video": "videos/kettlebell-deadlift.mp4",
+      "image": "images/kettlebell-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "159",
+      "slug": "kettlebell-farmers-carry",
+      "name": "Kettlebell Farmers Carry",
+      "aliases": [
+        "KB Farmers Carry",
+        "Double Kettlebell Carry",
+        "Two-Kettlebell Farmer Carry"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.04,
+      "met": 6.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A heavy walking carry with kettlebells in each hand: full-body strength training disguised as a stroll.",
+      "instructions": [
+        "Set two heavy kettlebells on the floor at your sides, just outside your feet.",
+        "Hinge down to grip both handles with a strong, full-fist grip and a neutral spine.",
+        "Stand up by pushing through your heels and locking out your hips and knees at the top.",
+        "Pull your shoulders down and back to stand tall with the kettlebells hanging at your sides.",
+        "Walk forward with short, controlled steps, keeping your core braced and ribs stacked over hips.",
+        "Walk for the target distance or time, then hinge to set the kettlebells down with control."
+      ],
+      "video": "videos/kettlebell-farmers-carry.mp4",
+      "image": "images/kettlebell-farmers-carry.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-farmers-carry",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "683",
+      "slug": "kettlebell-floor-press",
+      "name": "Double Kettlebell Floor Press",
+      "aliases": [
+        "Two-Kettlebell Floor Press",
+        "Double KB Floor Press"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.27,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Press two kettlebells from a supine floor position to build chest, shoulder, and triceps strength through a controlled range.",
+      "instructions": [
+        "Lie on your back with your knees bent and feet flat, holding a kettlebell in each hand.",
+        "Extend both arms above your chest with the kettlebells over your elbows and your wrists straight.",
+        "Set your shoulders down and back, keep your head and hips on the floor, and brace your trunk.",
+        "Bend both elbows and lower the kettlebells together until your upper arms lightly touch the floor.",
+        "Press both kettlebells upward without lifting your shoulders, keeping each wrist stacked over its elbow.",
+        "Straighten your arms to return above your chest, then begin the next controlled descent without bouncing at the bottom."
+      ],
+      "video": "videos/kettlebell-floor-press.mp4",
+      "image": "images/kettlebell-floor-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-floor-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "743",
+      "slug": "kettlebell-front-racked-squat",
+      "name": "Kettlebell Front (Racked) Squat",
+      "aliases": [
+        "Double Kettlebell Front Squat",
+        "Kettlebell Front Rack Squat",
+        "Dual KB Front Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.8,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A squat with two kettlebells held in the front rack, training the quads and glutes while the core keeps the torso upright.",
+      "instructions": [
+        "Lift two kettlebells into the front rack, one in each hand, with the bells resting against your forearms and upper chest and your upper arms raised so your elbows point forward.",
+        "Stand with your feet about shoulder width apart and your toes turned out slightly, with your weight spread across the whole foot.",
+        "Keep your wrists straight, brace your core and lift your chest before you start to move.",
+        "Bend your hips and knees together to lower into a deep squat, keeping your heels flat, your chest up and your elbows tucked, until your thighs are at least parallel to the floor.",
+        "Hold the bottom position for a moment without bouncing, keeping your core tight and the bells against your chest.",
+        "Press through your whole foot to stand, extend your hips and knees fully at the top and finish in the starting rack position."
+      ],
+      "video": "videos/kettlebell-front-racked-squat.mp4",
+      "image": "images/kettlebell-front-racked-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-front-racked-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "160",
+      "slug": "kettlebell-front-raise",
+      "name": "Kettlebell Front Raise",
+      "aliases": [
+        "KB Front Raise",
+        "Kettlebell Front Delt Raise",
+        "Two-Hand Kettlebell Front Raise",
+        "Kettlebell Front Shoulder Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A controlled front raise with a kettlebell: direct front-delt isolation for shoulder-day accessory blocks.",
+      "instructions": [
+        "Stand tall with your feet hip-width apart, holding a kettlebell with both hands side by side on top of the handle.",
+        "Let the kettlebell hang in front of your hips with your arms hanging down and shoulders pulled down and back.",
+        "Brace your core to lock the torso in place so it can't swing or arch through the rep.",
+        "Raise the kettlebell in an arc in front of you, letting your elbows bend as the bell rises.",
+        "Continue lifting until your hands are above your head, with your elbows slightly bent and angled outward.",
+        "Lower the kettlebell slowly back to the start over 2 to 3 seconds, then begin the next rep."
+      ],
+      "video": "videos/kettlebell-front-raise.mp4",
+      "image": "images/kettlebell-front-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-front-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "161",
+      "slug": "kettlebell-goblet-curl",
+      "name": "Kettlebell Goblet Curl",
+      "aliases": [
+        "KB Goblet Curl",
+        "Two-Handed Kettlebell Curl",
+        "Goblet Bicep Curl",
+        "Double-Grip Kettlebell Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A two-handed bicep curl performed with a single kettlebell: a kettlebell-only path to direct bicep work.",
+      "instructions": [
+        "Stand tall with your feet hip-width apart and cup the sides of a single kettlebell near the base of its handle.",
+        "Let the kettlebell hang in front of your hips with your arms straight and elbows pinned to your ribs.",
+        "Brace your core to lock your torso so it doesn't swing or rock through the rep.",
+        "Curl the kettlebell up toward your chest by bending both elbows together in a smooth motion.",
+        "Squeeze your biceps hard at the top with the kettlebell at chest height, holding briefly for the contraction.",
+        "Lower the kettlebell slowly back to full arm extension over 2 to 3 seconds, then start the next rep."
+      ],
+      "video": "videos/kettlebell-goblet-curl.mp4",
+      "image": "images/kettlebell-goblet-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-goblet-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "298",
+      "slug": "kettlebell-goblet-squat",
+      "name": "Kettlebell Goblet Squat",
+      "aliases": [
+        "KB Goblet Squat",
+        "Kettlebell Chest-Height Squat",
+        "Goblet Squat with Kettlebell",
+        "Kettlebell Front-Loaded Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Calves",
+        "Adductors"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.04,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A squat holding a kettlebell by the horns at chest height, which keeps the torso upright through a partial squat.",
+      "instructions": [
+        "Stand with your feet about shoulder width and your toes turned out slightly.",
+        "Hold a kettlebell by the horns with both hands at chest height.",
+        "Keep the elbows tucked close to your ribs and brace your trunk.",
+        "Push the hips back and bend the knees together to descend.",
+        "Lower into a partial squat, stopping with your hips above your knees.",
+        "Drive through the whole foot to stand and reset at the top."
+      ],
+      "video": "videos/kettlebell-goblet-squat.mp4",
+      "image": "images/kettlebell-goblet-squat.webp",
+      "legacyIds": [
+        "0534"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-goblet-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "162",
+      "slug": "kettlebell-gorilla-row",
+      "name": "Kettlebell Gorilla Row",
+      "aliases": [
+        "KB Gorilla Row",
+        "Alternating Kettlebell Row Wide Stance",
+        "Double Kettlebell Gorilla Row",
+        "Gorilla Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "An alternating two-kettlebell row from a wide stance that trains the lats and biceps one side at a time.",
+      "instructions": [
+        "Stand over two kettlebells with feet wider than shoulder width and toes turned slightly out.",
+        "Hinge at the hips and grip both handles with a flat back, chest proud, and arms hanging straight down.",
+        "Brace your core and row the working hand's kettlebell to your hip, keeping the elbow close to the ribs.",
+        "Lower the working hand's bell back to the floor under control while keeping the other arm extended on the grounded bell.",
+        "Row the other kettlebell toward your hip, allowing your upper torso to turn with the pull while keeping your hips steady and your core braced.",
+        "Continue alternating sides for the full set, keeping the hips square and the back flat throughout."
+      ],
+      "video": "videos/kettlebell-gorilla-row.mp4",
+      "image": "images/kettlebell-gorilla-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-gorilla-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "489",
+      "slug": "kettlebell-halo",
+      "name": "Kettlebell Halo",
+      "aliases": [
+        "KB Halo",
+        "Kettlebell Head Halo",
+        "Halo with Kettlebell"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.07,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A standing circle of one kettlebell around the head for shoulder mobility, starting at chest height with the bell up and both hands on the horns.",
+      "instructions": [
+        "Stand with the feet about hip width and hold one kettlebell by the horns at chest height, bell up.",
+        "Brace the trunk and keep the ribs stacked over the pelvis.",
+        "Circle the kettlebell around your head, letting the bell turn as it passes behind the crown.",
+        "Keep both hands on the same horns for the whole circle.",
+        "Return to the chest and reverse the direction.",
+        "Repeat slow, even circles without leaning the torso to make range."
+      ],
+      "video": "videos/kettlebell-halo.mp4",
+      "image": "images/kettlebell-halo.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-halo",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "744",
+      "slug": "kettlebell-high-pull",
+      "name": "Kettlebell High Pull",
+      "aliases": [
+        "Single-Arm Kettlebell High Pull",
+        "One-Arm KB High Pull",
+        "KB High Pull"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.4,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A single-arm kettlebell drill where hip drive lifts the bell to head height on a high elbow before it swings back down.",
+      "instructions": [
+        "Stand tall with your feet about shoulder-width apart, hold one kettlebell by the handle in one hand and let the other arm hang loose.",
+        "Hinge at the hips with a slight knee bend, lean the chest forward and let the bell swing back behind your thighs on a long arm.",
+        "Drive your hips forward and stand up fast so the bell swings forward and upward.",
+        "As the bell rises, bend the elbow and lead with it, pulling it up and back until the hand is near your forehead with the bell above your head.",
+        "Keep the handle, forearm and shoulder in one line, then push the bell forward at once instead of holding it at the top.",
+        "Let the arm lengthen as the bell falls, then hinge and bend the knees so it passes between your thighs into the next repetition."
+      ],
+      "video": "videos/kettlebell-high-pull.mp4",
+      "image": "images/kettlebell-high-pull.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-high-pull",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "163",
+      "slug": "kettlebell-hip-thrust",
+      "name": "Kettlebell Hip Thrust",
+      "aliases": [
+        "KB Hip Thrust",
+        "Weighted Kettlebell Hip Thrust",
+        "Bench-Supported Kettlebell Hip Thrust"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A bench-supported hip thrust loaded with a kettlebell on the hips: the home-friendly answer to the barbell version.",
+      "instructions": [
+        "Rest your upper back on a sturdy bench with your hips raised, holding a kettlebell on your hips with both hands.",
+        "Plant your feet shoulder-width apart, knees bent, with your shins close to vertical at the top of the rep.",
+        "Brace your core and drive through your heels to lift your hips up toward the ceiling.",
+        "Squeeze your glutes hard at the top, with your torso and thighs forming a straight line.",
+        "Lower your hips slowly back toward the floor, keeping tension on the glutes the whole way down.",
+        "Reverse direction with your hips still above the floor and drive back up for the next rep without losing position."
+      ],
+      "video": "videos/kettlebell-hip-thrust.mp4",
+      "image": "images/kettlebell-hip-thrust.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-hip-thrust",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "164",
+      "slug": "kettlebell-incline-bench-press",
+      "name": "Kettlebell Incline Bench Press",
+      "aliases": [
+        "KB Incline Bench Press",
+        "Incline Kettlebell Press",
+        "Kettlebell Incline Press",
+        "Double Kettlebell Incline Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Kettlebell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An incline press with two kettlebells that builds the upper chest, front shoulders, and triceps with a deep, joint-friendly groove.",
+      "instructions": [
+        "Set an adjustable bench to a 30 to 45 degree incline and sit with a kettlebell in each hand on your thighs.",
+        "Lie back and use your knees to kick the kettlebells up to the rack position at your shoulders.",
+        "Pull your shoulder blades back and down into the bench and brace your core before pressing.",
+        "Press both kettlebells up and slightly together until the arms are extended over the upper chest.",
+        "Lower the bells slowly back to the rack position with elbows tracking at about 45 degrees from the torso.",
+        "Pause briefly at the bottom with the chest stretched, then press back up for the next rep."
+      ],
+      "video": "videos/kettlebell-incline-bench-press.mp4",
+      "image": "images/kettlebell-incline-bench-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-incline-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "165",
+      "slug": "kettlebell-push-press",
+      "name": "Kettlebell Push Press",
+      "aliases": [
+        "KB Push Press",
+        "Leg-Driven Kettlebell Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Chest",
+        "Forearms",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A leg-driven overhead press with two kettlebells racked at the shoulders, training the shoulders and triceps with athletic power.",
+      "instructions": [
+        "Stand with feet shoulder-width apart and clean two kettlebells to the rack position at your shoulders, one in each hand.",
+        "Brace your core and dip slightly at the knees and hips, keeping your torso vertical.",
+        "Drive explosively through your heels to extend the legs and launch both kettlebells upward.",
+        "Press both bells to full lockout overhead with your biceps alongside your ears and your wrists stacked.",
+        "Lower both kettlebells back to the rack position under control while standing tall.",
+        "Reset your stance and brace, then dip and drive again for the next rep."
+      ],
+      "video": "videos/kettlebell-push-press.mp4",
+      "image": "images/kettlebell-push-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-push-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "745",
+      "slug": "kettlebell-racked-carry",
+      "name": "Kettlebell Racked Carry",
+      "aliases": [
+        "Single-Arm Kettlebell Rack Carry",
+        "KB Front-Rack Carry",
+        "Kettlebell Rack Walk"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Shoulders",
+        "Trapezius",
+        "Glutes"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.13,
+      "met": 6.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": true,
+      "description": "Walk upright with one kettlebell held in the rack position, bracing the abs and obliques to resist leaning toward the load.",
+      "instructions": [
+        "Clean one kettlebell into the rack position on the working side, with the elbow bent and the hand close to your collarbone.",
+        "Let the other arm hang relaxed at your side and keep your feet close together under your hips.",
+        "Stand tall, brace your abs, squeeze your glutes and set the shoulders down and back before you move.",
+        "Take a short step forward with a heel-to-toe stride, keeping your eyes ahead and your path in a straight line.",
+        "Keep walking with alternating steps, holding the torso upright without leaning toward or away from the loaded side, and breathe steadily.",
+        "Stop after your planned distance or time, lower the kettlebell with control, then switch the working side and repeat."
+      ],
+      "video": "videos/kettlebell-racked-carry.mp4",
+      "image": "images/kettlebell-racked-carry.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-racked-carry",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "746",
+      "slug": "kettlebell-racked-reverse-lunge",
+      "name": "Kettlebell Racked Reverse Lunge",
+      "aliases": [
+        "Single-Arm Kettlebell Rack Reverse Lunge",
+        "KB Front-Rack Reverse Lunge",
+        "Kettlebell Rack Reverse Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.57,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A reverse lunge with one kettlebell held racked at the chest, training the quadriceps and glutes one leg at a time.",
+      "instructions": [
+        "Stand tall with your feet close together and hold one kettlebell by the handle at chest height, close to your chin, with your elbows tucked in.",
+        "Brace your core and keep the bell snug against your chest.",
+        "Step one foot straight back and set it down on the ball of the foot with the heel lifted.",
+        "Bend both knees and lower with the torso mostly upright until the back knee hovers just above the floor and the front shin is close to vertical.",
+        "Keep the whole front foot flat and the front knee tracking over it, then push through the front heel to rise.",
+        "Bring the back foot in to stand tall with your feet close together and the bell still racked, then repeat for reps and switch sides."
+      ],
+      "video": "videos/kettlebell-racked-reverse-lunge.mp4",
+      "image": "images/kettlebell-racked-reverse-lunge.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-racked-reverse-lunge",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "490",
+      "slug": "kettlebell-renegade-rows",
+      "name": "Kettlebell Renegade Rows",
+      "aliases": [
+        "Kettlebell Renegade Row",
+        "KB Renegade Row",
+        "Plank Row with Kettlebells"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Biceps",
+        "Shoulders",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A high-plank row from two kettlebells, pulling one bell at a time while the trunk fights rotation.",
+      "instructions": [
+        "Set two kettlebells on the floor about shoulder width apart and grip the handles.",
+        "Walk the feet back and wide into a rigid high plank, wrists stacked under the shoulders.",
+        "Brace the trunk so the hips stay level and do not pike or sag.",
+        "Row one kettlebell to the lower ribs without rotating the pelvis.",
+        "Lower that bell under control, then row the other side.",
+        "Keep the supporting arm straight and the head looking slightly ahead of the bells."
+      ],
+      "video": "videos/kettlebell-renegade-rows.mp4",
+      "image": "images/kettlebell-renegade-rows.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-renegade-rows",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "166",
+      "slug": "kettlebell-romanian-deadlift",
+      "name": "Kettlebell Romanian Deadlift",
+      "aliases": [
+        "KB RDL",
+        "Kettlebell RDL",
+        "Single Kettlebell Romanian Deadlift",
+        "Double-Handed Kettlebell RDL"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A kettlebell hinge that loads the hamstrings, glutes, and lower back through a slow, controlled stretch.",
+      "instructions": [
+        "Stand with feet hip-width apart and hold a kettlebell with both hands in front of your thighs.",
+        "Pull your shoulder blades back and brace your core to lock the spine in a neutral position.",
+        "Push your hips back and let the kettlebell travel down the front of your legs with a slight knee bend.",
+        "Lower the bell until you feel a deep stretch in the hamstrings, usually around mid-shin.",
+        "Drive your hips forward to stand back up, keeping the kettlebell close to your body the whole way.",
+        "Squeeze your glutes hard at the top and reset your brace before the next rep."
+      ],
+      "video": "videos/kettlebell-romanian-deadlift.mp4",
+      "image": "images/kettlebell-romanian-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-romanian-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "167",
+      "slug": "kettlebell-row",
+      "name": "Kettlebell Row",
+      "aliases": [
+        "KB Row",
+        "Bent-Over Kettlebell Row",
+        "Double Kettlebell Row",
+        "Two-Kettlebell Bent-Over Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Triceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A bent-over two-kettlebell row that builds the lats and biceps in a horizontal pull pattern.",
+      "instructions": [
+        "Stand with feet shoulder-width apart and a kettlebell on the floor outside each foot.",
+        "Hinge at the hips with a flat back and grip both handles, letting the bells hang from straight arms.",
+        "Brace your core and drive both elbows back to row the kettlebells toward the sides of your hips.",
+        "Squeeze your shoulder blades together at the top and keep the elbows tucked close to your sides.",
+        "Lower the bells slowly back toward the floor, fighting the descent for the full range.",
+        "Repeat for the full set without losing the hinge position or rocking the torso for momentum."
+      ],
+      "video": "videos/kettlebell-row.mp4",
+      "image": "images/kettlebell-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "168",
+      "slug": "kettlebell-row-single",
+      "name": "Kettlebell Row (Single)",
+      "aliases": [
+        "Staggered-Stance Kettlebell Row",
+        "Single Kettlebell Row Standing",
+        "Split-Stance Single-Arm Kettlebell Row",
+        "One-Arm Standing Kettlebell Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Triceps",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.07,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A one-arm, bench-supported kettlebell row that trains the lats and biceps one side at a time from a staggered stance.",
+      "instructions": [
+        "Stand in a staggered stance beside a flat bench, hinge forward with a flat back and brace your free hand on the bench.",
+        "Hold one kettlebell by the handle in the other hand, arm hanging straight down beneath your shoulder.",
+        "Brace your core and keep your hips and shoulders square to the floor.",
+        "Row the kettlebell up to the side of your ribs, driving the elbow back close to your body.",
+        "Squeeze your shoulder blade toward your spine at the top, then lower the bell slowly until the arm is straight again.",
+        "Finish all reps on one side, then switch hands and stance and repeat on the other arm."
+      ],
+      "video": "videos/kettlebell-row-single.mp4",
+      "image": "images/kettlebell-row-single.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-row-single",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "169",
+      "slug": "kettlebell-seated-overhead-press",
+      "name": "Kettlebell Seated Overhead Press",
+      "aliases": [
+        "Seated KB Press",
+        "KB Seated Shoulder Press",
+        "Seated Kettlebell Shoulder Press",
+        "Seated Double Kettlebell Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Back"
+      ],
+      "equipment": [
+        "Kettlebell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A strict seated press with two kettlebells that trains the shoulders and triceps without leg drive.",
+      "instructions": [
+        "Sit on a bench with back support and a kettlebell in each hand, racked at your shoulders.",
+        "Plant your feet flat on the floor and brace your core to lock the torso in place.",
+        "Press both kettlebells straight up overhead until the arms are fully extended.",
+        "Finish with the wrists stacked over the elbows and the bells resting on the back of the forearms.",
+        "Lower both bells slowly under control, letting the elbows bend out to the sides before bringing them into the shoulder rack.",
+        "Pause briefly at the bottom, reset the brace, and press again for the next rep."
+      ],
+      "video": "videos/kettlebell-seated-overhead-press.mp4",
+      "image": "images/kettlebell-seated-overhead-press.webp",
+      "legacyIds": [
+        "0546",
+        "1438"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-seated-overhead-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "170",
+      "slug": "kettlebell-shrug",
+      "name": "Kettlebell Shrug",
+      "aliases": [
+        "KB Shrug",
+        "Standing Kettlebell Shrug",
+        "Kettlebell Trap Shrug",
+        "Double Kettlebell Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.27,
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing shrug with two kettlebells that isolates the upper traps through a clean vertical lift.",
+      "instructions": [
+        "Stand tall with feet hip-width apart and a kettlebell in each hand hanging at your sides.",
+        "Pull your shoulder blades back and down to set a tall, neutral starting position.",
+        "Lift both shoulders straight up toward your ears without bending the elbows.",
+        "Pause briefly at the top with the traps fully contracted, keeping the chin neutral.",
+        "Lower the kettlebells slowly back to the start by letting the shoulders drop under control.",
+        "Repeat for the full set, keeping the lift purely vertical without rolling the shoulders."
+      ],
+      "video": "videos/kettlebell-shrug.mp4",
+      "image": "images/kettlebell-shrug.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-shrug",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "171",
+      "slug": "kettlebell-single-arm-row",
+      "name": "Kettlebell Single Arm Row",
+      "aliases": [
+        "Thigh-Supported Kettlebell Row",
+        "KB Single-Arm Row",
+        "Kettlebell Wide-Stance Single-Arm Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.27,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A standing one-arm kettlebell row that trains the lats and biceps with a clean, full range.",
+      "instructions": [
+        "Stand with both feet planted in a wide stance, bend one knee, and brace your free forearm across that thigh near the knee.",
+        "Reach down and grip a kettlebell with the working hand, letting the arm hang straight from the shoulder.",
+        "Brace your core and keep your back flat with your torso angled above horizontal.",
+        "Row the kettlebell up to your hip, leading with the elbow and keeping it close to your ribs.",
+        "Squeeze your shoulder blade in toward the spine at the top, then lower the bell slowly back down.",
+        "Finish all reps on one side before switching positions and repeating on the other arm."
+      ],
+      "video": "videos/kettlebell-single-arm-row.mp4",
+      "image": "images/kettlebell-single-arm-row.webp",
+      "legacyIds": [
+        "0541"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-single-arm-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "747",
+      "slug": "kettlebell-snatch",
+      "name": "Kettlebell Snatch",
+      "aliases": [
+        "Single-Arm Kettlebell Snatch",
+        "One-Arm KB Snatch",
+        "KB Snatch"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Trapezius",
+        "Forearms",
+        "Core",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.92,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A single-arm kettlebell lift that drives the bell from a backswing between the thighs to a straight-arm overhead lockout using explosive hip extension.",
+      "instructions": [
+        "Stand with your feet about shoulder-width apart, hinged at the hips with a kettlebell held in one hand between your thighs.",
+        "Keep soft knees and a flat back, grip the handle with one hand, and let your other arm reach back behind your torso.",
+        "Hike the bell back between your thighs, then drive your feet into the floor and extend your hips to swing the bell up close to your body.",
+        "As the bell passes chest height, pull your elbow in, then punch your hand up so the bell rolls over and settles on the back of your wrist.",
+        "Finish standing tall with the working arm straight overhead, your legs straight and your glutes squeezed.",
+        "Draw the bell back down in front of your body, hinge at the hips to let it swing between your thighs, then start the next rep or set it down, and switch to the other side after the set."
+      ],
+      "video": "videos/kettlebell-snatch.mp4",
+      "image": "images/kettlebell-snatch.webp",
+      "legacyIds": [
+        "0542"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-snatch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "172",
+      "slug": "kettlebell-spinal-jefferson-curl",
+      "name": "Kettlebell Spinal Jefferson Curl",
+      "aliases": [
+        "Kettlebell Jefferson Curl",
+        "KB Jefferson Curl",
+        "Jefferson Curl with Kettlebell"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A slow segmental spinal flexion with a light kettlebell that builds end-range loaded mobility through the back.",
+      "instructions": [
+        "Stand on the floor holding a light kettlebell with both hands in front of your thighs.",
+        "Tuck your chin to your chest and begin rolling your spine down one vertebra at a time.",
+        "Let the kettlebell travel down toward the floor as the spine flexes through its full range.",
+        "Reach the deepest comfortable stretch with knees mostly straight, not locked out.",
+        "Reverse the motion by stacking the spine back up from the lower back to the head.",
+        "Finish standing tall with the kettlebell in front of the thighs and reset before the next rep."
+      ],
+      "video": "videos/kettlebell-spinal-jefferson-curl.mp4",
+      "image": "images/kettlebell-spinal-jefferson-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-spinal-jefferson-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "491",
+      "slug": "kettlebell-suitcase-carry",
+      "name": "Kettlebell Suitcase Carry",
+      "aliases": [
+        "KB Suitcase Carry",
+        "Kettlebell Suitcase Walk",
+        "Single-Arm Kettlebell Carry"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Trapezius",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 2.67,
+      "met": 6.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": true,
+      "description": "A one-sided loaded walk with a kettlebell hanging at the hip, training the trunk to resist side bending.",
+      "instructions": [
+        "Deadlift one kettlebell in a firm grip and stand tall with the arm hanging at your side.",
+        "Brace your abs so the shoulders and hips stay level.",
+        "Keep the free arm relaxed and the eyes forward.",
+        "Walk a set distance with even, controlled steps.",
+        "Do not lean toward the weight or hike the loaded shoulder.",
+        "Set the kettlebell down, switch hands, and walk back."
+      ],
+      "video": "videos/kettlebell-suitcase-carry.mp4",
+      "image": "images/kettlebell-suitcase-carry.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-suitcase-carry",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "173",
+      "slug": "kettlebell-sumo-deadlift",
+      "name": "Kettlebell Sumo Deadlift",
+      "aliases": [
+        "KB Sumo Deadlift",
+        "Kettlebell Sumo DL",
+        "Wide-Stance Kettlebell Deadlift",
+        "Single Kettlebell Sumo Deadlift"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Quadriceps",
+        "Adductors"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A wide-stance kettlebell deadlift that loads the glutes, quads, and lower back from a tall, upright torso.",
+      "instructions": [
+        "Stand with feet wider than shoulder width and toes turned out about 30 degrees.",
+        "Set the kettlebell on the floor between your feet, directly under your hips.",
+        "Hinge at the hips, bend the knees, and grip the kettlebell handle with both hands.",
+        "Brace your core, lift your chest, and flatten your back into a strong starting position.",
+        "Drive through your heels to stand up tall, finishing with squeezed glutes and locked-out hips.",
+        "Lower the kettlebell back to the floor under control by hinging the hips back and bending the knees."
+      ],
+      "video": "videos/kettlebell-sumo-deadlift.mp4",
+      "image": "images/kettlebell-sumo-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-sumo-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "174",
+      "slug": "kettlebell-swing",
+      "name": "Kettlebell Swing",
+      "aliases": [
+        "KB Swing",
+        "Two-Hand Kettlebell Swing",
+        "Russian Kettlebell Swing"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.6,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "The defining kettlebell exercise: an explosive hip hinge that swings the bell to chest height for power and conditioning.",
+      "instructions": [
+        "Set your feet shoulder-width apart and hold a kettlebell by the handle with both hands.",
+        "Hinge at the hips, keeping both hands on the handle as the bell swings back between your legs.",
+        "Hike the kettlebell back between your legs, keeping your back flat and arms relaxed.",
+        "Snap your hips forward explosively to launch the kettlebell up to chest height with straight arms.",
+        "Let the bell float briefly at the top, then let it fall back down and load the next hinge.",
+        "Catch the bell between your legs with a soft hinge and immediately drive into the next rep."
+      ],
+      "video": "videos/kettlebell-swing.mp4",
+      "image": "images/kettlebell-swing.webp",
+      "legacyIds": [
+        "0549"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-swing",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "175",
+      "slug": "kettlebell-thruster",
+      "name": "Kettlebell Thruster",
+      "aliases": [
+        "KB Thruster",
+        "Double Kettlebell Thruster",
+        "Kettlebell Squat to Press"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A two-kettlebell front squat into an overhead press that trains the legs, shoulders, and lungs in one combined movement.",
+      "instructions": [
+        "Stand with feet shoulder-width apart and a kettlebell racked at each shoulder.",
+        "Brace your core and squat down by pushing your hips back and bending the knees.",
+        "Lower until your hips are below your knees, keeping the chest tall and bells racked.",
+        "Drive explosively through your heels to rise out of the squat.",
+        "As you rise, use the leg drive to launch the kettlebells overhead and lock out at the top with arms extended.",
+        "Lower the bells back to the rack position and immediately squat into the next rep."
+      ],
+      "video": "videos/kettlebell-thruster.mp4",
+      "image": "images/kettlebell-thruster.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-thruster",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "299",
+      "slug": "kettlebell-turkish-get-up",
+      "name": "Kettlebell Turkish Get-Up",
+      "aliases": [
+        "KB Turkish Get-Up",
+        "Kettlebell Get-Up",
+        "Turkish Get-Up with Kettlebell",
+        "TGU"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Hamstrings",
+        "Trapezius",
+        "Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Core",
+        "Mobility"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "Full-body sequence from lying to standing and back, holding a kettlebell overhead until you bend the elbow at the finish.",
+      "instructions": [
+        "Lie on your back and press the kettlebell straight up over the shoulder with a firm grip.",
+        "Bend the knee on the loaded side and plant that foot, with the free arm out at forty-five degrees.",
+        "Drive through the planted foot, roll toward the free side, and press through the planted free hand to raise your torso.",
+        "Lift your hips and sweep the straight leg back underneath you into a half-kneeling position.",
+        "Bring your torso upright in half-kneeling, then drive through the front foot and bring the rear foot forward to stand tall with the kettlebell overhead.",
+        "Reverse every step in order to return to the floor and finish the repetition."
+      ],
+      "video": "videos/kettlebell-turkish-get-up.mp4",
+      "image": "images/kettlebell-turkish-get-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-turkish-get-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "492",
+      "slug": "kettlebell-walking-lunges",
+      "name": "Kettlebell Walking Lunges",
+      "aliases": [
+        "KB Walking Lunges",
+        "Kettlebell Walking Lunge",
+        "Double Kettlebell Walking Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.93,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A traveling lunge with a kettlebell hanging in each hand, loading the front quad while you walk the next step through.",
+      "instructions": [
+        "Stand tall with a kettlebell hanging in each hand and the feet about hip width.",
+        "Brace the trunk and keep the bells still against the thighs.",
+        "Step forward and drop until the front thigh is near parallel and the back knee is close to the floor.",
+        "Drive through the front foot and bring the trailing leg through into the next step.",
+        "Keep the torso upright and the front knee tracking over the second toe.",
+        "Continue walking lunges for the set, then set the bells down with a hinge."
+      ],
+      "video": "videos/kettlebell-walking-lunges.mp4",
+      "image": "images/kettlebell-walking-lunges.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-walking-lunges",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "176",
+      "slug": "kettlebell-windmill",
+      "name": "Kettlebell Windmill",
+      "aliases": [
+        "KB Windmill",
+        "Single-Arm Kettlebell Windmill",
+        "Overhead Kettlebell Windmill"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge",
+        "Rotation"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.8,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "An overhead kettlebell hinge that trains shoulder stability, oblique strength, and hip mobility in one demanding move.",
+      "instructions": [
+        "Stand with feet wider than shoulder width and press a kettlebell straight overhead with one arm.",
+        "Turn your front foot out about 45 degrees before you hinge. Keep your gaze on the overhead kettlebell as you lower.",
+        "Push your hips toward the side of the locked-out arm while keeping the bell straight up.",
+        "Hinge sideways and reach the lower hand down the inside of the front leg toward the floor.",
+        "Pause at the deepest position with the bell stacked over the shoulder and the back leg straight.",
+        "Reverse the hinge by driving the hips back under the kettlebell to return to standing."
+      ],
+      "video": "videos/kettlebell-windmill.mp4",
+      "image": "images/kettlebell-windmill.webp",
+      "legacyIds": [
+        "0554"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-windmill",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "508",
+      "slug": "plyometric-kettlebell-push-up",
+      "name": "Plyo Kettlebell Pushups",
+      "aliases": [
+        "Plyometric Kettlebell Push-Up",
+        "KB Plyo Push-Up",
+        "Alternating Kettlebell Push-Up",
+        "Explosive Kettlebell Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.87,
+      "met": 8.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An explosive push-up that alternates sides of one fixed kettlebell, switching the hand on the handle.",
+      "instructions": [
+        "Place one stable kettlebell on a level surface with room on either side.",
+        "Take a plank position with one hand gripping the handle and the other palm on the floor.",
+        "Brace the trunk and bend the elbows to lower the chest.",
+        "Press explosively to move the upper body laterally across the fixed bell.",
+        "Switch hands so the opposite hand grips the handle and the free palm lands on the floor.",
+        "Settle into the new support position and perform the next push-up before switching again."
+      ],
+      "video": "videos/plyometric-kettlebell-push-up.mp4",
+      "image": "images/plyometric-kettlebell-push-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/plyometric-kettlebell-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "513",
+      "slug": "prying-goblet-squat",
+      "name": "Prying Goblet Squat",
+      "aliases": [
+        "Prying Goblet Squat Pulses",
+        "Paused Prying Goblet Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Squat",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.87,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A kettlebell goblet squat that pauses in the hole so the elbows can pry the knees out and open the hips.",
+      "instructions": [
+        "Stand with the feet about shoulder width and the toes turned out slightly.",
+        "Hold a kettlebell by the horns at the chest with the elbows pointing down.",
+        "Brace the trunk and pull yourself down between the knees.",
+        "At the bottom, slide the elbows inside the knees and pry the knees out.",
+        "Keep the chest tall and the heels down while you breathe in the hole.",
+        "Stand by driving the floor away, then reset the goblet before the next descent."
+      ],
+      "video": "videos/prying-goblet-squat.mp4",
+      "image": "images/prying-goblet-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/prying-goblet-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "763",
+      "slug": "single-arm-kettlebell-clean",
+      "name": "Single-Arm Kettlebell Clean",
+      "aliases": [
+        "One-Arm Kettlebell Clean",
+        "Single-Arm KB Clean",
+        "One-Hand Kettlebell Clean"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Forearms",
+        "Trapezius",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.71,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A one-arm kettlebell lift in which a hip hinge and hip snap bring the bell from between your legs up to the rack at chest height.",
+      "instructions": [
+        "Stand tall with your feet about hip-width apart and one kettlebell racked at chest height, elbow against your ribs, the bell resting on your forearm and your free arm held out low for balance.",
+        "Push your hips back and let the bell drop out of the rack as you hinge forward, keeping your back flat and your knees slightly bent.",
+        "Let the bell swing back between your thighs while your free arm reaches out behind you for balance.",
+        "Drive your feet into the floor and snap your hips forward, squeezing your glutes as you rise to a tall stance.",
+        "Keep your elbow close and pull it in toward your ribs so the bell travels up near your body, turns over your forearm and lands in the rack at chest height.",
+        "Guide the bell back down from the rack into the next hinge, and switch hands after you finish your repetitions."
+      ],
+      "video": "videos/single-arm-kettlebell-clean.mp4",
+      "image": "images/single-arm-kettlebell-clean.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-arm-kettlebell-clean",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "531",
+      "slug": "single-arm-kettlebell-military-press-to-side",
+      "name": "One-Arm Kettlebell Military Press To Side",
+      "aliases": [
+        "Single Arm Kettlebell Military Press To Side",
+        "Single-Arm Kettlebell Press",
+        "KB Single-Arm Military Press",
+        "One-Arm Kettlebell Overhead Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Trapezius",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A standing one-arm kettlebell press from the rack to an overhead lockout just beside the head.",
+      "instructions": [
+        "Stand tall with the feet about hip-width apart and one kettlebell in the front rack.",
+        "Rest the bell on the forearm, wrist stacked, free arm hanging at the side.",
+        "Brace the trunk and keep the ribs stacked over the pelvis.",
+        "Open the bent working arm out to the side until the upper arm is roughly at shoulder height, then press the kettlebell straight up to an overhead lockout.",
+        "Pause with the biceps near the ear and the shoulder packed, not shrugged.",
+        "Lower to the rack under control, finish the set, then switch sides."
+      ],
+      "video": "videos/single-arm-kettlebell-military-press-to-side.mp4",
+      "image": "images/single-arm-kettlebell-military-press-to-side.webp",
+      "legacyIds": [
+        "0539"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-kettlebell-military-press-to-side",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "764",
+      "slug": "single-arm-kettlebell-swing",
+      "name": "Single-Arm Kettlebell Swing",
+      "aliases": [
+        "One-Arm Kettlebell Swing",
+        "Single-Arm KB Swing",
+        "One-Hand Kettlebell Swing"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Lower Back",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.9,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A one-handed hip-hinge swing that sends a kettlebell from between the legs to shoulder height using the glutes and hamstrings.",
+      "instructions": [
+        "Stand with your feet about shoulder-width apart, hinge at the hips with the knees bent, and hold the kettlebell handle in one hand with an overhand grip while the other arm hangs free.",
+        "Keep your back straight and your chest forward, then hike the kettlebell back between your thighs, with your torso leaning forward and your arm straight.",
+        "Drive your hips forward by squeezing the glutes and straightening the knees and hips, so the force comes from the legs and hips and not the shoulder.",
+        "Let that momentum carry the kettlebell forward and up to about shoulder height with the working arm straight, while the free arm stays relaxed by your side.",
+        "Stand tall at the top with your hips fully extended and your ribs stacked over your pelvis, without leaning back.",
+        "Let the kettlebell fall and guide it back between your thighs by hinging at the hips and bending the knees, then repeat, and switch hands after the set."
+      ],
+      "video": "videos/single-arm-kettlebell-swing.mp4",
+      "image": "images/single-arm-kettlebell-swing.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-arm-kettlebell-swing",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "360",
+      "slug": "single-leg-kettlebell-romanian-deadlift-deficit",
+      "name": "Single-Leg Kettlebell Romanian Deadlift (Deficit)",
+      "aliases": [
+        "Deficit Single-Leg RDL",
+        "Single-Leg RDL from a Low Platform",
+        "Elevated Single-Leg Kettlebell RDL",
+        "Deficit Two-Kettlebell Single-Leg RDL"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Kettlebell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.8,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A single-leg Romanian deadlift with two kettlebells and the working foot on a low platform.",
+      "instructions": [
+        "Set a stable platform one to three inches high and stand on it with one foot.",
+        "Hold a kettlebell in each hand and shift your weight onto the standing leg.",
+        "Soften the standing knee and set your shoulders back.",
+        "Push the hip back and let the free leg extend behind you.",
+        "Let the kettlebells hang as you hinge, lowering toward platform height while keeping the hips level.",
+        "Drive the hip forward to stand, then finish the set and switch sides."
+      ],
+      "video": "videos/single-leg-kettlebell-romanian-deadlift-deficit.mp4",
+      "image": "images/single-leg-kettlebell-romanian-deadlift-deficit.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "577",
+      "slug": "turkish-get-up",
+      "name": "Turkish Get-Up",
+      "aliases": [
+        "The Get-Up"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Hamstrings",
+        "Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Core",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A scripted sequence from lying to standing and back, with a kettlebell locked out overhead the whole way.",
+      "instructions": [
+        "Lie on your back and press the kettlebell straight up over the shoulder with a firm grip.",
+        "Bend the knee on the loaded side and plant that foot, with the free arm out on the floor.",
+        "Drive through the planted foot and roll up onto the forearm, then post onto the hand.",
+        "Lift the hips and sweep the straight leg back into a half-kneeling stance.",
+        "Bring your torso upright in half kneeling, then drive through the front foot to stand tall with the kettlebell overhead.",
+        "Reverse every step in order to return to the floor and finish the repetition."
+      ],
+      "video": "videos/turkish-get-up.mp4",
+      "image": "images/turkish-get-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/turkish-get-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "558",
+      "slug": "two-arm-kettlebell-military-press",
+      "name": "Two-Arm Kettlebell Military Press",
+      "aliases": [
+        "Double Kettlebell Military Press",
+        "Double Kettlebell Press",
+        "Two Kettlebell Overhead Press",
+        "Bilateral Kettlebell Strict Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A strict standing press of two kettlebells from the front rack to an overhead lockout, with no leg drive.",
+      "instructions": [
+        "Clean two kettlebells to the front rack, feet about hip-width apart.",
+        "Brace the midsection, squeeze the glutes, and keep the ribs stacked over the pelvis.",
+        "Rest each bell on the forearm with the wrists stacked and elbows close.",
+        "Press both kettlebells overhead until the elbows lock and the biceps sit by the ears.",
+        "Pause with the shoulders packed, not shrugged up toward the head.",
+        "Lower both bells back to the rack under control, then reset the brace."
+      ],
+      "video": "videos/two-arm-kettlebell-military-press.mp4",
+      "image": "images/two-arm-kettlebell-military-press.webp",
+      "legacyIds": [
+        "0553"
+      ],
+      "url": "https://movekit.com/exercises/two-arm-kettlebell-military-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

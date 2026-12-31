@@ -1,0 +1,56 @@
+{
+  "equipment": "Wrist Roller",
+  "slug": "wrist-roller",
+  "count": 1,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "408",
+      "slug": "wrist-roller",
+      "name": "Wrist Roller",
+      "aliases": [
+        "Forearm Roller",
+        "Rope and Plate Roller",
+        "Wrist Roller Curl"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Wrist Roller",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.67,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Hold a loaded roller near your upper chest with bent elbows and wind the rope up using only wrist rotation.",
+      "instructions": [
+        "Load a plate on the roller rope and let the rope hang fully unwound.",
+        "Stand with your feet about shoulder width and grip the roller with your palms facing down.",
+        "Hold the roller in front of your upper chest with both elbows bent.",
+        "Wind the rope up by rotating one wrist at a time, keeping the arms and body still.",
+        "Continue winding as the plate rises from shin height toward your upper abdomen.",
+        "Finish with the plate at upper-abdomen height, still hanging below the roller."
+      ],
+      "video": "videos/wrist-roller.mp4",
+      "image": "images/wrist-roller.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wrist-roller",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

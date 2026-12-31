@@ -1,0 +1,4 @@
+data/** linguist-generated=true
+data/exercises.schema.json -linguist-generated
+legacy/exercises.json linguist-generated=true
+legacy/crosswalk.json linguist-generated=true

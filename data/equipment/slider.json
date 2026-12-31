@@ -1,0 +1,277 @@
+{
+  "equipment": "Slider",
+  "slug": "slider",
+  "count": 6,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "595",
+      "slug": "body-saw",
+      "name": "Body Saw",
+      "aliases": [
+        "Slider Body Saw",
+        "Forearm Plank Body Saw"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Slider"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.33,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Body Saw is a forearm plank exercise in which the feet slide backward and forward, challenging core bracing and shoulder stability.",
+      "instructions": [
+        "Place your toes on separate sliders and set your forearms on the floor with your elbows directly under your shoulders.",
+        "Extend your legs with your feet close together, point your hands forward, and align your head with your spine.",
+        "Brace your core and squeeze your glutes to form a straight line from your head to your heels.",
+        "Press through your forearms and keep your elbows planted as you slide your feet and body backward.",
+        "Stop when your shoulders are behind your elbows, or sooner if your hips sag or your lower back starts to arch.",
+        "Pull through your forearms to slide forward until your shoulders return over your elbows, then repeat."
+      ],
+      "video": "videos/body-saw.mp4",
+      "image": "images/body-saw.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/body-saw",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "625",
+      "slug": "slider-adductor-slide",
+      "name": "Adductor Slide (slider adduction test)",
+      "aliases": [
+        "Standing Slider Adduction",
+        "Floor Slider Groin Adductor Slide"
+      ],
+      "primaryMuscles": [
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Slider"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A kneeling slider drill where one foot glides out to the side and back in, loading the inner thigh through a slow, controlled slide.",
+      "instructions": [
+        "Kneel on one knee facing forward and place the other foot on a slider disc, with that leg straight out to the side.",
+        "Clasp your hands together in front of your hips and stay tall on the kneeling knee with your chest lifted.",
+        "Press the sliding foot lightly down into the disc and keep your hips square to the front.",
+        "Squeeze the inner thigh of the sliding leg to pull the foot in toward the kneeling knee, moving slowly.",
+        "Pause briefly at the end of the pull without leaning your torso toward the sliding side.",
+        "Let the foot slide back out slowly to the straight-leg start position, repeat for the set, then switch sides."
+      ],
+      "video": "videos/slider-adductor-slide.mp4",
+      "image": "images/slider-adductor-slide.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/slider-adductor-slide",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "538",
+      "slug": "slider-leg-curl",
+      "name": "Slider Leg Curl",
+      "aliases": [
+        "Single-Leg Slider Leg Curl",
+        "Single-Leg Slider Hamstring Curl",
+        "Single-Leg Slider Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Slider"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A single-leg hip bridge that curls one heel inward on a small round slider, then extends it back out.",
+      "instructions": [
+        "Lie on your back with one heel on a small round slider and the other leg bent in the air.",
+        "Place the arms on the floor and lift the hips into a low bridge.",
+        "Start with your working heel on the slider and your toes lifted. Aim to keep pressure through your heel as you curl.",
+        "Curl the heel toward the hips by bending the working knee, hips staying up.",
+        "Extend the working knee to slide the heel back out under control.",
+        "Keep the free leg, shoulders, and head still, then switch sides after the set."
+      ],
+      "video": "videos/slider-leg-curl.mp4",
+      "image": "images/slider-leg-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/slider-leg-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "767",
+      "slug": "slider-mountain-climber",
+      "name": "Slider Mountain Climber",
+      "aliases": [
+        "Slider Mountain Climbers",
+        "Glider Mountain Climber",
+        "Sliding Mountain Climber"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Slider"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core",
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 3.4,
+      "met": 8.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A plank-based core drill where you slide each knee toward your chest in turn with your feet on sliders.",
+      "instructions": [
+        "Place a slider under the ball of each foot on a smooth floor and take a high plank with your hands under your shoulders and your arms straight.",
+        "Line up your head, hips and heels, and brace your core before you move.",
+        "Slide one foot forward along the floor, keeping it on the slider, and draw that knee toward your chest while the other leg stays long behind you.",
+        "Slide that foot back to the start and draw the opposite knee forward in the same way.",
+        "Keep alternating legs at a steady, controlled pace with your hands planted, your hips level and your upper body still.",
+        "Finish by sliding both legs back into the straight plank, then lower your knees to the floor and take the sliders off."
+      ],
+      "video": "videos/slider-mountain-climber.mp4",
+      "image": "images/slider-mountain-climber.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/slider-mountain-climber",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "768",
+      "slug": "slider-pike",
+      "name": "Slider Pike",
+      "aliases": [
+        "Glider Pike",
+        "Sliding Plank Pike",
+        "Slider Ab Pike"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Slider"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.8,
+      "met": 4.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A slider core exercise: from a high plank, lift the hips into an inverted V as your feet glide in, then slide back out.",
+      "instructions": [
+        "Place a slider under the balls of each foot and set your hands on the floor under your shoulders, arms straight, in a high plank.",
+        "Keep your feet close together and your legs straight, with your body in one line from head to heels.",
+        "Brace your core and start lifting your hips straight up, letting your feet glide toward your hands.",
+        "Keep your arms and legs straight and your head between your arms as your body folds into an inverted V.",
+        "Stop at the top with your hips as the highest point of your body and your legs still straight.",
+        "Slowly slide your feet back out, lowering your hips until you are back in the plank, then repeat."
+      ],
+      "video": "videos/slider-pike.mp4",
+      "image": "images/slider-pike.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/slider-pike",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "769",
+      "slug": "slider-reverse-lunge",
+      "name": "Slider Reverse Lunge",
+      "aliases": [
+        "Glider Reverse Lunge",
+        "Sliding Reverse Lunge",
+        "Slider Back Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Slider"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.43,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A single-leg lunge where the back foot glides on a slider, so the front leg lowers and drives the body up with steady tension.",
+      "instructions": [
+        "Stand tall with your feet close together, one foot flat on the floor and the other foot on a slider, arms relaxed at your sides.",
+        "Brace your abdominals and lift your chest so your torso stays mostly upright.",
+        "Shift your weight onto the planted foot and slide the other foot straight back in a line behind you.",
+        "Bend the front knee as you glide, keeping it in line with your toes, and lower until the back knee hovers just above the floor.",
+        "Press through the front foot and pull the sliding foot forward under your hips as you rise.",
+        "Finish upright with your feet close together, repeat for the set, then put the slider under the other foot and work the other side."
+      ],
+      "video": "videos/slider-reverse-lunge.mp4",
+      "image": "images/slider-reverse-lunge.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/slider-reverse-lunge",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

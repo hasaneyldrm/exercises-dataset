@@ -1,0 +1,286 @@
+{
+  "equipment": "Bicycle",
+  "slug": "bicycle",
+  "count": 6,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "251",
+      "slug": "cycling-cooldown",
+      "name": "Cycling Cooldown",
+      "aliases": [
+        "Recovery Ride",
+        "Bike Cooldown",
+        "Easy Pedal Cooldown"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Glutes"
+      ],
+      "equipment": [
+        "Bicycle"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "met": 4.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Seated bicycle pedalling shown as a cycling cooldown, with the hands on the handlebars and the legs moving through continuous pedal strokes.",
+      "instructions": [
+        "Sit on the bicycle saddle with both feet positioned on the pedals.",
+        "Place both hands on the handlebars and settle into a steady riding posture.",
+        "Continue pedalling smoothly while remaining seated.",
+        "Reduce the workload gradually toward an easy effort.",
+        "Keep the shoulders relaxed and avoid excessive side-to-side rocking.",
+        "Follow the cooldown duration specified for the cycling session."
+      ],
+      "video": "videos/cycling-cooldown.mp4",
+      "image": "images/cycling-cooldown.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cycling-cooldown",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "252",
+      "slug": "cycling-intervals",
+      "name": "Cycling Intervals",
+      "aliases": [
+        "Bike Intervals",
+        "Cycling Interval Training",
+        "Interval Ride"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves",
+        "Tibialis"
+      ],
+      "equipment": [
+        "Bicycle"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.93,
+      "met": 7.0,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Seated cycling with a steady forward lean. Alternate harder efforts with easier pedaling for recovery.",
+      "instructions": [
+        "Set saddle height so your knee stays slightly bent at the bottom of the stroke.",
+        "Ride easy for several minutes until your breathing and cadence settle.",
+        "Hold a stable seated position with relaxed shoulders and a light grip.",
+        "Lift effort to the target for the work interval, keeping your elbows slightly bent and your torso steady in a forward lean.",
+        "Drop back to easy pedalling for the full recovery before the next effort.",
+        "Repeat the work and recovery pattern, then ride easy to finish."
+      ],
+      "video": "videos/cycling-intervals.mp4",
+      "image": "images/cycling-intervals.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cycling-intervals",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "253",
+      "slug": "cycling-sprint",
+      "name": "Cycling Sprint",
+      "aliases": [
+        "Bike Sprint",
+        "Cycling Sprints",
+        "Sprint Ride"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bicycle"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 8.0,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Maximal short cycling efforts where output peaks in seconds and the quads carry the load through every pedal stroke.",
+      "instructions": [
+        "Warm up with several minutes of easy riding before attempting any sprint.",
+        "Select a resistance heavy enough that cadence cannot run away from you.",
+        "Settle into a stable seated position with a firm grip on the bars.",
+        "Accelerate to maximum effort within the first few pedal strokes.",
+        "Rise out of the saddle, shift forward, and keep pedaling hard through the rest of the sprint.",
+        "Spin easy for several minutes of recovery before the next sprint."
+      ],
+      "video": "videos/cycling-sprint.mp4",
+      "image": "images/cycling-sprint.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cycling-sprint",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "254",
+      "slug": "cycling-warmup",
+      "name": "Cycling Warmup",
+      "aliases": [
+        "Easy Spin Warm-Up",
+        "Bike Warmup",
+        "Warm-Up Ride"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Glutes"
+      ],
+      "equipment": [
+        "Bicycle"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.23,
+      "met": 4.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Seated bicycle pedalling shown as a cycling warm-up, with the hands on the handlebars and the legs moving through continuous pedal strokes.",
+      "instructions": [
+        "Sit on the bicycle saddle with both feet positioned on the pedals.",
+        "Place both hands on the handlebars and settle into a steady riding posture.",
+        "Begin pedalling smoothly while remaining seated.",
+        "Start with an easy effort before increasing the workload gradually.",
+        "Keep the shoulders relaxed and avoid excessive side-to-side rocking.",
+        "Follow the warm-up progression specified for the cycling session."
+      ],
+      "video": "videos/cycling-warmup.mp4",
+      "image": "images/cycling-warmup.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cycling-warmup",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "289",
+      "slug": "hill-climb-repeats",
+      "name": "Hill Climb Repeats",
+      "aliases": [
+        "Cycling Hill Repeats",
+        "Cycling Hill Climbs",
+        "Bike Hill Repeats"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Bicycle"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 2.93,
+      "met": 8.0,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Repeated seated climbing efforts on the bike, holding heavy resistance at low cadence before recovering and going again.",
+      "instructions": [
+        "Warm up with easy riding until your legs and breathing are ready to work.",
+        "Choose a grade or resistance heavy enough to pull your cadence down.",
+        "Stay seated with your hips back and your upper body quiet.",
+        "Drive the pedals through the whole circle rather than stamping downward.",
+        "Hold the effort for the planned repeat, then recover on easy resistance.",
+        "Repeat the climb and recovery pattern, then spin easy to finish."
+      ],
+      "video": "videos/hill-climb-repeats.mp4",
+      "image": "images/hill-climb-repeats.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hill-climb-repeats",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "384",
+      "slug": "steady-state-ride",
+      "name": "Steady State Ride",
+      "aliases": [
+        "Steady State Cycling",
+        "Zone 2 Ride",
+        "Endurance Ride"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Bicycle"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Continuous seated pedalling at one sustainable resistance and cadence, held below the lactate threshold.",
+      "instructions": [
+        "Set the saddle so your knee keeps a slight bend at the bottom of the pedal stroke.",
+        "Settle into the saddle in a forward-leaning aero position with your forearms resting on the aero-bar pads and hands gripping the forward extensions.",
+        "Choose a gear that keeps the pedals feeling loaded rather than spinning freely.",
+        "Drive through the top of the stroke with the hips and push the pedal down through the whole foot.",
+        "Pull through the bottom and lift on the upstroke so both legs contribute to a complete circle.",
+        "Hold that cadence and resistance for the planned duration, keeping the torso quiet in the saddle."
+      ],
+      "video": "videos/steady-state-ride.mp4",
+      "image": "images/steady-state-ride.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/steady-state-ride",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}
