@@ -1,0 +1,357 @@
+{
+  "schemaVersion": "2.0",
+  "count": 849,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "muscles": [
+    {
+      "name": "Adductors",
+      "slug": "adductors",
+      "count": 16,
+      "path": "data/muscles/adductors.json"
+    },
+    {
+      "name": "Back",
+      "slug": "back",
+      "count": 113,
+      "path": "data/muscles/back.json"
+    },
+    {
+      "name": "Biceps",
+      "slug": "biceps",
+      "count": 41,
+      "path": "data/muscles/biceps.json"
+    },
+    {
+      "name": "Calves",
+      "slug": "calves",
+      "count": 33,
+      "path": "data/muscles/calves.json"
+    },
+    {
+      "name": "Chest",
+      "slug": "chest",
+      "count": 93,
+      "path": "data/muscles/chest.json"
+    },
+    {
+      "name": "Core",
+      "slug": "core",
+      "count": 106,
+      "path": "data/muscles/core.json"
+    },
+    {
+      "name": "Forearms",
+      "slug": "forearms",
+      "count": 26,
+      "path": "data/muscles/forearms.json"
+    },
+    {
+      "name": "Glutes",
+      "slug": "glutes",
+      "count": 194,
+      "path": "data/muscles/glutes.json"
+    },
+    {
+      "name": "Hamstrings",
+      "slug": "hamstrings",
+      "count": 72,
+      "path": "data/muscles/hamstrings.json"
+    },
+    {
+      "name": "Lower Back",
+      "slug": "lower-back",
+      "count": 18,
+      "path": "data/muscles/lower-back.json"
+    },
+    {
+      "name": "Neck",
+      "slug": "neck",
+      "count": 7,
+      "path": "data/muscles/neck.json"
+    },
+    {
+      "name": "Quadriceps",
+      "slug": "quadriceps",
+      "count": 186,
+      "path": "data/muscles/quadriceps.json"
+    },
+    {
+      "name": "Shoulders",
+      "slug": "shoulders",
+      "count": 147,
+      "path": "data/muscles/shoulders.json"
+    },
+    {
+      "name": "Tibialis",
+      "slug": "tibialis",
+      "count": 6,
+      "path": "data/muscles/tibialis.json"
+    },
+    {
+      "name": "Trapezius",
+      "slug": "trapezius",
+      "count": 50,
+      "path": "data/muscles/trapezius.json"
+    },
+    {
+      "name": "Triceps",
+      "slug": "triceps",
+      "count": 47,
+      "path": "data/muscles/triceps.json"
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Backpack",
+      "slug": "backpack",
+      "count": 2,
+      "path": "data/equipment/backpack.json"
+    },
+    {
+      "name": "Band",
+      "slug": "band",
+      "count": 36,
+      "path": "data/equipment/band.json"
+    },
+    {
+      "name": "Barbell",
+      "slug": "barbell",
+      "count": 97,
+      "path": "data/equipment/barbell.json"
+    },
+    {
+      "name": "Battle Ropes",
+      "slug": "battle-ropes",
+      "count": 1,
+      "path": "data/equipment/battle-ropes.json"
+    },
+    {
+      "name": "Bench",
+      "slug": "bench",
+      "count": 117,
+      "path": "data/equipment/bench.json"
+    },
+    {
+      "name": "Bicycle",
+      "slug": "bicycle",
+      "count": 6,
+      "path": "data/equipment/bicycle.json"
+    },
+    {
+      "name": "Bodyweight",
+      "slug": "bodyweight",
+      "count": 257,
+      "path": "data/equipment/bodyweight.json"
+    },
+    {
+      "name": "Box",
+      "slug": "box",
+      "count": 39,
+      "path": "data/equipment/box.json"
+    },
+    {
+      "name": "Cable Machine",
+      "slug": "cable-machine",
+      "count": 76,
+      "path": "data/equipment/cable-machine.json"
+    },
+    {
+      "name": "Chair",
+      "slug": "chair",
+      "count": 13,
+      "path": "data/equipment/chair.json"
+    },
+    {
+      "name": "Dip Bars",
+      "slug": "dip-bars",
+      "count": 8,
+      "path": "data/equipment/dip-bars.json"
+    },
+    {
+      "name": "Dowel",
+      "slug": "dowel",
+      "count": 3,
+      "path": "data/equipment/dowel.json"
+    },
+    {
+      "name": "Dumbbell",
+      "slug": "dumbbell",
+      "count": 146,
+      "path": "data/equipment/dumbbell.json"
+    },
+    {
+      "name": "Foam Roller",
+      "slug": "foam-roller",
+      "count": 1,
+      "path": "data/equipment/foam-roller.json"
+    },
+    {
+      "name": "Kettlebell",
+      "slug": "kettlebell",
+      "count": 48,
+      "path": "data/equipment/kettlebell.json"
+    },
+    {
+      "name": "Landmine",
+      "slug": "landmine",
+      "count": 6,
+      "path": "data/equipment/landmine.json"
+    },
+    {
+      "name": "Machine",
+      "slug": "machine",
+      "count": 93,
+      "path": "data/equipment/machine.json"
+    },
+    {
+      "name": "Medicine Ball",
+      "slug": "medicine-ball",
+      "count": 8,
+      "path": "data/equipment/medicine-ball.json"
+    },
+    {
+      "name": "Pole",
+      "slug": "pole",
+      "count": 6,
+      "path": "data/equipment/pole.json"
+    },
+    {
+      "name": "Pull-up Bar",
+      "slug": "pull-up-bar",
+      "count": 24,
+      "path": "data/equipment/pull-up-bar.json"
+    },
+    {
+      "name": "Sled",
+      "slug": "sled",
+      "count": 2,
+      "path": "data/equipment/sled.json"
+    },
+    {
+      "name": "Slider",
+      "slug": "slider",
+      "count": 6,
+      "path": "data/equipment/slider.json"
+    },
+    {
+      "name": "Squat Rack",
+      "slug": "squat-rack",
+      "count": 10,
+      "path": "data/equipment/squat-rack.json"
+    },
+    {
+      "name": "Stability Ball",
+      "slug": "stability-ball",
+      "count": 6,
+      "path": "data/equipment/stability-ball.json"
+    },
+    {
+      "name": "Suspension Straps",
+      "slug": "suspension-straps",
+      "count": 50,
+      "path": "data/equipment/suspension-straps.json"
+    },
+    {
+      "name": "Towel",
+      "slug": "towel",
+      "count": 8,
+      "path": "data/equipment/towel.json"
+    },
+    {
+      "name": "Wall",
+      "slug": "wall",
+      "count": 25,
+      "path": "data/equipment/wall.json"
+    },
+    {
+      "name": "Weight Plate",
+      "slug": "weight-plate",
+      "count": 13,
+      "path": "data/equipment/weight-plate.json"
+    },
+    {
+      "name": "Wrist Roller",
+      "slug": "wrist-roller",
+      "count": 1,
+      "path": "data/equipment/wrist-roller.json"
+    }
+  ],
+  "difficulties": [
+    {
+      "name": "advanced",
+      "count": 61
+    },
+    {
+      "name": "beginner",
+      "count": 484
+    },
+    {
+      "name": "intermediate",
+      "count": 304
+    }
+  ],
+  "patterns": [
+    {
+      "name": "Cardio",
+      "count": 50
+    },
+    {
+      "name": "Carry",
+      "count": 7
+    },
+    {
+      "name": "Core",
+      "count": 83
+    },
+    {
+      "name": "Hinge",
+      "count": 88
+    },
+    {
+      "name": "Hip Abduction",
+      "count": 12
+    },
+    {
+      "name": "Isolation",
+      "count": 188
+    },
+    {
+      "name": "Lunge",
+      "count": 49
+    },
+    {
+      "name": "Mobility",
+      "count": 61
+    },
+    {
+      "name": "Plyometric",
+      "count": 32
+    },
+    {
+      "name": "Pull",
+      "count": 142
+    },
+    {
+      "name": "Push",
+      "count": 139
+    },
+    {
+      "name": "Rotation",
+      "count": 28
+    },
+    {
+      "name": "Squat",
+      "count": 56
+    },
+    {
+      "name": "Stretch",
+      "count": 27
+    }
+  ]
+}

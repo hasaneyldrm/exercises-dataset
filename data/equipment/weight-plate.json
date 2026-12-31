@@ -1,0 +1,600 @@
+{
+  "equipment": "Weight Plate",
+  "slug": "weight-plate",
+  "count": 13,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "454",
+      "slug": "deficit-barbell-romanian-deadlift",
+      "name": "Romanian Deadlift from Deficit",
+      "aliases": [
+        "Deficit Barbell RDL",
+        "Barbell Deficit Romanian Deadlift",
+        "Barbell RDL from a Deficit"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Trapezius",
+        "Forearms",
+        "Adductors",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A Romanian deadlift performed standing on low plates so the bar can travel past the usual floor stop.",
+      "instructions": [
+        "Stand with each foot on a low plate, feet about hip width, holding a barbell against the thighs.",
+        "Lock the hips and knees at the top, brace the trunk, and set the shoulder blades back.",
+        "Push the hips back and slide the bar down the front of the legs.",
+        "Keep only a slight knee bend and the bar in contact with the legs.",
+        "Stop where the hamstrings run out of stretch, then drive the hips forward to stand tall.",
+        "Finish stacked at the top without leaning back, and repeat."
+      ],
+      "video": "videos/deficit-barbell-romanian-deadlift.mp4",
+      "image": "images/deficit-barbell-romanian-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/deficit-barbell-romanian-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "99",
+      "slug": "dumbbell-figure-four-heels-elevated-hip-thrust",
+      "name": "Dumbbell Figure Four Heels Elevated Hip Thrust",
+      "aliases": [
+        "Figure-Four Hip Thrust",
+        "Single-Leg Figure-Four Hip Thrust",
+        "Dumbbell Figure-4 Hip Thrust",
+        "Figure Four Single-Leg Hip Thrust"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench",
+        "Weight Plate"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.53,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A single-leg hip thrust where the free leg crosses into a figure-four: isolating one glute through a deep range.",
+      "instructions": [
+        "Sit in front of a bench with a dumbbell on the floor, rest your upper back on the bench, and place your working foot on raised weight plates.",
+        "Cross your free ankle over the working knee in a figure-four shape, then lift the dumbbell across your hips.",
+        "Lower your hips toward the floor while keeping the figure-four leg position locked in place.",
+        "Drive the working heel into the weight plates and push your hips up until they're in line with your shoulders.",
+        "Squeeze the working glute hard at the top with the hips fully extended for a one-second hold.",
+        "Lower under control to the start position, then complete all reps before switching legs."
+      ],
+      "video": "videos/dumbbell-figure-four-heels-elevated-hip-thrust.mp4",
+      "image": "images/dumbbell-figure-four-heels-elevated-hip-thrust.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-figure-four-heels-elevated-hip-thrust",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "108",
+      "slug": "dumbbell-heels-elevated-hip-thrust",
+      "name": "Dumbbell Feet-Elevated Hip Thrust",
+      "aliases": [
+        "Feet-Elevated Hip Thrust",
+        "DB Feet-Elevated Hip Thrust",
+        "Elevated-Feet Dumbbell Hip Thrust"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench",
+        "Weight Plate"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A hip thrust with both feet elevated and a dumbbell on the hips. It targets the glutes and lengthens the working range.",
+      "instructions": [
+        "Sit on the floor with your upper back against a bench and a dumbbell ready to load across the hips.",
+        "Place both feet flat on low stacks of plates about hip-width apart, with the toes supported.",
+        "Roll the dumbbell into the hip crease and steady it with both hands throughout the set.",
+        "Drive through the heels to lift the hips up until the torso and thighs form one straight line at the top.",
+        "Squeeze the glutes hard at the top with the ribs down and the chin lightly tucked toward the chest.",
+        "Lower the hips under control, keeping them well above the floor, then drive back up for the next rep."
+      ],
+      "video": "videos/dumbbell-heels-elevated-hip-thrust.mp4",
+      "image": "images/dumbbell-heels-elevated-hip-thrust.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-heels-elevated-hip-thrust",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "131",
+      "slug": "dumbbell-single-leg-calf-raise",
+      "name": "Dumbbell Single Leg Calf Raise",
+      "aliases": [
+        "Single-Leg Dumbbell Calf Raise",
+        "One-Leg Dumbbell Calf Raise",
+        "Unilateral Dumbbell Calf Raise",
+        "DB Single-Leg Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Weight Plate",
+        "Squat Rack"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.0,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A one-leg calf raise loaded with a dumbbell: the simplest way to load each calf hard without a machine.",
+      "instructions": [
+        "Place the ball of one foot on the edge of stacked weight plates with your heel hanging off and a dumbbell in the same-side hand.",
+        "Hold the squat rack upright with your other hand for balance and keep your standing leg slightly bent.",
+        "Lift your other foot and hold it in front of your standing leg with the knee bent.",
+        "Lower your heel slowly toward the floor until you feel a deep stretch in the calf.",
+        "Drive up onto the ball of your foot as high as you can go, squeezing the calf hard at the top.",
+        "Pause for one second at the top, lower under control, and repeat for reps before switching legs."
+      ],
+      "video": "videos/dumbbell-single-leg-calf-raise.mp4",
+      "image": "images/dumbbell-single-leg-calf-raise.webp",
+      "legacyIds": [
+        "0409",
+        "0727"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-single-leg-calf-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "484",
+      "slug": "heel-elevated-dumbbell-front-squat",
+      "name": "Heel Elevated Dumbbell Front Squat",
+      "aliases": [
+        "Plate-Elevated Dumbbell Front Squat",
+        "Heels-Elevated DB Front Squat",
+        "Elevated Heel Front Squat",
+        "Weight-Plate Heel-Elevated Front Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Weight Plate"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Front-rack squat with two dumbbells at the shoulders and both heels on a weight plate.",
+      "instructions": [
+        "Place a weight plate on the floor and set both heels on its front edge, toes on the ground.",
+        "Hold a hex dumbbell at each shoulder in a front-rack position.",
+        "Brace the trunk and sit the hips down between the feet.",
+        "Keep the elbows up and the torso as vertical as the rack allows.",
+        "Drive through the midfoot to stand without the heels sliding off the plate.",
+        "Do not let the knees cave in or the dumbbells roll off the shoulders."
+      ],
+      "video": "videos/heel-elevated-dumbbell-front-squat.mp4",
+      "image": "images/heel-elevated-dumbbell-front-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/heel-elevated-dumbbell-front-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "319",
+      "slug": "neck-curl",
+      "name": "Neck Curl",
+      "aliases": [
+        "Neck Flexion Curl",
+        "Neck Flexor Curl",
+        "Supine Neck Curl"
+      ],
+      "primaryMuscles": [
+        "Neck"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bench",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A weighted neck curl on a flat bench that trains the front of the neck with a plate held against the forehead.",
+      "instructions": [
+        "Lie face up on a bench with your head just past the edge.",
+        "Hold a weight plate against your forehead with both hands and keep your shoulders flat on the bench.",
+        "Let your head lower until you feel a light stretch at the front of the neck.",
+        "Tuck your chin slightly toward your chest and hold that position.",
+        "Curl your head up toward your chest without lifting your shoulders.",
+        "Pause at the top, then lower slowly through the full range and repeat."
+      ],
+      "video": "videos/neck-curl.mp4",
+      "image": "images/neck-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/neck-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "196",
+      "slug": "plate-forward-lunge",
+      "name": "Plate Forward Lunge",
+      "aliases": [
+        "Weight Plate Lunge",
+        "Plate-Loaded Forward Lunge",
+        "Plate Front Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A forward lunge holding a weight plate at the chest that loads the quads and glutes through a single-leg step: the gym-floor classic.",
+      "instructions": [
+        "Stand tall holding a weight plate vertically against your upper chest with both hands.",
+        "Brace your core, pull your shoulders back, and set your feet hip-width apart.",
+        "Step one foot forward into a long stride, lowering your back knee toward the floor.",
+        "Stop when your front thigh is roughly parallel to the floor and your back knee hovers above it.",
+        "Drive through the heel of your front foot to push back to the standing start position.",
+        "Repeat with the same lead leg while keeping the plate steady in front of the chest, then switch sides."
+      ],
+      "video": "videos/plate-forward-lunge.mp4",
+      "image": "images/plate-forward-lunge.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/plate-forward-lunge",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "329",
+      "slug": "plate-front-raise",
+      "name": "Plate Front Raise",
+      "aliases": [
+        "Weight Plate Front Raise",
+        "Plate Raise",
+        "Olympic Plate Front Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A front raise holding one weight plate at the three and nine o'clock positions and lifting it to face level.",
+      "instructions": [
+        "Pick up a weight plate and hold it at the three and nine o'clock positions with your palms facing each other.",
+        "Stand tall with your feet hip-width apart and your shoulders pulled back.",
+        "Let the plate hang a few inches in front of your thighs without touching them.",
+        "Brace your abs, start with soft elbows, and allow your elbows to bend as you raise the plate toward face level.",
+        "Pause briefly with the plate at face level.",
+        "Lower it slowly back to the start without letting it rest against your body."
+      ],
+      "video": "videos/plate-front-raise.mp4",
+      "image": "images/plate-front-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/plate-front-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "330",
+      "slug": "plate-pinch",
+      "name": "One-Hand Plate Hold",
+      "aliases": [
+        "One-Hand Weight Plate Hold",
+        "Static Plate Grip Hold",
+        "Two-Plate Hold"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.03,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": true,
+      "description": "Static grip hold in which you hold two weight plates together by their top edges in one hand.",
+      "instructions": [
+        "Stand two plates together on edge with their upper grip recesses accessible.",
+        "Grip the upper edges of both plates together with one hand, using the near plate's upper grip recess.",
+        "Squeeze the plates together and stand up tall with the arm hanging at your side.",
+        "Keep your shoulder packed and your wrist neutral, with no swinging.",
+        "Hold until the grip is about to fail, aiming for twenty to thirty seconds.",
+        "Set the plates down under control and repeat with the other hand."
+      ],
+      "video": "videos/plate-pinch.mp4",
+      "image": "images/plate-pinch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/plate-pinch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "510",
+      "slug": "press-sit-up",
+      "name": "Press Sit-Up",
+      "aliases": [
+        "Sit-Up to Press",
+        "Barbell Sit-Up Press",
+        "Sit-Up Overhead Press"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A floor sit-up holding a barbell at the chest, then pressing it overhead as the torso curls up into a reclined position.",
+      "instructions": [
+        "Lie on your back with knees bent and both feet anchored under a plate or similar stop.",
+        "Hold a light barbell at the chest with an overhand grip.",
+        "Brace the trunk and keep the bar stacked over the chest.",
+        "Sit up by curling the ribs toward the thighs.",
+        "Press the bar toward the ceiling as you curl your torso off the floor. Finish with your arms nearly straight above your chest and your torso still reclined.",
+        "Lower the bar to the chest as you roll the torso back to the floor."
+      ],
+      "video": "videos/press-sit-up.mp4",
+      "image": "images/press-sit-up.webp",
+      "legacyIds": [
+        "0071"
+      ],
+      "url": "https://movekit.com/exercises/press-sit-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "787",
+      "slug": "weighted-dip",
+      "name": "Weighted Dip",
+      "aliases": [
+        "Weighted Parallel-Bar Dip",
+        "Belt-Weighted Dip",
+        "Weighted Dips"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dip Bars",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.75,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A parallel-bar dip with a plate hanging from a dip belt, loading the chest, triceps and front shoulders.",
+      "instructions": [
+        "Fasten a dip belt around your waist with a weight plate hanging from the chain in front of your thighs, then take hold of the parallel bars.",
+        "Press up until your arms are straight, with your feet off the floor, your legs together and slightly behind you, and your torso leaning forward a little.",
+        "Brace your core, keep your head in line with your spine and hold the plate still.",
+        "Bend your elbows to lower your body under control, letting your chest tip forward and your hips drift back, until your shoulders are about level with your elbows.",
+        "Push down on the bars to straighten your elbows and rise back up, keeping your elbows close to your sides.",
+        "Finish with your arms straight and the plate hanging still before you start the next repetition."
+      ],
+      "video": "videos/weighted-dip.mp4",
+      "image": "images/weighted-dip.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/weighted-dip",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "402",
+      "slug": "weighted-pull-ups",
+      "name": "Weighted Pull Ups",
+      "aliases": [
+        "Weighted Pull-Up",
+        "Dip Belt Pull-Up",
+        "Loaded Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Pull-up Bar",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.73,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Pull-up loaded with extra weight on a dip belt, adding resistance once bodyweight reps are easy.",
+      "instructions": [
+        "Load a dip belt with the prescribed weight and fasten it around your waist.",
+        "Take an overhand grip on the bar slightly wider than your shoulders and hang with straight arms.",
+        "Brace your abs and squeeze your glutes so the load stops swinging.",
+        "Depress your shoulder blades, then drive your elbows down until your chin clears the bar.",
+        "Pause at the top with the lats fully shortened and the neck neutral.",
+        "Lower under control to near full arm extension and repeat."
+      ],
+      "video": "videos/weighted-pull-ups.mp4",
+      "image": "images/weighted-pull-ups.webp",
+      "legacyIds": [
+        "0841"
+      ],
+      "url": "https://movekit.com/exercises/weighted-pull-ups",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "408",
+      "slug": "wrist-roller",
+      "name": "Wrist Roller",
+      "aliases": [
+        "Forearm Roller",
+        "Rope and Plate Roller",
+        "Wrist Roller Curl"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Wrist Roller",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.67,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Hold a loaded roller near your upper chest with bent elbows and wind the rope up using only wrist rotation.",
+      "instructions": [
+        "Load a plate on the roller rope and let the rope hang fully unwound.",
+        "Stand with your feet about shoulder width and grip the roller with your palms facing down.",
+        "Hold the roller in front of your upper chest with both elbows bent.",
+        "Wind the rope up by rotating one wrist at a time, keeping the arms and body still.",
+        "Continue winding as the plate rises from shin height toward your upper abdomen.",
+        "Finish with the plate at upper-abdomen height, still hanging below the roller."
+      ],
+      "video": "videos/wrist-roller.mp4",
+      "image": "images/wrist-roller.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wrist-roller",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

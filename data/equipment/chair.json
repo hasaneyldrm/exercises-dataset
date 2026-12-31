@@ -1,0 +1,576 @@
+{
+  "equipment": "Chair",
+  "slug": "chair",
+  "count": 13,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "612",
+      "slug": "knee-flexion-extension-range-of-motion",
+      "name": "Knee Flexion / Extension Range of Motion",
+      "aliases": [
+        "Seated Knee Flexion and Extension ROM",
+        "Seated Active Knee Mobility"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.0,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated knee drill: straighten one knee until the leg reaches forward, then bend it back to the floor, working the quadriceps across the knee's range.",
+      "instructions": [
+        "Sit upright on a sturdy chair with your hips well back on the seat, knees bent to about 90 degrees and both feet flat on the floor about hip-width apart.",
+        "Hold the front edge of the seat with both hands beside your hips, arms straight, and keep your chest up with a slight lean back.",
+        "Keep the other foot flat on the floor and the thigh of the working leg resting on the seat, then start to straighten the working knee so the foot leaves the floor.",
+        "Continue until the knee is nearly straight and the leg reaches forward with the foot a little below knee height and the toes pulled up, then pause briefly.",
+        "Bend the knee slowly to bring the foot back down along the same path, controlling it all the way instead of letting it fall.",
+        "Set the foot flat on the floor next to the other foot in the starting position, complete your repetitions, then repeat on the other side."
+      ],
+      "video": "videos/knee-flexion-extension-range-of-motion.mp4",
+      "image": "images/knee-flexion-extension-range-of-motion.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/knee-flexion-extension-range-of-motion",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "497",
+      "slug": "loaded-wrist-extensor-eccentric",
+      "name": "Loaded Wrist-Extensor Eccentric",
+      "aliases": [
+        "Eccentric Wrist Extension",
+        "Dumbbell Eccentric Wrist Extension",
+        "Wrist Extensor Eccentric"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Chair"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A seated, palm-down wrist lower with a light dumbbell, using the free hand to reset so only the eccentric loads.",
+      "instructions": [
+        "Sit beside a low table and rest the working forearm on it, palm down, wrist past the edge.",
+        "Hold a light dumbbell in the working hand with the wrist starting in flexion.",
+        "Use the free hand to lift the working wrist into extension.",
+        "Let go with the free hand so only the working wrist holds the bell.",
+        "Lower the dumbbell slowly into wrist flexion, keeping the forearm glued to the table.",
+        "Reset with the free hand and repeat, then switch sides."
+      ],
+      "video": "videos/loaded-wrist-extensor-eccentric.mp4",
+      "image": "images/loaded-wrist-extensor-eccentric.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/loaded-wrist-extensor-eccentric",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "498",
+      "slug": "loaded-wrist-flexor-eccentric",
+      "name": "Loaded Wrist-Flexor Eccentric",
+      "aliases": [
+        "Eccentric Wrist Flexion",
+        "Dumbbell Eccentric Wrist Curl",
+        "Golfer's Elbow Eccentric Curl",
+        "Wrist Flexor Eccentric"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Chair"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A seated, palm-up wrist lower with a light dumbbell, using the free hand to reset so only the eccentric loads.",
+      "instructions": [
+        "Sit on a chair and rest the working forearm palm-up on the armrest, wrist just past the edge.",
+        "Hold a light dumbbell in the working hand.",
+        "Use the free hand to curl the working wrist into flexion.",
+        "Let go with the free hand so only the working wrist holds the bell.",
+        "Lower the dumbbell slowly into wrist extension, keeping the forearm glued to the support.",
+        "Reset with the free hand and repeat, then switch sides."
+      ],
+      "video": "videos/loaded-wrist-flexor-eccentric.mp4",
+      "image": "images/loaded-wrist-flexor-eccentric.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/loaded-wrist-flexor-eccentric",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "823",
+      "slug": "prayer-position-wrist-mobility",
+      "name": "Wrist Flexion / Extension Mobility (prayer position)",
+      "aliases": [
+        "Prayer Wrist Stretch",
+        "Reverse Prayer Wrist Mobility",
+        "Seated Prayer Wrist Flexion Extension"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility",
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.73,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A seated prayer-position drill: press the palms together and lower the hands to stretch the wrists and forearms.",
+      "instructions": [
+        "Sit tall on a chair with your feet flat on the floor, knees about hip width apart, and your arms relaxed.",
+        "Press your palms together in front of your chest with the fingertips pointing up just below your chin.",
+        "Keep the palms and fingers together as you let your elbows move out to the sides.",
+        "Lower your joined hands slowly toward your upper abdomen while your torso stays upright and your shoulders stay relaxed.",
+        "Stop where you feel a mild to moderate stretch along the underside of your forearms and hold there for a few seconds.",
+        "Raise your hands back up toward your chin along the same path and repeat."
+      ],
+      "video": "videos/prayer-position-wrist-mobility.mp4",
+      "image": "images/prayer-position-wrist-mobility.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/prayer-position-wrist-mobility",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "574",
+      "slug": "seated-ankle-circles",
+      "name": "Seated Ankle Circles",
+      "aliases": [
+        "Ankle Circles",
+        "Ankle Rotations",
+        "Seated Ankle Rotations"
+      ],
+      "primaryMuscles": [
+        "Calves",
+        "Tibialis"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.63,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A seated mobility drill that traces slow circles at one ankle while the shin stays still and the other foot stays planted.",
+      "instructions": [
+        "Sit tall on a chair with one foot flat on the floor and the hands resting on the seat edges beside the hips.",
+        "Lift the other foot just off the floor so the ankle can move without scraping.",
+        "Keep the shin and knee still so the circle comes from the ankle, not the hip.",
+        "Trace a slow, complete circle with the foot in one direction.",
+        "Reverse and trace the same size circle the other way.",
+        "Switch feet and repeat, staying seated and quiet through the trunk."
+      ],
+      "video": "videos/seated-ankle-circles.mp4",
+      "image": "images/seated-ankle-circles.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-ankle-circles",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "520",
+      "slug": "seated-chin-tuck-neck-retraction",
+      "name": "Seated Chin Tuck / Neck Retraction",
+      "aliases": [
+        "Chin Tuck",
+        "Chin Tucks",
+        "Neck Retraction",
+        "Cervical Retraction"
+      ],
+      "primaryMuscles": [
+        "Neck"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A small seated retraction that glides the head straight back over the shoulders to train the deep neck flexors.",
+      "instructions": [
+        "Sit tall on a chair with your feet flat, your shoulders relaxed, and your eyes level.",
+        "Look straight ahead and lengthen the back of your neck without lifting your chin.",
+        "Glide your chin straight back over your shoulders, as if your head slid on a horizontal rail.",
+        "Stop at a gentle contraction after a small travel, not at the end of range.",
+        "Hold the retracted position for several seconds while breathing normally.",
+        "Release slowly back to neutral and repeat for the prescribed repetitions."
+      ],
+      "video": "videos/seated-chin-tuck-neck-retraction.mp4",
+      "image": "images/seated-chin-tuck-neck-retraction.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-chin-tuck-neck-retraction",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "521",
+      "slug": "seated-lateral-neck-flexion-hold",
+      "name": "Seated Lateral Neck Flexion (Hold)",
+      "aliases": [
+        "Lateral Neck Flexion",
+        "Neck Side Bend Stretch",
+        "Ear-to-Shoulder Neck Stretch"
+      ],
+      "primaryMuscles": [
+        "Neck"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A seated side-bend hold that draws one ear toward the same-side shoulder to lengthen the lateral neck.",
+      "instructions": [
+        "Sit tall on a chair with both feet planted and the shoulders down.",
+        "Keep the face looking forward so the head does not rotate as it tilts.",
+        "Drop the opposite shoulder and slowly bring one ear toward the same-side shoulder.",
+        "Rest the same-side hand on the crown of the head and add only light pressure.",
+        "Hold the side-bent position while breathing, without shrugging the raised shoulder.",
+        "Return the head to center, then repeat on the other side."
+      ],
+      "video": "videos/seated-lateral-neck-flexion-hold.mp4",
+      "image": "images/seated-lateral-neck-flexion-hold.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-lateral-neck-flexion-hold",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "522",
+      "slug": "seated-pelvic-tilt-anterior-posterior",
+      "name": "Seated Pelvic Tilt (Anterior / Posterior)",
+      "aliases": [
+        "Pelvic Tilt",
+        "Seated Pelvic Rock",
+        "Anterior-Posterior Pelvic Tilt"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 12.71,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A seated rock of the pelvis between an arched and a tucked sit, teaching anterior and posterior pelvic control.",
+      "instructions": [
+        "Sit toward the back of a chair with both feet planted and the hands resting on the thighs.",
+        "Keep the upper body and shoulders quiet so the motion stays at the pelvis.",
+        "Roll the pelvis forward so you sit through the sitting bones and the low back gently arches.",
+        "Pause in that anterior tilt without turning it into a big backbend.",
+        "Roll the pelvis backward so the tail tucks and the low back flattens.",
+        "Move slowly between the two positions and repeat."
+      ],
+      "video": "videos/seated-pelvic-tilt-anterior-posterior.mp4",
+      "image": "images/seated-pelvic-tilt-anterior-posterior.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-pelvic-tilt-anterior-posterior",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "523",
+      "slug": "seated-shoulder-rolls-scapular-retraction",
+      "name": "Seated Scapular Retraction",
+      "aliases": [
+        "Scapular Retraction",
+        "Scapular Squeeze"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.04,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A seated scapular squeeze that draws the shoulder blades together without shrugging the shoulders toward the ears.",
+      "instructions": [
+        "Sit tall with the chest facing away from the camera, feet planted, and the elbows bent near the sides.",
+        "Let the shoulders start level and relaxed, not shrugged toward the ears.",
+        "Draw both shoulder blades back and slightly down toward the spine.",
+        "Hold the retracted position briefly without rocking the trunk.",
+        "Release along the same path to the opening pose.",
+        "Repeat the squeeze, keeping the neck long and the elbows at the same angle."
+      ],
+      "video": "videos/seated-shoulder-rolls-scapular-retraction.mp4",
+      "image": "images/seated-shoulder-rolls-scapular-retraction.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-shoulder-rolls-scapular-retraction",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "524",
+      "slug": "seated-thoracic-extension-chest-opener",
+      "name": "Seated Thoracic Extension (Chest Opener)",
+      "aliases": [
+        "Chair Thoracic Extension Stretch",
+        "Chair Chest Opener",
+        "Backrest Thoracic Extension"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A seated upper-back extension over a chair backrest, with the hands behind the head, to open the chest.",
+      "instructions": [
+        "Sit back on a sturdy chair so the upper back can rest against the top of the backrest.",
+        "Plant both feet and interlace the hands behind the head with the elbows open.",
+        "Keep the hips down on the seat so the chair, not the lower back, is the fulcrum.",
+        "Lean the chest open over the backrest, looking slightly up without cranking the neck.",
+        "Pause in the open position, then return to the upright sit.",
+        "Repeat the extension, staying slow and stopping if the motion dumps into the lumbar spine."
+      ],
+      "video": "videos/seated-thoracic-extension-chest-opener.mp4",
+      "image": "images/seated-thoracic-extension-chest-opener.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-thoracic-extension-chest-opener",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "829",
+      "slug": "seated-thoracic-rotation-test",
+      "name": "Seated Trunk Rotation (thoracic rotation range)",
+      "aliases": [
+        "Seated T-Spine Rotation Test",
+        "Chair Thoracic Rotation Mobility",
+        "Seated Upper-Back Rotation Test"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.75,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A seated mobility drill that turns the upper body to each side from a folding chair, using only bodyweight and the chair back.",
+      "instructions": [
+        "Sit tall on a stable chair with your hips on the seat, your knees apart and both feet flat on the floor.",
+        "Bring both forearms in front of your belly with the hands relaxed, and stack your ears, shoulders and hips.",
+        "Turn your upper body toward the chair back while your hips and knees stay still, and let your head follow last.",
+        "Reach back and hold the top corner of the backrest with one hand and the side edge below it with the other to guide the turn, keeping the movement a rotation and not a bend.",
+        "Unwind to the front, then turn the other way as far as you can control, with one hand resting behind you on top of the chair back and the other arm across your front.",
+        "Return to the starting position with your forearms in front of your belly, and repeat the turn to each side."
+      ],
+      "video": "videos/seated-thoracic-rotation-test.mp4",
+      "image": "images/seated-thoracic-rotation-test.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-thoracic-rotation-test",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "588",
+      "slug": "seated-wrist-extensor-stretch",
+      "name": "Seated Wrist Extensor Stretch",
+      "aliases": [
+        "Wrist Extensor Stretch",
+        "Forearm Extensor Stretch",
+        "Tennis Elbow Stretch"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A seated forearm stretch that flexes one wrist with the other hand to lengthen the top of the forearm.",
+      "instructions": [
+        "Sit tall on a chair with both feet planted and the shoulders relaxed.",
+        "Straighten one arm forward at about chest height with the palm facing down.",
+        "Flex that wrist so the fingers point toward the floor.",
+        "Place the other hand over the back of the working hand and fingers.",
+        "Gently draw the working hand farther into flexion until you feel a stretch along the top of the forearm.",
+        "Hold, then release and switch arms, keeping the working elbow straight."
+      ],
+      "video": "videos/seated-wrist-extensor-stretch.mp4",
+      "image": "images/seated-wrist-extensor-stretch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-wrist-extensor-stretch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "525",
+      "slug": "seated-wrist-flexor-stretch",
+      "name": "Seated Wrist Flexor Stretch",
+      "aliases": [
+        "Wrist Flexor Stretch",
+        "Assisted Seated Wrist Flexor Stretch",
+        "Finger-Assisted Wrist Flexor Stretch"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A seated forearm stretch that uses the opposite hand to gently draw the working fingers back and lengthen the underside of the forearm.",
+      "instructions": [
+        "Sit tall on a chair with both feet planted and the shoulders level.",
+        "Raise your forearms in front of you with your elbows bent and turn the working palm up.",
+        "Extend the working wrist so the fingers point toward the floor.",
+        "Take hold of the working fingers with the other hand and maintain that grip as you straighten the working arm forward.",
+        "Gently add extension until you feel a stretch along the underside of the forearm.",
+        "Hold, then release and switch arms, keeping the working elbow straight."
+      ],
+      "video": "videos/seated-wrist-flexor-stretch.mp4",
+      "image": "images/seated-wrist-flexor-stretch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-wrist-flexor-stretch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

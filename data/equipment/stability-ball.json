@@ -1,0 +1,280 @@
+{
+  "equipment": "Stability Ball",
+  "slug": "stability-ball",
+  "count": 6,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "1",
+      "slug": "abdominals-stretch-variation-four",
+      "name": "Abdominals Stretch Variation Four",
+      "aliases": [
+        "Stability Ball Ab Stretch",
+        "Stability Ball Abdominal Stretch",
+        "Ball Back Extension Stretch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Stability Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A stability-ball abdominal stretch that supports the spine through a controlled supine back extension.",
+      "instructions": [
+        "Sit just in front of a large stability ball with your feet planted about hip-width apart.",
+        "Lean back and position the ball beneath your lower-to-mid back while keeping your knees bent.",
+        "Let your upper back follow the curve of the ball as you extend the torso and open the front of the abdomen.",
+        "Keep both feet grounded and breathe slowly while the ball supports the extended position.",
+        "Use your core to bring the torso back toward neutral without rolling abruptly off the ball.",
+        "Reset the ball under your back before repeating each controlled extension."
+      ],
+      "video": "videos/abdominals-stretch-variation-four.mp4",
+      "image": "images/abdominals-stretch-variation-four.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/abdominals-stretch-variation-four",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "691",
+      "slug": "stability-ball-feet-elevated-push-up",
+      "name": "Push-Ups Feet On Exercise Ball",
+      "aliases": [
+        "Swiss Ball Feet-Elevated Push-Up",
+        "Stability Ball Decline Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Stability Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.8,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A push-up with both feet on a stability ball, so the trunk has to stay rigid while the chest drives the press.",
+      "instructions": [
+        "Set both hands on the floor under the shoulders, fingers spread.",
+        "Place the toes of both feet on top of a stability ball.",
+        "Brace the trunk so the body is one line from head to heels, hips neither piked nor sagging.",
+        "Unlock the elbows and lower until the upper arms are about parallel with the floor.",
+        "Press the floor away until the elbows are long, keeping the ball quiet under the feet.",
+        "Repeat without letting the low back sag or the ball roll out."
+      ],
+      "video": "videos/stability-ball-feet-elevated-push-up.mp4",
+      "image": "images/stability-ball-feet-elevated-push-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/stability-ball-feet-elevated-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "380",
+      "slug": "stability-ball-leg-curl",
+      "name": "Stability Ball Leg Curl",
+      "aliases": [
+        "Swiss Ball Leg Curl",
+        "Stability Ball Hamstring Curl",
+        "Physio Ball Leg Curl",
+        "Exercise Ball Leg Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Stability Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A supine bridge with the heels on a stability ball, curling the ball toward the hips while the pelvis stays lifted.",
+      "instructions": [
+        "Lie on your back with both heels resting on a stability ball.",
+        "Place your arms out to your sides, palms down, and brace your midsection.",
+        "Lift your hips off the floor into a low bridge.",
+        "Bend your knees and pull the ball toward your hips, letting your hips rise as the ball rolls in.",
+        "Pause with your knees bent and your shins angled down toward your heels on the ball.",
+        "Roll the ball back out under control. Let your hips lower while keeping them off the floor, then repeat."
+      ],
+      "video": "videos/stability-ball-leg-curl.mp4",
+      "image": "images/stability-ball-leg-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/stability-ball-leg-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "774",
+      "slug": "stability-ball-rollout",
+      "name": "Stability-Ball Rollout",
+      "aliases": [
+        "Swiss Ball Rollout",
+        "Exercise Ball Ab Rollout",
+        "Stability Ball Forearm Rollout"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Stability Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.6,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A kneeling core exercise where you roll a stability ball forward on your forearms and pull it back under control.",
+      "instructions": [
+        "Kneel on the floor behind a stability ball with your knees together and your feet behind you.",
+        "Place both hands side by side on top of the ball and straighten your arms so your torso leans toward it.",
+        "Tighten your abdominals, keep your back long and keep your head in line with your spine.",
+        "Press into the ball and roll it forward slowly, letting your elbows bend until your forearms rest on top of it.",
+        "Stop when your body forms one long slanted line from knees to head, before your hips drop.",
+        "Pull the ball back with your forearms, straightening your arms as you rise, until your hands are on top of the ball again."
+      ],
+      "video": "videos/stability-ball-rollout.mp4",
+      "image": "images/stability-ball-rollout.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/stability-ball-rollout",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "777",
+      "slug": "stir-the-pot",
+      "name": "Stir the Pot",
+      "aliases": [
+        "Stability Ball Stir the Pot",
+        "Swiss Ball Stir the Pot",
+        "Ball Plank Circles"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Glutes"
+      ],
+      "equipment": [
+        "Stability Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.33,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Stir the Pot is a forearm plank on a stability ball where you draw small circles with your forearms to challenge the core.",
+      "instructions": [
+        "Kneel behind a stability ball and rest both forearms on top of it, with your fists close together in front of you and your elbows under your shoulders.",
+        "Step your feet back, set them about hip-width apart, and rise onto your toes so your knees leave the floor.",
+        "Squeeze your glutes and legs and brace your abs until your body forms one straight line from head to heels, with your neck in line with your spine.",
+        "Press your forearms into the ball and push it in a slow, small circle in one direction, keeping your hips and legs still.",
+        "Finish your reps in that direction, then circle the other way at the same pace, keeping your torso from twisting.",
+        "Bring the ball back to the center, lower your knees to the floor, and rest before the next set."
+      ],
+      "video": "videos/stir-the-pot.mp4",
+      "image": "images/stir-the-pot.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/stir-the-pot",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "785",
+      "slug": "wall-squat-with-ball",
+      "name": "Wall Squat with Ball",
+      "aliases": [
+        "Swiss Ball Wall Squat",
+        "Stability Ball Wall Squat",
+        "Exercise Ball Wall Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Stability Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.0,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A squat performed with a stability ball between your back and a wall, building the quadriceps and glutes.",
+      "instructions": [
+        "Stand with your back to a wall and place a stability ball between your lower back and the wall.",
+        "Walk your feet forward about a foot, hip-width apart with toes pointing forward, and put your hands on your hips.",
+        "Lean back into the ball with your legs nearly straight and your weight over your heels, and brace your abs.",
+        "Bend your knees and hips to squat down, letting the ball roll down the wall with you until your thighs are parallel to the floor.",
+        "Pause briefly at the bottom with your back pressed into the ball, your feet flat and your knees over your second toes.",
+        "Press through your heels, squeeze your glutes and straighten your hips and knees to roll back up to the start under control."
+      ],
+      "video": "videos/wall-squat-with-ball.mp4",
+      "image": "images/wall-squat-with-ball.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wall-squat-with-ball",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

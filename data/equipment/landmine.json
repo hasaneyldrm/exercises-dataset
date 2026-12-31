@@ -1,0 +1,292 @@
+{
+  "equipment": "Landmine",
+  "slug": "landmine",
+  "count": 6,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "432",
+      "slug": "barbell-landmine-row",
+      "name": "Barbell Landmine Row",
+      "aliases": [
+        "Single-Arm Barbell Landmine Row",
+        "Single-Arm Landmine Row",
+        "Landmine Row One Arm"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Trapezius",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A single-arm row of a barbell anchored at one end, straddling the bar and pulling the shaft behind the plates toward the chest from a hinged stance.",
+      "instructions": [
+        "Wedge one end of a barbell into a landmine sleeve or a padded corner and load the free end.",
+        "Straddle the barbell facing away from the pivot and hinge at the hips with a soft knee bend.",
+        "Grip the shaft just behind the plates with one hand using a neutral grip and brace the opposite hand on the thigh.",
+        "Row the elbow back and up until it is at or just past the midline of the torso.",
+        "Lower the sleeve under control until the arm is long, without rounding the back.",
+        "Finish the set, then switch sides and match the same range."
+      ],
+      "video": "videos/barbell-landmine-row.mp4",
+      "image": "images/barbell-landmine-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-landmine-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "302",
+      "slug": "landmine-press",
+      "name": "Landmine Press",
+      "aliases": [
+        "Two-Hand Landmine Press",
+        "Two-Handed Landmine Press",
+        "Bilateral Landmine Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing two-handed press of a barbell anchored at one end, driving the bar up and away along a fixed arc.",
+      "instructions": [
+        "Wedge one end of a barbell into a landmine sleeve or a padded corner.",
+        "Stand facing the free end of the bar with your feet about hip-width apart. Start with the bar alone or add plates as needed.",
+        "Cup the free end with both hands and bring it to chest height.",
+        "Brace your core, squeeze your glutes and keep your torso upright.",
+        "Press the bar up and away along its arc until both arms are straight.",
+        "Hold briefly, then lower the bar back to your chest under control."
+      ],
+      "video": "videos/landmine-press.mp4",
+      "image": "images/landmine-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/landmine-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "177",
+      "slug": "landmine-t-bar-rows",
+      "name": "Landmine T Bar Rows",
+      "aliases": [
+        "Landmine T-Bar Row",
+        "T-Bar Row Landmine",
+        "Barbell Landmine T-Bar Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.2,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A bent-over landmine row that builds the lats and mid-back through a controlled two-handed pull.",
+      "instructions": [
+        "Anchor a barbell in a landmine attachment and load plates on the open end.",
+        "Straddle the bar near the loaded end and place both hands directly around the shaft behind the plates.",
+        "Hinge at the hips with a flat back and grip the bar with both hands, arms extended.",
+        "Brace your core and row the bar up toward your upper abdomen, leading with the elbows.",
+        "Squeeze your shoulder blades together at the top with your hands close to your upper abdomen.",
+        "Lower the bar slowly back to the start, fighting the descent through the full range."
+      ],
+      "video": "videos/landmine-t-bar-rows.mp4",
+      "image": "images/landmine-t-bar-rows.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/landmine-t-bar-rows",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "318",
+      "slug": "meadows-row",
+      "name": "Meadows Row",
+      "aliases": [
+        "Meadows Landmine Row",
+        "One-Arm Meadows Row",
+        "Meadows Barbell Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Biceps",
+        "Shoulders",
+        "Core",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A unilateral landmine row taken from a staggered stance side-on to the bar, pulling one side of the back.",
+      "instructions": [
+        "Wedge one end of a barbell into a landmine or a corner and load the other end.",
+        "Stand beside the loaded end so your body is side-on to the bar.",
+        "Stagger your stance with the leg nearest the bar set behind you.",
+        "Hinge forward and grip the bar end overhand with your shoulder above it.",
+        "Row the bar back toward your hip, letting the elbow flare and pass your torso.",
+        "Lower to a full stretch, finish the set, then switch sides."
+      ],
+      "video": "videos/meadows-row.mp4",
+      "image": "images/meadows-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/meadows-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "352",
+      "slug": "single-arm-landmine-press",
+      "name": "Single-Arm Landmine Press",
+      "aliases": [
+        "One-Arm Landmine Press",
+        "Single-Arm Landmine Shoulder Press",
+        "Unilateral Landmine Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Trapezius",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.93,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A one-arm press of a landmine-anchored barbell from beside the shoulder, following the bar's arc up and forward.",
+      "instructions": [
+        "Secure one end of the barbell in a floor-level landmine attachment and start with the free sleeve empty, as shown. Add plates to the free sleeve when more resistance is appropriate.",
+        "Stand facing the bar with your feet level and hip-width apart, keeping a neutral spine.",
+        "Hold the free end beside and slightly in front of the working shoulder and cup it with the working hand.",
+        "Let your free arm hang down with your hand beside your thigh.",
+        "Press the bar up and forward by extending the elbow and flexing the shoulder until the arm is straight.",
+        "Lower the bar back to your shoulder under control, finish the set, then switch sides."
+      ],
+      "video": "videos/single-arm-landmine-press.mp4",
+      "image": "images/single-arm-landmine-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-arm-landmine-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "781",
+      "slug": "t-bar-stiff-leg-deadlift",
+      "name": "T Bar Stiff Leg Deadlift",
+      "aliases": [
+        "Landmine Stiff-Leg Deadlift",
+        "T-Bar Stiff-Legged Deadlift",
+        "Landmine SLDL"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.8,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A stiff-leg hip hinge with a barbell anchored at one end, working the hamstrings and glutes.",
+      "instructions": [
+        "Stand facing the anchored end of the bar with your feet about hip-width apart and flat on the floor.",
+        "Grip the free end of the bar with both hands and stand tall with your arms straight and the bar in front of your thighs.",
+        "Brace your abs, set your shoulders down and back, and keep your knees soft and almost straight.",
+        "Push your hips back and hinge forward, keeping your arms straight and your back flat, until the bar end is about mid-shin height.",
+        "Keep your weight spread over the whole foot, then push the floor away and drive your hips forward to stand up with the bar close to your legs.",
+        "Finish standing tall with your hips extended and the bar back in front of your thighs, then hinge again for the next repetition."
+      ],
+      "video": "videos/t-bar-stiff-leg-deadlift.mp4",
+      "image": "images/t-bar-stiff-leg-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/t-bar-stiff-leg-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

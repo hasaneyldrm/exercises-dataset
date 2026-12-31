@@ -1,0 +1,367 @@
+{
+  "equipment": "Dip Bars",
+  "slug": "dip-bars",
+  "count": 8,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "244",
+      "slug": "captains-chair-knee-raise",
+      "name": "Captain's Chair Knee Raise",
+      "aliases": [
+        "Chair Knee Raise",
+        "Vertical Knee Raise",
+        "VKR"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A supported hanging knee raise from a captain's chair station, lifting both knees forward to work the abdominals.",
+      "instructions": [
+        "Step into a captain's chair station and place your forearms on the pads with your back against the rest.",
+        "Grip the handles, let your legs hang straight down and take the weight off your feet.",
+        "Brace your abdominals and press your lower back lightly into the pad.",
+        "Raise both knees forward together, keeping your back supported against the pad.",
+        "Pause briefly at the top with both knees near hip height and your abdominals braced.",
+        "Lower the legs slowly back to a straight hang and repeat without swinging."
+      ],
+      "video": "videos/captains-chair-knee-raise.mp4",
+      "image": "images/captains-chair-knee-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/captains-chair-knee-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "604",
+      "slug": "dip-bar-knee-raise",
+      "name": "Dip-Bar Knee Raise",
+      "aliases": [
+        "Parallel Bar Knee Raise",
+        "Parallel Dip Bar Knee Raise"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Build core and hip flexor control with dip-bar knee raises while straight-arm support engages your shoulders and triceps.",
+      "instructions": [
+        "Stand between the dip bars and grip one bar with each hand.",
+        "Lift into a support with straight arms, an upright torso, and your legs extended together.",
+        "Set your shoulders down and brace your abdomen before moving your legs.",
+        "Draw both knees toward your chest by bending your hips and knees, keeping your feet together and avoiding swing.",
+        "Pause briefly at the top with your torso upright and your arms still straight.",
+        "Lower under control by straightening your hips and knees until your legs return to the extended starting position."
+      ],
+      "video": "videos/dip-bar-knee-raise.mp4",
+      "image": "images/dip-bar-knee-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dip-bar-knee-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "685",
+      "slug": "l-sit-hold-parallel-bars",
+      "name": "L-Sit Hold (parallel bars)",
+      "aliases": [
+        "Parallel Bars L-Sit",
+        "Dip Bar L-Sit Hold"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.4,
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "Build core and straight-arm support strength with a parallel-bar L-sit hold, keeping both legs straight, together, and horizontal.",
+      "instructions": [
+        "Support your body between the parallel bars on straight arms, gripping one bar with each hand and placing your hands about shoulder-width apart, with both feet off the floor and both legs extended forward.",
+        "Maintain the straight-arm support by pressing down through both hands, keeping your shoulders away from your ears.",
+        "Brace your trunk, keep your torso upright, and look forward with your head slightly raised.",
+        "Maintain both legs extended forward at about hip height, keeping your knees straight and your feet together.",
+        "Hold the position with your hips between your hands, your elbows extended, and your legs level with the floor.",
+        "Maintain the hold with both legs elevated and both hands gripping the bars."
+      ],
+      "video": "videos/l-sit-hold-parallel-bars.mp4",
+      "image": "images/l-sit-hold-parallel-bars.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/l-sit-hold-parallel-bars",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "755",
+      "slug": "negative-dip",
+      "name": "Negative Dip",
+      "aliases": [
+        "Eccentric Parallel-Bar Dip",
+        "Eccentric Dip",
+        "Slow-Lowering Dip"
+      ],
+      "primaryMuscles": [
+        "Triceps",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.67,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A slow lowering between parallel bars that builds eccentric pressing strength in the triceps, chest and shoulders.",
+      "instructions": [
+        "Stand between the parallel bars and hold one bar in each hand.",
+        "Jump or press up until your arms are straight and your shoulders sit over your hands.",
+        "Bend your knees, keep your feet side by side behind you, lean your torso slightly forward and brace your core.",
+        "Pull your shoulders down away from your ears before you start to lower.",
+        "Bend your elbows and lower over 3 to 5 seconds without swinging, keeping your elbows close to your ribs, until your feet reach the floor.",
+        "Place your feet down, then hop or step back up to the straight-arm support and reset your posture before the next rep."
+      ],
+      "video": "videos/negative-dip.mp4",
+      "image": "images/negative-dip.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/negative-dip",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "619",
+      "slug": "parallel-bar-support-hold",
+      "name": "Parallel Support Hold (chairs or parallel bars)",
+      "aliases": [
+        "Dip Bar Support Hold",
+        "Straight-Arm Parallel Bar Hold"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 3.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "Hold your bodyweight above parallel bars on straight, locked arms, with shoulders pressed down and knees bent and feet off the floor.",
+      "instructions": [
+        "Stand between the parallel bars and grip one bar in each hand, hands about shoulder width apart with wrists neutral.",
+        "Press or jump up until your arms are straight and your elbows are locked, with your body held above the bars.",
+        "Bend your knees and keep your legs together, with the thighs angled slightly forward and the lower legs trailing behind you so your feet stay off the floor.",
+        "Press your shoulders down and away from your ears, lift your head to a neutral position and keep your chest tall and your torso upright.",
+        "Brace your core and glutes, squeeze your triceps and hold the position for time without swinging, breathing steadily.",
+        "To finish, lower your feet to the floor under control, release the bars and shake out your wrists and shoulders."
+      ],
+      "video": "videos/parallel-bar-support-hold.mp4",
+      "image": "images/parallel-bar-support-hold.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/parallel-bar-support-hold",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "195",
+      "slug": "parralel-bar-dips",
+      "name": "Parallel Bar Dips",
+      "aliases": [
+        "Parallel Dips",
+        "Bar Dips",
+        "Parallel Bar Dip"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bodyweight dip on parallel bars that builds the chest and triceps: one of the most demanding pure-bodyweight upper-body lifts.",
+      "instructions": [
+        "Grip the parallel bars with palms facing each other and press up to a strong, locked-out start position.",
+        "Brace your core, squeeze the glutes, and keep your legs extended with your feet alongside each other.",
+        "Lean your torso slightly forward to bias the chest, or stay upright to bias the triceps.",
+        "Lower yourself slowly over 2 to 3 seconds until your shoulders are approximately level with your elbows.",
+        "Pause briefly at the bottom with the chest open and the body still controlled.",
+        "Press back up to full lockout by driving through the chest and triceps in one smooth motion."
+      ],
+      "video": "videos/parralel-bar-dips.mp4",
+      "image": "images/parralel-bar-dips.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/parralel-bar-dips",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "787",
+      "slug": "weighted-dip",
+      "name": "Weighted Dip",
+      "aliases": [
+        "Weighted Parallel-Bar Dip",
+        "Belt-Weighted Dip",
+        "Weighted Dips"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dip Bars",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.75,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A parallel-bar dip with a plate hanging from a dip belt, loading the chest, triceps and front shoulders.",
+      "instructions": [
+        "Fasten a dip belt around your waist with a weight plate hanging from the chain in front of your thighs, then take hold of the parallel bars.",
+        "Press up until your arms are straight, with your feet off the floor, your legs together and slightly behind you, and your torso leaning forward a little.",
+        "Brace your core, keep your head in line with your spine and hold the plate still.",
+        "Bend your elbows to lower your body under control, letting your chest tip forward and your hips drift back, until your shoulders are about level with your elbows.",
+        "Push down on the bars to straighten your elbows and rise back up, keeping your elbows close to your sides.",
+        "Finish with your arms straight and the plate hanging still before you start the next repetition."
+      ],
+      "video": "videos/weighted-dip.mp4",
+      "image": "images/weighted-dip.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/weighted-dip",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "561",
+      "slug": "weighted-parallel-bar-straight-leg-raise",
+      "name": "Weighted Parallel-Bar Straight-Leg Raise",
+      "aliases": [
+        "Parallel Bar Straight-Leg Raise",
+        "Weighted Dip-Station Leg Raise",
+        "Straight-Leg Raise on Parallel Bars",
+        "Weighted Parallel Bar Leg Lift"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Dip Bars"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A straight-leg raise from a straight-arm hold on parallel bars, with a dumbbell clamped between the feet as extra load.",
+      "instructions": [
+        "Lock the elbows on a pair of parallel bars and lift the feet off the floor.",
+        "Clamp a dumbbell vertically between the arches of your feet, with one head above your insteps and the other below your soles.",
+        "Brace the trunk and keep the shoulders packed down, not shrugged.",
+        "Keep the knees straight and raise both legs together until the feet approach head height.",
+        "Pause without swinging or letting the pelvis tuck behind the bars.",
+        "Lower the legs under control until they hang, then reset the brace."
+      ],
+      "video": "videos/weighted-parallel-bar-straight-leg-raise.mp4",
+      "image": "images/weighted-parallel-bar-straight-leg-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/weighted-parallel-bar-straight-leg-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

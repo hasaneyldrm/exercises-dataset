@@ -1,0 +1,144 @@
+{
+  "equipment": "Dowel",
+  "slug": "dowel",
+  "count": 3,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "718",
+      "slug": "bent-over-broomstick-twist",
+      "name": "Bent Over Broomstick Twist",
+      "aliases": [
+        "Bent-Over Stick Twist",
+        "Bent-Over Dowel Twist",
+        "Hinged Broomstick Rotation"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Dowel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.5,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A hip-hinged trunk rotation with a stick across the shoulders that trains the obliques to turn while the torso stays folded forward.",
+      "instructions": [
+        "Stand with your feet about shoulder-width apart and your knees slightly bent, and rest a broomstick across the back of your shoulders.",
+        "Hold the stick with a hand on each side of your body and hinge forward at the hips so your torso tips well ahead of vertical with your back long.",
+        "Brace your abs, then rotate your ribcage to one side so the stick tilts, one end rising and the other dropping toward the floor.",
+        "Keep your hips facing the same way and your hinge angle unchanged while you turn, then pause briefly at the end of the rotation.",
+        "Turn back through the center until the stick is level across your shoulders again, then rotate to the other side in the same way.",
+        "Alternate sides under control, and after your last repetition come back to center and stand up out of the hinge."
+      ],
+      "video": "videos/bent-over-broomstick-twist.mp4",
+      "image": "images/bent-over-broomstick-twist.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bent-over-broomstick-twist",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "443",
+      "slug": "broomstick-pass-throughs",
+      "name": "Broomstick Pass-Throughs",
+      "aliases": [
+        "PVC Pass-Throughs",
+        "Dowel Shoulder Pass-Throughs",
+        "Dowel Pass-Throughs"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Chest"
+      ],
+      "equipment": [
+        "Dowel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A shoulder mobility drill that rotates a wide-grip dowel from in front of the thighs, over the head, and behind the hips.",
+      "instructions": [
+        "Stand tall with the feet about shoulder-width apart and hold a straight dowel in front of the thighs.",
+        "Take a wide overhand grip, wider than the shoulders, with both elbows straight.",
+        "Brace the trunk so the ribs stay stacked over the pelvis.",
+        "Raise the stick in a wide arc over the head, keeping the arms long.",
+        "Continue the arc until the stick travels behind the hips as far as the shoulders allow.",
+        "Reverse the arc back to the front of the thighs, allowing a controlled bend at the elbows as the dowel passes behind the head."
+      ],
+      "video": "videos/broomstick-pass-throughs.mp4",
+      "image": "images/broomstick-pass-throughs.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/broomstick-pass-throughs",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "775",
+      "slug": "standing-broomstick-twist",
+      "name": "Standing Broomstick Twist",
+      "aliases": [
+        "Standing Stick Twist",
+        "Standing Dowel Torso Twist",
+        "Broomstick Oblique Twist"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Dowel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.08,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A standing trunk rotation with a broomstick across the upper back that trains the obliques and abs without added load.",
+      "instructions": [
+        "Stand tall with your feet about shoulder-width apart, knees soft and weight even on both feet.",
+        "Rest a broomstick or dowel across your upper back, below the neck, and hold each end with an overhand grip, hands wide and elbows out to the sides.",
+        "Lift your chest, brace your abs lightly and keep the stick level with the floor.",
+        "Rotate your torso to one side, turning from the waist and letting your head follow, while your hips face forward and your feet stay planted.",
+        "Pause briefly at the end of your range, then turn back through the center in a slow, controlled arc.",
+        "Rotate to the other side the same way, return to the center facing forward and repeat for your reps."
+      ],
+      "video": "videos/standing-broomstick-twist.mp4",
+      "image": "images/standing-broomstick-twist.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/standing-broomstick-twist",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

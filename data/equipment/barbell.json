@@ -1,0 +1,4540 @@
+{
+  "equipment": "Barbell",
+  "slug": "barbell",
+  "count": 97,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "17",
+      "slug": "barbell-banded-back-squat",
+      "name": "Barbell Banded Back Squat",
+      "aliases": [
+        "Barbell Back Squat with Bands",
+        "Banded Barbell Back Squat",
+        "Band-Resisted Back Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Barbell",
+        "Band",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A back squat with bands attached to the bar: adds resistance at the top of the rep where you're strongest.",
+      "instructions": [
+        "Loop bands around the bar near the sleeves and anchor them to the bottom of the squat rack.",
+        "Step under the bar, position it on your upper traps, and unrack with feet shoulder-width apart.",
+        "Brace your core hard and squat down with control until your hip crease is below knee level.",
+        "Drive explosively up through your heels, accelerating against the band tension as you stand.",
+        "Lock out at the top with hips fully extended, then reset your breath and brace before the next rep.",
+        "Complete 3 to 6 reps per set, prioritizing speed and bar control over pure load on the bar."
+      ],
+      "video": "videos/barbell-banded-back-squat.mp4",
+      "image": "images/barbell-banded-back-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-banded-back-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "18",
+      "slug": "barbell-behind-the-back-30-degree-shrug",
+      "name": "Barbell Behind The Back 30 Degree Shrug",
+      "aliases": [
+        "Behind-the-Back Barbell Shrug",
+        "30-Degree Behind-the-Back Shrug",
+        "Barbell Behind-Back Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.27,
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A barbell shrug performed with the bar behind the body while standing upright, emphasizing the upper trapezius.",
+      "instructions": [
+        "Stand upright with your feet flat on the floor, holding a loaded barbell just behind your hips.",
+        "Grab the bar with an overhand grip slightly wider than shoulder width, palms facing back.",
+        "Hold the bar behind your hips with your arms straight, and keep your torso upright throughout the shrug.",
+        "Shrug both shoulders up toward your ears to lift the bar behind your hips.",
+        "Lower the shoulders back down with control over a 2-second eccentric, keeping the bar path stable.",
+        "Repeat for 8 to 12 reps, focusing on lifting both shoulders toward the ears."
+      ],
+      "video": "videos/barbell-behind-the-back-30-degree-shrug.mp4",
+      "image": "images/barbell-behind-the-back-30-degree-shrug.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-behind-the-back-30-degree-shrug",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "19",
+      "slug": "barbell-bench-press",
+      "name": "Barbell Bench Press",
+      "aliases": [
+        "Bench Press",
+        "BB Bench Press",
+        "Flat Barbell Bench Press",
+        "Flat Barbell Chest Press",
+        "Flat Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "The classic horizontal press for chest, triceps, and front-delt strength: the cornerstone of every push day.",
+      "instructions": [
+        "Lie on the bench with your eyes directly under the bar and your feet planted flat on the floor.",
+        "Pull your shoulder blades back and down into the bench to create a stable pressing platform.",
+        "Grip the bar slightly wider than shoulder width with wrists stacked over elbows, then unrack and hold the bar above your chest.",
+        "Lower the bar slowly to your lower chest with elbows tracked at about 60 to 75 degrees from your torso.",
+        "Pause briefly with the bar touching the chest, keeping full-body tension and a tight upper back.",
+        "Drive the bar back up explosively by pressing through the chest and triceps, stopping just short of locking your elbows."
+      ],
+      "video": "videos/barbell-bench-press.mp4",
+      "image": "images/barbell-bench-press.webp",
+      "legacyIds": [
+        "0025"
+      ],
+      "url": "https://movekit.com/exercises/barbell-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "20",
+      "slug": "barbell-bent-over-row",
+      "name": "Barbell Bent Over Row",
+      "aliases": [
+        "Bent-Over Barbell Row",
+        "Standing Bent-Over Barbell Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.33,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A heavy horizontal pull from a hinged position: builds the lats, mid-back, and biceps in one of the most efficient movements in the gym.",
+      "instructions": [
+        "Stand with feet about shoulder-width apart and grip the barbell just outside your knees with an underhand grip, palms facing away from you at the hang.",
+        "Hinge at your hips with a flat back until your torso is at about a 45-degree angle to the floor.",
+        "Brace your core hard and let the bar hang directly below your shoulders at full arm extension.",
+        "Pull the bar up to your lower abdomen, keeping your elbows tucked at about 45 degrees from your torso.",
+        "Squeeze your shoulder blades together at the top, fully contracting the lats and mid-back.",
+        "Lower the bar back down with control over 2 to 3 seconds, keeping the back position locked the whole time."
+      ],
+      "video": "videos/barbell-bent-over-row.mp4",
+      "image": "images/barbell-bent-over-row.webp",
+      "legacyIds": [
+        "0027"
+      ],
+      "url": "https://movekit.com/exercises/barbell-bent-over-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "219",
+      "slug": "barbell-bent-over-row-overhand",
+      "name": "Barbell Bent Over Row - Overhand",
+      "aliases": [
+        "Barbell Bent Over Row (Overhand Grip)",
+        "Pronated Grip Barbell Row",
+        "Overhand-Grip Bent-Over Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.27,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A hip-hinged barbell row pulled with palms down to the belly button, loading the lats and mid back together.",
+      "instructions": [
+        "Stand with the barbell over your midfoot and grip it with both palms facing down.",
+        "Set your feet hip width apart and put a slight bend in your knees.",
+        "Push your hips back and fold forward until your torso is roughly 35 to 45 degrees above horizontal.",
+        "Brace your abdominals and let the bar hang with your arms straight.",
+        "Pull the bar to your belly button, driving your elbows past your ribs.",
+        "Lower the bar under control back to arms length and repeat."
+      ],
+      "video": "videos/barbell-bent-over-row-overhand.mp4",
+      "image": "images/barbell-bent-over-row-overhand.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-bent-over-row-overhand",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "584",
+      "slug": "barbell-box-squats",
+      "name": "Box Squats",
+      "aliases": [
+        "Barbell Box Squat",
+        "Box Squat",
+        "Back Squat to Box",
+        "BB Box Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Lower Back",
+        "Calves"
+      ],
+      "equipment": [
+        "Barbell",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A back squat to a box behind the heels, sitting back until the hips touch, then standing without bouncing off the box.",
+      "instructions": [
+        "Set a sturdy box behind you at about parallel and unrack a barbell across the upper back.",
+        "Step back so the box sits just behind your heels and set the feet a little wider than the shoulders.",
+        "Brace the trunk, then sit the hips back and down until they rest on the box.",
+        "Pause briefly without bouncing or rounding the low back.",
+        "Drive the feet into the floor and stand until the hips and knees are straight.",
+        "Reset the stance and repeat, keeping the bar path over the midfoot."
+      ],
+      "video": "videos/barbell-box-squats.mp4",
+      "image": "images/barbell-box-squats.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-box-squats",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "591",
+      "slug": "barbell-bulgarian-split-squat",
+      "name": "Barbell Bulgarian Split Squat",
+      "aliases": [
+        "BB Bulgarian Split Squat",
+        "Barbell Rear-Foot-Elevated Split Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Adductors"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A rear-foot-elevated split squat with a barbell on the upper back that trains the quads and glutes one leg at a time.",
+      "instructions": [
+        "Set a flat bench behind you and rest a barbell across your upper back, gripping the bar wide with both hands and keeping your elbows pointing down.",
+        "Step forward so your front foot sits well ahead of the bench, then rest the top of your rear foot on the bench with the front foot flat and pointing forward.",
+        "Stand tall with your chest lifted and your core braced, keeping most of your weight on the front leg and using the rear leg only as a support.",
+        "Bend the front knee and hip to lower straight down, keeping your torso nearly upright with only a slight forward lean, and let the rear knee drop toward the floor.",
+        "Lower until the front thigh is about parallel to the floor, with the rear knee just above the floor and the front knee tracking over the front foot.",
+        "Drive through the whole front foot to stand back up to the starting position, keeping the rear foot on the bench, then finish all reps on the working side before switching to the other side."
+      ],
+      "video": "videos/barbell-bulgarian-split-squat.mp4",
+      "image": "images/barbell-bulgarian-split-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-bulgarian-split-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "429",
+      "slug": "barbell-clean-and-jerk",
+      "name": "Barbell Clean And Jerk",
+      "aliases": [
+        "Clean and Jerk",
+        "Clean & Jerk",
+        "C&J",
+        "Olympic Clean and Jerk"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Trapezius",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "An Olympic lift that cleans the bar from the floor to the shoulders, then jerks it overhead to a locked finish.",
+      "instructions": [
+        "Set a loaded barbell over the midfoot, grip it just outside the legs, and brace with a flat back.",
+        "Pull the bar from the floor past the knees, then extend the hips, knees, and ankles to accelerate it.",
+        "Pull under the bar and catch it on the front of the shoulders, then stand to a full front rack.",
+        "Dip a quarter squat with a vertical torso, then drive the legs and send the bar overhead.",
+        "Split your feet front to back as you drop under the bar, then lock your elbows overhead with your head through.",
+        "Recover the feet to a parallel stance and hold the overhead lockout before lowering the bar."
+      ],
+      "video": "videos/barbell-clean-and-jerk.mp4",
+      "image": "images/barbell-clean-and-jerk.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-clean-and-jerk",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "21",
+      "slug": "barbell-clean-and-press",
+      "name": "Barbell Clean And Press",
+      "aliases": [
+        "Barbell Clean & Press",
+        "Clean and Press",
+        "Clean & Press"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Back",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 12.93,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A full-body lift that pulls the bar from the floor to overhead in two phases: power, posture, and pressing strength in one rep.",
+      "instructions": [
+        "Stand with feet hip-width apart, bar over mid-foot, and grip just outside the knees with a flat back.",
+        "Drive through the floor and pull the bar up the body, keeping it close as the hips and knees extend.",
+        "Quickly bring your elbows forward and around the bar to catch it on the front of your shoulders. Adjust your grip for the press.",
+        "Stand fully tall with the bar racked, brace the core, and reset your breath before the press.",
+        "Press the bar straight overhead by pushing through the shoulders and triceps until the arms lock out.",
+        "Lower the bar back to the shoulders, then to the floor with control to reset for the next rep."
+      ],
+      "video": "videos/barbell-clean-and-press.mp4",
+      "image": "images/barbell-clean-and-press.webp",
+      "legacyIds": [
+        "0028"
+      ],
+      "url": "https://movekit.com/exercises/barbell-clean-and-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "22",
+      "slug": "barbell-close-grip-bench-press",
+      "name": "Barbell Close Grip Bench Press",
+      "aliases": [
+        "Close-Grip Bench Press",
+        "CGBP",
+        "Narrow-Grip Barbell Bench Press",
+        "Close Grip Barbell Press"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A narrow-grip horizontal press that loads the triceps hard while still working the chest: the heaviest triceps lift in the gym.",
+      "instructions": [
+        "Lie on the bench with eyes under the bar and feet planted flat on the floor for a stable base.",
+        "Grip the bar with hands about shoulder-width apart, slightly inside your normal bench grip.",
+        "Pull your shoulder blades back and down, then unrack the bar to full arm extension over the chest.",
+        "Lower the bar slowly to the lower chest with elbows tucked close to your sides at around 30 to 45 degrees.",
+        "Pause briefly at the chest, keeping the wrists stacked over the elbows and full-body tension intact.",
+        "Press the bar back up by driving through the triceps until the arms are fully locked out."
+      ],
+      "video": "videos/barbell-close-grip-bench-press.mp4",
+      "image": "images/barbell-close-grip-bench-press.webp",
+      "legacyIds": [
+        "0030",
+        "0055"
+      ],
+      "url": "https://movekit.com/exercises/barbell-close-grip-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "23",
+      "slug": "barbell-curl",
+      "name": "Barbell Curl",
+      "aliases": [
+        "BB Curl",
+        "Standing Barbell Curl",
+        "Barbell Bicep Curl",
+        "Straight Bar Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "The original biceps builder: a standing two-handed curl that loads both arms heavy and trains pure elbow flexion strength.",
+      "instructions": [
+        "Stand tall with feet shoulder-width apart, gripping the bar underhand at shoulder width with arms fully extended.",
+        "Pin your elbows to your sides and brace your core to stop your torso from swinging back.",
+        "Curl the bar upward by bending only at the elbows, keeping the upper arms locked in place.",
+        "Squeeze the biceps hard at the top with the bar near the front of the shoulders.",
+        "Lower the bar slowly over 2 to 3 seconds, fighting the bar all the way back to full extension.",
+        "Pause at the bottom in a fully straight-arm position, then repeat for clean controlled reps."
+      ],
+      "video": "videos/barbell-curl.mp4",
+      "image": "images/barbell-curl.webp",
+      "legacyIds": [
+        "0031"
+      ],
+      "url": "https://movekit.com/exercises/barbell-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "24",
+      "slug": "barbell-deadlift",
+      "name": "Barbell Deadlift",
+      "aliases": [
+        "Deadlift",
+        "Conventional Deadlift",
+        "BB Deadlift",
+        "Conventional Barbell Deadlift"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Trapezius",
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.53,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "The conventional pull from the floor: the gold-standard hinge that loads the back, glutes, and hamstrings heavier than any other lift.",
+      "instructions": [
+        "Stand with feet hip-width apart, the bar over mid-foot, and shins about an inch from the bar.",
+        "Hinge down and grip the bar just outside the knees with a flat back and chest tall.",
+        "Pull the slack out of the bar, brace your core, and take a big breath into your stomach.",
+        "Push the floor away with your legs while keeping the bar dragging close to your shins.",
+        "Stand fully tall by squeezing the glutes and locking out the hips and knees together.",
+        "Lower the bar by hinging at the hips first, then bending the knees once it passes them."
+      ],
+      "video": "videos/barbell-deadlift.mp4",
+      "image": "images/barbell-deadlift.webp",
+      "legacyIds": [
+        "0032"
+      ],
+      "url": "https://movekit.com/exercises/barbell-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "25",
+      "slug": "barbell-drag-curl",
+      "name": "Barbell Drag Curl",
+      "aliases": [
+        "Drag Curl",
+        "Barbell Bicep Drag Curl",
+        "BB Drag Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.77,
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A barbell curl variation that drags the bar up the torso, pulling the elbows back to bias the long head of the biceps.",
+      "instructions": [
+        "Stand tall holding a barbell with an underhand grip at shoulder width and arms fully extended.",
+        "Brace your core and pin your shoulders down and back to lock the upper body in place.",
+        "Pull the bar straight up the front of your torso by driving your elbows back behind you.",
+        "Stop the bar at the lower chest with elbows tucked back, feeling a strong biceps contraction.",
+        "Lower the bar slowly down the front of the body, keeping it in contact with the torso.",
+        "Finish with arms fully extended and elbows reset under the shoulders before the next rep."
+      ],
+      "video": "videos/barbell-drag-curl.mp4",
+      "image": "images/barbell-drag-curl.webp",
+      "legacyIds": [
+        "0038"
+      ],
+      "url": "https://movekit.com/exercises/barbell-drag-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "220",
+      "slug": "barbell-floor-press",
+      "name": "Barbell Floor Press",
+      "aliases": [
+        "BB Floor Press",
+        "Barbell Floor Bench Press",
+        "Floor Barbell Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 2.83,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A supine barbell press from the floor that stops the elbows at ground level, cutting range and loading the lockout.",
+      "instructions": [
+        "Load a barbell and lie back on the floor with the bar over your chest, or have a partner pass it to you.",
+        "Bend your knees and plant your feet, keeping head, shoulders and hips in contact with the floor.",
+        "Grip the bar slightly wider than shoulder width and pull your shoulder blades down and together.",
+        "Lower the bar under control until the back of your upper arms just touches the floor.",
+        "Pause for a beat without relaxing, then press the bar back up over your chest.",
+        "Extend your elbows fully at the top and repeat for the prescribed reps."
+      ],
+      "video": "videos/barbell-floor-press.mp4",
+      "image": "images/barbell-floor-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-floor-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "592",
+      "slug": "barbell-forward-lunges",
+      "name": "Barbell Lunges",
+      "aliases": [
+        "Barbell Alternating Forward Lunges",
+        "BB Forward Lunges"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.0,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A forward lunge with a barbell on the traps, stepping out, dropping both knees, then pushing back to a tall stance.",
+      "instructions": [
+        "Unrack a barbell across the upper traps and step into a clear space.",
+        "Stand tall with the feet together and brace the trunk.",
+        "Step one foot straight forward and bend both knees as you drop.",
+        "Lower until the rear knee is just above the floor and the front thigh is near parallel.",
+        "Push through the front heel to return to the standing start.",
+        "Reset your stance and repeat on the other leg."
+      ],
+      "video": "videos/barbell-forward-lunges.mp4",
+      "image": "images/barbell-forward-lunges.webp",
+      "legacyIds": [
+        "0054"
+      ],
+      "url": "https://movekit.com/exercises/barbell-forward-lunges",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "816",
+      "slug": "barbell-front-rack-position-hold",
+      "name": "Front Rack Position (bar in front of the shoulders)",
+      "aliases": [
+        "Barbell Front Rack Hold",
+        "Front Rack Mobility Hold",
+        "Clean Rack Position Hold"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.8,
+      "met": 6.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A static barbell hold with the bar resting across the front of the shoulders, elbows forward and torso upright.",
+      "instructions": [
+        "Set a loaded barbell in a rack at about collarbone height or slightly below, then stand facing it with your feet flat on the floor.",
+        "Wrap both hands over the bar just outside your shoulders, using a loose grip.",
+        "Drive your elbows forward so the bar settles across the front of your shoulders, then stand up to lift it out of the rack and take a small step back.",
+        "Stand tall with your chest lifted and your torso upright, with your forearms pointing up and your elbows pointing forward.",
+        "Brace your trunk, pull your lats tight and hold the bar still on your shoulders while you breathe steadily.",
+        "End the hold with the bar still on your shoulders, then step forward and set the bar back in the rack under control."
+      ],
+      "video": "videos/barbell-front-rack-position-hold.mp4",
+      "image": "images/barbell-front-rack-position-hold.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-front-rack-position-hold",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "26",
+      "slug": "barbell-front-rack-step-up-knee-drive",
+      "name": "Barbell Front Rack Step Up Knee Drive",
+      "aliases": [
+        "Front-Rack Step-Up with Knee Drive",
+        "Front Rack Barbell Step-Up",
+        "Barbell Front-Rack Step-Up with Knee Drive"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A loaded single-leg step-up with a driving knee at the top: quad strength, glute power, and balance under a front-racked bar.",
+      "instructions": [
+        "Set a box at about knee height and rack the barbell across the front of your shoulders with high elbows.",
+        "Stand close to the box, brace your core, and place one foot fully flat on top of it.",
+        "Drive through the full foot on the box to stand tall, keeping the chest up and bar steady.",
+        "At the top, drive the trailing knee up and forward to hip height in a sprint-style action.",
+        "Lower that leg back to the floor under control with no thud, keeping the working foot planted on the box.",
+        "Reset to the starting position and repeat for the prescribed reps before switching legs."
+      ],
+      "video": "videos/barbell-front-rack-step-up-knee-drive.mp4",
+      "image": "images/barbell-front-rack-step-up-knee-drive.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-front-rack-step-up-knee-drive",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "593",
+      "slug": "barbell-front-raise",
+      "name": "Barbell Front Raise",
+      "aliases": [
+        "BB Front Raise",
+        "Standing Barbell Front Delt Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing barbell raise that lifts the bar from the thighs up to eye level to train the front of the shoulders.",
+      "instructions": [
+        "Stand tall with your feet about hip-width apart and hold the barbell with an overhand grip, hands about shoulder width apart.",
+        "Let your arms hang straight so the bar rests in front of your thighs, and brace your core with your torso upright.",
+        "Lift the bar forward and up in front of your body while your feet stay planted and your torso stays still.",
+        "As the bar passes your chest, let your elbows bend so your upper arms point forward and your forearms angle upward.",
+        "Stop when the bar is about eye level in front of your face, with your forearms close to vertical.",
+        "Lower the bar with control along the same path until your arms are straight and the bar is back in front of your thighs."
+      ],
+      "video": "videos/barbell-front-raise.mp4",
+      "image": "images/barbell-front-raise.webp",
+      "legacyIds": [
+        "0041"
+      ],
+      "url": "https://movekit.com/exercises/barbell-front-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "430",
+      "slug": "barbell-glute-bridge",
+      "name": "Barbell Glute Bridge",
+      "aliases": [
+        "Barbell Hip Bridge",
+        "BB Glute Bridge",
+        "Barbell Floor Glute Bridge"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.04,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A floor hip extension with a barbell across the hips, driving to a straight line from knees to shoulders.",
+      "instructions": [
+        "Sit on the floor and roll a padded barbell into the crease of your hips.",
+        "Lie back with the knees bent, feet flat, and both hands holding the bar on your lap.",
+        "Brace the trunk and tuck the pelvis slightly so the low back stays quiet.",
+        "Drive through the heels and lift the hips until the knees, hips, and shoulders line up.",
+        "Squeeze the glutes at the top without arching the low back.",
+        "Lower the hips to the floor under control and repeat."
+      ],
+      "video": "videos/barbell-glute-bridge.mp4",
+      "image": "images/barbell-glute-bridge.webp",
+      "legacyIds": [
+        "1409"
+      ],
+      "url": "https://movekit.com/exercises/barbell-glute-bridge",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "717",
+      "slug": "barbell-good-morning",
+      "name": "Barbell Good Morning, bar on the upper back",
+      "aliases": [
+        "Barbell Good Morning",
+        "Back-Loaded Barbell Good Morning",
+        "Standing Barbell Good Morning"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.0,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A barbell hip hinge with the bar on the upper back, working the hamstrings and glutes as you fold forward and stand tall.",
+      "instructions": [
+        "Stand with your feet about hip-width apart and the barbell resting across your upper back, held with an overhand grip just outside your shoulders.",
+        "Brace your core, keep your head in line with your spine, and soften your knees slightly.",
+        "Push your hips straight back and let your torso tip forward, keeping the bar tight against your upper back.",
+        "Keep the knees only slightly bent and lower until your hamstrings are stretched and your torso is well forward, stopping before your back rounds.",
+        "Drive your hips forward and squeeze your glutes to bring your torso back up.",
+        "Return to the upright start position with both feet flat on the floor and the bar steady on your upper back, ready for the next rep."
+      ],
+      "video": "videos/barbell-good-morning.mp4",
+      "image": "images/barbell-good-morning.webp",
+      "legacyIds": [
+        "0044"
+      ],
+      "url": "https://movekit.com/exercises/barbell-good-morning",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "431",
+      "slug": "barbell-hack-squat",
+      "name": "Barbell Hack Squat",
+      "aliases": [
+        "Old-School Hack Squat",
+        "Behind-the-Back Barbell Squat",
+        "Classic Barbell Hack Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.97,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A squat-like stand-up with the barbell held behind the legs, driving the knees forward to load the quads.",
+      "instructions": [
+        "Set a loaded barbell on the floor behind your calves with a shoulder-width stance.",
+        "Reach back and grip the bar with a double overhand grip, arms straight.",
+        "Brace the trunk and set a slightly more upright torso than a deadlift start.",
+        "Drive the feet into the floor and extend the knees and hips until you are standing tall.",
+        "Keep the bar close to the back of the legs as it travels up.",
+        "Lower the bar down the same path to upper-shin height and repeat."
+      ],
+      "video": "videos/barbell-hack-squat.mp4",
+      "image": "images/barbell-hack-squat.webp",
+      "legacyIds": [
+        "0046"
+      ],
+      "url": "https://movekit.com/exercises/barbell-hack-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "27",
+      "slug": "barbell-high-incline-bench-press",
+      "name": "Barbell High Incline Bench Press",
+      "aliases": [
+        "Steep Incline Barbell Bench Press",
+        "High-Incline Barbell Press",
+        "60-Degree Incline Barbell Press"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 2.93,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A steep-incline barbell press around 60 degrees that pushes most of the load into the upper chest and front shoulders.",
+      "instructions": [
+        "Set the bench to a steep incline of around 60 degrees and lie back with your feet planted flat.",
+        "Grip the bar slightly wider than shoulder width and pull your shoulder blades back into the pad.",
+        "Start with the bar at full arm extension and stack the wrists directly over the elbows.",
+        "Lower the bar toward the upper chest, stopping just above it with the elbows tracking beneath the bar.",
+        "Pause briefly with the bar just above the upper chest, keeping core tension and a tight upper back.",
+        "Press the bar back up along the same path until the arms are fully locked out over the upper chest."
+      ],
+      "video": "videos/barbell-high-incline-bench-press.mp4",
+      "image": "images/barbell-high-incline-bench-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-high-incline-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "221",
+      "slug": "barbell-hip-thrust",
+      "name": "Barbell Hip Thrust",
+      "aliases": [
+        "Hip Thrust",
+        "BB Hip Thrust",
+        "Barbell Glute Thrust"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.33,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A bench supported bridge with a barbell across the hips, driven to full hip extension by the glutes.",
+      "instructions": [
+        "Sit on the floor with your upper back against the long edge of a bench.",
+        "Roll a barbell over your legs into the crease of your hips.",
+        "Set your feet flat at about shoulder width with the shins vertical at the top.",
+        "Brace your abdominals and tuck your ribs down toward your hips.",
+        "Drive both feet into the floor and extend the hips until the torso is parallel with the floor.",
+        "Lower the bar under control back toward the floor and repeat."
+      ],
+      "video": "videos/barbell-hip-thrust.mp4",
+      "image": "images/barbell-hip-thrust.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-hip-thrust",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "28",
+      "slug": "barbell-incline-bench-press",
+      "name": "Barbell Incline Bench Press",
+      "aliases": [
+        "Incline Bench Press",
+        "Incline Barbell Press",
+        "Incline BB Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "The 30-to-45-degree incline press that builds the upper chest, front delts, and triceps: the second pillar of any push day.",
+      "instructions": [
+        "Set the bench to about 30 to 45 degrees and lie back with feet planted flat on the floor.",
+        "Grip the bar slightly wider than shoulder width and pull the shoulder blades back into the pad.",
+        "Unrack the bar to full arm extension with the wrists stacked directly over the elbows.",
+        "Lower the bar slowly to the upper chest with elbows tracked at about 60 to 75 degrees from the torso.",
+        "Pause briefly at the chest, keeping a tight upper back and full body tension.",
+        "Drive the bar back up by pressing through the upper chest and triceps until the arms lock out."
+      ],
+      "video": "videos/barbell-incline-bench-press.mp4",
+      "image": "images/barbell-incline-bench-press.webp",
+      "legacyIds": [
+        "0047"
+      ],
+      "url": "https://movekit.com/exercises/barbell-incline-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "432",
+      "slug": "barbell-landmine-row",
+      "name": "Barbell Landmine Row",
+      "aliases": [
+        "Single-Arm Barbell Landmine Row",
+        "Single-Arm Landmine Row",
+        "Landmine Row One Arm"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Trapezius",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A single-arm row of a barbell anchored at one end, straddling the bar and pulling the shaft behind the plates toward the chest from a hinged stance.",
+      "instructions": [
+        "Wedge one end of a barbell into a landmine sleeve or a padded corner and load the free end.",
+        "Straddle the barbell facing away from the pivot and hinge at the hips with a soft knee bend.",
+        "Grip the shaft just behind the plates with one hand using a neutral grip and brace the opposite hand on the thigh.",
+        "Row the elbow back and up until it is at or just past the midline of the torso.",
+        "Lower the sleeve under control until the arm is long, without rounding the back.",
+        "Finish the set, then switch sides and match the same range."
+      ],
+      "video": "videos/barbell-landmine-row.mp4",
+      "image": "images/barbell-landmine-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-landmine-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "433",
+      "slug": "barbell-lunge",
+      "name": "Barbell Lunge",
+      "aliases": [
+        "BB Lunge",
+        "Barbell Forward Lunge",
+        "Standing Barbell Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.67,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A loaded forward lunge with plates on the bar, stepping out, dropping, then returning the front foot to a standing start.",
+      "instructions": [
+        "Unrack a loaded barbell across the upper traps and step into a clear space.",
+        "Stand tall with the feet together, chest up, and the trunk braced.",
+        "Step one foot forward in the direction your chest faces and plant it flat.",
+        "Bend both knees until the front thigh is nearly horizontal and the rear knee nears the floor.",
+        "Push through the front foot and step it back to the original standing position.",
+        "Reset and repeat on the other leg, keeping the bar still on the back."
+      ],
+      "video": "videos/barbell-lunge.mp4",
+      "image": "images/barbell-lunge.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-lunge",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "29",
+      "slug": "barbell-muscle-snatch",
+      "name": "Barbell Muscle Snatch",
+      "aliases": [
+        "Muscle Snatch",
+        "Strict Muscle Snatch",
+        "BB Muscle Snatch"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.23,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A snatch variation that pulls the bar from the thighs to overhead with no dip under, a strict-strength teaching lift for the snatch.",
+      "instructions": [
+        "Stand with feet hip-width apart and a flat back, holding the bar at the front of your thighs with a wide grip.",
+        "Brace your core with the bar hanging in front of your upper thighs.",
+        "Drive through the floor and pull the bar up the body, keeping it close as the hips extend.",
+        "Turn the bar over and extend your arms overhead in one smooth motion without dipping under.",
+        "Finish standing tall with the bar locked out overhead, arms forming a wide V and core braced.",
+        "Lower the bar back to the front of the thighs with control before the next rep."
+      ],
+      "video": "videos/barbell-muscle-snatch.mp4",
+      "image": "images/barbell-muscle-snatch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-muscle-snatch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "30",
+      "slug": "barbell-overhead-press",
+      "name": "Barbell Overhead Press",
+      "aliases": [
+        "OHP",
+        "Overhead Press",
+        "Military Press",
+        "Standing Barbell Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.27,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "The standing strict press from shoulders to overhead: the gold-standard test of pure shoulder strength and bracing.",
+      "instructions": [
+        "Stand with feet shoulder-width apart and rack the bar across the front of the shoulders just under the chin.",
+        "Grip the bar slightly wider than shoulder width with the wrists stacked over the elbows.",
+        "Brace your core, squeeze the glutes, and take a big breath to lock the torso in place.",
+        "Press the bar straight up by pushing through the shoulders and triceps, moving your head back slightly.",
+        "Lock out the arms overhead with the bar over the middle of the foot and biceps near the ears.",
+        "Lower the bar back to the front of the shoulders under control, reset your breath, and repeat."
+      ],
+      "video": "videos/barbell-overhead-press.mp4",
+      "image": "images/barbell-overhead-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-overhead-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "31",
+      "slug": "barbell-power-snatch",
+      "name": "Barbell Power Snatch",
+      "aliases": [
+        "Power Snatch",
+        "BB Power Snatch",
+        "Olympic Power Snatch"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "An explosive pull from just below the knees to overhead, caught in a partial squat. It trains full-body power with a shallow catch.",
+      "instructions": [
+        "Set your feet hip-width apart and grip the bar wide just below your knees, with your back flat.",
+        "Brace your core and take a deep breath before you pull.",
+        "Drive the legs into the floor and accelerate the bar up the body as the hips extend explosively.",
+        "Pull yourself under the bar quickly and receive it overhead in a shallow squat.",
+        "Stand upright, finishing with your arms straight and the bar stable over your midfoot.",
+        "Stand fully tall, then lower the bar back to the hips and down to the floor under control."
+      ],
+      "video": "videos/barbell-power-snatch.mp4",
+      "image": "images/barbell-power-snatch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-power-snatch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "32",
+      "slug": "barbell-pullover",
+      "name": "Barbell Pullover",
+      "aliases": [
+        "BB Pullover",
+        "Straight-Bar Pullover",
+        "Lying Barbell Pullover"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Chest"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.27,
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A bench-based overhead arc that stretches and loads the lats: an old-school accessory for back, chest, and rib-cage development.",
+      "instructions": [
+        "Lie back on a flat bench with your head supported and feet planted flat on the floor.",
+        "Hold a barbell high over your upper body with a shoulder-width grip and your arms nearly straight.",
+        "Brace your core and pull your shoulder blades back and down into the bench.",
+        "Lower the bar slowly in an arc behind your head until you feel a deep stretch in the lats.",
+        "Pause briefly at the bottom, then reverse the arc, letting the elbows straighten as the bar returns high over the upper body.",
+        "Stop the bar high over your upper body and reset before the next controlled rep."
+      ],
+      "video": "videos/barbell-pullover.mp4",
+      "image": "images/barbell-pullover.webp",
+      "legacyIds": [
+        "0073"
+      ],
+      "url": "https://movekit.com/exercises/barbell-pullover",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "33",
+      "slug": "barbell-rack-pull",
+      "name": "Barbell Rack Pull",
+      "aliases": [
+        "Rack Pull",
+        "Rack Pulls",
+        "Barbell Rack Pulls"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A partial deadlift pulled from a raised pin position: heavy back loading without the demand of a full lift from the floor.",
+      "instructions": [
+        "Set the safety pins in a rack at about knee height and load the bar to your working weight.",
+        "Stand with feet hip-width apart, bar over mid-foot, and grip just outside the knees.",
+        "Pull the slack out of the bar, brace the core, and pull the chest up tall with a flat back.",
+        "Drive the floor away with your legs while keeping the bar dragging close to your thighs.",
+        "Stand fully tall by squeezing the glutes and locking out the hips and knees together.",
+        "Lower the bar back to the pins under control, reset your breath, and repeat for clean reps."
+      ],
+      "video": "videos/barbell-rack-pull.mp4",
+      "image": "images/barbell-rack-pull.webp",
+      "legacyIds": [
+        "0074"
+      ],
+      "url": "https://movekit.com/exercises/barbell-rack-pull",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "434",
+      "slug": "barbell-rear-delt-row",
+      "name": "Barbell Rear Delt Row",
+      "aliases": [
+        "Wide-Grip Rear Delt Row",
+        "High Rear Delt Barbell Row",
+        "Rear Delt Barbell Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Back",
+        "Biceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.13,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A hinged wide-grip row that pulls the bar toward the upper chest with the elbows flared, targeting the rear delts.",
+      "instructions": [
+        "Grip a barbell with a wide overhand grip, well outside the shoulders.",
+        "Hinge at the hips until the torso is near parallel, with a soft knee bend and a flat back.",
+        "Let the bar hang at arm's length below the chest, elbows straight.",
+        "Pull the bar toward the upper chest with the elbows flared out to the sides.",
+        "Stop when the upper arms are roughly in line with the shoulders.",
+        "Lower the bar under control to a straight-arm hang and repeat."
+      ],
+      "video": "videos/barbell-rear-delt-row.mp4",
+      "image": "images/barbell-rear-delt-row.webp",
+      "legacyIds": [
+        "0076"
+      ],
+      "url": "https://movekit.com/exercises/barbell-rear-delt-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "222",
+      "slug": "barbell-reverse-lunge",
+      "name": "Barbell Reverse Lunge",
+      "aliases": [
+        "BB Reverse Lunge",
+        "Barbell Lunge Reverse",
+        "Backward Barbell Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A lunge stepped backward with a barbell on the traps, loading the front leg while the rear leg guides balance.",
+      "instructions": [
+        "Unrack a barbell across your traps and step back into a clear space.",
+        "Stand with your feet about shoulder width apart and brace your abdominals.",
+        "Step one foot straight backward while both knees begin to bend.",
+        "Lower until the rear knee is just above the floor and both knees sit near 90 degrees.",
+        "Push through the front foot to drive back to the standing position.",
+        "Reset your stance and repeat on the other leg."
+      ],
+      "video": "videos/barbell-reverse-lunge.mp4",
+      "image": "images/barbell-reverse-lunge.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-reverse-lunge",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "223",
+      "slug": "barbell-romanian-deadlift",
+      "name": "Barbell Romanian Deadlift",
+      "aliases": [
+        "Romanian Deadlift",
+        "RDL",
+        "Barbell RDL",
+        "BB Romanian Deadlift"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Back",
+        "Lower Back",
+        "Trapezius",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.27,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A hip hinge that lowers a barbell along the thighs with the knees barely bent, loading the hamstrings.",
+      "instructions": [
+        "Set the bar over your shoelaces and take a hip width stance.",
+        "Grip the bar just outside your hips and stand tall with the hips and knees locked.",
+        "Lift your chest, set your shoulder blades back and brace your abdominals.",
+        "Push your tailbone backward and lower the bar down the front of your legs.",
+        "Stop where your hamstrings stop stretching, keeping only a slight knee bend.",
+        "Press your feet into the floor and drive your hips forward to stand tall."
+      ],
+      "video": "videos/barbell-romanian-deadlift.mp4",
+      "image": "images/barbell-romanian-deadlift.webp",
+      "legacyIds": [
+        "0085"
+      ],
+      "url": "https://movekit.com/exercises/barbell-romanian-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "34",
+      "slug": "barbell-shrug",
+      "name": "Barbell Shrug",
+      "aliases": [
+        "BB Shrug",
+        "Standing Barbell Shrug",
+        "Barbell Trap Shrug",
+        "Barbell Shoulder Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 11.83,
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing two-handed shrug that loads the upper traps: the classic move for trap thickness and a stronger neck-to-shoulder line.",
+      "instructions": [
+        "Stand tall with feet hip-width apart and grip the barbell at the hips with hands shoulder-width apart.",
+        "Pull your shoulders down and back to start in a neutral position with arms fully extended.",
+        "Brace your core and keep the chest up so the torso stays still through the lift.",
+        "Shrug your shoulders straight up toward your ears as high as you can without bending the elbows.",
+        "Pause for a second at the top, squeezing the upper traps hard.",
+        "Lower the bar slowly back to the start over 2 to 3 seconds, keeping tension on the traps."
+      ],
+      "video": "videos/barbell-shrug.mp4",
+      "image": "images/barbell-shrug.webp",
+      "legacyIds": [
+        "0095"
+      ],
+      "url": "https://movekit.com/exercises/barbell-shrug",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "435",
+      "slug": "barbell-skullcrusher",
+      "name": "Barbell Skullcrusher",
+      "aliases": [
+        "Barbell Skullcrusher on a Flat Bench",
+        "Barbell Skull Crusher",
+        "Flat Bench Barbell Skullcrusher",
+        "Barbell Lying Triceps Extension",
+        "Barbell Lying Triceps Press"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.83,
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A lying elbow-extension lift on a flat bench, lowering a barbell toward the forehead then pressing it back to lockout.",
+      "instructions": [
+        "Lie on a flat bench with both feet on the floor and a barbell held over the shoulders.",
+        "Grip the bar overhand at about shoulder width, palms facing away.",
+        "Lock the upper arms vertical so the elbows point toward the ceiling.",
+        "Bend only the elbows and lower the bar in an arc to about an inch from the forehead.",
+        "Extend the elbows and return the bar over the shoulders without locking out hard.",
+        "Keep the head, back, and hips on the bench for every rep."
+      ],
+      "video": "videos/barbell-skullcrusher.mp4",
+      "image": "images/barbell-skullcrusher.webp",
+      "legacyIds": [
+        "0060",
+        "0061"
+      ],
+      "url": "https://movekit.com/exercises/barbell-skullcrusher",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "35",
+      "slug": "barbell-snatch",
+      "name": "Barbell Snatch",
+      "aliases": [
+        "Snatch",
+        "Squat Snatch",
+        "Full Snatch",
+        "Olympic Snatch"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Core",
+        "Trapezius",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.0,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "The full Olympic snatch: bar from the floor to overhead in one pull, caught in a deep overhead squat.",
+      "instructions": [
+        "Stand with feet hip-width apart and the bar over mid-foot, gripping the bar wide with a flat back.",
+        "Pull the slack out of the bar, brace the core, and take a deep breath into the belly.",
+        "Drive through the floor and accelerate the bar up the body as the hips extend explosively.",
+        "Pull yourself under the bar and catch it overhead in a deep squat. Aim to lock both elbows as you catch the bar. The animation shows a slight bend at the elbows.",
+        "Stand up out of the squat with the bar held tight overhead and the core fully braced.",
+        "Lower the bar to the front of the hips and down to the floor under control before the next rep."
+      ],
+      "video": "videos/barbell-snatch.mp4",
+      "image": "images/barbell-snatch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-snatch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "36",
+      "slug": "barbell-spinal-jefferson-curl",
+      "name": "Barbell Spinal Jefferson Curl",
+      "aliases": [
+        "Barbell Jefferson Curl",
+        "BB Spinal Jefferson Curl",
+        "Jefferson Curl with Barbell"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.0,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A slow loaded spinal flexion with a light barbell: a controlled mobility drill that strengthens the back through full forward bending.",
+      "instructions": [
+        "Stand on the floor holding a light barbell at the front of your hips with arms extended.",
+        "Tuck your chin to your chest and slowly start rolling the spine downward one segment at a time.",
+        "Continue rolling forward through the upper back, then the mid-back, then the lower back.",
+        "Allow the bar to drift down toward the feet with a soft bend in the knees, keeping the bar close to the body.",
+        "Pause briefly at the bottom in a deep forward fold with the spine fully rounded.",
+        "Reverse the motion by stacking up segment by segment from the lower back back to the head."
+      ],
+      "video": "videos/barbell-spinal-jefferson-curl.mp4",
+      "image": "images/barbell-spinal-jefferson-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-spinal-jefferson-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "37",
+      "slug": "barbell-split-squat",
+      "name": "Barbell Split Squat",
+      "aliases": [
+        "BB Split Squat",
+        "Barbell Static Lunge",
+        "Barbell Stationary Lunge"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.6,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A loaded split-stance squat for single-leg quad and glute strength: the staircase between regular squats and Bulgarian split squats.",
+      "instructions": [
+        "Rack the bar across the upper back and step into a long split stance with feet hip-width apart.",
+        "Brace your core and stand tall with most of your weight on the front foot.",
+        "Lower the back knee straight down toward the floor, keeping the front shin close to vertical.",
+        "Stop just before the back knee touches the floor, keeping the torso upright and chest up.",
+        "Drive through the front foot to stand back up to the starting split-stance position.",
+        "Complete all reps on one side before switching legs, keeping the same setup each time."
+      ],
+      "video": "videos/barbell-split-squat.mp4",
+      "image": "images/barbell-split-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-split-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "38",
+      "slug": "barbell-squat",
+      "name": "Barbell Squat",
+      "aliases": [
+        "Back Squat",
+        "BB Squat",
+        "Barbell Back Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "The back-loaded barbell squat: the king of lower-body strength training and the standard for measuring leg power.",
+      "instructions": [
+        "Set the bar in a rack at about chest height and step under it to rack it across your upper back.",
+        "Grip the bar slightly wider than shoulder width, brace your core, and step back from the rack.",
+        "Stand with feet shoulder-width apart, toes turned slightly out, and chest tall.",
+        "Push your hips back and down, bending the knees to squat down until your thighs are approximately parallel to the floor.",
+        "Drive through the full foot to stand back up, keeping the chest tall and bar path straight.",
+        "Lock out the hips and knees at the top, reset your breath and brace, and repeat for clean reps."
+      ],
+      "video": "videos/barbell-squat.mp4",
+      "image": "images/barbell-squat.webp",
+      "legacyIds": [
+        "0043"
+      ],
+      "url": "https://movekit.com/exercises/barbell-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "39",
+      "slug": "barbell-step-up-knee-drive",
+      "name": "Barbell Step Up Knee Drive",
+      "aliases": [
+        "Back-Rack Step-Up with Knee Drive",
+        "Barbell Back-Rack Step-Up Knee Drive",
+        "Back Rack Barbell Step-Up"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Barbell",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A back-racked step-up with a driving knee at the top: single-leg quad and glute strength with explosive hip drive built in.",
+      "instructions": [
+        "Set a sturdy box around mid-shin height and rack the bar across your upper back.",
+        "Stand close to the box, brace your core, and place one foot fully flat on top of it.",
+        "Drive through the full foot on the box to stand tall, keeping the chest up and bar steady.",
+        "At the top, drive the trailing knee up and forward to hip height in a sprint-style action.",
+        "Lower that leg back to the floor under control with no thud, keeping the working foot planted on the box.",
+        "Reset to the starting position and repeat for the prescribed reps before switching legs."
+      ],
+      "video": "videos/barbell-step-up-knee-drive.mp4",
+      "image": "images/barbell-step-up-knee-drive.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-step-up-knee-drive",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "40",
+      "slug": "barbell-stiff-leg-deadlifts",
+      "name": "Barbell Stiff Leg Deadlifts",
+      "aliases": [
+        "Barbell Stiff Leg Deadlift",
+        "Stiff-Legged Barbell Deadlift",
+        "SLDL Barbell"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.0,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A near-straight-legged hinge from standing that loads the hamstrings and glutes through a deep stretch, a clean back-of-body builder.",
+      "instructions": [
+        "Stand with feet hip-width apart and grip the bar just outside the knees with arms extended.",
+        "Stand tall holding the bar at the hips, then unlock the knees with a small soft bend.",
+        "Push the hips back and lower the bar down the legs by hinging at the hips, keeping the back flat.",
+        "Continue lowering until you feel a strong stretch in the hamstrings, with the bar staying close to the legs.",
+        "Drive the hips forward and squeeze the glutes hard to stand back up to the starting position.",
+        "Lock out the hips at the top with a tall chest, reset your breath, and repeat for clean reps."
+      ],
+      "video": "videos/barbell-stiff-leg-deadlifts.mp4",
+      "image": "images/barbell-stiff-leg-deadlifts.webp",
+      "legacyIds": [
+        "0116"
+      ],
+      "url": "https://movekit.com/exercises/barbell-stiff-leg-deadlifts",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "41",
+      "slug": "barbell-thruster",
+      "name": "Barbell Thruster",
+      "aliases": [
+        "Thruster",
+        "BB Thruster",
+        "Barbell Front Squat to Press"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.0,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A front squat into an overhead press in one motion: the conditioning workhorse that hits legs, shoulders, and lungs at once.",
+      "instructions": [
+        "Set the bar in a front-rack position across the front of your shoulders with elbows pointing down and slightly forward.",
+        "Stand with feet shoulder-width apart, brace your core, and keep your chest tall throughout the lift.",
+        "Drop into a full front squat by sitting your hips back and tracking your knees over your toes.",
+        "Drive hard out of the bottom and use that leg drive to launch the bar off your shoulders.",
+        "Press the bar overhead in one fluid motion, finishing with arms locked out and biceps near your ears.",
+        "Lower the bar back to the front rack under control and reset for the next rep without pausing."
+      ],
+      "video": "videos/barbell-thruster.mp4",
+      "image": "images/barbell-thruster.webp",
+      "legacyIds": [
+        "3305"
+      ],
+      "url": "https://movekit.com/exercises/barbell-thruster",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "42",
+      "slug": "barbell-upright-row",
+      "name": "Barbell Upright Row",
+      "aliases": [
+        "BB Upright Row",
+        "Barbell Row to Chin",
+        "Standing Barbell Upright Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.6,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A vertical pull from the thighs toward the chin that loads the side delts and upper traps.",
+      "instructions": [
+        "Stand tall with feet hip-width apart and grip the bar with hands slightly narrower than shoulder width.",
+        "Let the bar hang at arm's length against your thighs with shoulders pulled back and chest up.",
+        "Pull the bar straight up by leading with the elbows, keeping the bar close to your body the whole way.",
+        "Pull the bar toward chin height with your elbows above your wrists. Stop at the top of your comfortable range.",
+        "Pause briefly at the top and feel the side delts and upper traps working under the load.",
+        "Lower the bar under control until your arms are extended and the bar is back at thigh level, then reset for the next rep."
+      ],
+      "video": "videos/barbell-upright-row.mp4",
+      "image": "images/barbell-upright-row.webp",
+      "legacyIds": [
+        "0120"
+      ],
+      "url": "https://movekit.com/exercises/barbell-upright-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "436",
+      "slug": "barbell-walking-lunge",
+      "name": "Barbell Walking Lunge",
+      "aliases": [
+        "BB Walking Lunge",
+        "Barbell Walking Lunges",
+        "Walking Barbell Lunge"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Lunge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.67,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A traveling forward lunge with a barbell on the traps, bringing the feet close together in a standing reset between reps.",
+      "instructions": [
+        "Unrack a barbell across the upper traps and walk into a clear lane.",
+        "Stand tall with the feet about hip-width apart and brace the trunk.",
+        "Step one foot forward and bend both knees as you drop.",
+        "Lower until the rear knee is just above the floor and both knees are near 90 degrees.",
+        "Drive through the front foot to stand, then bring the rear foot forward beside the lead foot before starting the next lunge.",
+        "Keep alternating down the lane, returning to an upright stance with the feet close together between lunges."
+      ],
+      "video": "videos/barbell-walking-lunge.mp4",
+      "image": "images/barbell-walking-lunge.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-walking-lunge",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "43",
+      "slug": "barbell-wrist-curl",
+      "name": "Barbell Wrist Curl",
+      "aliases": [
+        "BB Wrist Curl",
+        "Barbell Forearm Curl",
+        "Palms-Up Barbell Wrist Curl"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "met": 2.9,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A small-range wrist flexion that isolates the forearm flexors: the classic finisher for grip strength and forearm size.",
+      "instructions": [
+        "Kneel behind a bench and rest your forearms on its pad with your wrists hanging just past the edge.",
+        "Hold the bar with a closed underhand grip, hands about shoulder-width apart, and let your wrists extend downward.",
+        "Curl the bar up by flexing both wrists, keeping your grip closed and your forearms supported on the bench pad.",
+        "Squeeze hard at the top with the wrists fully flexed and feel the forearms contract.",
+        "Lower the bar under control by extending both wrists while maintaining your grip.",
+        "Repeat for high reps, focusing on a slow tempo and moving from wrist extension to full flexion."
+      ],
+      "video": "videos/barbell-wrist-curl.mp4",
+      "image": "images/barbell-wrist-curl.webp",
+      "legacyIds": [
+        "0126",
+        "1412"
+      ],
+      "url": "https://movekit.com/exercises/barbell-wrist-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "226",
+      "slug": "behind-the-neck-press",
+      "name": "Behind-the-Neck Press",
+      "aliases": [
+        "BTN Press",
+        "Barbell Behind-the-Neck Press",
+        "Behind-Neck Overhead Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.93,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An overhead barbell press with the bar racked behind the neck, demanding full shoulder and thoracic mobility.",
+      "instructions": [
+        "Set a barbell in a rack just below shoulder height and load a conservative weight.",
+        "Step under the bar and hold it behind your head around ear height with a grip wider than shoulder width.",
+        "Stand tall, brace your abdominals and glutes, then take two steps back from the rack.",
+        "Press the bar straight overhead, keeping the torso upright and the chin tucked.",
+        "Press overhead until your arms form a wide V with the bar over the middle of your head and a slight bend in your elbows.",
+        "Lower the bar under control back behind your head to around ear height and repeat only while form holds."
+      ],
+      "video": "videos/behind-the-neck-press.mp4",
+      "image": "images/behind-the-neck-press.webp",
+      "legacyIds": [
+        "0788"
+      ],
+      "url": "https://movekit.com/exercises/behind-the-neck-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "719",
+      "slug": "bodyweight-curl",
+      "name": "Bodyweight Curl",
+      "aliases": [
+        "Bodyweight Biceps Curl",
+        "Inverted Bar Biceps Curl",
+        "Bodyweight Bar Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.9,
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A bodyweight pull that curls your torso up to a fixed bar by bending the elbows, training the biceps while you lean back on a rack.",
+      "instructions": [
+        "Set the bar in a rack at a height where your arms stay straight when you hang under it and lean back.",
+        "Hold the bar with both hands about shoulder width apart and place your feet together on the floor with your legs straight.",
+        "Lean back until your arms are fully extended and your body forms one straight line from your heels to your head, then brace your core.",
+        "Bend your elbows and pull your head and chest up toward the bar as your torso rises closer to upright, keeping your feet planted.",
+        "Keep pulling until your head reaches the bar and your elbows are fully bent, then squeeze your biceps.",
+        "Straighten your elbows slowly and lean back to the starting position with your feet still in place."
+      ],
+      "video": "videos/bodyweight-curl.mp4",
+      "image": "images/bodyweight-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bodyweight-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "720",
+      "slug": "bodyweight-skull-crusher",
+      "name": "Bodyweight Skull Crusher",
+      "aliases": [
+        "Barbell-Rack Bodyweight Skull Crusher",
+        "Inclined Bodyweight Skull Crusher",
+        "Fixed-Bar Bodyweight Triceps Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An inclined bodyweight triceps exercise: hands on a rack-set barbell, bend the elbows to lower the head to the bar, then extend to return.",
+      "instructions": [
+        "Set a barbell in a squat rack at about belly button height and lock it in place so it cannot move.",
+        "Grip the bar overhand with your hands about shoulder width or slightly wider, then walk your feet back, keeping them close together, until your arms are straight and your body forms an inclined line.",
+        "Brace your core and keep your body in one straight line from head to heels, with your elbows pointing toward the floor.",
+        "Bend your elbows to lower your head forward toward the bar, keeping your upper arms in place and your elbows from flaring out.",
+        "Stop when your head is close to the bar, then straighten your elbows to push your body back up the incline under control.",
+        "Return to the start with your arms extended, pause for a second, then repeat; when the set ends, step your feet forward and stand up."
+      ],
+      "video": "videos/bodyweight-skull-crusher.mp4",
+      "image": "images/bodyweight-skull-crusher.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bodyweight-skull-crusher",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "442",
+      "slug": "bradford-press",
+      "name": "Bradford/Rocky Presses",
+      "aliases": [
+        "Bradford Press",
+        "Rocky Press",
+        "Standing Bradford Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing barbell press that cycles the bar from the front of the neck to behind it, keeping constant tension on the delts.",
+      "instructions": [
+        "Unrack a barbell at collarbone height with a pronated grip just outside the shoulders.",
+        "Stand with the feet about shoulder-width apart, brace the trunk, and tuck the chin.",
+        "Press the bar about three-quarters of the way to lockout; do not fully straighten the elbows.",
+        "Lower the bar behind the neck under control to the base of the neck.",
+        "Press again to the same three-quarter height, then lower the bar back to the front rack.",
+        "Keep cycling front to back without using the legs to drive the bar."
+      ],
+      "video": "videos/bradford-press.mp4",
+      "image": "images/bradford-press.webp",
+      "legacyIds": [
+        "0105"
+      ],
+      "url": "https://movekit.com/exercises/bradford-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "247",
+      "slug": "close-grip-barbell-curl",
+      "name": "Close-Grip Barbell Curl",
+      "aliases": [
+        "Close-Grip Curl",
+        "Narrow-Grip Barbell Curl",
+        "Close-Grip Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Standing barbell curl with the hands set inside shoulder width, shifting emphasis toward the outer biceps.",
+      "instructions": [
+        "Load a straight barbell and stand with your feet about hip width apart.",
+        "Take an underhand grip with your hands inside shoulder width.",
+        "Stand tall with the bar at arms length and your elbows at your sides.",
+        "Brace your abs and curl the bar toward your shoulders.",
+        "Squeeze the biceps at the top without letting the elbows travel forward.",
+        "Lower under control, stopping just short of a locked elbow, then repeat."
+      ],
+      "video": "videos/close-grip-barbell-curl.mp4",
+      "image": "images/close-grip-barbell-curl.webp",
+      "legacyIds": [
+        "0106"
+      ],
+      "url": "https://movekit.com/exercises/close-grip-barbell-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "257",
+      "slug": "decline-barbell-bench-press",
+      "name": "Decline Barbell Bench Press",
+      "aliases": [
+        "Decline Bench Press",
+        "Decline BB Bench Press",
+        "Decline Barbell Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Barbell press performed head-down on a decline bench, driving from just below the sternum to full extension.",
+      "instructions": [
+        "Set a decline bench, load the bar, and hook your feet securely under the leg pad.",
+        "Lie back with your eyes under the bar and grip it just outside shoulder width.",
+        "Pinch your shoulder blades together and drive them into the pad, then take the lift-off with a spotter.",
+        "Inhale and lower the bar in a straight line to the base of your sternum until it touches your chest.",
+        "Press the bar back up by driving your upper back into the bench and extending your elbows.",
+        "Extend your elbows fully at the top of the press, then repeat for the prescribed reps."
+      ],
+      "video": "videos/decline-barbell-bench-press.mp4",
+      "image": "images/decline-barbell-bench-press.webp",
+      "legacyIds": [
+        "0033"
+      ],
+      "url": "https://movekit.com/exercises/decline-barbell-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "454",
+      "slug": "deficit-barbell-romanian-deadlift",
+      "name": "Romanian Deadlift from Deficit",
+      "aliases": [
+        "Deficit Barbell RDL",
+        "Barbell Deficit Romanian Deadlift",
+        "Barbell RDL from a Deficit"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Trapezius",
+        "Forearms",
+        "Adductors",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A Romanian deadlift performed standing on low plates so the bar can travel past the usual floor stop.",
+      "instructions": [
+        "Stand with each foot on a low plate, feet about hip width, holding a barbell against the thighs.",
+        "Lock the hips and knees at the top, brace the trunk, and set the shoulder blades back.",
+        "Push the hips back and slide the bar down the front of the legs.",
+        "Keep only a slight knee bend and the bar in contact with the legs.",
+        "Stop where the hamstrings run out of stretch, then drive the hips forward to stand tall.",
+        "Finish stacked at the top without leaning back, and repeat."
+      ],
+      "video": "videos/deficit-barbell-romanian-deadlift.mp4",
+      "image": "images/deficit-barbell-romanian-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/deficit-barbell-romanian-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "261",
+      "slug": "deficit-deadlift",
+      "name": "Deficit Deadlift",
+      "aliases": [
+        "Deadlift from a Deficit",
+        "Deficit Barbell Deadlift",
+        "Conventional Deficit Deadlift"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Back",
+        "Trapezius",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.27,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A conventional deadlift pulled while standing on a raised platform, adding range at the bottom of the lift.",
+      "instructions": [
+        "Stand on a stable platform roughly four to eight inches high with the bar over your midfoot.",
+        "Set your feet hip width apart and grip the bar just outside your shins.",
+        "Drop your hips until your shoulders sit over the bar with the shins near vertical.",
+        "Brace your abdominals hard and pull the slack out of the bar.",
+        "Drive through the whole foot and extend the hips and knees together to lockout.",
+        "Lower the bar under control back to the starting position and reset before the next rep."
+      ],
+      "video": "videos/deficit-deadlift.mp4",
+      "image": "images/deficit-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/deficit-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "145",
+      "slug": "ez-bar-preacher-curl",
+      "name": "EZ Bar Preacher Curl",
+      "aliases": [
+        "EZ Bar Preacher",
+        "EZ-Curl Bar Preacher Curl",
+        "Preacher Curl with EZ Bar"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A strict biceps curl performed with an EZ bar and the upper arms supported on a preacher bench.",
+      "instructions": [
+        "Set the preacher bench so the top pad sits just under your armpits with your chest pressed against it.",
+        "Grip the EZ bar at the outer-angled grips with your palms facing up and arms almost fully extended down the pad.",
+        "Curl the bar up toward your shoulders by bending only at the elbows, keeping your upper arms locked on the pad.",
+        "Squeeze the biceps hard at the top of the rep without letting the elbows drift forward off the bench.",
+        "Lower the bar slowly over 2 to 3 seconds until your arms are almost fully extended at the bottom.",
+        "Stop just short of full lockout to keep tension on the biceps, then curl back up for the next rep."
+      ],
+      "video": "videos/ez-bar-preacher-curl.mp4",
+      "image": "images/ez-bar-preacher-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/ez-bar-preacher-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "146",
+      "slug": "ez-bar-reverse-preacher-curl",
+      "name": "EZ Bar Reverse Preacher Curl",
+      "aliases": [
+        "Reverse-Grip EZ Bar Preacher Curl",
+        "EZ Bar Pronated Preacher Curl",
+        "Reverse Preacher Curl EZ Bar"
+      ],
+      "primaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.8,
+      "met": 2.9,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A palms-down preacher curl that hits the brachialis, forearms, and bicep together: an underused arm-day finisher.",
+      "instructions": [
+        "Set the preacher bench so the top pad sits just under your armpits with your chest pressed firmly against it.",
+        "Grip the EZ bar at the inner-angled grips with your palms facing down and arms extended down the pad.",
+        "Curl the bar upward by bending only at the elbows, keeping your wrists straight and your upper arms locked in place.",
+        "Squeeze the top of the rep with your wrists held neutral, feeling the work in the forearms and outer biceps.",
+        "Lower the bar slowly over 2 to 3 seconds until your arms are nearly straight at the bottom of the rep.",
+        "Stop just short of full lockout to keep constant tension, then curl the bar back up for the next rep."
+      ],
+      "video": "videos/ez-bar-reverse-preacher-curl.mp4",
+      "image": "images/ez-bar-reverse-preacher-curl.webp",
+      "legacyIds": [
+        "0452"
+      ],
+      "url": "https://movekit.com/exercises/ez-bar-reverse-preacher-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "478",
+      "slug": "ez-bar-skullcrusher",
+      "name": "EZ Bar Skullcrusher",
+      "aliases": [
+        "EZ-Bar Lying Triceps Extension",
+        "EZ Curl Bar Skullcrusher",
+        "Skull Crusher EZ Bar"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Lying elbow extension on a flat bench, lowering an EZ bar just behind the head and then straightening the arms.",
+      "instructions": [
+        "Lie on a flat bench with both feet on the floor and hold the EZ bar above the shoulder line, slightly toward the head.",
+        "Grip the inner angled sections overhand, palms facing away.",
+        "Keep your upper arms steady and angled slightly toward your head.",
+        "Bend both elbows and lower the bar in an arc until it is just behind the crown of the head.",
+        "Extend the elbows and return the bar to the position above the shoulder line, slightly toward the head, without slamming lockout.",
+        "Keep the head, back, and hips on the bench for every rep."
+      ],
+      "video": "videos/ez-bar-skullcrusher.mp4",
+      "image": "images/ez-bar-skullcrusher.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/ez-bar-skullcrusher",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "606",
+      "slug": "ez-bar-upright-row",
+      "name": "EZ-Bar Upright Row",
+      "aliases": [
+        "EZ-Curl Bar Upright Row",
+        "Cambered-Bar Upright Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing pull that raises an EZ bar from the thighs to chest height with the elbows leading, working the shoulders and upper traps.",
+      "instructions": [
+        "Stand tall facing forward with your feet about hip-width apart and hold an EZ bar in front of your thighs with an overhand grip, hands about hip-width apart.",
+        "Let your arms hang straight so the bar rests against the front of your upper thighs, and keep your chest up and your torso upright.",
+        "Exhale and drive your elbows up and out to the sides, letting the bar slide up close to your body.",
+        "Keep lifting until the bar reaches about chest height, with your elbows level with your shoulders and slightly higher than your hands.",
+        "Hold the top position briefly while your torso stays upright and your legs stay still.",
+        "Inhale and lower the bar along the same path until your arms are straight and the bar rests on your upper thighs again."
+      ],
+      "video": "videos/ez-bar-upright-row.mp4",
+      "image": "images/ez-bar-upright-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/ez-bar-upright-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "681",
+      "slug": "foot-assisted-pull-up",
+      "name": "Foot-Assisted Pull-Up",
+      "aliases": [
+        "Self-Assisted Pull-Up",
+        "Box Foot-Assisted Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.27,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Practice a full vertical pull on a racked barbell while both feet provide adjustable assistance for your back, arms and grip.",
+      "instructions": [
+        "Rack a barbell in a squat rack at a height that lets you hang with straight arms while both feet remain flat on the floor.",
+        "Take an overhand grip slightly wider than shoulder width, place your feet flat below the bar, and bend your knees and hips to lower into the bottom position.",
+        "Brace your trunk and draw your shoulder blades down while keeping your torso close to vertical and your elbows straight.",
+        "Start the pull by driving your elbows down, then press lightly through both feet and partly extend your knees to help raise your body.",
+        "Continue bending your elbows until your chin clears the bar, keeping your feet planted and avoiding a kick or swing.",
+        "Lower smoothly by flexing your knees and straightening your elbows until your arms are fully extended again."
+      ],
+      "video": "videos/foot-assisted-pull-up.mp4",
+      "image": "images/foot-assisted-pull-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/foot-assisted-pull-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "279",
+      "slug": "front-squat",
+      "name": "Front Squat",
+      "aliases": [
+        "Barbell Front Squat",
+        "BB Front Squat",
+        "Barbell Front-Rack Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Core",
+        "Trapezius",
+        "Hamstrings",
+        "Adductors"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.07,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A barbell squat with the bar racked on the front delts, forcing an upright torso and a quad-dominant descent.",
+      "instructions": [
+        "Set the bar at upper chest height and step under it in the rack.",
+        "Rest the bar across your front delts and keep your elbows bent below the bar.",
+        "Stand the bar out and set your feet just inside shoulder width.",
+        "Brace your trunk and descend by bending the knees and hips together.",
+        "Lower until your thighs are at least parallel, keeping the chest tall.",
+        "Push through the whole foot and drive the elbows up to stand."
+      ],
+      "video": "videos/front-squat.mp4",
+      "image": "images/front-squat.webp",
+      "legacyIds": [
+        "0042"
+      ],
+      "url": "https://movekit.com/exercises/front-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "285",
+      "slug": "hang-clean",
+      "name": "Hang Clean",
+      "aliases": [
+        "Hang Squat Clean",
+        "Full Hang Clean",
+        "Barbell Hang Clean"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Hamstrings",
+        "Back",
+        "Core",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "Explosive barbell pull from the hang that finishes with the bar racked across the front of the shoulders.",
+      "instructions": [
+        "Set your feet at hip to shoulder width and grip the bar just outside your thighs with a double overhand grip.",
+        "Stand tall with the bar against the front of the thighs, chest up and lats engaged.",
+        "Hold the bar at the front of the thighs with your arms straight and torso upright, ready to start the pull.",
+        "Bend the hips and knees to lower the bar to around knee level, then drive the floor away and extend the knees and hips violently, keeping the bar close to your body.",
+        "Shrug the traps and pull your elbows up and around the bar as you drop under it.",
+        "Catch the bar racked on the front of the shoulders in a deep squat, stand up, then lower it back to the hang."
+      ],
+      "video": "videos/hang-clean.mp4",
+      "image": "images/hang-clean.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hang-clean",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "286",
+      "slug": "hang-power-clean",
+      "name": "Hang Power Clean",
+      "aliases": [
+        "Power Clean from the Hang",
+        "Hang Clean Power",
+        "HPC"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Shoulders",
+        "Core",
+        "Calves",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "Hang clean caught in a partial squat, so the bar is racked on the shoulders without dropping to parallel.",
+      "instructions": [
+        "Take a clean grip just outside your thighs and stand tall with the bar against the front of the legs.",
+        "Brace your trunk and pull your shoulder blades back so the lats hold the bar close.",
+        "Hinge slightly at the hips with a soft knee bend and a neutral back, sliding the bar down to mid-thigh close to your legs.",
+        "Drive through the whole foot and extend the knees and hips explosively into the bar.",
+        "Shrug and pull your elbows up and out, then whip them around the bar as you drop into a quarter squat.",
+        "Stand out of the partial catch with the bar racked, then return it to the hang under control."
+      ],
+      "video": "videos/hang-power-clean.mp4",
+      "image": "images/hang-power-clean.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hang-power-clean",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "287",
+      "slug": "hang-snatch",
+      "name": "Hang Snatch",
+      "aliases": [
+        "Snatch from the Hang",
+        "Hang Power Snatch",
+        "Barbell Hang Power Snatch"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Hamstrings",
+        "Back",
+        "Core",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.6,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "Wide-grip barbell snatch started from the hang and received overhead in one continuous pull.",
+      "instructions": [
+        "Take a wide snatch grip so the bar sits in the hip crease when you stand tall.",
+        "Stand up with the bar, brace your trunk hard and set your shoulders over the bar.",
+        "Hinge at the hips and lower the bar under control to your chosen hang position above the knees.",
+        "Drive through the whole foot and extend the hips and knees violently, keeping the bar against the legs.",
+        "Shrug, pull your elbows high and outside, and pull yourself down under the bar.",
+        "Receive the bar overhead with locked elbows, stand up, then return it to the hang."
+      ],
+      "video": "videos/hang-snatch.mp4",
+      "image": "images/hang-snatch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hang-snatch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "152",
+      "slug": "inverted-row",
+      "name": "Inverted Row",
+      "aliases": [
+        "Inverted Rows",
+        "Fixed-Bar Inverted Row",
+        "Bar Inverted Row"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.08,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A bodyweight horizontal row pulled from under a fixed bar: the foundational pull for any back or pull-day program.",
+      "instructions": [
+        "Set a barbell in a squat rack at about hip height.",
+        "Lie on your back under the bar and grip it with hands slightly wider than shoulder-width, palms facing forward.",
+        "Walk your feet out and lift your hips so your body forms a straight line from your heels to your head.",
+        "Pull your chest up to the bar by driving your elbows down and back, keeping your core braced.",
+        "Touch the bar with your chest and hold for a count, squeezing your shoulder blades together at the top.",
+        "Lower yourself slowly back to a full-arm hang over 2 to 3 seconds, then start the next rep."
+      ],
+      "video": "videos/inverted-row.mp4",
+      "image": "images/inverted-row.webp",
+      "legacyIds": [
+        "0499"
+      ],
+      "url": "https://movekit.com/exercises/inverted-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "295",
+      "slug": "jm-press",
+      "name": "JM Press",
+      "aliases": [
+        "Barbell JM Press",
+        "JM Triceps Press",
+        "Close-Grip JM Press"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Isolation"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.07,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Barbell press that crosses a close-grip bench with a skull crusher to load the triceps at lockout.",
+      "instructions": [
+        "Lie back on a flat bench with your shoulder blades pinched down.",
+        "Grip the bar about fifteen to eighteen inches apart with your wrists stacked over your elbows.",
+        "Hold the bar over your upper chest with your arms extended.",
+        "Bend the elbows deeply, letting the upper arms lower beside the torso as the bar descends toward the upper chest.",
+        "Stop when your elbows are deeply bent, then drive the bar back up by extending the elbows hard.",
+        "Finish each rep with the bar over your upper chest and your arms extended."
+      ],
+      "video": "videos/jm-press.mp4",
+      "image": "images/jm-press.webp",
+      "legacyIds": [
+        "0052"
+      ],
+      "url": "https://movekit.com/exercises/jm-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "302",
+      "slug": "landmine-press",
+      "name": "Landmine Press",
+      "aliases": [
+        "Two-Hand Landmine Press",
+        "Two-Handed Landmine Press",
+        "Bilateral Landmine Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing two-handed press of a barbell anchored at one end, driving the bar up and away along a fixed arc.",
+      "instructions": [
+        "Wedge one end of a barbell into a landmine sleeve or a padded corner.",
+        "Stand facing the free end of the bar with your feet about hip-width apart. Start with the bar alone or add plates as needed.",
+        "Cup the free end with both hands and bring it to chest height.",
+        "Brace your core, squeeze your glutes and keep your torso upright.",
+        "Press the bar up and away along its arc until both arms are straight.",
+        "Hold briefly, then lower the bar back to your chest under control."
+      ],
+      "video": "videos/landmine-press.mp4",
+      "image": "images/landmine-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/landmine-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "177",
+      "slug": "landmine-t-bar-rows",
+      "name": "Landmine T Bar Rows",
+      "aliases": [
+        "Landmine T-Bar Row",
+        "T-Bar Row Landmine",
+        "Barbell Landmine T-Bar Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.2,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A bent-over landmine row that builds the lats and mid-back through a controlled two-handed pull.",
+      "instructions": [
+        "Anchor a barbell in a landmine attachment and load plates on the open end.",
+        "Straddle the bar near the loaded end and place both hands directly around the shaft behind the plates.",
+        "Hinge at the hips with a flat back and grip the bar with both hands, arms extended.",
+        "Brace your core and row the bar up toward your upper abdomen, leading with the elbows.",
+        "Squeeze your shoulder blades together at the top with your hands close to your upper abdomen.",
+        "Lower the bar slowly back to the start, fighting the descent through the full range."
+      ],
+      "video": "videos/landmine-t-bar-rows.mp4",
+      "image": "images/landmine-t-bar-rows.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/landmine-t-bar-rows",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "500",
+      "slug": "lying-cambered-barbell-row",
+      "name": "Lying Cambered Barbell Row",
+      "aliases": [
+        "Cambered Bar Row",
+        "Prone Cambered Bar Row",
+        "Chest-Supported Cambered Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.43,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A prone chest-supported row with a cambered barbell, pulling from floor level without loading the low back.",
+      "instructions": [
+        "Lie face down on a flat bench with the chest on the pad and the arms hanging.",
+        "Grip the cambered bar with a pronated grip just outside shoulder width.",
+        "Start with the plates at floor level and keep a bend in your elbows.",
+        "Row the bar toward the underside of the bench by driving the elbows back.",
+        "Squeeze the shoulder blades together as the bar approaches the pad.",
+        "Lower under control to the starting position at floor level and repeat without lifting the chest."
+      ],
+      "video": "videos/lying-cambered-barbell-row.mp4",
+      "image": "images/lying-cambered-barbell-row.webp",
+      "legacyIds": [
+        "0248"
+      ],
+      "url": "https://movekit.com/exercises/lying-cambered-barbell-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "318",
+      "slug": "meadows-row",
+      "name": "Meadows Row",
+      "aliases": [
+        "Meadows Landmine Row",
+        "One-Arm Meadows Row",
+        "Meadows Barbell Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Biceps",
+        "Shoulders",
+        "Core",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A unilateral landmine row taken from a staggered stance side-on to the bar, pulling one side of the back.",
+      "instructions": [
+        "Wedge one end of a barbell into a landmine or a corner and load the other end.",
+        "Stand beside the loaded end so your body is side-on to the bar.",
+        "Stagger your stance with the leg nearest the bar set behind you.",
+        "Hinge forward and grip the bar end overhand with your shoulder above it.",
+        "Row the bar back toward your hip, letting the elbow flare and pass your torso.",
+        "Lower to a full stretch, finish the set, then switch sides."
+      ],
+      "video": "videos/meadows-row.mp4",
+      "image": "images/meadows-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/meadows-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "324",
+      "slug": "nordic-hamstring-curl",
+      "name": "Nordic Hamstring Curl",
+      "aliases": [
+        "Nordic Curl",
+        "Nordic Hamstring Raise",
+        "Russian Leg Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.33,
+      "met": 4.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A kneeling bodyweight curl where the hamstrings resist the whole body lowering toward the floor under eccentric control.",
+      "instructions": [
+        "Kneel on both knees on the floor with your lower legs angled back toward the ankle anchor.",
+        "Anchor your ankles under a loaded barbell.",
+        "Stand tall through the hips so knees, hips and shoulders form one line.",
+        "Reach your arms forward and lower your torso slowly, keeping the hips extended.",
+        "Catch yourself on your hands once you can no longer control the descent.",
+        "Push back just enough to let the hamstrings pull you upright, then repeat."
+      ],
+      "video": "videos/nordic-hamstring-curl.mp4",
+      "image": "images/nordic-hamstring-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/nordic-hamstring-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "327",
+      "slug": "pendlay-row",
+      "name": "Pendlay Row",
+      "aliases": [
+        "Dead-Stop Barbell Row",
+        "Explosive Barbell Row",
+        "Pendlay-Style Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Core",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A barbell row reset on the floor each rep, pulled explosively from a dead stop to the abdomen.",
+      "instructions": [
+        "Set a loaded barbell on the floor directly in front of your shins.",
+        "Bend forward at the hips until your back is almost level above the bar.",
+        "Take a double overhand grip just outside your knees.",
+        "Brace your abdominals and set your shoulder blades before pulling.",
+        "Pull the bar explosively to your belly button, driving your elbows back.",
+        "Return the bar to the floor, let it settle, then start the next rep."
+      ],
+      "video": "videos/pendlay-row.mp4",
+      "image": "images/pendlay-row.webp",
+      "legacyIds": [
+        "3017"
+      ],
+      "url": "https://movekit.com/exercises/pendlay-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "331",
+      "slug": "power-clean",
+      "name": "Power Clean - no overhead press",
+      "aliases": [
+        "Power Clean",
+        "Below-Knee Hang Power Clean",
+        "Below-Knee Hang Clean",
+        "Low Hang Power Clean"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core",
+        "Shoulders",
+        "Back",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "An explosive barbell pull from below the knees to a front rack catch on the shoulders, finishing without any overhead press.",
+      "instructions": [
+        "Hold a loaded barbell below your knees, close to your shins, with your feet hip-width apart.",
+        "Hinge at the hips with your knees bent, keeping your grip just outside your knees, your hips below your shoulders, and your chest up.",
+        "Extend your hips and knees to lift the bar while keeping your torso angle and the bar close to your legs.",
+        "As the bar passes your knees, drive your hips forward and explosively extend hips, knees and ankles.",
+        "Shrug and pull your elbows high, then whip them under the bar to catch it on your front deltoids in a quarter squat.",
+        "Stand tall to finish the rep, then lower the bar back to the below-knee hang position under control."
+      ],
+      "video": "videos/power-clean.mp4",
+      "image": "images/power-clean.webp",
+      "legacyIds": [
+        "0648"
+      ],
+      "url": "https://movekit.com/exercises/power-clean",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "510",
+      "slug": "press-sit-up",
+      "name": "Press Sit-Up",
+      "aliases": [
+        "Sit-Up to Press",
+        "Barbell Sit-Up Press",
+        "Sit-Up Overhead Press"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A floor sit-up holding a barbell at the chest, then pressing it overhead as the torso curls up into a reclined position.",
+      "instructions": [
+        "Lie on your back with knees bent and both feet anchored under a plate or similar stop.",
+        "Hold a light barbell at the chest with an overhand grip.",
+        "Brace the trunk and keep the bar stacked over the chest.",
+        "Sit up by curling the ribs toward the thighs.",
+        "Press the bar toward the ceiling as you curl your torso off the floor. Finish with your arms nearly straight above your chest and your torso still reclined.",
+        "Lower the bar to the chest as you roll the torso back to the floor."
+      ],
+      "video": "videos/press-sit-up.mp4",
+      "image": "images/press-sit-up.webp",
+      "legacyIds": [
+        "0071"
+      ],
+      "url": "https://movekit.com/exercises/press-sit-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "332",
+      "slug": "push-jerk",
+      "name": "Push Jerk",
+      "aliases": [
+        "Barbell Push Jerk",
+        "Power Jerk",
+        "Olympic Push Jerk"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Trapezius",
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.0,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Barbell overhead lift driven by a short leg dip, received in a partial squat with the feet planted.",
+      "instructions": [
+        "Take the bar in a front rack across the shoulders with the elbows down and in front of the bar.",
+        "Set your feet in your squat stance with your weight balanced over the whole foot.",
+        "Brace your trunk and dip by bending your knees and allowing your hips and ankles to flex while you keep your torso upright.",
+        "Reverse hard and drive the bar off the shoulders with the legs.",
+        "Punch the elbows into lockout overhead and receive the bar in a partial squat with the feet planted.",
+        "Stand up with the bar stable overhead, then lower it back to the rack position."
+      ],
+      "video": "videos/push-jerk.mp4",
+      "image": "images/push-jerk.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/push-jerk",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "333",
+      "slug": "reverse-grip-barbell-bench-press",
+      "name": "Reverse-Grip Barbell Bench Press",
+      "aliases": [
+        "Reverse Grip Bench Press",
+        "Underhand-Grip Bench Press",
+        "Reverse-Grip Barbell Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Biceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Flat barbell press taken with an underhand grip, which shifts pressing emphasis toward the upper chest.",
+      "instructions": [
+        "Set up on a flat bench and load the bar conservatively for your first sets.",
+        "Lie back with your feet planted and position your hands a little wider than shoulder width for an underhand grip.",
+        "Set your shoulder blades into the bench, then have a spotter hand you the bar.",
+        "Lower the bar slowly to your mid-chest, keeping your wrists stacked over your forearms.",
+        "Pause without letting the bar rest on your chest, then press it back up.",
+        "Stop short of locking the elbows and keep your glutes and shoulder blades on the bench throughout."
+      ],
+      "video": "videos/reverse-grip-barbell-bench-press.mp4",
+      "image": "images/reverse-grip-barbell-bench-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/reverse-grip-barbell-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "334",
+      "slug": "reverse-grip-barbell-curl",
+      "name": "Reverse Grip Barbell Curl",
+      "aliases": [
+        "Reverse Curl",
+        "Reverse-Grip Curl",
+        "Overhand Grip Barbell Curl"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "met": 2.9,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing barbell curl taken with the palms facing down, emphasizing the forearms while the biceps assist.",
+      "instructions": [
+        "Load a barbell and stand upright with your feet about hip-width apart.",
+        "Grip the bar palms down with your hands roughly shoulder-width apart.",
+        "Let the bar rest at your thighs with your elbows straight and pinned to your sides.",
+        "Curl the bar up by bending your elbows, keeping your wrists straight and your upper arms close to your sides.",
+        "Stop when the bar reaches chest height and hold the top briefly.",
+        "Lower the bar under control to full extension and repeat."
+      ],
+      "video": "videos/reverse-grip-barbell-curl.mp4",
+      "image": "images/reverse-grip-barbell-curl.webp",
+      "legacyIds": [
+        "0080",
+        "0110"
+      ],
+      "url": "https://movekit.com/exercises/reverse-grip-barbell-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "345",
+      "slug": "seal-row",
+      "name": "Seal Row",
+      "aliases": [
+        "Chest-Supported Barbell Row",
+        "Prone Barbell Row",
+        "Bench Seal Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.47,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Strict barbell row performed face down on a raised bench so the hips and lower back stay out of the lift.",
+      "instructions": [
+        "Raise a flat bench on blocks or plates until a loaded bar clears the floor at arm's length.",
+        "Lie face down with your chest on the pad and your head past the end of the bench.",
+        "Take an overhand grip a little wider than your shoulders and hang the bar with straight arms.",
+        "Pull your shoulder blades together and drive your elbows up until the bar reaches the bench.",
+        "Hold the top for a beat without lifting your chest away from the pad.",
+        "Lower the bar under control to full arm extension and repeat."
+      ],
+      "video": "videos/seal-row.mp4",
+      "image": "images/seal-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seal-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "759",
+      "slug": "seated-barbell-good-morning",
+      "name": "Seated Barbell Good Morning",
+      "aliases": [
+        "Seated Good Morning",
+        "Bench Barbell Good Morning",
+        "Seated BB Good Morning"
+      ],
+      "primaryMuscles": [
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.03,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A barbell hip hinge done seated on a flat bench, with the bar on the upper back, that loads the lower back, glutes and hamstrings.",
+      "instructions": [
+        "Sit at the end of a flat bench with a barbell across your upper back and hold it with both hands outside your shoulders.",
+        "Place your feet on the floor with your legs apart and extended forward, knees slightly bent, both heels down and the forefeet raised.",
+        "Sit tall, lift your chest, brace your core and set your lower back in a slight arch before you move.",
+        "Hinge forward at the hips, keeping the bar on your upper back and your hips on the bench, and lower your torso only as far as you can keep your back extended.",
+        "Reverse the movement by extending your hips and raising your torso, holding the same back position all the way up.",
+        "Return to the upright seated position with your chest up, then reset your brace before the next repetition."
+      ],
+      "video": "videos/seated-barbell-good-morning.mp4",
+      "image": "images/seated-barbell-good-morning.webp",
+      "legacyIds": [
+        "0090"
+      ],
+      "url": "https://movekit.com/exercises/seated-barbell-good-morning",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "519",
+      "slug": "seated-barbell-military-press",
+      "name": "Seated Barbell Military Press",
+      "aliases": [
+        "Seated Barbell Overhead Press",
+        "Seated BB Shoulder Press",
+        "BB Seated Military Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.93,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated barbell overhead press from chin height, targeting the shoulders with a vertical bar path.",
+      "instructions": [
+        "Set an upright bench inside a rack so the bar sits at chin height when you are seated.",
+        "Sit tall, plant both feet, and take an overhand grip slightly wider than the shoulders.",
+        "Unrack the bar to chin height, brace the trunk, and keep the back against the pad.",
+        "Press the bar straight overhead, moving the head back just enough for the bar to clear the face.",
+        "Lock the elbows at the top without shrugging the shoulders into the ears.",
+        "Lower the bar to chin height under control and repeat."
+      ],
+      "video": "videos/seated-barbell-military-press.mp4",
+      "image": "images/seated-barbell-military-press.webp",
+      "legacyIds": [
+        "0091"
+      ],
+      "url": "https://movekit.com/exercises/seated-barbell-military-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "352",
+      "slug": "single-arm-landmine-press",
+      "name": "Single-Arm Landmine Press",
+      "aliases": [
+        "One-Arm Landmine Press",
+        "Single-Arm Landmine Shoulder Press",
+        "Unilateral Landmine Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Trapezius",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.93,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A one-arm press of a landmine-anchored barbell from beside the shoulder, following the bar's arc up and forward.",
+      "instructions": [
+        "Secure one end of the barbell in a floor-level landmine attachment and start with the free sleeve empty, as shown. Add plates to the free sleeve when more resistance is appropriate.",
+        "Stand facing the bar with your feet level and hip-width apart, keeping a neutral spine.",
+        "Hold the free end beside and slightly in front of the working shoulder and cup it with the working hand.",
+        "Let your free arm hang down with your hand beside your thigh.",
+        "Press the bar up and forward by extending the elbow and flexing the shoulder until the arm is straight.",
+        "Lower the bar back to your shoulder under control, finish the set, then switch sides."
+      ],
+      "video": "videos/single-arm-landmine-press.mp4",
+      "image": "images/single-arm-landmine-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-arm-landmine-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "532",
+      "slug": "single-arm-landmine-row",
+      "name": "Bent Over One-Arm Long Bar Row",
+      "aliases": [
+        "One-Arm Long Bar Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A hinged one-arm row of a barbell anchored at the far end, gripping the shaft just inside the plate and pulling toward the hip.",
+      "instructions": [
+        "Wedge one end of a barbell into a corner or landmine sleeve and load the free end.",
+        "Stand over the bar with one foot on each side, knees soft, and hinge at the hips.",
+        "Grip the bar close to the plates with one hand and brace the other hand on the thigh.",
+        "Row the bar up by driving the elbow back and squeezing the shoulder blade.",
+        "Pause at the top, then lower until the arm is long without rounding the back.",
+        "Finish the set, then switch hands and match the same range."
+      ],
+      "video": "videos/single-arm-landmine-row.mp4",
+      "image": "images/single-arm-landmine-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-arm-landmine-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "575",
+      "slug": "single-leg-barbell-squat",
+      "name": "One Leg Barbell Squat",
+      "aliases": [
+        "Single-Leg Barbell Squat",
+        "One-Leg Squat with Barbell",
+        "Barbell Single-Leg Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Adductors",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Barbell",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat",
+        "Lunge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 4.27,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A rear-foot-elevated split squat with a barbell on the back, descending on the front leg until the thigh is near parallel.",
+      "instructions": [
+        "Set a low box behind you and unrack a barbell onto the upper back.",
+        "Place the rear foot on the box and plant the front foot far enough forward to squat without the knee collapsing.",
+        "Brace the trunk and keep the front heel down.",
+        "Lower by bending the front knee until the thigh is near parallel, rear knee traveling toward the floor.",
+        "Drive through the front foot to stand without locking the knee hard at the top.",
+        "Finish the set, then switch legs and match the same depth."
+      ],
+      "video": "videos/single-leg-barbell-squat.mp4",
+      "image": "images/single-leg-barbell-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-leg-barbell-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "374",
+      "slug": "snatch-grip-deadlift",
+      "name": "Snatch-Grip Deadlift",
+      "aliases": [
+        "SGDL",
+        "Snatch Deadlift",
+        "Wide-Grip Deadlift"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core",
+        "Forearms",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.93,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A deadlift pulled from a very wide snatch grip, which lowers the start position and loads the upper back hard.",
+      "instructions": [
+        "Set the bar over your midfoot and take a hip width stance.",
+        "Push your hips back and bend your knees, keeping your torso inclined forward.",
+        "Take a wide double overhand grip so your arms angle outward from your shoulders to your hands.",
+        "Pull the slack out of the bar and let your hips settle so the armpits sit over the bar.",
+        "Drive through the whole foot and extend the knees and hips, keeping the bar against your legs.",
+        "Stand tall at lockout, then bend your hips and knees to lower the bar to lower-shin height."
+      ],
+      "video": "videos/snatch-grip-deadlift.mp4",
+      "image": "images/snatch-grip-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/snatch-grip-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "375",
+      "slug": "snatch-grip-high-pull",
+      "name": "Snatch-Grip High Pull",
+      "aliases": [
+        "High Pull",
+        "Snatch High Pull",
+        "Wide-Grip High Pull"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Quadriceps",
+        "Back"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "Wide-grip barbell pull that finishes with an aggressive shrug and the elbows driving up and out.",
+      "instructions": [
+        "Take a wide snatch grip on the bar and set your feet at shoulder width with the toes turned out slightly.",
+        "Stand tall, brace your trunk and pull your shoulders back so the lats hold the bar close.",
+        "Push the hips back and bend the knees slightly, lowering the bar along the thighs to around knee height before driving upward through the power position.",
+        "Drive through the whole foot and extend the knees and hips explosively.",
+        "Shrug and drive your elbows up and out as the bar rises. On the highest pull shown, your hands rise above your elbows.",
+        "Let the bar settle back down the thighs under control and reset for the next rep."
+      ],
+      "video": "videos/snatch-grip-high-pull.mp4",
+      "image": "images/snatch-grip-high-pull.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/snatch-grip-high-pull",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "376",
+      "slug": "snatch-pull",
+      "name": "Snatch Pull",
+      "aliases": [
+        "Snatch Pulls",
+        "Barbell Snatch Pull",
+        "Oly Snatch Pull"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Back",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "Wide-grip barbell pull trained heavy to build the extension and bar path of the snatch without a catch.",
+      "instructions": [
+        "Set a snatch-width grip with your heels about hip width and the bar over the balls of your feet.",
+        "Push your knees out inside your arms, put your shoulders over the bar and brace your trunk.",
+        "Push through the whole foot and hold your back angle until the bar passes the knees.",
+        "At mid-thigh open the hips violently and drive the legs vertically into the bar.",
+        "Finish with a hard shrug and pull the bar to upper-chest height, bending the elbows up and out and keeping the bar close to the body.",
+        "Lower the bar back down the same path under control and reset your position."
+      ],
+      "video": "videos/snatch-pull.mp4",
+      "image": "images/snatch-pull.webp",
+      "legacyIds": [
+        "0776"
+      ],
+      "url": "https://movekit.com/exercises/snatch-pull",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "378",
+      "slug": "split-jerk",
+      "name": "Split Jerk",
+      "aliases": [
+        "Barbell Split Jerk",
+        "Olympic Split Jerk",
+        "Full Split Jerk"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Glutes",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An explosive overhead lift where a shallow dip and leg drive send the bar up and the feet split to catch it.",
+      "instructions": [
+        "Rack the bar across the front of your shoulders with a pronated grip just outside shoulder width.",
+        "Stand tall with your feet hip to shoulder width and your elbows under or slightly ahead of the bar.",
+        "Dip by bending the hips and knees no deeper than a quarter squat, keeping the torso vertical.",
+        "Reverse instantly and extend the hips, knees, and ankles to drive the bar off your shoulders.",
+        "Split one foot forward and one back as you punch under the bar and lock the elbows out.",
+        "Recover by stepping the front foot back, then the rear foot forward, and stabilize the bar overhead."
+      ],
+      "video": "videos/split-jerk.mp4",
+      "image": "images/split-jerk.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/split-jerk",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "550",
+      "slug": "straight-bar-bench-mid-row",
+      "name": "Straight Bar Bench Mid Rows",
+      "aliases": [
+        "Standing Barbell Row on Bench"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Lower Back",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.75,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A bent-over barbell row done standing on the end of a flat bench, pulling the bar to the mid torso.",
+      "instructions": [
+        "Stand with both feet together on the short end of a flat bench, facing the long axis.",
+        "Hinge forward with a long spine and take an overhand grip on a barbell hanging below the shoulders.",
+        "Keep the knees soft and the chest facing the floor.",
+        "Drive the elbows back and row the bar to the lower abdomen or hip crease.",
+        "Lower the bar until the arms are straight, without standing up.",
+        "Repeat, keeping the feet and bench still."
+      ],
+      "video": "videos/straight-bar-bench-mid-row.mp4",
+      "image": "images/straight-bar-bench-mid-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/straight-bar-bench-mid-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "582",
+      "slug": "sumo-deadlift",
+      "name": "Sumo Deadlift",
+      "aliases": [
+        "Barbell Sumo Deadlift",
+        "Sumo DL",
+        "Sumo Pull"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Lower Back",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A wide-stance barbell deadlift: hips sit between the feet, hands inside the knees, bar pulled from the lower shins to lockout.",
+      "instructions": [
+        "Stand over the bar with a wide stance, toes turned out, bar over midfoot.",
+        "Hinge and sit the hips down between the feet until you can grip the bar inside the knees.",
+        "Brace the trunk, set the lats, and keep the chest above the bar.",
+        "Push the floor away and stand until the hips and knees are locked.",
+        "Lower the bar by pushing the hips back until it reaches the lower shins, keeping both plates above the floor.",
+        "Pause briefly with the plates above the floor, then repeat."
+      ],
+      "video": "videos/sumo-deadlift.mp4",
+      "image": "images/sumo-deadlift.webp",
+      "legacyIds": [
+        "0117"
+      ],
+      "url": "https://movekit.com/exercises/sumo-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "781",
+      "slug": "t-bar-stiff-leg-deadlift",
+      "name": "T Bar Stiff Leg Deadlift",
+      "aliases": [
+        "Landmine Stiff-Leg Deadlift",
+        "T-Bar Stiff-Legged Deadlift",
+        "Landmine SLDL"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.8,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A stiff-leg hip hinge with a barbell anchored at one end, working the hamstrings and glutes.",
+      "instructions": [
+        "Stand facing the anchored end of the bar with your feet about hip-width apart and flat on the floor.",
+        "Grip the free end of the bar with both hands and stand tall with your arms straight and the bar in front of your thighs.",
+        "Brace your abs, set your shoulders down and back, and keep your knees soft and almost straight.",
+        "Push your hips back and hinge forward, keeping your arms straight and your back flat, until the bar end is about mid-shin height.",
+        "Keep your weight spread over the whole foot, then push the floor away and drive your hips forward to stand up with the bar close to your legs.",
+        "Finish standing tall with your hips extended and the bar back in front of your thighs, then hinge again for the next repetition."
+      ],
+      "video": "videos/t-bar-stiff-leg-deadlift.mp4",
+      "image": "images/t-bar-stiff-leg-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/t-bar-stiff-leg-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "554",
+      "slug": "trap-bar-carry",
+      "name": "Trap Bar Carry",
+      "aliases": [
+        "Hex Bar Carry",
+        "Hex Bar Walk",
+        "Trap Bar Farmer Walk"
+      ],
+      "primaryMuscles": [
+        "Forearms",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Carry"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.42,
+      "met": 6.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A loaded walk inside a hexagonal trap bar, training grip, upper traps, and an upright trunk.",
+      "instructions": [
+        "Step inside a loaded trap bar with the feet about hip-width apart.",
+        "Hinge, grip both raised handles, brace the midsection, and stand tall.",
+        "Set the shoulders down and slightly back before the first step.",
+        "Walk forward with short, even steps, looking ahead rather than down.",
+        "Keep the frame from swinging and the ribs stacked over the pelvis.",
+        "Stop, hinge, and set the bar down under control when the set ends."
+      ],
+      "video": "videos/trap-bar-carry.mp4",
+      "image": "images/trap-bar-carry.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/trap-bar-carry",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "395",
+      "slug": "trap-bar-deadlift",
+      "name": "Trap Bar Deadlift",
+      "aliases": [
+        "Hex Bar Deadlift",
+        "Hex Bar DL",
+        "Trap Bar DL"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Trapezius",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A loaded hip hinge pulled from inside a hexagonal bar using raised neutral-grip side handles.",
+      "instructions": [
+        "Step inside the trap bar with the handles at your sides, feet about hip width apart.",
+        "Send your hips back and bend your knees while keeping a neutral spine until you can grip the handles.",
+        "Take a neutral grip with your armpits directly over the handles and your shins near vertical.",
+        "Pull the slack out of the bar, brace your trunk, and squeeze your lats.",
+        "Drive through the whole foot and extend your knees and hips together until you stand tall.",
+        "Reverse the hinge and return the bar to the floor under control."
+      ],
+      "video": "videos/trap-bar-deadlift.mp4",
+      "image": "images/trap-bar-deadlift.webp",
+      "legacyIds": [
+        "0811"
+      ],
+      "url": "https://movekit.com/exercises/trap-bar-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "396",
+      "slug": "trap-bar-shrug",
+      "name": "Trap Bar Shrug",
+      "aliases": [
+        "Hex Bar Shrug",
+        "Trap Bar Shrugs",
+        "Neutral-Grip Trap Bar Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Neutral grip shrug with a trap bar, loading the upper trapezius through straight scapular elevation.",
+      "instructions": [
+        "Set the trap bar on rack safeties just below waist height and load it.",
+        "Step inside the frame and take the handles with a neutral grip.",
+        "Stand tall with a neutral spine and let the bar hang at arm's length.",
+        "Lift your shoulders straight up toward your ears with the elbows kept straight.",
+        "Hold the top for a beat and keep your head from pushing forward.",
+        "Lower the shoulders under control to a full hang and repeat."
+      ],
+      "video": "videos/trap-bar-shrug.mp4",
+      "image": "images/trap-bar-shrug.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/trap-bar-shrug",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "398",
+      "slug": "underhand-barbell-row",
+      "name": "Underhand Barbell Row",
+      "aliases": [
+        "Underhand-Grip Barbell Row",
+        "Supinated-Grip Barbell Row",
+        "Reverse-Grip Barbell Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Biceps",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.27,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Bent-over barbell row taken with an underhand grip, which tucks the elbows and favors the lats.",
+      "instructions": [
+        "Load a barbell and stand with your feet about shoulder width behind it.",
+        "Push your hips back with soft knees and hinge until your torso is near 45 degrees.",
+        "Take an underhand grip slightly wider than your shoulders and set a flat back.",
+        "Pull the bar toward your lower abdomen and waist with the elbows tracking close to your sides.",
+        "Squeeze your shoulder blades together at the top without standing up.",
+        "Lower the bar to straight arms under control and repeat."
+      ],
+      "video": "videos/underhand-barbell-row.mp4",
+      "image": "images/underhand-barbell-row.webp",
+      "legacyIds": [
+        "0118"
+      ],
+      "url": "https://movekit.com/exercises/underhand-barbell-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "403",
+      "slug": "wide-grip-barbell-bench-press",
+      "name": "Wide-Grip Barbell Bench Press",
+      "aliases": [
+        "Wide Grip Bench Press",
+        "Wide-Grip Bench",
+        "Wide Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.46,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Flat barbell bench press taken well outside shoulder width, shortening the range and loading the chest hard.",
+      "instructions": [
+        "Load a flat bench barbell and set the rack height so you can reach the bar with straight arms.",
+        "Lie back and take the bar well outside shoulder width, keeping it low in your palms.",
+        "Pinch your shoulder blades together and drive them into the bench, feet flat on the floor.",
+        "Unrack the bar with a spotter's help and let it settle over your chest.",
+        "Bring the bar down on a straight path toward the lower edge of your breastbone until it makes contact.",
+        "Press back up by driving your feet into the floor and extending your elbows, stopping short of lockout."
+      ],
+      "video": "videos/wide-grip-barbell-bench-press.mp4",
+      "image": "images/wide-grip-barbell-bench-press.webp",
+      "legacyIds": [
+        "0122"
+      ],
+      "url": "https://movekit.com/exercises/wide-grip-barbell-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "404",
+      "slug": "wide-grip-barbell-curl",
+      "name": "Wide-Grip Barbell Curl",
+      "aliases": [
+        "Wide Grip Curl",
+        "Wide Grip Barbell Curls",
+        "Wide-Grip BB Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 3.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing barbell curl with the hands set wider than the shoulders, shifting emphasis toward the inner biceps.",
+      "instructions": [
+        "Load a barbell and stand upright with your feet about hip-width apart.",
+        "Grip the bar palms up with your hands set wider than your shoulders.",
+        "Let the bar rest across your thighs with your elbows straight.",
+        "Pin your elbows to your sides and curl the bar toward your chest.",
+        "Squeeze the biceps at the top without letting your elbows travel forward.",
+        "Lower the bar under control to full extension and repeat."
+      ],
+      "video": "videos/wide-grip-barbell-curl.mp4",
+      "image": "images/wide-grip-barbell-curl.webp",
+      "legacyIds": [
+        "0113"
+      ],
+      "url": "https://movekit.com/exercises/wide-grip-barbell-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "409",
+      "slug": "yates-row",
+      "name": "Yates Row",
+      "aliases": [
+        "Yates Rows",
+        "Dorian Yates Row",
+        "Yates-Style Barbell Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Biceps",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Overhand barbell row with the torso held just past 45 degrees, popularized by Dorian Yates.",
+      "instructions": [
+        "Load a barbell and stand with feet about shoulder width behind it.",
+        "Take an overhand grip a little wider than your shoulders.",
+        "Push your hips back and hinge only until your torso passes 45 degrees.",
+        "Keep your chest up, a slight arch in the lower back, and the knees soft.",
+        "Pull the bar to your lower abdomen with the elbows tracking past your ribs.",
+        "Lower the bar to straight arms under control and repeat without standing up."
+      ],
+      "video": "videos/yates-row.mp4",
+      "image": "images/yates-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/yates-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "411",
+      "slug": "zercher-squat",
+      "name": "Zercher Squat",
+      "aliases": [
+        "Zercher Squats",
+        "Elbow Squat",
+        "Barbell Zercher Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Back",
+        "Biceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A squat with the barbell cradled in the crooks of the elbows, which encourages an upright torso under load.",
+      "instructions": [
+        "Set the barbell in a rack at about waist height and step close to it.",
+        "Cradle the bar in the crooks of your elbows with your elbows around shoulder width.",
+        "Keep your hands separate near your upper chest and stand tall with the bar close to your body.",
+        "Step back and take a stance slightly wider than your usual squat.",
+        "Bend the hips and knees and descend with your chest up until your thighs reach about parallel and your elbows touch the front of your thighs near the knees.",
+        "Drive through the whole foot and stand back up, keeping the bar centered and tight to your torso."
+      ],
+      "video": "videos/zercher-squat.mp4",
+      "image": "images/zercher-squat.webp",
+      "legacyIds": [
+        "0127"
+      ],
+      "url": "https://movekit.com/exercises/zercher-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

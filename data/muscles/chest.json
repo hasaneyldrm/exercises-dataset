@@ -1,0 +1,4268 @@
+{
+  "muscle": "Chest",
+  "slug": "chest",
+  "count": 93,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "416",
+      "slug": "archer-push-up",
+      "name": "Archer Push-Up",
+      "aliases": [
+        "Archer Push-Ups",
+        "Archer-Style Push-Up",
+        "Archer Press-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A wide-hand push-up that shifts most of the load onto one bending arm while the far arm stays long and nearly straight.",
+      "instructions": [
+        "Set up in a push-up position with the hands well outside shoulder width and the body in a straight line.",
+        "Brace the core and squeeze the glutes so the hips stay level.",
+        "Bend one elbow and shift your weight toward that hand, keeping the far arm long and nearly straight.",
+        "Lower until the chest on the working side is close to the floor.",
+        "Press back through the working hand until both arms are straight and the hips are still level.",
+        "Repeat toward the other side, alternating for the set."
+      ],
+      "video": "videos/archer-push-up.mp4",
+      "image": "images/archer-push-up.webp",
+      "legacyIds": [
+        "3294"
+      ],
+      "url": "https://movekit.com/exercises/archer-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "709",
+      "slug": "assisted-dip-machine",
+      "name": "Assisted Dip Machine",
+      "aliases": [
+        "Machine Assisted Dip",
+        "Kneeling Assisted Dip",
+        "Assisted Dips"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.03,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A kneeling dip on an assist machine: press between parallel handles while the weight stack offsets part of your bodyweight.",
+      "instructions": [
+        "Set the weight stack to an assistance level that lets you finish every repetition with control, then stand on the foot platform between the handles.",
+        "Grip both parallel handles, then place one knee and then the other on the knee pad, with your shins behind you and your feet off the floor.",
+        "Straighten your arms to hold yourself up, lean the torso slightly forward, and set your shoulders down and back with your elbows close to your sides.",
+        "Bend your elbows and lower your body in a controlled way, letting the torso tip forward, until your upper and lower arms form about a right angle.",
+        "Press through both hands to push the body back up until your arms are almost straight, keeping a small bend in the elbows at the top.",
+        "Repeat for the planned repetitions, then step back onto the foot platform one foot at a time and release the handles."
+      ],
+      "video": "videos/assisted-dip-machine.mp4",
+      "image": "images/assisted-dip-machine.webp",
+      "legacyIds": [
+        "0009",
+        "0019"
+      ],
+      "url": "https://movekit.com/exercises/assisted-dip-machine",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "19",
+      "slug": "barbell-bench-press",
+      "name": "Barbell Bench Press",
+      "aliases": [
+        "Bench Press",
+        "BB Bench Press",
+        "Flat Barbell Bench Press",
+        "Flat Barbell Chest Press",
+        "Flat Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "The classic horizontal press for chest, triceps, and front-delt strength: the cornerstone of every push day.",
+      "instructions": [
+        "Lie on the bench with your eyes directly under the bar and your feet planted flat on the floor.",
+        "Pull your shoulder blades back and down into the bench to create a stable pressing platform.",
+        "Grip the bar slightly wider than shoulder width with wrists stacked over elbows, then unrack and hold the bar above your chest.",
+        "Lower the bar slowly to your lower chest with elbows tracked at about 60 to 75 degrees from your torso.",
+        "Pause briefly with the bar touching the chest, keeping full-body tension and a tight upper back.",
+        "Drive the bar back up explosively by pressing through the chest and triceps, stopping just short of locking your elbows."
+      ],
+      "video": "videos/barbell-bench-press.mp4",
+      "image": "images/barbell-bench-press.webp",
+      "legacyIds": [
+        "0025"
+      ],
+      "url": "https://movekit.com/exercises/barbell-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "220",
+      "slug": "barbell-floor-press",
+      "name": "Barbell Floor Press",
+      "aliases": [
+        "BB Floor Press",
+        "Barbell Floor Bench Press",
+        "Floor Barbell Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 2.83,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A supine barbell press from the floor that stops the elbows at ground level, cutting range and loading the lockout.",
+      "instructions": [
+        "Load a barbell and lie back on the floor with the bar over your chest, or have a partner pass it to you.",
+        "Bend your knees and plant your feet, keeping head, shoulders and hips in contact with the floor.",
+        "Grip the bar slightly wider than shoulder width and pull your shoulder blades down and together.",
+        "Lower the bar under control until the back of your upper arms just touches the floor.",
+        "Pause for a beat without relaxing, then press the bar back up over your chest.",
+        "Extend your elbows fully at the top and repeat for the prescribed reps."
+      ],
+      "video": "videos/barbell-floor-press.mp4",
+      "image": "images/barbell-floor-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-floor-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "27",
+      "slug": "barbell-high-incline-bench-press",
+      "name": "Barbell High Incline Bench Press",
+      "aliases": [
+        "Steep Incline Barbell Bench Press",
+        "High-Incline Barbell Press",
+        "60-Degree Incline Barbell Press"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 2.93,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A steep-incline barbell press around 60 degrees that pushes most of the load into the upper chest and front shoulders.",
+      "instructions": [
+        "Set the bench to a steep incline of around 60 degrees and lie back with your feet planted flat.",
+        "Grip the bar slightly wider than shoulder width and pull your shoulder blades back into the pad.",
+        "Start with the bar at full arm extension and stack the wrists directly over the elbows.",
+        "Lower the bar toward the upper chest, stopping just above it with the elbows tracking beneath the bar.",
+        "Pause briefly with the bar just above the upper chest, keeping core tension and a tight upper back.",
+        "Press the bar back up along the same path until the arms are fully locked out over the upper chest."
+      ],
+      "video": "videos/barbell-high-incline-bench-press.mp4",
+      "image": "images/barbell-high-incline-bench-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-high-incline-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "28",
+      "slug": "barbell-incline-bench-press",
+      "name": "Barbell Incline Bench Press",
+      "aliases": [
+        "Incline Bench Press",
+        "Incline Barbell Press",
+        "Incline BB Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "The 30-to-45-degree incline press that builds the upper chest, front delts, and triceps: the second pillar of any push day.",
+      "instructions": [
+        "Set the bench to about 30 to 45 degrees and lie back with feet planted flat on the floor.",
+        "Grip the bar slightly wider than shoulder width and pull the shoulder blades back into the pad.",
+        "Unrack the bar to full arm extension with the wrists stacked directly over the elbows.",
+        "Lower the bar slowly to the upper chest with elbows tracked at about 60 to 75 degrees from the torso.",
+        "Pause briefly at the chest, keeping a tight upper back and full body tension.",
+        "Drive the bar back up by pressing through the upper chest and triceps until the arms lock out."
+      ],
+      "video": "videos/barbell-incline-bench-press.mp4",
+      "image": "images/barbell-incline-bench-press.webp",
+      "legacyIds": [
+        "0047"
+      ],
+      "url": "https://movekit.com/exercises/barbell-incline-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "50",
+      "slug": "bodyweight-elevated-push-up",
+      "name": "Bodyweight Elevated Push Up",
+      "aliases": [
+        "Hands-Elevated Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.0,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A deficit push-up with each hand raised on a low box so the chest lowers below hand level for an extended range of motion.",
+      "instructions": [
+        "Set up two sturdy boxes of equal height and place one hand on each, slightly wider than shoulder width.",
+        "Walk your feet back until your body forms a straight line from head to heels at an incline.",
+        "Brace your core, squeeze your glutes, and pull your shoulder blades back and down.",
+        "Lower your chest between the two boxes under control with elbows tracked at about 45 degrees from your torso.",
+        "Pause briefly when your chest is between the boxes and slightly below their tops, keeping full-body tension throughout.",
+        "Press back up explosively through the palms until your arms lock out, then reset for the next rep."
+      ],
+      "video": "videos/bodyweight-elevated-push-up.mp4",
+      "image": "images/bodyweight-elevated-push-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bodyweight-elevated-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "52",
+      "slug": "bodyweight-knee-push-ups",
+      "name": "Bodyweight Knee Push Ups",
+      "aliases": [
+        "Knee Push-Up",
+        "Knee Pushups",
+        "Modified Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.27,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A push-up done from the knees that drops the load: the first regression that lets beginners actually train the push pattern.",
+      "instructions": [
+        "Start on all fours with hands placed slightly wider than shoulder width on the floor.",
+        "Walk your hands forward and lower your hips so your body forms a straight line from head to knees.",
+        "Brace your core, squeeze your glutes, and pull your shoulder blades back and down.",
+        "Lower your chest toward the floor under control with elbows tracked at about 45 degrees from your torso.",
+        "Pause briefly with your chest just above the floor, keeping full-body tension throughout.",
+        "Press back up through the palms until your arms lock out, then reset for the next rep."
+      ],
+      "video": "videos/bodyweight-knee-push-ups.mp4",
+      "image": "images/bodyweight-knee-push-ups.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bodyweight-knee-push-ups",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "229",
+      "slug": "breaststroke-swim",
+      "name": "Breaststroke Swim",
+      "aliases": [
+        "Breaststroke",
+        "Breast Stroke",
+        "Swimming Breaststroke"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Chest",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Hamstrings",
+        "Triceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.04,
+      "met": 7.0,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Prone simultaneous-stroke swimming that pairs a wide sweeping arm pull with a whip kick driven by the inner thighs.",
+      "instructions": [
+        "Float face down with your body straight and arms extended in front of you.",
+        "Sweep both hands outward then back toward the midline in a circle, keeping the elbows high.",
+        "Lift your head and shoulders to inhale as the arms complete the pull.",
+        "Recover the hands together ahead of your shoulders, then shoot them forward.",
+        "Draw your heels toward your seat, turn your feet out and whip them back together.",
+        "Hold the streamlined glide until speed drops, then start the next cycle."
+      ],
+      "video": "videos/breaststroke-swim.mp4",
+      "image": "images/breaststroke-swim.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/breaststroke-swim",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "59",
+      "slug": "burpee",
+      "name": "Burpee",
+      "aliases": [
+        "Burpees",
+        "No-Jump Burpee",
+        "Squat Thrust Burpee"
+      ],
+      "primaryMuscles": [
+        "Core",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.07,
+      "met": 8.0,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A bodyweight squat thrust into a push-up, followed by a rise onto the toes with an overhead reach.",
+      "instructions": [
+        "Stand tall with feet shoulder-width apart, arms relaxed at your sides, and core braced.",
+        "Bend at the hips and knees and place both palms on the floor ahead of your feet.",
+        "Send your feet back in quick succession and begin lowering into the push-up as they reach the rear position.",
+        "Lower your chest close to the floor, then push through both palms and begin drawing your knees back in.",
+        "Bring both feet forward under your hips and lift your hands from the floor.",
+        "Stand up, reach both arms overhead as you rise onto your toes, then lower your heels and reset."
+      ],
+      "video": "videos/burpee.mp4",
+      "image": "images/burpee.webp",
+      "legacyIds": [
+        "1160"
+      ],
+      "url": "https://movekit.com/exercises/burpee",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "230",
+      "slug": "butterfly-swim",
+      "name": "Butterfly Swim",
+      "aliases": [
+        "Butterfly",
+        "Butterfly Stroke",
+        "Swimming Butterfly"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core",
+        "Triceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.04,
+      "met": 7.0,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Simultaneous double-arm swimming timed to a dolphin kick, with the body undulating around the hips through every cycle.",
+      "instructions": [
+        "Start prone with your body long and both arms extended in front of you.",
+        "Press both hands out and down together, keeping the elbows high.",
+        "Drive both arms back past your hips to finish the pull.",
+        "Sweep both arms over the water simultaneously into the next entry.",
+        "Beat both legs together in a dolphin kick timed to the entry and the finish.",
+        "Breathe forward once every second or third cycle as the arms clear the water."
+      ],
+      "video": "videos/butterfly-swim.mp4",
+      "image": "images/butterfly-swim.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/butterfly-swim",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "64",
+      "slug": "cable-bench-chest-fly",
+      "name": "Cable Bench Chest Fly",
+      "aliases": [
+        "Bench Cable Fly",
+        "Flat Bench Cable Fly",
+        "Seated Cable Chest Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bench-supported cable fly that puts the chest under deep stretch with constant tension top to bottom.",
+      "instructions": [
+        "Position a flat bench between two cable stations and set both pulleys around seated shoulder height with single handles.",
+        "Sit upright on the bench and bring both handles together in front of your chest with a slight bend in your elbows.",
+        "Move the handles out to your sides in a wide arc at shoulder height, keeping the elbow angle locked throughout.",
+        "Stop when your hands are roughly level with your shoulders and you feel a deep stretch across the chest.",
+        "Bring the handles back together in the same arc by squeezing the chest, finishing with the hands meeting in front of your chest.",
+        "Pause at the top with a hard chest squeeze, then repeat for 10 to 15 controlled reps."
+      ],
+      "video": "videos/cable-bench-chest-fly.mp4",
+      "image": "images/cable-bench-chest-fly.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-bench-chest-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "65",
+      "slug": "cable-bench-press",
+      "name": "Cable Bench Press",
+      "aliases": [
+        "Bench Cable Press",
+        "Seated Cable Chest Press",
+        "Seated Cable Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bench-supported cable press that trains the chest and triceps with smooth, constant tension through the full press.",
+      "instructions": [
+        "Use a seated bench with a tall, slightly reclined backrest and set both cable pulleys behind you at chest height with single handles.",
+        "Sit back against the backrest and press both handles forward so your arms are extended in front of your chest.",
+        "Bring the handles back toward your chest with the elbows tracking at about 60 to 75 degrees from your torso.",
+        "Pause briefly at the bottom with a deep chest stretch and a tight upper back pressed into the bench.",
+        "Press both handles forward in a slight arc, bringing them closer together in front of your chest at full arm extension.",
+        "Squeeze the chest at the top and repeat for 8 to 12 controlled reps."
+      ],
+      "video": "videos/cable-bench-press.mp4",
+      "image": "images/cable-bench-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "67",
+      "slug": "cable-chest-press",
+      "name": "Cable Chest Press",
+      "aliases": [
+        "Standing Cable Chest Press",
+        "Standing Cable Press",
+        "Upright Cable Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.03,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing cable press that trains the chest, triceps, and front delts through a horizontal push pattern with constant tension.",
+      "instructions": [
+        "Set both cable pulleys near head height and grip a single handle in each hand with an overhand grip.",
+        "Step forward into a staggered stance with one foot ahead of the other and brace your core hard.",
+        "Start with the handles by your chest, elbows tucked at about 60 to 75 degrees from your torso.",
+        "Press both handles forward and slightly downward until your arms reach full extension in front of your chest, keeping the handles about shoulder width apart.",
+        "Squeeze the chest at the top, then return the handles slowly to the start over 2 to 3 seconds.",
+        "Repeat for 10 to 15 reps, keeping the torso upright and the staggered stance locked the whole set."
+      ],
+      "video": "videos/cable-chest-press.mp4",
+      "image": "images/cable-chest-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-chest-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "68",
+      "slug": "cable-decline-bench-press",
+      "name": "Seated Cable Decline Press",
+      "aliases": [
+        "Decline Cable Press",
+        "Cable Decline Press",
+        "Decline Cable Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated cable decline press that targets the lower chest with smooth constant tension as you press forward and down.",
+      "instructions": [
+        "Set a seated bench with a slightly reclined backrest between two cable stations with both pulleys above shoulder level and single handles attached.",
+        "Lock your feet under the pads and sit back against the backrest, then press both handles forward and down toward your lap.",
+        "Return the handles upward and outward to chest level with the elbows tracking at about 60 to 75 degrees from your torso.",
+        "Pause briefly with the handles at chest level for a deep chest stretch, keeping the upper back tight against the bench.",
+        "Press the handles diagonally forward and down until they nearly meet in front of your lap at full extension.",
+        "Squeeze the chest hard at full extension and repeat for 8 to 12 reps with controlled tempo."
+      ],
+      "video": "videos/cable-decline-bench-press.mp4",
+      "image": "images/cable-decline-bench-press.webp",
+      "legacyIds": [
+        "1261"
+      ],
+      "url": "https://movekit.com/exercises/cable-decline-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "233",
+      "slug": "cable-high-to-low-fly",
+      "name": "Cable High-to-Low Fly",
+      "aliases": [
+        "High-to-Low Cable Fly",
+        "High Cable Crossover",
+        "Downward Cable Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.23,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Standing cable fly that sweeps both handles down and together from high pulleys to load the lower chest.",
+      "instructions": [
+        "Set both cable pulleys to their highest position and select a light load on each side.",
+        "Take one handle in each hand with a neutral grip and stand in a narrow, staggered stance with one foot forward and the rear heel slightly raised.",
+        "Brace your abdominals and hold your torso upright. Start with a slight bend in both elbows and let them bend a little more as the handles come together.",
+        "Sweep both hands down and together in a wide arc until they nearly meet in front of your hips.",
+        "Hold the squeeze for a beat without letting the two handles touch.",
+        "Let your arms open back out under control until you feel a stretch across the chest, then repeat."
+      ],
+      "video": "videos/cable-high-to-low-fly.mp4",
+      "image": "images/cable-high-to-low-fly.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-high-to-low-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "69",
+      "slug": "cable-incline-bench-press",
+      "name": "Cable Incline Bench Press",
+      "aliases": [
+        "Incline Cable Press",
+        "Cable Incline Press",
+        "Upper Chest Cable Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An incline cable press that targets the upper chest and triceps with constant tension through every inch of the press.",
+      "instructions": [
+        "Set a bench to a steep incline between two cable stations with pulleys at about seated hip height and single handles.",
+        "Sit back into the bench and press both handles up so the arms are extended over the upper chest.",
+        "Lower the handles to upper-chest level with the elbows tracking at about 60 to 75 degrees from your torso.",
+        "Pause at the bottom with a deep stretch across the upper chest and a tight upper back.",
+        "Press the handles back up in a slight arc to full arm extension above the upper chest, keeping your hands apart.",
+        "Squeeze the upper chest at the top and repeat for 8 to 12 controlled reps."
+      ],
+      "video": "videos/cable-incline-bench-press.mp4",
+      "image": "images/cable-incline-bench-press.webp",
+      "legacyIds": [
+        "0169"
+      ],
+      "url": "https://movekit.com/exercises/cable-incline-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "237",
+      "slug": "cable-low-to-high-fly",
+      "name": "Cable Low-to-High Fly",
+      "aliases": [
+        "Cable Fly Low-to-High",
+        "Low-to-High Cable Fly",
+        "Upward Cable Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Standing cable fly driven upward and inward from low pulleys so the upper chest does the adduction work.",
+      "instructions": [
+        "Set both pulleys to their lowest position and select a light load on each side.",
+        "Grip a handle in each hand with palms turned slightly upward and stand with your feet roughly shoulder-width apart.",
+        "Stand tall, brace your abdominals, and keep a soft bend in both elbows.",
+        "Sweep both handles up and inward in an arc, finishing near face height with space between the handles.",
+        "Pause briefly at the top and hold the chest contraction without clashing the handles.",
+        "Lower your arms back down and out under control, then repeat for the prescribed reps."
+      ],
+      "video": "videos/cable-low-to-high-fly.mp4",
+      "image": "images/cable-low-to-high-fly.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-low-to-high-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "71",
+      "slug": "cable-pec-fly",
+      "name": "Cable Pec Fly",
+      "aliases": [
+        "Standing Cable Crossover",
+        "Standing Cable Fly",
+        "Standing Cable Pec Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10.0,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing cable fly that isolates the chest with continuous tension from a deep stretch to a hard squeeze.",
+      "instructions": [
+        "Set both cable pulleys to chest height and grip a single handle in each hand with a slight elbow bend.",
+        "Step forward into a staggered stance and lean slightly forward at the hips with a tall chest.",
+        "Start with the arms stretched out wide in line with your chest, palms facing forward.",
+        "Bring both handles inward in a wide arc by squeezing your chest, finishing with your hands close together in front of you.",
+        "Pause at the top with a hard chest squeeze, keeping the elbow bend locked the whole way.",
+        "Open the arms back out slowly over 2 to 3 seconds and repeat for 12 to 15 reps."
+      ],
+      "video": "videos/cable-pec-fly.mp4",
+      "image": "images/cable-pec-fly.webp",
+      "legacyIds": [
+        "0227"
+      ],
+      "url": "https://movekit.com/exercises/cable-pec-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "82",
+      "slug": "cable-standing-single-arm-chest-press",
+      "name": "Cable Standing Single Arm Chest Press",
+      "aliases": [
+        "Single-Arm Cable Chest Press",
+        "One-Arm Cable Press",
+        "Unilateral Cable Chest Press",
+        "Single-Arm Standing Cable Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.33,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A standing one-arm cable press that trains the chest, front delts, and triceps while exposing side-to-side strength gaps.",
+      "instructions": [
+        "Set the cable pulley to chest height and grip the handle with one hand, palm facing down.",
+        "Step forward into a split stance with the working side back, then square your shoulders and hips to the front.",
+        "Brace your core hard so the cable can't pull your torso into rotation as you start the press.",
+        "Press the handle forward until your elbow is nearly straight, letting the working shoulder reach naturally while keeping your trunk steady.",
+        "Pause for a beat at the end of the press, feeling the chest and triceps under tension before reversing.",
+        "Return the handle slowly to your chest under control, then repeat for reps before switching sides."
+      ],
+      "video": "videos/cable-standing-single-arm-chest-press.mp4",
+      "image": "images/cable-standing-single-arm-chest-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-standing-single-arm-chest-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "817",
+      "slug": "clasped-hands-shoulder-extension",
+      "name": "Shoulder Extension, Hands Clasped Behind the Back",
+      "aliases": [
+        "Behind-the-Back Shoulder Extension",
+        "Clasped-Hands Chest Opener",
+        "Standing Shoulder Extension Stretch"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A standing bodyweight move where you clasp your hands behind your back and press them down and back to open the chest and front shoulders.",
+      "instructions": [
+        "Stand tall with your feet close together and your weight even across both feet.",
+        "Reach both hands behind your back and interlace your fingers, with the elbows bent and the hands close to your glutes.",
+        "Draw your shoulder blades back and down and lift your chest slightly.",
+        "Straighten both arms and press the clasped hands back and away from your body, keeping the torso upright with only a slight lean back.",
+        "Pause when you feel a pull across the front of the shoulders and chest, keeping your neck relaxed and your breathing steady.",
+        "Bend your elbows and bring the clasped hands back toward your hips under control, then repeat."
+      ],
+      "video": "videos/clasped-hands-shoulder-extension.mp4",
+      "image": "images/clasped-hands-shoulder-extension.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/clasped-hands-shoulder-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "449",
+      "slug": "close-grip-incline-push-up",
+      "name": "Incline Push-Up Close-Grip",
+      "aliases": [
+        "Close-Grip Incline Pushup",
+        "Narrow-Grip Incline Push-Up",
+        "Triceps Incline Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An incline push-up with the hands set just inside shoulder width on a bench, loading chest and triceps.",
+      "instructions": [
+        "Place your hands on a bench just inside shoulder width, thumbs not touching.",
+        "Walk your feet back until the body is a straight line from head to heels.",
+        "Brace the trunk and keep the elbows close to the ribs.",
+        "Lower the chest toward the bench by bending the elbows.",
+        "Stop just short of the pad, then press the bench away until the elbows straighten.",
+        "Reset the plank if the hips sag, then repeat."
+      ],
+      "video": "videos/close-grip-incline-push-up.mp4",
+      "image": "images/close-grip-incline-push-up.webp",
+      "legacyIds": [
+        "0490"
+      ],
+      "url": "https://movekit.com/exercises/close-grip-incline-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "257",
+      "slug": "decline-barbell-bench-press",
+      "name": "Decline Barbell Bench Press",
+      "aliases": [
+        "Decline Bench Press",
+        "Decline BB Bench Press",
+        "Decline Barbell Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Barbell press performed head-down on a decline bench, driving from just below the sternum to full extension.",
+      "instructions": [
+        "Set a decline bench, load the bar, and hook your feet securely under the leg pad.",
+        "Lie back with your eyes under the bar and grip it just outside shoulder width.",
+        "Pinch your shoulder blades together and drive them into the pad, then take the lift-off with a spotter.",
+        "Inhale and lower the bar in a straight line to the base of your sternum until it touches your chest.",
+        "Press the bar back up by driving your upper back into the bench and extending your elbows.",
+        "Extend your elbows fully at the top of the press, then repeat for the prescribed reps."
+      ],
+      "video": "videos/decline-barbell-bench-press.mp4",
+      "image": "images/decline-barbell-bench-press.webp",
+      "legacyIds": [
+        "0033"
+      ],
+      "url": "https://movekit.com/exercises/decline-barbell-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "259",
+      "slug": "decline-machine-chest-press",
+      "name": "Decline Machine Chest Press",
+      "aliases": [
+        "Decline Chest Press Machine",
+        "Machine Decline Press",
+        "Decline Chest Machine",
+        "Seated Decline Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Seated machine press on an upward and forward path that loads the lower chest without a decline bench or a spotter.",
+      "instructions": [
+        "Set the seat height so the handles line up with your lower chest and load the machine.",
+        "Sit back with your whole spine against the pad and fasten the seat belt if the machine has one.",
+        "Take a handle in each hand with an overhand grip and set your shoulder blades back and down.",
+        "Press the handles up and away from your chest until your elbows are almost straight.",
+        "Stop just short of locking out and hold the chest contraction briefly.",
+        "Return the handles slowly until you feel a stretch across the chest, then repeat."
+      ],
+      "video": "videos/decline-machine-chest-press.mp4",
+      "image": "images/decline-machine-chest-press.webp",
+      "legacyIds": [
+        "1300"
+      ],
+      "url": "https://movekit.com/exercises/decline-machine-chest-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "86",
+      "slug": "decline-push-up",
+      "name": "Decline Push Up",
+      "aliases": [
+        "Feet-Elevated Push-Up",
+        "Feet-Up Push-Up",
+        "Decline Pushups"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A push up with your feet elevated on a box to bias the upper chest, front delts, and triceps.",
+      "instructions": [
+        "Place your feet on a sturdy box and lower your hands to the floor.",
+        "Set your hands slightly wider than shoulder width with arms straight and your body in a long line.",
+        "Brace your core and squeeze your glutes so your hips don't sag or pike during the rep.",
+        "Lower your chest toward the floor under control, keeping the elbows tracked at about 45 degrees.",
+        "Pause briefly when your chest is just above the floor, holding tension through the upper body.",
+        "Press back up to full arm extension by driving through the chest and triceps, then repeat."
+      ],
+      "video": "videos/decline-push-up.mp4",
+      "image": "images/decline-push-up.webp",
+      "legacyIds": [
+        "0279"
+      ],
+      "url": "https://movekit.com/exercises/decline-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "680",
+      "slug": "devil-press",
+      "name": "Devil Press",
+      "aliases": [
+        "Double Dumbbell Devil Press",
+        "Dumbbell Burpee Snatch"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Chest",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Triceps",
+        "Core",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Hinge",
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "met": 6.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A two-dumbbell burpee that flows into a floor-to-overhead snatch, training the legs, hips, chest, shoulders and core in one repetition.",
+      "instructions": [
+        "Set two hex or other stable, non-rolling dumbbells on the floor, parallel and about shoulder-width apart, a little in front of your toes, then stand behind them with your feet just outside the line of the weights.",
+        "Hinge at the hips, bend your knees and take hold of both handles, then walk or jump your legs back until you hold a high plank on the dumbbells.",
+        "Bend your elbows to bring your chest down between the two dumbbells, toward the floor, without letting go of the handles.",
+        "Press back up and hop or step your feet forward so they land outside the dumbbells, with your hips back, knees bent and chest up.",
+        "Swing the dumbbells back between your legs, then drive your hips forward and straighten your knees to lift both dumbbells overhead in a single movement, ending tall with straight arms.",
+        "Lower the dumbbells in front of your body to the floor with your hips back and knees bent, then walk or jump your feet back into the plank for the next repetition."
+      ],
+      "video": "videos/devil-press.mp4",
+      "image": "images/devil-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/devil-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "728",
+      "slug": "doorway-chest-stretch",
+      "name": "Doorway Stretch",
+      "aliases": [
+        "Doorway Chest Stretch",
+        "Doorframe Pectoral Stretch",
+        "Doorway Pec Stretch"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.33,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "Stand in a doorway with both forearms on the frame and step one foot forward to stretch the chest and front shoulders.",
+      "instructions": [
+        "Stand in the middle of an open doorway with your feet close together and your weight even.",
+        "Raise both arms out to the sides with the elbows bent to about 90 degrees and the forearms upright.",
+        "Rest your forearms and hands against the door frame on each side, with the elbows at roughly shoulder height.",
+        "Step one foot forward through the doorway while your hands stay in place on the frame.",
+        "Keep your torso upright and let your chest move forward between your arms until you feel a stretch across the chest and front of the shoulders, then hold for 10 to 30 seconds with steady breathing.",
+        "Step the front foot back beside the other with your arms still resting on the frame, then repeat with the other foot leading."
+      ],
+      "video": "videos/doorway-chest-stretch.mp4",
+      "image": "images/doorway-chest-stretch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/doorway-chest-stretch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "89",
+      "slug": "dumbbell-bench-press",
+      "name": "Dumbbell Bench Press",
+      "aliases": [
+        "DB Bench Press",
+        "Flat Dumbbell Bench Press",
+        "Flat DB Press",
+        "Dumbbell Flat Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "The dumbbell version of the classic bench press: a deeper-range chest builder with friendlier shoulders than a barbell.",
+      "instructions": [
+        "Sit on a flat bench with a dumbbell on each thigh, then lie back as you kick the weights up to your chest.",
+        "Plant your feet flat on the floor and pull your shoulder blades back and down into the bench.",
+        "Press the dumbbells up until your arms are fully extended, with the weights stacked over your shoulders.",
+        "Lower the dumbbells slowly to chest level with the elbows tracked at about 45 to 60 degrees.",
+        "Pause briefly when the dumbbells reach the side of your chest, keeping full upper-back tension.",
+        "Press the dumbbells back up explosively by driving through the chest and triceps to the top."
+      ],
+      "video": "videos/dumbbell-bench-press.mp4",
+      "image": "images/dumbbell-bench-press.webp",
+      "legacyIds": [
+        "0289"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "91",
+      "slug": "dumbbell-chest-fly",
+      "name": "Dumbbell Chest Fly",
+      "aliases": [
+        "Flat Dumbbell Fly",
+        "DB Chest Fly",
+        "Flat Bench Dumbbell Fly",
+        "Dumbbell Pec Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.43,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A wide-arc dumbbell fly that isolates the chest through a long stretch and tight squeeze at the top.",
+      "instructions": [
+        "Sit on a flat bench with a dumbbell on each thigh, then lie back as you bring the weights up to your chest.",
+        "Press the dumbbells up over your chest with palms facing each other and a soft bend in the elbows.",
+        "Lower the dumbbells out to the sides in a wide arc, keeping that elbow bend locked the whole time.",
+        "Stop when you feel a deep stretch across the chest and the elbows are roughly level with the bench.",
+        "Pause briefly at the bottom of the stretch without dropping deeper or losing the elbow angle.",
+        "Squeeze the chest to bring the dumbbells back together over your chest in the same wide arc."
+      ],
+      "video": "videos/dumbbell-chest-fly.mp4",
+      "image": "images/dumbbell-chest-fly.webp",
+      "legacyIds": [
+        "0308"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-chest-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "456",
+      "slug": "dumbbell-close-grip-push-up",
+      "name": "Close-Grip Push-Up off a Dumbbell",
+      "aliases": [
+        "Dumbbell Close-Grip Push-Up",
+        "Close-Grip Push-Up on a Dumbbell",
+        "DB Close-Grip Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A close-grip push-up with both hands side by side on a single upright dumbbell under the chest.",
+      "instructions": [
+        "Stand one dumbbell on its end on the floor under your chest.",
+        "Place both hands on the top head, side by side, and step back into a high plank.",
+        "Brace the trunk so the body is a straight line from head to heels.",
+        "Lower the chest toward the dumbbell with the elbows tracking close to the ribs.",
+        "Stop just short of the top head, then press back to straight elbows.",
+        "Keep the dumbbell still; if it rocks, reset your hands and the plank before the next rep."
+      ],
+      "video": "videos/dumbbell-close-grip-push-up.mp4",
+      "image": "images/dumbbell-close-grip-push-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-close-grip-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "95",
+      "slug": "dumbbell-decline-bench-press",
+      "name": "Dumbbell Decline Bench Press",
+      "aliases": [
+        "DB Decline Bench Press",
+        "Decline Dumbbell Press",
+        "Decline DB Bench Press",
+        "Decline Dumbbell Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A decline-bench dumbbell press that biases the lower chest while still working the triceps and front shoulders.",
+      "instructions": [
+        "Set the bench to a slight decline and lock your feet under the foot pads at the bottom.",
+        "Lie back with a dumbbell in each hand resting on your thighs, then kick them up over your chest.",
+        "Press the dumbbells up until the arms are fully extended and the weights are stacked over your shoulders.",
+        "Lower the dumbbells slowly to chest level with the elbows tracked at about 45 to 60 degrees.",
+        "Pause briefly when the dumbbells reach the side of your lower chest, holding upper-back tension.",
+        "Press the dumbbells back up explosively by driving through the chest and triceps to full extension."
+      ],
+      "video": "videos/dumbbell-decline-bench-press.mp4",
+      "image": "images/dumbbell-decline-bench-press.webp",
+      "legacyIds": [
+        "0301"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-decline-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "96",
+      "slug": "dumbbell-decline-chest-fly",
+      "name": "Dumbbell Decline Chest Fly",
+      "aliases": [
+        "Decline Dumbbell Fly",
+        "DB Decline Fly",
+        "Decline Dumbbell Pec Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A decline-bench dumbbell fly that isolates the lower chest through a long stretch and a tight top-end squeeze.",
+      "instructions": [
+        "Set the bench to a slight decline and lock your feet under the foot pads to anchor your position.",
+        "Lie back with a dumbbell in each hand resting on your thighs, then kick them up over your chest.",
+        "Hold a dumbbell in each hand above your chest with a soft bend in both elbows.",
+        "Lower the dumbbells out to the sides in a wide arc, keeping the elbow bend locked the whole way.",
+        "Stop when you feel a deep stretch across the lower chest and the elbows are roughly level with the bench.",
+        "Squeeze the chest to bring the dumbbells back together over your chest in the same wide arc."
+      ],
+      "video": "videos/dumbbell-decline-chest-fly.mp4",
+      "image": "images/dumbbell-decline-chest-fly.webp",
+      "legacyIds": [
+        "0302"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-decline-chest-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "109",
+      "slug": "dumbbell-incline-bench-press",
+      "name": "Dumbbell Incline Bench Press",
+      "aliases": [
+        "DB Incline Bench Press",
+        "Incline Dumbbell Press",
+        "Incline DB Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.67,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An inclined dumbbell press that targets the upper chest, front delts, and triceps: the cornerstone upper-chest lift.",
+      "instructions": [
+        "Set a bench to a 30 to 45 degree incline and sit with a dumbbell resting on each thigh.",
+        "Kick the dumbbells up to your shoulders one at a time, then lie back with the weights at chest height.",
+        "Pull your shoulder blades back and down into the bench with feet planted flat on the floor.",
+        "Press both dumbbells up until the arms are nearly straight, keeping the weights separated.",
+        "Lower under control to chest level with elbows tracked at about 45 to 60 degrees from the torso.",
+        "Pause briefly at the bottom, then press back up powerfully."
+      ],
+      "video": "videos/dumbbell-incline-bench-press.mp4",
+      "image": "images/dumbbell-incline-bench-press.webp",
+      "legacyIds": [
+        "0314"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-incline-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "110",
+      "slug": "dumbbell-incline-chest-fly",
+      "name": "Dumbbell Incline Chest Fly",
+      "aliases": [
+        "Incline Dumbbell Fly",
+        "DB Incline Fly",
+        "Incline Dumbbell Pec Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.27,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An incline-bench dumbbell fly that isolates the upper chest through a deep stretch and clean squeeze at the top.",
+      "instructions": [
+        "Set a bench to a 30 to 45 degree incline and sit with a light dumbbell resting on each thigh.",
+        "Lie back with a dumbbell in each hand, palms facing each other, and arms pressed straight up over the chest.",
+        "Keep the elbows soft, bending them more as you lower the dumbbells and extending them as you lift.",
+        "Lower the dumbbells out to the sides in a wide arc until you feel a deep stretch across the upper chest.",
+        "Pause briefly at the bottom with the chest open and the shoulder blades pinned back into the bench.",
+        "Squeeze the chest to bring the dumbbells back together overhead, stopping just short of touching."
+      ],
+      "video": "videos/dumbbell-incline-chest-fly.mp4",
+      "image": "images/dumbbell-incline-chest-fly.webp",
+      "legacyIds": [
+        "0319"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-incline-chest-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "462",
+      "slug": "dumbbell-neutral-high-incline-bench-press",
+      "name": "Dumbbell Neutral High Incline Bench Press",
+      "aliases": [
+        "Neutral-Grip High Incline Press",
+        "Palms-In High Incline Dumbbell Press",
+        "DB Neutral-Grip High Incline Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An incline dumbbell press with palms facing in, so the upper chest, front delts and triceps share a joint-friendly path.",
+      "instructions": [
+        "Set an adjustable bench to a high incline and sit with a dumbbell in each hand.",
+        "Lie back with feet planted and press the dumbbells to lockout with palms facing in.",
+        "Keep the shoulder blades against the pad and the ribs down.",
+        "Lower the weights under control until the handles sit about level with the chest.",
+        "Press back to extension without letting the dumbbells bang together at the top.",
+        "Keep the elbows slightly tucked and repeat for the set."
+      ],
+      "video": "videos/dumbbell-neutral-high-incline-bench-press.mp4",
+      "image": "images/dumbbell-neutral-high-incline-bench-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-neutral-high-incline-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "128",
+      "slug": "dumbbell-single-arm-chest-press",
+      "name": "Dumbbell Single Arm Chest Press",
+      "aliases": [
+        "One-Arm Dumbbell Chest Press",
+        "Single-Arm DB Chest Press",
+        "DB Single-Arm Chest Press",
+        "Unilateral Dumbbell Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.07,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A one-arm dumbbell bench press that trains the chest with built-in core anti-rotation: push-day work that doubles as core training.",
+      "instructions": [
+        "Lie flat on a bench with one dumbbell held over your chest and the other arm resting along your torso with the hand near your hip.",
+        "Plant your feet firmly on the floor and pull your shoulder blades back and down into the bench.",
+        "Start with your working arm extended over your shoulder. Hold the dumbbell with your palm facing in toward your midline.",
+        "Lower the dumbbell slowly to the side of your chest with your elbow tucked close to your ribcage.",
+        "Pause briefly with the dumbbell beside your chest, fighting any rotation in your torso.",
+        "Press the dumbbell back up to full extension, squeeze the chest, and repeat for reps before switching arms."
+      ],
+      "video": "videos/dumbbell-single-arm-chest-press.mp4",
+      "image": "images/dumbbell-single-arm-chest-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-single-arm-chest-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "274",
+      "slug": "floor-press",
+      "name": "Floor Press",
+      "aliases": [
+        "Dumbbell Floor Press",
+        "DB Floor Press",
+        "Dumbbell Floor Chest Press",
+        "Two-Dumbbell Floor Press"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A supine dumbbell press from the floor where the upper arms stop at ground level, shortening the range and sparing the shoulder.",
+      "instructions": [
+        "Sit on the floor with a dumbbell resting on each thigh and your legs extended.",
+        "Rock back onto your shoulders while bringing the dumbbells to your chest.",
+        "Bend your knees so your feet sit flat on the floor and your lower back stays down.",
+        "Press both dumbbells up over your chest until the arms are almost straight.",
+        "Lower under control until the back of your upper arms touches the floor and pause.",
+        "Press back up without bouncing and repeat for the prescribed reps."
+      ],
+      "video": "videos/floor-press.mp4",
+      "image": "images/floor-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/floor-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "275",
+      "slug": "freestyle-swim",
+      "name": "Freestyle Swim",
+      "aliases": [
+        "Freestyle",
+        "Front Crawl",
+        "Crawl Stroke"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Core",
+        "Biceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "met": 7.0,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Prone alternating-arm swimming with a flutter kick and side-to-side body roll, driven by the back and chest through each pull.",
+      "instructions": [
+        "Float face down with your body straight and horizontal in the water.",
+        "Reach one arm forward, then angle the arm down to begin the pull.",
+        "Pull that hand down and back past your hip while the body rolls toward it.",
+        "Bring your bent recovering arm forward close to the surface as the opposite arm begins its pull.",
+        "Kick continuously from the hips with loose ankles and a small knee bend.",
+        "Let your head follow your body roll with your face angled into the water."
+      ],
+      "video": "videos/freestyle-swim.mp4",
+      "image": "images/freestyle-swim.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/freestyle-swim",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "481",
+      "slug": "front-raise-and-pullover",
+      "name": "Front Raise And Pullover",
+      "aliases": [
+        "Dumbbell Front Raise and Pullover",
+        "Pullover and Front Raise",
+        "Front Raise to Pullover",
+        "Lying Dumbbell Pullover with Front Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.07,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Floor combination that swings two dumbbells in a long arc from the thighs, over the chest, and overhead.",
+      "instructions": [
+        "Lie on your back with the knees bent, feet flat, and a dumbbell in each hand beside the hips.",
+        "Keep a slight bend in the elbows and the ribs down.",
+        "Raise both dumbbells from beside your hips in an arc over your chest, then continue lowering them behind your head until your upper arms near the floor.",
+        "Pull the bells back over the chest, then continue the arc toward the thighs.",
+        "Reverse the path to the overhead stretch and repeat.",
+        "Do not bounce the weights off the floor or flare the ribs."
+      ],
+      "video": "videos/front-raise-and-pullover.mp4",
+      "image": "images/front-raise-and-pullover.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/front-raise-and-pullover",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "607",
+      "slug": "hammer-strength-iso-lateral-bench-press",
+      "name": "Iso-Lateral Bench Press (Hammer Strength)",
+      "aliases": [
+        "Hammer Strength Flat Chest Press",
+        "Plate-Loaded Iso-Lateral Flat Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated machine chest press: push both handles forward from chest height while your back stays on the pad.",
+      "instructions": [
+        "Adjust the seat so the handles sit level with your mid chest, then sit with your back flat against the pad.",
+        "Plant both feet flat on the floor, keep your head against the pad and hold your torso upright.",
+        "Grip one handle in each hand with your hands beside your chest and your elbows bent, and set your shoulders back and down.",
+        "Press both handles forward together until your arms are almost straight, stopping before your elbows lock.",
+        "Hold the end position for a moment while your back and head stay on the pad.",
+        "Bring the handles back with control until your hands return to chest level, then start the next repetition."
+      ],
+      "video": "videos/hammer-strength-iso-lateral-bench-press.mp4",
+      "image": "images/hammer-strength-iso-lateral-bench-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hammer-strength-iso-lateral-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "487",
+      "slug": "incline-dumbbell-fly-with-twist",
+      "name": "Incline Dumbbell Flyes With A Twist",
+      "aliases": [
+        "Incline Dumbbell Fly with Rotation",
+        "Twisting Incline Dumbbell Fly",
+        "Incline DB Fly with Twist",
+        "Rotational Incline Dumbbell Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An incline chest fly that moves two dumbbells through a wide arc with a gradual change in hand orientation.",
+      "instructions": [
+        "Sit on an incline bench with a dumbbell in each hand.",
+        "Lie back with the head and back supported and both feet planted.",
+        "Hold the dumbbells above the chest with the palms facing inward and elbows softly bent.",
+        "Open the arms in a wide arc, gradually rotating the hands through the demonstrated grip change.",
+        "Reverse the arc at a comfortable chest stretch and rotate back toward the starting grip.",
+        "Bring the weights above the chest without striking them together, then repeat under control."
+      ],
+      "video": "videos/incline-dumbbell-fly-with-twist.mp4",
+      "image": "images/incline-dumbbell-fly-with-twist.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/incline-dumbbell-fly-with-twist",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "292",
+      "slug": "incline-machine-chest-press",
+      "name": "Incline Machine Chest Press",
+      "aliases": [
+        "Incline Chest Press Machine",
+        "Machine Incline Press",
+        "Incline Chest Machine",
+        "Seated Incline Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Seated machine press on an upward path that loads the upper chest along a fixed, guided arc.",
+      "instructions": [
+        "Adjust the seat so the handles sit just below shoulder height and load the machine.",
+        "Sit back against the pad with your feet planted and your hips square in the seat.",
+        "Grip the handles with palms facing forward and set your shoulder blades down and back.",
+        "Exhale and press the handles up and forward until your elbows are nearly straight.",
+        "Hold the top position briefly without locking the elbows out hard.",
+        "Lower the handles under control until your chest feels a stretch, then repeat."
+      ],
+      "video": "videos/incline-machine-chest-press.mp4",
+      "image": "images/incline-machine-chest-press.webp",
+      "legacyIds": [
+        "1299"
+      ],
+      "url": "https://movekit.com/exercises/incline-machine-chest-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "151",
+      "slug": "incline-push-up",
+      "name": "Incline Push Up",
+      "aliases": [
+        "Incline Pushups",
+        "Elevated-Hands Push-Up",
+        "Push-Up on a Box"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A push-up performed with hands raised on a box, an easier on-ramp to a full bodyweight push-up.",
+      "instructions": [
+        "Place your hands on a sturdy box, slightly wider than shoulder-width, with arms straight.",
+        "Walk your feet back until your body forms a long line from your head to your heels.",
+        "Brace your core and squeeze your glutes so your hips don't sag or lift through the rep.",
+        "Lower your chest toward the box by bending your elbows at about a 45-degree angle from your torso.",
+        "Stop just before your chest touches the box, then press through your palms back to the start.",
+        "Lock out the arms at the top with your shoulder blades spread, then start the next rep."
+      ],
+      "video": "videos/incline-push-up.mp4",
+      "image": "images/incline-push-up.webp",
+      "legacyIds": [
+        "0493"
+      ],
+      "url": "https://movekit.com/exercises/incline-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "488",
+      "slug": "incline-push-up-depth-jump",
+      "name": "Decline Push-Up Depth Jump",
+      "aliases": [
+        "Depth-Jump Push-Up",
+        "Plyo Depth-Jump Push-Up",
+        "Box Depth-Jump Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric",
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.0,
+      "met": 8.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A plyometric push-up with feet on a box and hands jumping between two low platforms, loading the chest on each drop.",
+      "instructions": [
+        "Set a sturdy box behind you and two low platforms just outside shoulder width.",
+        "Place both feet on the box and both hands on the platforms in a rigid plank.",
+        "Lower into a push-up, then press hard enough that the hands leave the platforms.",
+        "Land the hands on the floor between the platforms with soft elbows.",
+        "Press again and jump the hands back onto the platforms.",
+        "Keep the hips level and the trunk braced through every drop and rebound."
+      ],
+      "video": "videos/incline-push-up-depth-jump.mp4",
+      "image": "images/incline-push-up-depth-jump.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/incline-push-up-depth-jump",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "156",
+      "slug": "kettlebell-bench-press",
+      "name": "Kettlebell Bench Press",
+      "aliases": [
+        "KB Bench Press",
+        "Double Kettlebell Bench Press",
+        "Two-Kettlebell Bench Press",
+        "Kettlebell Flat Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Kettlebell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A flat-bench press performed with kettlebells: the off-center load that challenges chest, triceps, and shoulder stability.",
+      "instructions": [
+        "Sit on a flat bench with two kettlebells resting on your thighs, gripping the handles with palms facing in.",
+        "Lie back on the bench while using your knees to kick the kettlebells up to a racked position at your shoulders.",
+        "Set your back with your shoulder blades pulled down and squeezed together against the bench.",
+        "Press both kettlebells straight up to full arm extension, rotating the palms slightly inward at the top.",
+        "Lower the kettlebells slowly back to the racked position with the bells resting against your forearms.",
+        "Pause briefly at the bottom, then press back up explosively for the next rep."
+      ],
+      "video": "videos/kettlebell-bench-press.mp4",
+      "image": "images/kettlebell-bench-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "683",
+      "slug": "kettlebell-floor-press",
+      "name": "Double Kettlebell Floor Press",
+      "aliases": [
+        "Two-Kettlebell Floor Press",
+        "Double KB Floor Press"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.27,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Press two kettlebells from a supine floor position to build chest, shoulder, and triceps strength through a controlled range.",
+      "instructions": [
+        "Lie on your back with your knees bent and feet flat, holding a kettlebell in each hand.",
+        "Extend both arms above your chest with the kettlebells over your elbows and your wrists straight.",
+        "Set your shoulders down and back, keep your head and hips on the floor, and brace your trunk.",
+        "Bend both elbows and lower the kettlebells together until your upper arms lightly touch the floor.",
+        "Press both kettlebells upward without lifting your shoulders, keeping each wrist stacked over its elbow.",
+        "Straighten your arms to return above your chest, then begin the next controlled descent without bouncing at the bottom."
+      ],
+      "video": "videos/kettlebell-floor-press.mp4",
+      "image": "images/kettlebell-floor-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-floor-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "164",
+      "slug": "kettlebell-incline-bench-press",
+      "name": "Kettlebell Incline Bench Press",
+      "aliases": [
+        "KB Incline Bench Press",
+        "Incline Kettlebell Press",
+        "Kettlebell Incline Press",
+        "Double Kettlebell Incline Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Kettlebell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An incline press with two kettlebells that builds the upper chest, front shoulders, and triceps with a deep, joint-friendly groove.",
+      "instructions": [
+        "Set an adjustable bench to a 30 to 45 degree incline and sit with a kettlebell in each hand on your thighs.",
+        "Lie back and use your knees to kick the kettlebells up to the rack position at your shoulders.",
+        "Pull your shoulder blades back and down into the bench and brace your core before pressing.",
+        "Press both kettlebells up and slightly together until the arms are extended over the upper chest.",
+        "Lower the bells slowly back to the rack position with elbows tracking at about 45 degrees from the torso.",
+        "Pause briefly at the bottom with the chest stretched, then press back up for the next rep."
+      ],
+      "video": "videos/kettlebell-incline-bench-press.mp4",
+      "image": "images/kettlebell-incline-bench-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-incline-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "613",
+      "slug": "lever-incline-single-arm-chest-press",
+      "name": "Lever Incline Single Arm Chest Press",
+      "aliases": [
+        "Single-Arm Plate-Loaded Incline Chest Press",
+        "One-Arm Lever Incline Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.07,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A plate-loaded incline machine press where one arm drives the lever while the other hand stays put and the torso stays square.",
+      "instructions": [
+        "Set the seat so the handle starts level with your upper chest, then sit with your head, back and hips against the pad and your feet on the floor.",
+        "Grip one handle with a firm overhand grip, elbow bent and hand near shoulder height, and keep your other hand resting on its own handle.",
+        "Keep both shoulders level against the pad and brace your torso so it does not turn toward the working side.",
+        "Press the handle up and forward along the machine's path until the arm is almost fully extended, keeping a slight bend in the elbow.",
+        "Pause briefly at the top, then lower the handle slowly while the other hand and your torso stay still.",
+        "Bring the handle back to the start until you feel a stretch across the chest, finish your reps, then switch to the other side."
+      ],
+      "video": "videos/lever-incline-single-arm-chest-press.mp4",
+      "image": "images/lever-incline-single-arm-chest-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/lever-incline-single-arm-chest-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "614",
+      "slug": "lever-lying-chest-press-plate-loaded",
+      "name": "Lever Lying Chest Press (plate loaded)",
+      "aliases": [
+        "Plate-Loaded Lying Chest Press",
+        "Flat Plate-Loaded Lever Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.53,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A plate-loaded lever press performed lying flat, driving two handles up from the chest to train the chest with a supported torso.",
+      "instructions": [
+        "Lie back on the machine's flat pad with your head, upper back and hips supported, and place both feet flat on the floor on either side of the bench.",
+        "Take hold of both handles with straight wrists, so the handles start beside your chest and your elbows are bent just below shoulder height.",
+        "Set your shoulder blades against the pad and keep your hips down before the first rep.",
+        "Press both handles up and away from your chest together until your arms are nearly straight and the handles sit over your chest.",
+        "Pause briefly at the top without locking your elbows, keeping your shoulders on the pad.",
+        "Lower the handles back along the same path under control until your elbows are bent beside your chest again, then repeat."
+      ],
+      "video": "videos/lever-lying-chest-press-plate-loaded.mp4",
+      "image": "images/lever-lying-chest-press-plate-loaded.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/lever-lying-chest-press-plate-loaded",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "180",
+      "slug": "machine-chest-press",
+      "name": "Machine Chest Press",
+      "aliases": [
+        "Chest Press Machine",
+        "Selectorized Chest Press",
+        "Flat Machine Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated machine chest press that works your chest, triceps, and front shoulders through a guided, beginner-friendly press path.",
+      "instructions": [
+        "Adjust the seat height so the handles line up with the middle of your chest.",
+        "Sit with your back against the pad and your feet planted in front of the seat.",
+        "Grip the handles with a neutral or pronated grip, depending on the machine setup.",
+        "Brace your core and press the handles forward until your arms are nearly locked out.",
+        "Pause briefly at the top with a chest squeeze, then bring the handles back under control.",
+        "Stop when the handles reach a deep stretch at chest height, then press for the next rep."
+      ],
+      "video": "videos/machine-chest-press.mp4",
+      "image": "images/machine-chest-press.webp",
+      "legacyIds": [
+        "0576",
+        "0577"
+      ],
+      "url": "https://movekit.com/exercises/machine-chest-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "182",
+      "slug": "machine-dips",
+      "name": "Machine Dips",
+      "aliases": [
+        "Seated Dip Press Machine",
+        "Seated Dip Machine",
+        "Dip Machine",
+        "Selectorized Seated Dip Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated selectorized dip press that trains the chest and triceps without lifting your body weight. Use it to build toward parallel bar dips.",
+      "instructions": [
+        "Set the seat height so the handles sit beside your hips and upper thighs when your arms are fully extended down.",
+        "Grip the handles with palms facing each other and press your back firmly into the pad.",
+        "Push the handles down and slightly forward by extending the elbows and engaging the chest and triceps.",
+        "Lock out at the bottom without slamming the joints, holding the squeeze for a beat.",
+        "Let the handles return slowly over 2 to 3 seconds to lower-chest height, letting your elbows travel back and bend past 90 degrees as far as comfortable.",
+        "Reset your posture and repeat for 8 to 12 reps, keeping the chest tall the whole set."
+      ],
+      "video": "videos/machine-dips.mp4",
+      "image": "images/machine-dips.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-dips",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "186",
+      "slug": "machine-pec-fly",
+      "name": "Machine Pec Fly",
+      "aliases": [
+        "Pec Deck",
+        "Pec Deck Machine",
+        "Chest Fly Machine",
+        "Machine Chest Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated chest fly machine that trains the pecs through a wide arc, with help from the front deltoids.",
+      "instructions": [
+        "Adjust the seat so the handles sit at chest height with your elbows roughly in line with your shoulders.",
+        "Grip both handles with a slight bend in the elbows and press your back firmly into the pad.",
+        "Brace your core and pull your shoulder blades back and down to set a stable chest position.",
+        "Sweep the handles together in a wide arc by squeezing the chest, keeping the elbow angle fixed.",
+        "Pause at the middle when the handles meet, holding a hard chest squeeze for a full beat.",
+        "Let the handles open back out slowly over 2 to 3 seconds until you feel a controlled chest stretch."
+      ],
+      "video": "videos/machine-pec-fly.mp4",
+      "image": "images/machine-pec-fly.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-pec-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "572",
+      "slug": "medicine-ball-throw",
+      "name": "MB Throw",
+      "aliases": [
+        "Medicine Ball Throw",
+        "Med Ball Throw",
+        "Overhead MB Throw"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.67,
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An overhead medicine-ball throw from a staggered stance, whipping the ball forward into a wall and catching the rebound.",
+      "instructions": [
+        "Stand in a staggered stance facing a wall, holding a medicine ball in both hands.",
+        "Brace the trunk and keep the eyes on the target.",
+        "Swing the ball overhead and bend the elbows so it sits behind the head.",
+        "Shift weight onto the back leg as you load the throw.",
+        "Keep the staggered stance and throw the ball by extending the hips, knees, and arms together.",
+        "Catch the rebound or reset, then repeat without collapsing the ribs."
+      ],
+      "video": "videos/medicine-ball-throw.mp4",
+      "image": "images/medicine-ball-throw.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/medicine-ball-throw",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "504",
+      "slug": "muscle-up",
+      "name": "Muscle-up",
+      "aliases": [
+        "Bar Muscle-Up",
+        "Pullup to Dip",
+        "Muscle-Ups"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 3.73,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A bar skill that links a high pull-up to a straight-bar dip, taking the body from a hang to locked-out support.",
+      "instructions": [
+        "Hang from a pull-up bar with an overhand grip slightly wider than the shoulders.",
+        "Set an active hang with the legs together and the trunk braced.",
+        "Pull the bar toward the lower chest or stomach, keeping both sides even.",
+        "As the chest clears the bar, lean the shoulders forward and turn the wrists over together.",
+        "Press to straight-arm support with the torso stacked over the bar.",
+        "Lower under control through the dip and the hang, then reset."
+      ],
+      "video": "videos/muscle-up.mp4",
+      "image": "images/muscle-up.webp",
+      "legacyIds": [
+        "0631"
+      ],
+      "url": "https://movekit.com/exercises/muscle-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "755",
+      "slug": "negative-dip",
+      "name": "Negative Dip",
+      "aliases": [
+        "Eccentric Parallel-Bar Dip",
+        "Eccentric Dip",
+        "Slow-Lowering Dip"
+      ],
+      "primaryMuscles": [
+        "Triceps",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.67,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A slow lowering between parallel bars that builds eccentric pressing strength in the triceps, chest and shoulders.",
+      "instructions": [
+        "Stand between the parallel bars and hold one bar in each hand.",
+        "Jump or press up until your arms are straight and your shoulders sit over your hands.",
+        "Bend your knees, keep your feet side by side behind you, lean your torso slightly forward and brace your core.",
+        "Pull your shoulders down away from your ears before you start to lower.",
+        "Bend your elbows and lower over 3 to 5 seconds without swinging, keeping your elbows close to your ribs, until your feet reach the floor.",
+        "Place your feet down, then hop or step back up to the straight-arm support and reset your posture before the next rep."
+      ],
+      "video": "videos/negative-dip.mp4",
+      "image": "images/negative-dip.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/negative-dip",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "798",
+      "slug": "negative-push-up",
+      "name": "Negative Push-Up",
+      "aliases": [
+        "Eccentric Push-Up",
+        "Slow-Lowering Push-Up",
+        "Push-Up Negatives"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.4,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A slow, controlled push-up lowering from a high plank on the toes, finished by dropping to the knees and pressing back up.",
+      "instructions": [
+        "Start in a high plank with your hands on the floor slightly wider than shoulder-width, your arms straight and your feet slightly apart on the balls of your feet.",
+        "Brace your abs and squeeze your thighs so your body forms one straight line from head to heels.",
+        "Bend your elbows and lower your chest toward the floor slowly, taking about five seconds, while keeping that straight line.",
+        "When your chest is close to the floor, lower your knees to the floor.",
+        "Press your hands into the floor and push your torso up from your knees until your arms are straight.",
+        "Tuck your toes, lift your knees off the floor and extend your legs back into the high plank to set up the next repetition."
+      ],
+      "video": "videos/negative-push-up.mp4",
+      "image": "images/negative-push-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/negative-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "321",
+      "slug": "neutral-grip-dumbbell-bench-press",
+      "name": "Neutral-Grip Dumbbell Bench Press",
+      "aliases": [
+        "Hammer Grip Dumbbell Bench Press",
+        "Palms-In Dumbbell Bench Press",
+        "DB Neutral-Grip Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Flat dumbbell press with the palms facing each other, keeping the elbows tucked and the wrists neutral.",
+      "instructions": [
+        "Sit on the end of a flat bench holding a dumbbell in each hand with palms facing inward.",
+        "Rest the dumbbells on your thighs, then lie back and bring them to chest level.",
+        "Set your shoulder blades back into the bench and plant both feet on the floor.",
+        "Press both dumbbells up over your chest with your palms facing each other, keeping a clear bend in your elbows at the top.",
+        "Lower them under control until the handles reach chest level, keeping your elbows close to your sides.",
+        "Repeat for the prescribed reps, then bring your knees up to help you sit back up safely."
+      ],
+      "video": "videos/neutral-grip-dumbbell-bench-press.mp4",
+      "image": "images/neutral-grip-dumbbell-bench-press.webp",
+      "legacyIds": [
+        "0352"
+      ],
+      "url": "https://movekit.com/exercises/neutral-grip-dumbbell-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "195",
+      "slug": "parralel-bar-dips",
+      "name": "Parallel Bar Dips",
+      "aliases": [
+        "Parallel Dips",
+        "Bar Dips",
+        "Parallel Bar Dip"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Dip Bars"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bodyweight dip on parallel bars that builds the chest and triceps: one of the most demanding pure-bodyweight upper-body lifts.",
+      "instructions": [
+        "Grip the parallel bars with palms facing each other and press up to a strong, locked-out start position.",
+        "Brace your core, squeeze the glutes, and keep your legs extended with your feet alongside each other.",
+        "Lean your torso slightly forward to bias the chest, or stay upright to bias the triceps.",
+        "Lower yourself slowly over 2 to 3 seconds until your shoulders are approximately level with your elbows.",
+        "Pause briefly at the bottom with the chest open and the body still controlled.",
+        "Press back up to full lockout by driving through the chest and triceps in one smooth motion."
+      ],
+      "video": "videos/parralel-bar-dips.mp4",
+      "image": "images/parralel-bar-dips.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/parralel-bar-dips",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "508",
+      "slug": "plyometric-kettlebell-push-up",
+      "name": "Plyo Kettlebell Pushups",
+      "aliases": [
+        "Plyometric Kettlebell Push-Up",
+        "KB Plyo Push-Up",
+        "Alternating Kettlebell Push-Up",
+        "Explosive Kettlebell Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.87,
+      "met": 8.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An explosive push-up that alternates sides of one fixed kettlebell, switching the hand on the handle.",
+      "instructions": [
+        "Place one stable kettlebell on a level surface with room on either side.",
+        "Take a plank position with one hand gripping the handle and the other palm on the floor.",
+        "Brace the trunk and bend the elbows to lower the chest.",
+        "Press explosively to move the upper body laterally across the fixed bell.",
+        "Switch hands so the opposite hand grips the handle and the free palm lands on the floor.",
+        "Settle into the new support position and perform the next push-up before switching again."
+      ],
+      "video": "videos/plyometric-kettlebell-push-up.mp4",
+      "image": "images/plyometric-kettlebell-push-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/plyometric-kettlebell-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "620",
+      "slug": "plyometric-push-up-test",
+      "name": "Plyometric Push-Up Test (hands off the floor)",
+      "aliases": [
+        "Explosive Plyo Push-Up Test",
+        "Airborne Hand-Release Plyo Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.4,
+      "met": 8.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bodyweight plyometric push-up where both hands leave the floor at the top of each press, used as an upper-body power test.",
+      "instructions": [
+        "Start in a high plank with your hands on the floor about shoulder-width apart under your shoulders, arms straight and feet together on your toes.",
+        "Brace your core and squeeze your glutes so your body forms one straight line from head to heels, with your head in line with your spine.",
+        "Lower your chest with control by bending your elbows until it is a few inches off the floor, without letting your hips sag or rise.",
+        "Push the floor away explosively so your arms straighten and both hands lift clear of the ground at the top.",
+        "Land with both hands back in the starting spots, letting your elbows bend slightly to absorb the impact.",
+        "Settle into the straight-arm plank before the next rep, or stop and reset your plank when the set is finished."
+      ],
+      "video": "videos/plyometric-push-up-test.mp4",
+      "image": "images/plyometric-push-up-test.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/plyometric-push-up-test",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "758",
+      "slug": "pseudo-planche-push-up",
+      "name": "Pseudo Planche Push-Up",
+      "aliases": [
+        "Pseudo-Planche Push-Ups",
+        "Planche Lean Push-Up",
+        "PPPU"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.53,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A push-up with the hands beside the lower chest and the shoulders leaned ahead of them, loading the chest and front shoulders.",
+      "instructions": [
+        "Start in a high plank with your feet together on your toes and your body in one line from head to heels.",
+        "Set your hands on the floor beside your lower chest and turn your fingers out to the sides.",
+        "Lean forward until your shoulders sit ahead of your hands, and brace your core so the hips stay level with the rest of the body.",
+        "Bend your elbows and lower your chest toward the floor, keeping your elbows close to your sides.",
+        "Stop with your chest close to the floor, holding the forward lean and the straight body line.",
+        "Press through your palms to straighten your arms and return to the top with your shoulders still ahead of your hands."
+      ],
+      "video": "videos/pseudo-planche-push-up.mp4",
+      "image": "images/pseudo-planche-push-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/pseudo-planche-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "198",
+      "slug": "push-up",
+      "name": "Push Up",
+      "aliases": [
+        "Pushup",
+        "Press-Up",
+        "Full Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "The most foundational bodyweight push lift: trains the chest, triceps, and front shoulders with a single, scalable pattern.",
+      "instructions": [
+        "Set up in a high-plank position with your hands slightly wider than shoulder width and arms locked.",
+        "Brace your core, squeeze the glutes, and keep your body in a straight line from head to heels.",
+        "Lower your chest slowly toward the floor over 2 to 3 seconds, keeping the elbows at about 45 degrees.",
+        "Stop when your chest hovers just above the floor, holding the bottom briefly with full body tension.",
+        "Press back up by driving the floor away through the palms until the arms reach full extension.",
+        "Reset your breath and repeat for the full set, keeping the body line tight on every rep."
+      ],
+      "video": "videos/push-up.mp4",
+      "image": "images/push-up.webp",
+      "legacyIds": [
+        "0662"
+      ],
+      "url": "https://movekit.com/exercises/push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "622",
+      "slug": "push-up-plus",
+      "name": "Push-Up Plus on the Floor: Repetitions",
+      "aliases": [
+        "Scapular Push-Up Plus",
+        "Floor Push-Up Plus"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.8,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A floor push-up finished with an extra push that spreads the shoulder blades apart at the top, working chest and shoulder stabilizers.",
+      "instructions": [
+        "Set your hands flat on the floor under your shoulders, with your arms straight and your fingers pointing forward.",
+        "Extend your legs behind you with your toes on the floor and your feet close together, so your body forms one straight line from head to heels.",
+        "Brace your abs, squeeze your glutes and keep your head in line with your spine, eyes toward the floor.",
+        "Bend your elbows to lower your whole body as one piece until your chest is close to the floor.",
+        "Press through your palms to straighten your elbows and return to the top position.",
+        "Keep your elbows straight and push the floor away to spread your shoulder blades apart, then lower with control into the next repetition."
+      ],
+      "video": "videos/push-up-plus.mp4",
+      "image": "images/push-up-plus.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/push-up-plus",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "825",
+      "slug": "push-up-position-hand-taps",
+      "name": "Hand Taps in Push-Up Position (adapted CKCUEST)",
+      "aliases": [
+        "CKCUEST Hand Taps",
+        "Closed Kinetic Chain Upper Extremity Stability Test",
+        "Push-Up Plank Hand Taps"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.83,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A wide-hand push-up position drill where you alternate crossing one hand to tap the other, holding the body still.",
+      "instructions": [
+        "Start in a push-up position on the floor with your arms straight and your hands set wide, well outside your shoulders.",
+        "Place your feet close together behind you and line up your head, hips and ankles in one straight line.",
+        "Brace your abs and press the floor away so your upper back stays flat and your hips stay level.",
+        "Shift your weight onto one hand and lift the other hand, keeping the supporting arm straight.",
+        "Sweep the lifted hand across beneath your chest and tap the supporting hand, keeping your hips facing the floor.",
+        "Return the hand to its wide starting spot, set it down, then repeat with the other hand and keep alternating at a steady pace."
+      ],
+      "video": "videos/push-up-position-hand-taps.mp4",
+      "image": "images/push-up-position-hand-taps.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/push-up-position-hand-taps",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "333",
+      "slug": "reverse-grip-barbell-bench-press",
+      "name": "Reverse-Grip Barbell Bench Press",
+      "aliases": [
+        "Reverse Grip Bench Press",
+        "Underhand-Grip Bench Press",
+        "Reverse-Grip Barbell Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Biceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Flat barbell press taken with an underhand grip, which shifts pressing emphasis toward the upper chest.",
+      "instructions": [
+        "Set up on a flat bench and load the bar conservatively for your first sets.",
+        "Lie back with your feet planted and position your hands a little wider than shoulder width for an underhand grip.",
+        "Set your shoulder blades into the bench, then have a spotter hand you the bar.",
+        "Lower the bar slowly to your mid-chest, keeping your wrists stacked over your forearms.",
+        "Pause without letting the bar rest on your chest, then press it back up.",
+        "Stop short of locking the elbows and keep your glutes and shoulder blades on the bench throughout."
+      ],
+      "video": "videos/reverse-grip-barbell-bench-press.mp4",
+      "image": "images/reverse-grip-barbell-bench-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/reverse-grip-barbell-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "516",
+      "slug": "reverse-grip-incline-push-up",
+      "name": "Incline Push-Up Reverse Grip",
+      "aliases": [
+        "Reverse-Grip Incline Pushup",
+        "Fingers-Back Incline Push-Up",
+        "Reverse-Hand Incline Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.07,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An incline push-up with both hands gripping a fixed horizontal bar underhand (reverse grip), loading the chest as you lower toward the bar and press away.",
+      "instructions": [
+        "Grip a fixed horizontal bar with both hands using a reverse (underhand) grip, with your thumbs pointing outward.",
+        "Set both feet on the platform behind you and straighten your elbows so your body forms a line from head to heels.",
+        "Brace the trunk and keep the elbows close to the ribs rather than flared into a T.",
+        "Lower the chest toward the bar by bending the elbows until the chest is close to the bar.",
+        "Press the bar away until the elbows straighten, without shrugging the shoulders.",
+        "Reset the plank if the hips sag or pike, then repeat."
+      ],
+      "video": "videos/reverse-grip-incline-push-up.mp4",
+      "image": "images/reverse-grip-incline-push-up.webp",
+      "legacyIds": [
+        "0494"
+      ],
+      "url": "https://movekit.com/exercises/reverse-grip-incline-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "828",
+      "slug": "seated-medicine-ball-chest-throw",
+      "name": "Seated Medicine Ball Throw",
+      "aliases": [
+        "Seated Med Ball Chest Pass",
+        "Seated Medicine Ball Put",
+        "Seated Chest Throw Test"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Medicine Ball",
+        "Wall",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.08,
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Sit on a box facing a wall and throw a medicine ball at it with both hands from the chest, then retrieve it and repeat.",
+      "instructions": [
+        "Sit tall on a stable box facing the wall, with your feet flat on the floor and your knees bent to about 90 degrees.",
+        "Hold the medicine ball at chest height with both hands on its sides and your elbows bent.",
+        "Brace your core and push the ball forward off your chest, straightening both arms together.",
+        "Release the ball toward the wall at about chest height and finish with your arms extended in front of you and your torso upright.",
+        "Let the ball hit the wall and come back, then lean forward and pick it up with both hands near your feet.",
+        "Sit back upright and bring the ball to your chest, ready for the next throw."
+      ],
+      "video": "videos/seated-medicine-ball-chest-throw.mp4",
+      "image": "images/seated-medicine-ball-chest-throw.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-medicine-ball-chest-throw",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "350",
+      "slug": "single-arm-cable-fly",
+      "name": "Single-Arm Cable Fly",
+      "aliases": [
+        "One-Arm Cable Fly",
+        "Single-Arm Cable Chest Fly",
+        "Unilateral Cable Fly",
+        "One-Arm Standing Cable Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.6,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "One-arm standing cable fly that adducts a single working arm while the trunk resists being pulled around.",
+      "instructions": [
+        "Set one pulley to roughly shoulder height and select a light load.",
+        "Take the handle in the hand nearest the stack, rest the other hand on your hip and step out until the cable is taut.",
+        "Stand with your feet wide and side by side and brace your abdominals.",
+        "Keep a soft bend in the working elbow and sweep the hand across your body to the midline.",
+        "Hold the contraction briefly without letting your torso rotate toward the pulley.",
+        "Let the arm travel back out under control until the chest lengthens, then repeat and switch sides."
+      ],
+      "video": "videos/single-arm-cable-fly.mp4",
+      "image": "images/single-arm-cable-fly.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-arm-cable-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "529",
+      "slug": "single-arm-dumbbell-bench-press",
+      "name": "One Arm Dumbbell Bench Press",
+      "aliases": [
+        "One-Arm DB Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A supine one-dumbbell press from a flat bench, lowering beside the chest and locking out over the shoulder.",
+      "instructions": [
+        "Sit at the end of a flat bench with one dumbbell on the thigh, then lie back and press it to lockout.",
+        "Plant both feet and keep the back, shoulders, and hips on the bench.",
+        "Keep the free arm bent with the hand raised above the torso; it does not hold a weight.",
+        "Lower the dumbbell beside the chest until the elbow is about ninety degrees, forearm vertical.",
+        "Press it straight up over the working shoulder until the elbow is long.",
+        "Finish the set, then switch arms and match the same range."
+      ],
+      "video": "videos/single-arm-dumbbell-bench-press.mp4",
+      "image": "images/single-arm-dumbbell-bench-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-arm-dumbbell-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "368",
+      "slug": "smith-machine-bench-press",
+      "name": "Smith Machine Bench Press",
+      "aliases": [
+        "Smith Bench Press",
+        "Smith Machine Flat Bench",
+        "Guided Barbell Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Flat bench press performed inside a Smith machine, where the bar runs on a fixed vertical track.",
+      "instructions": [
+        "Position a flat bench under the Smith machine bar and load the desired weight.",
+        "Lie back so the bar tracks over your mid-chest and plant your feet on the floor.",
+        "Grip the bar wider than shoulder width and set your shoulder blades into the bench.",
+        "Rotate and lift the bar to disengage it from the safety hooks.",
+        "Lower the bar under control until it sits about an inch above your chest, then pause.",
+        "Press it back up without locking the elbows hard, and repeat for the prescribed reps."
+      ],
+      "video": "videos/smith-machine-bench-press.mp4",
+      "image": "images/smith-machine-bench-press.webp",
+      "legacyIds": [
+        "0748"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "539",
+      "slug": "smith-machine-decline-bench-press",
+      "name": "Smith Machine Decline Bench Press",
+      "aliases": [
+        "Smith Decline Bench",
+        "Smith Machine Decline Press",
+        "Guided Decline Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.47,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A decline chest press with the bar guided by a Smith machine, showing a steady descent and a controlled press back up.",
+      "instructions": [
+        "Position a decline bench beneath the Smith machine bar.",
+        "Lie back with feet firmly planted and the shoulders supported.",
+        "Take a secure grip slightly wider than shoulder width.",
+        "Unrack the bar while keeping the upper back set.",
+        "Lower the bar under control toward the lower chest.",
+        "Press along the rails to extend the elbows and repeat."
+      ],
+      "video": "videos/smith-machine-decline-bench-press.mp4",
+      "image": "images/smith-machine-decline-bench-press.webp",
+      "legacyIds": [
+        "0753"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-decline-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "201",
+      "slug": "smith-machine-incline-bench-press",
+      "name": "Smith Machine Incline Bench Press",
+      "aliases": [
+        "Smith Incline Bench Press",
+        "Smith Machine Incline Press",
+        "Guided Incline Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "met": 3.9,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An incline bench press on the Smith machine that bias-loads the upper chest: the guided take on the classic incline press.",
+      "instructions": [
+        "Set the incline bench under the Smith bar at about 30 to 45 degrees, with the bar over your upper chest.",
+        "Lie back on the bench, plant your feet flat on the floor, and grip the bar slightly wider than shoulders.",
+        "Pull your shoulder blades back and down into the bench to set a stable pressing position.",
+        "Unrack the bar by rotating the wrists, then lower it slowly to your upper chest with elbows at about 60 degrees.",
+        "Pause briefly at the bottom with the bar touching the chest and tension held through the upper body.",
+        "Drive the bar back up to full lockout by pressing through the upper chest and triceps."
+      ],
+      "video": "videos/smith-machine-incline-bench-press.mp4",
+      "image": "images/smith-machine-incline-bench-press.webp",
+      "legacyIds": [
+        "0757"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-incline-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "691",
+      "slug": "stability-ball-feet-elevated-push-up",
+      "name": "Push-Ups Feet On Exercise Ball",
+      "aliases": [
+        "Swiss Ball Feet-Elevated Push-Up",
+        "Stability Ball Decline Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Stability Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.8,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A push-up with both feet on a stability ball, so the trunk has to stay rigid while the chest drives the press.",
+      "instructions": [
+        "Set both hands on the floor under the shoulders, fingers spread.",
+        "Place the toes of both feet on top of a stability ball.",
+        "Brace the trunk so the body is one line from head to heels, hips neither piked nor sagging.",
+        "Unlock the elbows and lower until the upper arms are about parallel with the floor.",
+        "Press the floor away until the elbows are long, keeping the ball quiet under the feet.",
+        "Repeat without letting the low back sag or the ball roll out."
+      ],
+      "video": "videos/stability-ball-feet-elevated-push-up.mp4",
+      "image": "images/stability-ball-feet-elevated-push-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/stability-ball-feet-elevated-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "547",
+      "slug": "standing-wall-shoulder-opening-stretch",
+      "name": "Standing Wall Shoulder Opening Stretch",
+      "aliases": [
+        "Wall Shoulder Stretch",
+        "Pec Wall Stretch",
+        "Wall Chest Opener Stretch"
+      ],
+      "primaryMuscles": [
+        "Shoulders",
+        "Chest"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A one-arm wall stretch: the palm plants at shoulder height and the chest turns away so the front shoulder opens.",
+      "instructions": [
+        "Stand beside a wall, feet planted, spine tall.",
+        "Reach one arm straight out at shoulder height and plant that palm flat on the wall.",
+        "Keep the elbow locked and the planted shoulder down, not shrugged.",
+        "Rotate the chest away from the planted hand until the front of that shoulder and chest open.",
+        "Keep the free arm relaxed at the ribs and the feet still.",
+        "Hold, then switch arms."
+      ],
+      "video": "videos/standing-wall-shoulder-opening-stretch.mp4",
+      "image": "images/standing-wall-shoulder-opening-stretch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/standing-wall-shoulder-opening-stretch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "778",
+      "slug": "straight-bar-dip",
+      "name": "Straight-Bar Dip",
+      "aliases": [
+        "Straight-Bar Dips",
+        "Single-Bar Dip",
+        "Horizontal Bar Dip"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.5,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bodyweight push on one fixed horizontal bar that trains the chest, triceps and front shoulders as you lower and press back up.",
+      "instructions": [
+        "Take an overhand grip on the fixed bar with your hands about shoulder width apart, keeping your wrists straight.",
+        "Press up until your arms are straight and your feet are off the floor, with your legs together and hanging straight below you.",
+        "Brace your abs and keep your shoulders down, then bend your elbows to lower your body, leaning your torso forward as you go.",
+        "Keep your legs together and straight and keep your head in line with your torso until your elbows are bent to about a right angle.",
+        "Press through your palms to straighten your arms, bringing your torso back toward upright.",
+        "Finish with your arms straight, your torso upright and your legs together and hanging straight, then set up the next repetition."
+      ],
+      "video": "videos/straight-bar-dip.mp4",
+      "image": "images/straight-bar-dip.webp",
+      "legacyIds": [
+        "2462"
+      ],
+      "url": "https://movekit.com/exercises/straight-bar-dip",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "841",
+      "slug": "supine-t-chest-opener",
+      "name": "Supine Chest Opening in a \"T\" Position",
+      "aliases": [
+        "Supine T Stretch",
+        "Floor T Chest Stretch",
+        "Lying T Pec Opener"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "Lie on your back with arms out in a T, then slide straight arms along the floor toward your hips and back to open the chest.",
+      "instructions": [
+        "Lie on your back on a mat or firm floor with your knees bent and your feet flat on the floor.",
+        "Reach both arms straight out to the sides in a T with your palms facing up, and relax your shoulders and neck.",
+        "Brace your abdominals lightly so your ribs stay down and your lower back does not arch.",
+        "Exhale and slide both straight arms along the floor in a wide arc toward your hips, keeping your shoulders relaxed.",
+        "Pause where you feel a mild stretch across the chest and the front of the shoulders, without bouncing.",
+        "Inhale and slide your arms back along the same arc to the T, then repeat the sweep slowly for the planned repetitions."
+      ],
+      "video": "videos/supine-t-chest-opener.mp4",
+      "image": "images/supine-t-chest-opener.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/supine-t-chest-opener",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "637",
+      "slug": "suspension-atomic-push-up",
+      "name": "Suspension Atomic Push-Up",
+      "aliases": [
+        "Suspension Strap Atomic Push-Up",
+        "Suspension Push-Up to Knee Tuck",
+        "Suspended Atomic Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Core"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.4,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A suspended push-up with the feet in suspension strap foot cradles, followed by a two-knee tuck that adds an abdominal challenge to each rep.",
+      "instructions": [
+        "Anchor the suspension straps overhead and set the foot cradles a short way off the floor.",
+        "Face the floor, place both feet together in the cradles and set your hands on the floor shoulder-width apart under your shoulders, fingers pointing forward.",
+        "Straighten your arms into a high plank, brace your abs and glutes, and keep your body in one line from head to heels.",
+        "Bend your elbows and lower your chest toward the floor with the torso rigid, then press back up to straight arms.",
+        "With your hands planted and arms straight, draw both knees together toward your chest, lifting your hips while your feet stay in the cradles.",
+        "Extend your legs back to the plank with control, then start the next rep with a push-up."
+      ],
+      "video": "videos/suspension-atomic-push-up.mp4",
+      "image": "images/suspension-atomic-push-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-atomic-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "640",
+      "slug": "suspension-chest-fly",
+      "name": "Suspension Chest Fly",
+      "aliases": [
+        "Suspension Strap Chest Fly",
+        "Suspension Pec Fly",
+        "Suspended Chest Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Biceps",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.07,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Open the arms from the front of the chest into a wide T on suspension straps to train the pectorals with a straight, leaning body.",
+      "instructions": [
+        "Extend the straps to a longer setting, turn so your back faces the anchor point, and grip one handle in each hand, keeping the straps passing above your shoulders and just a little higher.",
+        "Hold the handles together in front of your chest with palms facing each other and elbows softly bent, then walk your feet back until your body leans forward on your toes with your feet close together.",
+        "Brace your core and glutes so your body forms one straight line from head to heels, with both straps taut.",
+        "Keep the slight bend in your elbows and open both arms out to the sides in a wide arc, letting your body move forward as the handles spread.",
+        "Stop when you feel a stretch across your chest or your arms reach shoulder level, in a T shape, without letting your hips sag.",
+        "Squeeze your chest to draw the handles back together in front of you in a hugging arc, return to the starting body angle and repeat."
+      ],
+      "video": "videos/suspension-chest-fly.mp4",
+      "image": "images/suspension-chest-fly.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-chest-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "641",
+      "slug": "suspension-chest-press",
+      "name": "Suspension Chest Press",
+      "aliases": [
+        "Suspension Strap Chest Press",
+        "Suspension Push-Up",
+        "Suspended Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.6,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing suspension press facing away from the anchor, lowering the chest toward the handles and pressing back to straight arms.",
+      "instructions": [
+        "Face away from the anchor and take one handle in each hand with an overhand grip, palms facing down.",
+        "Lean forward until the straps are taut, with both feet on their balls and your arms straight, angled forward and down, hands about shoulder-width apart.",
+        "Brace your core and draw your shoulders down so that your head, hips and heels stay in one straight line.",
+        "Inhale and bend your elbows out to the sides, lowering your chest toward the handles as they drift apart.",
+        "Stop when your upper arms are about level with your shoulders and the handles sit beside your chest, keeping your hips in line with your torso.",
+        "Exhale and push through the handles to straighten your arms, letting the handles move back together as you return to the start position without moving your feet."
+      ],
+      "video": "videos/suspension-chest-press.mp4",
+      "image": "images/suspension-chest-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-chest-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "642",
+      "slug": "suspension-chest-stretch",
+      "name": "Suspension Chest Stretch",
+      "aliases": [
+        "Suspension Strap Chest Stretch",
+        "Suspension Pec Opener Stretch",
+        "Suspended Chest Stretch"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.73,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A standing suspension straps stretch that opens the chest and front shoulders from a wide stance with both arms out to the sides.",
+      "instructions": [
+        "Set the straps to a mid length, take one handle in each hand and stand facing away from the anchor point with the straps taut.",
+        "Place your feet wide apart in a staggered stance, with your torso upright and your arms open out to the sides at about shoulder height.",
+        "Keep a soft bend in your elbows and your ribs down, and let the straps hold your arms level with or slightly behind your shoulders.",
+        "Bend the knee of one leg, shift your weight over it and tip your torso forward while your arms stay open, until you feel a moderate stretch across your chest.",
+        "Hold that position and breathe steadily, keeping your shoulders away from your ears and your neck long.",
+        "Press through the bent leg to straighten up, bring your torso back to upright and keep the straps taut."
+      ],
+      "video": "videos/suspension-chest-stretch.mp4",
+      "image": "images/suspension-chest-stretch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-chest-stretch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "643",
+      "slug": "suspension-clock-press",
+      "name": "Suspension Clock Press",
+      "aliases": [
+        "Suspension Strap Clock Press",
+        "Suspension Single-Arm Assisted Archer Press",
+        "Suspended Clock Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A standing suspension press where one elbow bends while the other arm opens to the side, working the chest and trunk.",
+      "instructions": [
+        "Lengthen both straps fully, face away from the anchor and run the straps over your shoulders with one handle in each hand.",
+        "Bring the handles together in front of your chest with your arms extended forward, then walk your feet back toward the anchor until the straps are taut, with your feet close and one slightly ahead.",
+        "Brace your core and lean forward so your body forms one straight line from your heels to your head.",
+        "Inhale and lower your body forward as one elbow bends to about 90 degrees, while the other arm opens out to the side in line with the shoulder and stays extended.",
+        "Exhale and press through the bent arm while the open arm sweeps back, returning both handles together in front of your chest.",
+        "Repeat for the set with the same arm bending each time, then switch which arm bends on the next set."
+      ],
+      "video": "videos/suspension-clock-press.mp4",
+      "image": "images/suspension-clock-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-clock-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "646",
+      "slug": "suspension-feet-elevated-push-up",
+      "name": "Suspension Feet-Elevated Push-Up",
+      "aliases": [
+        "Suspension Strap Push-Up",
+        "Suspended Push-Up",
+        "Suspended Feet-Elevated Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 7.73,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A push-up with both feet in suspension strap foot cradles and hands on the floor, working chest and triceps while the trunk holds one line.",
+      "instructions": [
+        "Anchor the suspension straps overhead and slide both feet into the cradles, with the tops of your feet resting in them and your legs together.",
+        "Place your hands on the floor about shoulder-width apart, directly under your shoulders, with the fingers pointing forward and the arms straight.",
+        "Brace your abs, glutes and thighs so your head, hips and heels form one straight line, with your feet sitting higher than your hands.",
+        "Inhale and bend your elbows to lower your chest toward the floor, moving your torso and legs together as one unit.",
+        "Stop when your chest is just above the floor, keeping your head in line with your spine and the straps steady.",
+        "Exhale and press the floor away until your elbows are straight again, returning to the starting line without swinging the straps."
+      ],
+      "video": "videos/suspension-feet-elevated-push-up.mp4",
+      "image": "images/suspension-feet-elevated-push-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-feet-elevated-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "662",
+      "slug": "suspension-single-arm-chest-press",
+      "name": "Suspension Single-Arm Chest Press",
+      "aliases": [
+        "Suspension Strap Single-Arm Chest Press",
+        "Suspension One-Arm Chest Press",
+        "Suspended Single-Arm Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 4.93,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "Press one suspension handle with one arm as your chest, triceps and front shoulder work while your trunk resists rotation.",
+      "instructions": [
+        "Secure the suspension straps, grip one handle in your working hand and stand facing away from the anchor.",
+        "Take a split stance with your front foot flat and back heel raised, then walk forward until the strap is taut.",
+        "Lean forward with your body aligned, your working arm extended forward and down with the handle below chest height, your wrist neutral and your free hand by your hip.",
+        "Brace your trunk, bend the working elbow and lower your chest toward your hand without turning your hips or shoulders.",
+        "Lower until your upper arm angles back and down with your elbow trailing your torso, then press through the handle and straighten the elbow to return to the starting lean without rotating.",
+        "Keep the strap taut through every repetition, then change hands and repeat on the other side."
+      ],
+      "video": "videos/suspension-single-arm-chest-press.mp4",
+      "image": "images/suspension-single-arm-chest-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-single-arm-chest-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "664",
+      "slug": "suspension-single-leg-chest-press",
+      "name": "Suspension Single-Leg Chest Press",
+      "aliases": [
+        "Suspension Strap Single-Leg Chest Press",
+        "Suspension One-Leg Chest Press",
+        "Suspended Single-Leg Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.07,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A single-leg suspension press that trains the chest, shoulders and triceps while challenging balance and trunk control.",
+      "instructions": [
+        "Face away from the anchor and hold one suspension handle in each hand with your palms facing down.",
+        "Step forward until the straps are taut, then lean forward with a slight bend in your elbows and a straight body line while balancing on the ball of your planted foot.",
+        "Balance on one foot, bend the other knee, and hold that foot behind you with your core braced and pelvis level.",
+        "Bend your elbows and lower your chest between the handles until your hands are beside your chest, keeping your lifted foot clear of the floor.",
+        "Press both handles forward until your arms are nearly straight, keeping your torso rigid and your pelvis square.",
+        "Complete your set, then stand upright, place the lifted foot down, and change the supporting leg for the next set."
+      ],
+      "video": "videos/suspension-single-leg-chest-press.mp4",
+      "image": "images/suspension-single-leg-chest-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-single-leg-chest-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "387",
+      "slug": "swim-pull-drill",
+      "name": "Swim Pull Drill",
+      "aliases": [
+        "Freestyle Pull Drill",
+        "Pull Buoy Drill",
+        "Catch Drill"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core",
+        "Biceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio",
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "An arms-only freestyle drill that isolates the catch and pull so the underwater stroke can be rebuilt.",
+      "instructions": [
+        "Set a pull buoy between your thighs, strap on the hand paddles, and push off with your legs quiet and your body long.",
+        "Enter one hand about shoulder-width apart, moving forward and slightly down, with the palm flat.",
+        "Lower the paddle into the catch beneath and ahead of the shoulder, allowing the elbow to bend as the stroke develops.",
+        "Press the paddle and forearm backward as one surface, accelerating as your hand passes under you.",
+        "Finish the stroke just past the hip, thinking back and up rather than pulling straight through.",
+        "Recover the arm forward while the other side repeats the same sequence, keeping the legs still."
+      ],
+      "video": "videos/swim-pull-drill.mp4",
+      "image": "images/swim-pull-drill.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/swim-pull-drill",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "388",
+      "slug": "swim-sprint-intervals",
+      "name": "Swim Sprint Intervals",
+      "aliases": [
+        "Freestyle Sprint Intervals",
+        "Swim Sprints",
+        "Sprint Swim Intervals"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 10.04,
+      "met": 8.0,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Short maximal freestyle repeats with fixed rest, swum at a stroke rate no continuous swim can sustain.",
+      "instructions": [
+        "Warm up with easy swimming and a few build efforts before the first sprint repeat.",
+        "Start each repeat from the wall and accelerate to full speed within the first few strokes.",
+        "Hold a high stroke rate while still pressing the hand and forearm straight backward on every stroke.",
+        "Keep the head steady and breathe as little as the distance allows without losing form.",
+        "Finish the repeat at full effort into the wall rather than easing off over the last meters.",
+        "Take the full prescribed rest, then repeat for the planned number of sprints."
+      ],
+      "video": "videos/swim-sprint-intervals.mp4",
+      "image": "images/swim-sprint-intervals.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/swim-sprint-intervals",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "811",
+      "slug": "wall-push-up",
+      "name": "Wall Push-Up",
+      "aliases": [
+        "Incline Wall Push-Up",
+        "Standing Wall Push-Up",
+        "Wall Press-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.73,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing push-up with both palms on a wall that trains the chest, shoulders and triceps at a low load, ideal for beginners.",
+      "instructions": [
+        "Stand facing a wall about an arm's length away, with your feet close together and flat on the floor.",
+        "Place both palms flat on the wall at shoulder height, about shoulder-width apart, with your fingers pointing up.",
+        "Lean onto your hands until your arms are straight and your body forms one line from head to heels, and brace your abs.",
+        "Bend your elbows slowly and lower your chest and face toward the wall, keeping that body line.",
+        "Stop when your head is close to the wall, without letting your hips dip toward it or drift back.",
+        "Drive your hands into the wall until your elbows are fully extended and you're back in the top position, then do the next rep in a slow, steady manner."
+      ],
+      "video": "videos/wall-push-up.mp4",
+      "image": "images/wall-push-up.webp",
+      "legacyIds": [
+        "0659"
+      ],
+      "url": "https://movekit.com/exercises/wall-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "848",
+      "slug": "wall-push-up-plus",
+      "name": "Wall Push-Up Plus (scapular stability)",
+      "aliases": [
+        "Wall Push-Up with Scapular Protraction",
+        "Wall Serratus Punch Push-Up",
+        "Scapular Wall Push-Up Plus"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Shoulders",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.3,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing push-up against a wall that adds an extra press at the top to train shoulder blade control.",
+      "instructions": [
+        "Stand facing a wall with your feet about hip-width apart, far enough back that you have to lean forward to reach it.",
+        "Place both palms flat on the wall at about shoulder height and roughly shoulder width apart, with your arms straight.",
+        "Hold your body in one line from heels to head and keep both feet flat on the floor.",
+        "Bend your elbows and lean your chest and head toward the wall, moving slowly and under control.",
+        "Press through your palms until your elbows are straight, then push the wall away a little further so your shoulder blades spread apart without rounding your back.",
+        "Release the extra push, let your shoulder blades settle back, and return to the straight-arm starting position for the next repetition."
+      ],
+      "video": "videos/wall-push-up-plus.mp4",
+      "image": "images/wall-push-up-plus.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wall-push-up-plus",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "787",
+      "slug": "weighted-dip",
+      "name": "Weighted Dip",
+      "aliases": [
+        "Weighted Parallel-Bar Dip",
+        "Belt-Weighted Dip",
+        "Weighted Dips"
+      ],
+      "primaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dip Bars",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.75,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A parallel-bar dip with a plate hanging from a dip belt, loading the chest, triceps and front shoulders.",
+      "instructions": [
+        "Fasten a dip belt around your waist with a weight plate hanging from the chain in front of your thighs, then take hold of the parallel bars.",
+        "Press up until your arms are straight, with your feet off the floor, your legs together and slightly behind you, and your torso leaning forward a little.",
+        "Brace your core, keep your head in line with your spine and hold the plate still.",
+        "Bend your elbows to lower your body under control, letting your chest tip forward and your hips drift back, until your shoulders are about level with your elbows.",
+        "Push down on the bars to straighten your elbows and rise back up, keeping your elbows close to your sides.",
+        "Finish with your arms straight and the plate hanging still before you start the next repetition."
+      ],
+      "video": "videos/weighted-dip.mp4",
+      "image": "images/weighted-dip.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/weighted-dip",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "403",
+      "slug": "wide-grip-barbell-bench-press",
+      "name": "Wide-Grip Barbell Bench Press",
+      "aliases": [
+        "Wide Grip Bench Press",
+        "Wide-Grip Bench",
+        "Wide Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.46,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Flat barbell bench press taken well outside shoulder width, shortening the range and loading the chest hard.",
+      "instructions": [
+        "Load a flat bench barbell and set the rack height so you can reach the bar with straight arms.",
+        "Lie back and take the bar well outside shoulder width, keeping it low in your palms.",
+        "Pinch your shoulder blades together and drive them into the bench, feet flat on the floor.",
+        "Unrack the bar with a spotter's help and let it settle over your chest.",
+        "Bring the bar down on a straight path toward the lower edge of your breastbone until it makes contact.",
+        "Press back up by driving your feet into the floor and extending your elbows, stopping short of lockout."
+      ],
+      "video": "videos/wide-grip-barbell-bench-press.mp4",
+      "image": "images/wide-grip-barbell-bench-press.webp",
+      "legacyIds": [
+        "0122"
+      ],
+      "url": "https://movekit.com/exercises/wide-grip-barbell-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "562",
+      "slug": "wide-incline-push-up",
+      "name": "Incline Push-Up Wide",
+      "aliases": [
+        "Wide-Grip Incline Push-Up",
+        "Wide Incline Pushup",
+        "Incline Wide Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An incline push-up with the hands set outside shoulder width on a bench, biasing the press toward the chest.",
+      "instructions": [
+        "Place the hands on a bench outside shoulder width, fingers pointing forward.",
+        "Walk the feet back until the body is a straight line from head to heels.",
+        "Brace the trunk and squeeze the glutes so the hips do not sag.",
+        "Lower the chest toward the bench by unlocking the elbows.",
+        "Stop when the chest is close to the pad, arms in an arrow rather than a T.",
+        "Press the bench away until the elbows straighten, then repeat."
+      ],
+      "video": "videos/wide-incline-push-up.mp4",
+      "image": "images/wide-incline-push-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wide-incline-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "563",
+      "slug": "wide-push-up",
+      "name": "Push-Up Wide",
+      "aliases": [
+        "Wide-Hand Push-Up",
+        "Hands-Wide Push-Up"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A floor push-up with the hands wider than the shoulders and the elbows bending out as the chest lowers toward the floor.",
+      "instructions": [
+        "Get on all fours with the hands set wider than the shoulders and the toes tucked.",
+        "Straighten both legs into a high plank so the body makes one line from head to heels.",
+        "Look at the floor, lock the elbows, and brace the trunk before you lower.",
+        "Bend the elbows and let the chest drop while the shoulder blades slide on the ribcage.",
+        "Stop when the upper arms sit about even with the floor or the chest is close to the ground.",
+        "Push the floor away until the elbows straighten and the chest returns to the start."
+      ],
+      "video": "videos/wide-push-up.mp4",
+      "image": "images/wide-push-up.webp",
+      "legacyIds": [
+        "1311"
+      ],
+      "url": "https://movekit.com/exercises/wide-push-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "564",
+      "slug": "wide-push-ups",
+      "name": "Wide Push-Ups",
+      "aliases": [
+        "Extra-Wide Push-Up",
+        "Super Wide Push-Up",
+        "Wide-Grip Push-Ups"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A floor push-up from a low front angle with the hands set very wide, about one and a half to two shoulder-widths apart.",
+      "instructions": [
+        "Set both hands on the floor much wider than the shoulders, with the fingers turned outward to the sides and the thumbs pointing forward.",
+        "Walk the feet back until the body is a straight line from head to heels on the balls of the feet.",
+        "Keep a slight bend in the elbows at the top and look down so the head stays in line with the spine.",
+        "Lower the chest toward the floor by bending the elbows wide out to the sides.",
+        "Pause near the bottom without letting the hips sag or pike.",
+        "Press the floor away until the arms are nearly straight, then repeat."
+      ],
+      "video": "videos/wide-push-ups.mp4",
+      "image": "images/wide-push-ups.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wide-push-ups",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

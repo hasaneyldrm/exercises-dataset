@@ -1,0 +1,268 @@
+{
+  "muscle": "Tibialis",
+  "slug": "tibialis",
+  "count": 6,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "716",
+      "slug": "banded-ankle-inversion",
+      "name": "Banded Ankle Inversion / Posterior Tibialis Pull",
+      "aliases": [
+        "Banded Ankle Inversion",
+        "Resistance Band Ankle Inversion",
+        "Posterior Tibialis Band Pull"
+      ],
+      "primaryMuscles": [
+        "Tibialis"
+      ],
+      "secondaryMuscles": [
+        "Calves"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A seated band exercise that turns the foot inward against resistance to train the muscles on the inner shin and ankle.",
+      "instructions": [
+        "Sit on the floor with your legs out in front of you, lean your torso back slightly and plant one hand on the floor beside your hip.",
+        "Cross the other leg over the working leg and wrap a resistance band around both feet so it runs between them, with the working foot inside the band and the other foot on its outer side acting as the anchor.",
+        "Grip the free end of the band in your other hand and take up the slack so there is light tension with your feet apart.",
+        "Keep the anchoring foot still and turn the working foot away from the anchoring foot toward upright, against the band.",
+        "Pause briefly with the foot turned in, moving only at the ankle while your knee and lower leg stay still.",
+        "Turn the foot back slowly toward the anchoring foot with the band under control, repeat for your reps, then switch sides."
+      ],
+      "video": "videos/banded-ankle-inversion.mp4",
+      "image": "images/banded-ankle-inversion.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/banded-ankle-inversion",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "428",
+      "slug": "banded-eccentric-tibialis-raise",
+      "name": "Banded Eccentric Tibialis Raise",
+      "aliases": [
+        "Band Eccentric Tibialis Raise",
+        "Eccentric Tibialis Raise with Band",
+        "Banded Eccentric Tib Raise"
+      ],
+      "primaryMuscles": [
+        "Tibialis"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.0,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated band-resisted toe raise that emphasizes a slow return to train the muscles at the front of the shin.",
+      "instructions": [
+        "Sit on the floor facing a secure low band anchor.",
+        "Loop the band over the top of the working foot and extend that leg.",
+        "Keep the extended heel just off the floor and sit far enough back to create light band tension.",
+        "Pull the toes toward the shin while keeping the knee still.",
+        "Let the foot travel forward slowly against the pull of the band.",
+        "Repeat the ankle movement while keeping the heel at a steady height just off the floor and the band in place."
+      ],
+      "video": "videos/banded-eccentric-tibialis-raise.mp4",
+      "image": "images/banded-eccentric-tibialis-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/banded-eccentric-tibialis-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "473",
+      "slug": "dumbbell-tibialis-raise",
+      "name": "Dumbbell Tibialis Raise",
+      "aliases": [
+        "Dumbbell Tib Raise",
+        "Seated Tibialis Raise with Dumbbell",
+        "DB Dorsiflexion Raise",
+        "Dumbbell Shin Raise"
+      ],
+      "primaryMuscles": [
+        "Tibialis"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Seated shin raise that dorsiflexes both ankles against one dumbbell clamped between the feet.",
+      "instructions": [
+        "Sit lengthwise on a flat bench with both thighs supported and the feet past the end.",
+        "Clamp one short dumbbell handle between the inner edges of both forefeet.",
+        "Plant both hands on the bench beside the hips and keep the knees nearly straight.",
+        "Pull the toes toward the shins so the clamped dumbbell rises with both feet.",
+        "Pause at the top, then point the toes down to lower the load under control.",
+        "Keep the torso still and do not let the dumbbell roll off the feet."
+      ],
+      "video": "videos/dumbbell-tibialis-raise.mp4",
+      "image": "images/dumbbell-tibialis-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-tibialis-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "483",
+      "slug": "heel-and-toe-walks",
+      "name": "Heel and Toe Walks",
+      "aliases": [
+        "Toe and Heel Walks",
+        "Walking on Heels and Toes",
+        "Heel Walks and Toe Walks"
+      ],
+      "primaryMuscles": [
+        "Calves",
+        "Tibialis"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10.93,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Gait drill that walks first on the balls of the feet, then back on the heels with the toes lifted.",
+      "instructions": [
+        "Stand tall with the feet together and the arms hanging at the sides.",
+        "Rise onto the balls of both feet and walk forward with short steps, heels high.",
+        "Turn around at the end of the lane.",
+        "Pull both toes up and walk back on the heels only, forefeet off the floor.",
+        "Keep the torso upright and the steps short during both phases.",
+        "Do not roll through a normal heel-to-toe gait in either half."
+      ],
+      "video": "videos/heel-and-toe-walks.mp4",
+      "image": "images/heel-and-toe-walks.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/heel-and-toe-walks",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "574",
+      "slug": "seated-ankle-circles",
+      "name": "Seated Ankle Circles",
+      "aliases": [
+        "Ankle Circles",
+        "Ankle Rotations",
+        "Seated Ankle Rotations"
+      ],
+      "primaryMuscles": [
+        "Calves",
+        "Tibialis"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.63,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A seated mobility drill that traces slow circles at one ankle while the shin stays still and the other foot stays planted.",
+      "instructions": [
+        "Sit tall on a chair with one foot flat on the floor and the hands resting on the seat edges beside the hips.",
+        "Lift the other foot just off the floor so the ankle can move without scraping.",
+        "Keep the shin and knee still so the circle comes from the ankle, not the hip.",
+        "Trace a slow, complete circle with the foot in one direction.",
+        "Reverse and trace the same size circle the other way.",
+        "Switch feet and repeat, staying seated and quiet through the trunk."
+      ],
+      "video": "videos/seated-ankle-circles.mp4",
+      "image": "images/seated-ankle-circles.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-ankle-circles",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "391",
+      "slug": "tibialis-raise",
+      "name": "Tibialis Raise",
+      "aliases": [
+        "Tib Raise",
+        "Shin Raise",
+        "Wall Tibialis Raise"
+      ],
+      "primaryMuscles": [
+        "Tibialis"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.04,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Wall-supported shin raise that lifts the toes toward the shin to load the tibialis anterior.",
+      "instructions": [
+        "Stand with your back against a wall and your heels flat on the floor.",
+        "Walk your feet a step forward so your body leans back slightly against the wall.",
+        "Brace lightly and keep your knees straight and your heels pinned to the floor.",
+        "Lift your toes and forefeet toward your shins as far as they will travel.",
+        "Pause at the top where the front of the shin is fully contracted.",
+        "Lower the toes back to the floor slowly under control and repeat."
+      ],
+      "video": "videos/tibialis-raise.mp4",
+      "image": "images/tibialis-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/tibialis-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

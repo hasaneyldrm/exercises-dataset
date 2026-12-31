@@ -1,0 +1,1467 @@
+{
+  "muscle": "Calves",
+  "slug": "calves",
+  "count": 33,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "698",
+      "slug": "ankle-eversion",
+      "name": "Ankle Eversion",
+      "aliases": [
+        "Banded Ankle Eversion",
+        "Resistance Band Ankle Eversion",
+        "Seated Ankle Eversion"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.53,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A seated band exercise that turns the foot outward against resistance to work the muscles on the outside of the lower leg.",
+      "instructions": [
+        "Sit on the floor with the working leg extended in front of you, bend the other knee and tuck that foot behind the working shin, and lean back with a hand braced on the floor beside you.",
+        "Loop the band around the ball of the working foot and let it run away from the inner side of the foot so there is light tension on the band.",
+        "Start with the heel resting on the floor and the toes pointing up, with the working leg straight and relaxed.",
+        "Turn the sole of the working foot outward, away from the other leg, pressing the outer edge of the foot against the band.",
+        "Pause briefly at the end of the range, keeping the knee, the heel and the other foot where they are.",
+        "Turn the foot slowly back to the upright start position, controlling the band the whole way, then repeat and switch to the other side."
+      ],
+      "video": "videos/ankle-eversion.mp4",
+      "image": "images/ankle-eversion.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/ankle-eversion",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "437",
+      "slug": "bent-knee-soleus-raise",
+      "name": "Bent-Knee Soleus Raise",
+      "aliases": [
+        "Standing Bent-Knee Soleus Raise",
+        "Knee-Bent Calf Raise",
+        "Standing Soleus Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10.13,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing heel raise done with a constant knee bend on a low platform, biasing plantarflexion toward the soleus.",
+      "instructions": [
+        "Stand on a low platform with the balls of both feet on the front edge and the heels free to hang.",
+        "Bend both knees slightly and hold that angle; do not squat deeper during the set.",
+        "Brace the trunk, keep the hip angle steady, and let both arms hang with your hands beside your thighs.",
+        "Lower both overhanging heels back down until the feet are level with the top surface of the platform.",
+        "Press through the balls of the feet and raise the heels as high as the ankles allow.",
+        "Pause briefly at the top, then lower under control and repeat without changing the knee bend."
+      ],
+      "video": "videos/bent-knee-soleus-raise.mp4",
+      "image": "images/bent-knee-soleus-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bent-knee-soleus-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "49",
+      "slug": "bodyweight-donkey-calf-raise",
+      "name": "Bodyweight Donkey Calf Raise",
+      "aliases": [
+        "Donkey Calf Raise",
+        "Donkey Calf Raises",
+        "Bent-Over Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Bench",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bent-over calf raise that targets the gastrocnemius through a controlled stretch. This old-school calf builder needs no machine.",
+      "instructions": [
+        "Stand with the balls of your feet on a low slanted platform, with your heels toward the lower end.",
+        "Hinge forward at the hips and place your hands on a bench in front of you for support.",
+        "Keep your back flat and your legs nearly straight with just a soft bend in the knees.",
+        "Lower your heels slowly toward the low end of the platform until you feel a stretch through the calves.",
+        "Press through the balls of your feet to rise up as high as possible onto your toes.",
+        "Squeeze the calves hard at the top, then lower under control over 2 to 3 seconds and repeat."
+      ],
+      "video": "videos/bodyweight-donkey-calf-raise.mp4",
+      "image": "images/bodyweight-donkey-calf-raise.webp",
+      "legacyIds": [
+        "0284"
+      ],
+      "url": "https://movekit.com/exercises/bodyweight-donkey-calf-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "791",
+      "slug": "boxer-shuffle",
+      "name": "Boxer Shuffle",
+      "aliases": [
+        "Boxing Shuffle",
+        "Boxer Bounce",
+        "Light-Foot Shuffle"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.67,
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A light boxing footwork drill: stay on the balls of your feet and switch a narrow stance quickly with fists up.",
+      "instructions": [
+        "Stand upright with your feet close together, staggered as a boxer's would be, so one foot sits a little forward of the other, and let your knees bend slightly.",
+        "Raise both fists beside your cheeks, keep your elbows tucked in, your chin down and your eyes forward.",
+        "Rise onto the balls of your feet and shift your weight onto one foot so the heel of the other foot is light.",
+        "Switch your feet with a small, quick step so the back foot comes forward and the front foot goes back, staying close to the floor.",
+        "Keep alternating in a steady rhythm, landing softly on the forefoot with your torso upright, your guard high and your steps short enough that the feet never cross.",
+        "Slow the rhythm, settle into the narrow stance with both feet under you, then lower your hands."
+      ],
+      "video": "videos/boxer-shuffle.mp4",
+      "image": "images/boxer-shuffle.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/boxer-shuffle",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "679",
+      "slug": "calf-raise-seated",
+      "name": "Machine Seated Calf Raise",
+      "aliases": [
+        "Seated Calf Raise Machine",
+        "Plate-Loaded Seated Calf Machine"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.0,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A plate-loaded seated calf raise that plantarflexes the ankle with the knees bent, biasing the soleus.",
+      "instructions": [
+        "Sit on the seated calf machine and place the balls of your feet on the platform with your heels hanging off.",
+        "Set the thigh pad just above the knees and rest your hands on the pad or handles.",
+        "Release the safety and lower your heels back to the starting position with your forefeet on the platform.",
+        "Press through the balls of your feet to raise the heels as high as the ankles allow.",
+        "Pause briefly at the top without rolling onto the toes.",
+        "Lower under control back to the starting position and repeat."
+      ],
+      "video": "videos/calf-raise-seated.mp4",
+      "image": "images/calf-raise-seated.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/calf-raise-seated",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "131",
+      "slug": "dumbbell-single-leg-calf-raise",
+      "name": "Dumbbell Single Leg Calf Raise",
+      "aliases": [
+        "Single-Leg Dumbbell Calf Raise",
+        "One-Leg Dumbbell Calf Raise",
+        "Unilateral Dumbbell Calf Raise",
+        "DB Single-Leg Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Weight Plate",
+        "Squat Rack"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.0,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A one-leg calf raise loaded with a dumbbell: the simplest way to load each calf hard without a machine.",
+      "instructions": [
+        "Place the ball of one foot on the edge of stacked weight plates with your heel hanging off and a dumbbell in the same-side hand.",
+        "Hold the squat rack upright with your other hand for balance and keep your standing leg slightly bent.",
+        "Lift your other foot and hold it in front of your standing leg with the knee bent.",
+        "Lower your heel slowly toward the floor until you feel a deep stretch in the calf.",
+        "Drive up onto the ball of your foot as high as you can go, squeezing the calf hard at the top.",
+        "Pause for one second at the top, lower under control, and repeat for reps before switching legs."
+      ],
+      "video": "videos/dumbbell-single-leg-calf-raise.mp4",
+      "image": "images/dumbbell-single-leg-calf-raise.webp",
+      "legacyIds": [
+        "0409",
+        "0727"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-single-leg-calf-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "477",
+      "slug": "eccentric-calf-lowers",
+      "name": "Eccentric Calf Lowers",
+      "aliases": [
+        "Eccentric Calf Raise",
+        "Negative Calf Raise",
+        "Slow Eccentric Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "Supported step-edge calf raise with a slow single-leg heel lower to about step height and a two-leg rise.",
+      "instructions": [
+        "Stand on a stable step with the balls of both feet on the edge and the heels free.",
+        "Rest one hand lightly on a stable support for balance.",
+        "Rise onto the balls of both feet until the ankles are fully plantarflexed.",
+        "Lift the other foot clear of the step, then slowly lower the working heel to about step level with the working knee nearly straight.",
+        "Pause at the bottom stretch, then rise again with both legs.",
+        "Keep the torso upright and do not bounce out of the bottom."
+      ],
+      "video": "videos/eccentric-calf-lowers.mp4",
+      "image": "images/eccentric-calf-lowers.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/eccentric-calf-lowers",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "483",
+      "slug": "heel-and-toe-walks",
+      "name": "Heel and Toe Walks",
+      "aliases": [
+        "Toe and Heel Walks",
+        "Walking on Heels and Toes",
+        "Heel Walks and Toe Walks"
+      ],
+      "primaryMuscles": [
+        "Calves",
+        "Tibialis"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10.93,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Gait drill that walks first on the balls of the feet, then back on the heels with the toes lifted.",
+      "instructions": [
+        "Stand tall with the feet together and the arms hanging at the sides.",
+        "Rise onto the balls of both feet and walk forward with short steps, heels high.",
+        "Turn around at the end of the lane.",
+        "Pull both toes up and walk back on the heels only, forefeet off the floor.",
+        "Keep the torso upright and the steps short during both phases.",
+        "Do not roll through a normal heel-to-toe gait in either half."
+      ],
+      "video": "videos/heel-and-toe-walks.mp4",
+      "image": "images/heel-and-toe-walks.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/heel-and-toe-walks",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "610",
+      "slug": "high-knees-running",
+      "name": "High-Knees Running",
+      "aliases": [
+        "High Knees Sprint in Place",
+        "Running High Knees"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio",
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "met": 8.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Bodyweight cardio drill: run in place, driving each knee up to about hip height in quick alternation.",
+      "instructions": [
+        "Stand tall on a flat, firm surface with your feet about hip-width apart, your chest open and your eyes forward.",
+        "Bend both elbows to about 90 degrees, keep your hands loose in front of your body and brace your core.",
+        "Drive one knee up to about hip height while the opposite arm swings forward and the other elbow swings back.",
+        "Drop that foot back under your hips and drive the other knee up in the same way, so your arms and legs alternate.",
+        "Keep the pace quick and the landings light on the balls of your feet, with a brief moment where both feet leave the floor, and stay on the same spot with your torso upright.",
+        "At the end of the set, slow to a march, then stop with both feet planted and your arms relaxed at your sides."
+      ],
+      "video": "videos/high-knees-running.mp4",
+      "image": "images/high-knees-running.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/high-knees-running",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "288",
+      "slug": "hiking",
+      "name": "Hiking",
+      "aliases": [
+        "Trail Hiking",
+        "Hiking with Trekking Poles",
+        "Outdoor Hiking"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Back",
+        "Tibialis"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pole"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Pole-assisted trail walking, where pace and terrain set the cardiovascular demand and uneven ground works the stabilizers.",
+      "instructions": [
+        "Set your poles to a length that lets the elbows sit near ninety degrees.",
+        "Settle into a walking rhythm you could hold for hours before adding terrain.",
+        "Plant the opposite pole as each foot lands to share the load with the arms.",
+        "Shorten your stride and keep the torso upright as the grade steepens.",
+        "Control the descent with bent knees and let the poles take some of the braking.",
+        "Ease the pace over the last stretch and stand tall to recover your breathing."
+      ],
+      "video": "videos/hiking.mp4",
+      "image": "images/hiking.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hiking",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "701",
+      "slug": "horizontal-calf-extension-machine",
+      "name": "Horizontal Calf Extension Machine",
+      "aliases": [
+        "Horizontal Machine Calf Press",
+        "Seated Straight-Leg Calf Press Machine",
+        "Horizontal Calf Raise Machine"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.73,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated machine calf exercise: push a foot pad away with both ankles, then return to a calf stretch.",
+      "instructions": [
+        "Sit back against the pad, set the seat so the balls of both feet rest on the foot pad, and hold the handles at the sides of the seat.",
+        "Place your feet side by side and extend your legs so the knees are almost straight, with your torso upright against the back pad.",
+        "Let the weight draw your toes back until you feel a stretch through both calves.",
+        "Push the foot pad away by extending both ankles, keeping your knees still and your hands on the handles.",
+        "Continue until your ankles are fully extended and your toes point away from you.",
+        "Bend your ankles slowly to bring the pad back to the stretch position, then repeat."
+      ],
+      "video": "videos/horizontal-calf-extension-machine.mp4",
+      "image": "images/horizontal-calf-extension-machine.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/horizontal-calf-extension-machine",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "291",
+      "slug": "horizontal-leg-press-calf-press",
+      "name": "Calf Press",
+      "aliases": [
+        "Horizontal Leg Press Calf Press",
+        "Horizontal Calf Press",
+        "Leg Press Toe Press"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.13,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A plantar flexion press on a horizontal leg press, pressing through the balls of the feet to move the seat carriage.",
+      "instructions": [
+        "Load the machine and sit with your back flat against the pad.",
+        "Set the seat so you can reach the footplate with your knees slightly bent.",
+        "With the carriage at its resting stop, set the balls of both feet low on the footplate with your heels hanging free.",
+        "Keep your knees slightly bent and lower your heels under control while keeping the balls of your feet on the footplate.",
+        "Push the seat carriage back by extending your ankles and squeeze at the top.",
+        "After the final rep, return the carriage under control to its resting position and let the weight stack settle before stepping out."
+      ],
+      "video": "videos/horizontal-leg-press-calf-press.mp4",
+      "image": "images/horizontal-leg-press-calf-press.webp",
+      "legacyIds": [
+        "2289"
+      ],
+      "url": "https://movekit.com/exercises/horizontal-leg-press-calf-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "296",
+      "slug": "jump-rope",
+      "name": "Jump Rope",
+      "aliases": [
+        "Jumping Rope",
+        "Skipping Rope",
+        "Rope Skipping"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio",
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 8.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Continuous two-foot rope jumping with both arms swinging the rope overhead and under the feet.",
+      "instructions": [
+        "Stand on the middle of the rope and check the handles reach your armpits.",
+        "Take an athletic stance with your chest lifted and shoulders back.",
+        "Hold the handles out to either side with your elbows slightly bent.",
+        "Sweep both arms outward and up to bring the rope overhead, then lower your hands as the rope comes around.",
+        "Hop straight up with both feet to clear the rope.",
+        "Land through the balls of your feet and keep your knees soft."
+      ],
+      "video": "videos/jump-rope.mp4",
+      "image": "images/jump-rope.webp",
+      "legacyIds": [
+        "2612"
+      ],
+      "url": "https://movekit.com/exercises/jump-rope",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "157",
+      "slug": "kettlebell-calf-raise",
+      "name": "Kettlebell Calf Raise",
+      "aliases": [
+        "KB Calf Raise",
+        "Standing Kettlebell Calf Raise",
+        "Kettlebell Loaded Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.53,
+      "met": 2.9,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing calf raise loaded with two kettlebells: direct calf isolation for any leg-day finisher block.",
+      "instructions": [
+        "Stand tall with your feet hip-width apart, holding a kettlebell in each hand with your arms down at your sides.",
+        "Place both feet flat on the floor with the balls of your feet and heels in contact with the ground.",
+        "Brace your core and keep your knees soft but straight throughout the entire rep.",
+        "Press up onto the balls of your feet by squeezing your calves and lifting your heels as high as possible.",
+        "Pause for a count at the top with the calves fully contracted and your weight balanced.",
+        "Lower your heels slowly back to the floor over 2 to 3 seconds for a deep stretch, then drive back up."
+      ],
+      "video": "videos/kettlebell-calf-raise.mp4",
+      "image": "images/kettlebell-calf-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-calf-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "684",
+      "slug": "knee-to-wall-ankle-dorsiflexion-test",
+      "name": "Knee-to-Wall Test (weight-bearing ankle dorsiflexion lunge)",
+      "aliases": [
+        "Weight-Bearing Lunge Test",
+        "Ankle Dorsiflexion Knee-to-Wall Screen"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Tibialis"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.87,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A half-kneeling, heel-down knee-to-wall test for checking weight-bearing ankle dorsiflexion and comparing motion between sides.",
+      "instructions": [
+        "Kneel facing a wall with the other knee down, its lower leg extended behind you, and the working foot flat in front.",
+        "Point the working foot straight toward the wall, set it close to the wall, and rest both hands on the front thigh.",
+        "Keep your torso tall and align the front knee over the fourth and fifth toes with the whole foot planted.",
+        "Shift your hips forward slowly so the front knee travels over the toes and toward the wall without lifting the heel.",
+        "Stop at the farthest position you can control with the heel down, keeping the rear knee and foot relaxed on the floor.",
+        "Rock your hips back to the starting position, then repeat the forward reach with the same smooth, heel-down control."
+      ],
+      "video": "videos/knee-to-wall-ankle-dorsiflexion-test.mp4",
+      "image": "images/knee-to-wall-ankle-dorsiflexion-test.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/knee-to-wall-ankle-dorsiflexion-test",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "581",
+      "slug": "leg-press-calf-raise",
+      "name": "Leg Press Calf Raise",
+      "aliases": [
+        "Leg Press Calf Raises",
+        "Calf Raise in the Leg Press"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A machine calf raise performed in a leg press, pressing the balls of the feet against a fixed footplate to drive the seat back while the knees stay steady.",
+      "instructions": [
+        "Load the leg press with a weight you can control through a comfortable ankle range and take a seat.",
+        "Set the seat so your hips stay down and your lower back stays supported against the pad.",
+        "With the seat at rest, place the balls of your feet about shoulder-width apart on the lower edge of the footplate so your heels hang free.",
+        "Grip the side handles and press the seat back until your legs are nearly straight, keeping a slight bend in your knees.",
+        "Keep the balls of your feet planted and lower your heels slightly into a comfortable calf stretch without bouncing.",
+        "Press against the fixed platform by extending the ankles to move the seat and backrest away, pause at the top, then repeat for the desired number of repetitions."
+      ],
+      "video": "videos/leg-press-calf-raise.mp4",
+      "image": "images/leg-press-calf-raise.webp",
+      "legacyIds": [
+        "1391"
+      ],
+      "url": "https://movekit.com/exercises/leg-press-calf-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "305",
+      "slug": "long-run",
+      "name": "Long Run",
+      "aliases": [
+        "Long Slow Run",
+        "LSD Run",
+        "Endurance Run",
+        "Base Run"
+      ],
+      "primaryMuscles": [
+        "Calves",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 7.0,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Sustained treadmill running at an easy, repeatable pace, the aerobic base session of any endurance plan.",
+      "instructions": [
+        "Start the belt slowly and step on before bringing it up to walking pace.",
+        "Build gradually to an easy running pace you could hold in conversation.",
+        "Run tall with your hips underneath you and your shoulders relaxed.",
+        "Land under your center of mass rather than reaching the foot out in front.",
+        "Hold the pace steady for the planned duration instead of drifting faster.",
+        "Wind the speed back to a walk for several minutes before stepping off."
+      ],
+      "video": "videos/long-run.mp4",
+      "image": "images/long-run.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/long-run",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "617",
+      "slug": "machine-seated-calf-raises",
+      "name": "Machine Seated Calf Raises",
+      "aliases": [
+        "Plate-Loaded Seated Calf Raise Machine",
+        "Seated Machine Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.47,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Sit at a plate-loaded machine with a padded lever across your thighs and raise your heels to train the calves, with the soleus emphasized.",
+      "instructions": [
+        "Sit upright on the seat and adjust the thigh pad so it rests across both thighs just above the knees.",
+        "Place the balls of both feet on the footplate with your heels hanging free, feet about hip-width apart and pointing forward, knees bent to about 90 degrees.",
+        "Hold the handle on top of the thigh pad with both hands and keep your torso tall and still.",
+        "Lower your heels slowly as far as you can without your toes slipping, until you feel a stretch in your calves.",
+        "Push through the balls of both feet to lift your heels as high as you can, raising the pad and the plates, and squeeze your calves briefly at the top.",
+        "Lower your heels with control back to the stretched position without bouncing, and repeat for the planned repetitions."
+      ],
+      "video": "videos/machine-seated-calf-raises.mp4",
+      "image": "images/machine-seated-calf-raises.webp",
+      "legacyIds": [
+        "0594"
+      ],
+      "url": "https://movekit.com/exercises/machine-seated-calf-raises",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "509",
+      "slug": "pogo-hops",
+      "name": "Pogo Hops",
+      "aliases": [
+        "Pogo Jumps",
+        "Ankle Hops",
+        "Pogos"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Low, quick in-place hops on stiff ankles, using the calves and Achilles as a spring with almost no knee bend.",
+      "instructions": [
+        "Stand tall with the feet hip-width and the arms relaxed at your sides.",
+        "Rise onto the balls of the feet with the knees almost straight.",
+        "Hop in place by pushing through the ankles, not by sitting into a squat.",
+        "Keep the feet pointed downward in the air, ready for the next springy contact.",
+        "Land quietly under the hips and rebound right away.",
+        "Keep the torso tall and repeat for short, fast contacts."
+      ],
+      "video": "videos/pogo-hops.mp4",
+      "image": "images/pogo-hops.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/pogo-hops",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "343",
+      "slug": "running-cooldown",
+      "name": "Running Cooldown",
+      "aliases": [
+        "Cooldown Jog",
+        "Post-Run Cooldown",
+        "Recovery Jog"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Hamstrings",
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.6,
+      "met": 4.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "An easy jog after hard running, held at a conversational effort to bring heart rate and breathing back down.",
+      "instructions": [
+        "Finish the hard effort and keep moving instead of stopping, dropping straight into an easy jog.",
+        "Shorten your stride and let cadence settle to a rhythm you could hold in conversation.",
+        "Keep the torso tall and the shoulders loose, with the arms swinging low and relaxed.",
+        "Land under the hips with a quiet foot strike rather than reaching out in front.",
+        "Hold the easy pace for several minutes until breathing and heart rate come down.",
+        "Finish by walking for a minute or two before you stop moving entirely."
+      ],
+      "video": "videos/running-cooldown.mp4",
+      "image": "images/running-cooldown.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/running-cooldown",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "344",
+      "slug": "running-intervals",
+      "name": "Running Intervals",
+      "aliases": [
+        "Interval Running",
+        "Running Speed Intervals",
+        "Running Interval Training"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Repeated fast running bouts with recovery between them, run well above the pace you could hold continuously.",
+      "instructions": [
+        "Warm up with easy running until breathing has lifted and the legs feel loose.",
+        "Set a target work duration and a matching recovery duration before you start the first bout.",
+        "Accelerate into the work bout and settle at a pace you can only hold for the planned interval.",
+        "Run tall with a quick cadence, driving the hips forward and swinging the arms straight back and forward.",
+        "Ease down into the recovery and keep jogging or walking rather than stopping in place.",
+        "Repeat the work and recovery pairs for the planned number of repetitions, then jog easy to finish."
+      ],
+      "video": "videos/running-intervals.mp4",
+      "image": "images/running-intervals.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/running-intervals",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "574",
+      "slug": "seated-ankle-circles",
+      "name": "Seated Ankle Circles",
+      "aliases": [
+        "Ankle Circles",
+        "Ankle Rotations",
+        "Seated Ankle Rotations"
+      ],
+      "primaryMuscles": [
+        "Calves",
+        "Tibialis"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.63,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A seated mobility drill that traces slow circles at one ankle while the shin stays still and the other foot stays planted.",
+      "instructions": [
+        "Sit tall on a chair with one foot flat on the floor and the hands resting on the seat edges beside the hips.",
+        "Lift the other foot just off the floor so the ankle can move without scraping.",
+        "Keep the shin and knee still so the circle comes from the ankle, not the hip.",
+        "Trace a slow, complete circle with the foot in one direction.",
+        "Reverse and trace the same size circle the other way.",
+        "Switch feet and repeat, staying seated and quiet through the trunk."
+      ],
+      "video": "videos/seated-ankle-circles.mp4",
+      "image": "images/seated-ankle-circles.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-ankle-circles",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "346",
+      "slug": "seated-calf-raise",
+      "name": "Seated Calf Raise",
+      "aliases": [
+        "DB Seated Calf Raise",
+        "Seated Dumbbell Calf Raise",
+        "Seated Soleus Raise",
+        "Weighted Seated Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated calf raise with a dumbbell resting upright on the thigh near the knee, biasing the soleus with the knee bent.",
+      "instructions": [
+        "Sit on the edge of a sturdy box with your knees bent about 90 degrees and your heels slightly raised.",
+        "Rest one dumbbell vertically on the working thigh, close to the knee.",
+        "Hold the dumbbell steady with both hands and sit tall.",
+        "Place the balls of your feet directly on the floor.",
+        "Lower your heels toward the floor, keeping them slightly raised at the bottom.",
+        "Push through the balls of your feet, squeeze at the top and lower slowly."
+      ],
+      "video": "videos/seated-calf-raise.mp4",
+      "image": "images/seated-calf-raise.webp",
+      "legacyIds": [
+        "1379"
+      ],
+      "url": "https://movekit.com/exercises/seated-calf-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "834",
+      "slug": "single-leg-pogo-hops",
+      "name": "Pogo Hops (vertical ankle hops), double-leg / single-leg",
+      "aliases": [
+        "Ankle Pogo Hops",
+        "Single-Leg Ankle Bounces",
+        "Vertical Pogo Jumps"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Hamstrings",
+        "Tibialis"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.27,
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "Single-leg pogo hops are quick, small ankle-driven bounces in place on one foot, with the hands on the hips.",
+      "instructions": [
+        "Stand tall on one foot with your hands on your hips, your chest up and your eyes forward.",
+        "Lift the other knee and hold that foot beside the shin of the working leg, with the lifted leg relaxed and off the floor.",
+        "Rise onto the ball of the working foot, keeping the knee only slightly bent and the heel off the ground.",
+        "Push through the ankle and calf to hop a small height straight up, keeping knee and hip movement small.",
+        "Land softly on the ball of the foot and rebound at once, keeping ground contact short and the rhythm steady.",
+        "Keep hopping for the planned reps or time, then settle into a soft landing, lower the lifted foot and stand tall."
+      ],
+      "video": "videos/single-leg-pogo-hops.mp4",
+      "image": "images/single-leg-pogo-hops.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-leg-pogo-hops",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "362",
+      "slug": "single-leg-standing-calf-raise",
+      "name": "Single-Leg Standing Calf Raise",
+      "aliases": [
+        "Single-Leg Calf Raise",
+        "One-Leg Calf Raise",
+        "Unilateral Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A one-legged floor calf raise with a dumbbell in each hand, loading the standing calf as you lift and lower your heel.",
+      "instructions": [
+        "Stand on one foot on a flat floor, holding a dumbbell in each hand at your sides.",
+        "Bend the free knee and keep that foot lifted behind you, with both arms at your sides.",
+        "Straighten the standing knee and hold it straight for the whole set.",
+        "Lower the standing heel under control until it lightly touches the floor.",
+        "Press up through the ball of the foot to raise your heel as high as you can control.",
+        "Pause at the top, lower under control, and repeat before switching sides."
+      ],
+      "video": "videos/single-leg-standing-calf-raise.mp4",
+      "image": "images/single-leg-standing-calf-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-leg-standing-calf-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "370",
+      "slug": "smith-machine-calf-raise",
+      "name": "Smith Machine Calf Raise",
+      "aliases": [
+        "Smith Calf Raise",
+        "Calf Raise Under Smith Bar",
+        "Smith Machine Toe Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A loaded standing calf raise performed under a Smith machine bar with both feet on a platform.",
+      "instructions": [
+        "Set the Smith bar just below shoulder height and place a block under it.",
+        "Step under the bar so it rests across your upper back, not on your neck.",
+        "Put both feet on the block with your heels supported at the bottom.",
+        "Unrack the bar and straighten your knees, keeping them straight for the set.",
+        "Bring both heels down to the block before each rep.",
+        "Press up onto the balls of your feet, pause, and lower under control."
+      ],
+      "video": "videos/smith-machine-calf-raise.mp4",
+      "image": "images/smith-machine-calf-raise.webp",
+      "legacyIds": [
+        "1396"
+      ],
+      "url": "https://movekit.com/exercises/smith-machine-calf-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "628",
+      "slug": "squat-to-calf-raise",
+      "name": "Squat to Calf Raise",
+      "aliases": [
+        "Bodyweight Squat to Calf Raise",
+        "Squat into Heel Raise"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bodyweight squat that finishes with a heel raise, training the quads, glutes and calves with arms crossed over the chest.",
+      "instructions": [
+        "Stand with your feet hip-width to shoulder-width apart, toes turned out slightly, and cross your arms over your chest.",
+        "Brace your core, lift your chest and look straight ahead.",
+        "Sit your hips down and back, bending your knees until your thighs are about parallel to the floor, with both feet flat.",
+        "Press through your whole foot to stand up, extending your hips and knees together.",
+        "At the top, lift both heels and rise onto the balls of your feet, squeezing your calves, and pause briefly.",
+        "Lower your heels to the floor with control, then sit straight into the next squat."
+      ],
+      "video": "videos/squat-to-calf-raise.mp4",
+      "image": "images/squat-to-calf-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/squat-to-calf-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "773",
+      "slug": "squatted-calf-raise",
+      "name": "Squatted Calf Raise",
+      "aliases": [
+        "Deep-Squat Calf Raise",
+        "Supported Squatted Calf Raise",
+        "Bodyweight Squatted Soleus Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Pole"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.47,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bent-knee calf raise performed from a deep squat, with both hands steadying on a vertical pole.",
+      "instructions": [
+        "Stand facing a sturdy vertical pole with your feet about hip-width apart, and grip it with both hands, arms extended, at the height your chest will be once you are squatted down.",
+        "Sit your hips down and back into a deep squat with both feet flat, your chest lifted and your knees tracking over your feet.",
+        "Press evenly through the balls of both feet and raise both heels as high as you can while your knees stay bent.",
+        "Pause for a beat at the top and squeeze your calves.",
+        "Lower both heels slowly until your feet are flat on the floor again, without bouncing.",
+        "Keep the same squat depth and repeat for your planned repetitions, then press up to stand and release the pole."
+      ],
+      "video": "videos/squatted-calf-raise.mp4",
+      "image": "images/squatted-calf-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/squatted-calf-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "383",
+      "slug": "standing-calf-raise-machine",
+      "name": "Standing Calf Raise (Machine)",
+      "aliases": [
+        "Machine Standing Calf Raise",
+        "Machine Standing Calf Raises",
+        "Standing Calf Machine"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A shoulder-loaded calf machine raise with the knees straight and the heels free to drop below the platform.",
+      "instructions": [
+        "Adjust the shoulder pad so you can step under it with your knees slightly bent.",
+        "Set the forefoot on the platform edge with the toes pointing forward and the heels unsupported.",
+        "Straighten the hips and knees to take the shoulder pad off its rest.",
+        "Let the heels travel down under control until the calves reach a full stretch.",
+        "Press up through the balls of your feet until the ankles are fully extended.",
+        "Pause at the top, lower under control, and repeat for the prescribed reps."
+      ],
+      "video": "videos/standing-calf-raise-machine.mp4",
+      "image": "images/standing-calf-raise-machine.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/standing-calf-raise-machine",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "390",
+      "slug": "tempo-run",
+      "name": "Tempo Run",
+      "aliases": [
+        "Threshold Run",
+        "Lactate Threshold Run",
+        "Tempo Pace Run"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Tibialis"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 7.0,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A sustained run at threshold effort, fast enough to be uncomfortable but slow enough to hold for a while.",
+      "instructions": [
+        "Warm up with easy running for several minutes until breathing has lifted.",
+        "Lift the pace gradually into an effort you could hold for around twenty to thirty minutes.",
+        "Settle into a rhythm where speech is limited to short phrases rather than sentences.",
+        "Run tall with the hips forward and a relaxed upper body, keeping cadence even.",
+        "Hold that single effort for the full block instead of surging and backing off.",
+        "Ease down into an easy jog once the tempo block is finished."
+      ],
+      "video": "videos/tempo-run.mp4",
+      "image": "images/tempo-run.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/tempo-run",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "630",
+      "slug": "timed-side-hop-test",
+      "name": "Timed Side Hop Test",
+      "aliases": [
+        "Lateral Side-Hop Test",
+        "Timed Lateral Hop Test"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Towel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.8,
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A single-leg hop test in which you jump sideways back and forth over two parallel floor markers for a set time, then compare the legs.",
+      "instructions": [
+        "Set two folded towels flat and parallel on the floor a short distance apart, and stand on the working leg just outside one of them, facing forward.",
+        "Bend the knee of the other leg so its foot stays lifted off the floor, and hold your elbows bent with your hands loose near hip height.",
+        "On the start signal, push off the working foot and hop sideways across both towels.",
+        "Land on the same foot just past the far towel with a slight bend in the knee and hip, keeping your chest facing forward and the other foot lifted.",
+        "Rebound straight back across both towels to land outside the first one, letting your arms move out to the sides for balance, and keep hopping side to side until time is up.",
+        "Come to a stop on the working leg, set the other foot down, rest, and repeat the test on the other side."
+      ],
+      "video": "videos/timed-side-hop-test.mp4",
+      "image": "images/timed-side-hop-test.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/timed-side-hop-test",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "394",
+      "slug": "trail-run",
+      "name": "Running",
+      "aliases": [
+        "Level Running",
+        "Level-Surface Run",
+        "Steady Run"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "met": 6.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Running with a steady alternating stride, coordinated arm swings and repeated push-offs on a level surface.",
+      "instructions": [
+        "Scan the ground a few steps ahead rather than looking directly down at your feet.",
+        "Keep your stride compact and your cadence steady so each step stays controlled.",
+        "Lean forward from the ankles as you run and drive the hips through on each push-off.",
+        "Swing the arms forward and backward close to your torso, keeping the elbows bent.",
+        "Keep the feet quick and light, and let the lead knee bend as the foot accepts your weight.",
+        "Keep an even rhythm as you run, repeating the same alternating stride pattern."
+      ],
+      "video": "videos/trail-run.mp4",
+      "image": "images/trail-run.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/trail-run",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "397",
+      "slug": "treadmill-run",
+      "name": "Treadmill Run",
+      "aliases": [
+        "Treadmill Running",
+        "Indoor Run",
+        "Treadmill Jog"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.47,
+      "met": 7.0,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Running on a motorized treadmill at a set speed and incline, with pace controlled by the machine.",
+      "instructions": [
+        "Stand on the side rails, start the belt at a walking speed, and step on once it is moving steadily.",
+        "Build to your running speed in stages rather than jumping straight to the target pace.",
+        "Run in the middle of the belt with the torso tall and the gaze forward, not down at the console.",
+        "Let the arms swing freely instead of holding the rails, so the stride stays natural.",
+        "Keep a quick cadence as the leading foot lands ahead of the hips and moves back underneath you during stance.",
+        "Slow the belt gradually at the end and walk for a minute before stepping off."
+      ],
+      "video": "videos/treadmill-run.mp4",
+      "image": "images/treadmill-run.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/treadmill-run",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

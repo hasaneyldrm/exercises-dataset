@@ -1,0 +1,479 @@
+{
+  "equipment": "Squat Rack",
+  "slug": "squat-rack",
+  "count": 10,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "7",
+      "slug": "band-hip-abduction",
+      "name": "Band Hip Abduction",
+      "aliases": [
+        "Banded Hip Abduction",
+        "Band Side Hip Abduction",
+        "Standing Band Hip Abduction"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hip Abduction"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.29,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing band-resisted hip abduction that targets the glute medius and primes the hips for squats, deadlifts, and running.",
+      "instructions": [
+        "Anchor a resistance band low on a post and loop the other end around your working ankle.",
+        "Stand tall with feet hip-width apart and a slight bend in the knees, holding a post with the hand on your working side while your other hand hangs by your side.",
+        "Shift your weight onto your supporting leg and press your working leg straight out to the side against the band.",
+        "Pause briefly at the top of the lift, feeling the squeeze in the side of your working hip.",
+        "Lower the working leg back to the starting position with control, keeping tension on the band throughout.",
+        "Complete 12 to 15 reps per side, alternating legs once the working glute is fully fatigued."
+      ],
+      "video": "videos/band-hip-abduction.mp4",
+      "image": "images/band-hip-abduction.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-hip-abduction",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "17",
+      "slug": "barbell-banded-back-squat",
+      "name": "Barbell Banded Back Squat",
+      "aliases": [
+        "Barbell Back Squat with Bands",
+        "Banded Barbell Back Squat",
+        "Band-Resisted Back Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Barbell",
+        "Band",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A back squat with bands attached to the bar: adds resistance at the top of the rep where you're strongest.",
+      "instructions": [
+        "Loop bands around the bar near the sleeves and anchor them to the bottom of the squat rack.",
+        "Step under the bar, position it on your upper traps, and unrack with feet shoulder-width apart.",
+        "Brace your core hard and squat down with control until your hip crease is below knee level.",
+        "Drive explosively up through your heels, accelerating against the band tension as you stand.",
+        "Lock out at the top with hips fully extended, then reset your breath and brace before the next rep.",
+        "Complete 3 to 6 reps per set, prioritizing speed and bar control over pure load on the bar."
+      ],
+      "video": "videos/barbell-banded-back-squat.mp4",
+      "image": "images/barbell-banded-back-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-banded-back-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "28",
+      "slug": "barbell-incline-bench-press",
+      "name": "Barbell Incline Bench Press",
+      "aliases": [
+        "Incline Bench Press",
+        "Incline Barbell Press",
+        "Incline BB Bench Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "The 30-to-45-degree incline press that builds the upper chest, front delts, and triceps: the second pillar of any push day.",
+      "instructions": [
+        "Set the bench to about 30 to 45 degrees and lie back with feet planted flat on the floor.",
+        "Grip the bar slightly wider than shoulder width and pull the shoulder blades back into the pad.",
+        "Unrack the bar to full arm extension with the wrists stacked directly over the elbows.",
+        "Lower the bar slowly to the upper chest with elbows tracked at about 60 to 75 degrees from the torso.",
+        "Pause briefly at the chest, keeping a tight upper back and full body tension.",
+        "Drive the bar back up by pressing through the upper chest and triceps until the arms lock out."
+      ],
+      "video": "videos/barbell-incline-bench-press.mp4",
+      "image": "images/barbell-incline-bench-press.webp",
+      "legacyIds": [
+        "0047"
+      ],
+      "url": "https://movekit.com/exercises/barbell-incline-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "33",
+      "slug": "barbell-rack-pull",
+      "name": "Barbell Rack Pull",
+      "aliases": [
+        "Rack Pull",
+        "Rack Pulls",
+        "Barbell Rack Pulls"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A partial deadlift pulled from a raised pin position: heavy back loading without the demand of a full lift from the floor.",
+      "instructions": [
+        "Set the safety pins in a rack at about knee height and load the bar to your working weight.",
+        "Stand with feet hip-width apart, bar over mid-foot, and grip just outside the knees.",
+        "Pull the slack out of the bar, brace the core, and pull the chest up tall with a flat back.",
+        "Drive the floor away with your legs while keeping the bar dragging close to your thighs.",
+        "Stand fully tall by squeezing the glutes and locking out the hips and knees together.",
+        "Lower the bar back to the pins under control, reset your breath, and repeat for clean reps."
+      ],
+      "video": "videos/barbell-rack-pull.mp4",
+      "image": "images/barbell-rack-pull.webp",
+      "legacyIds": [
+        "0074"
+      ],
+      "url": "https://movekit.com/exercises/barbell-rack-pull",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "719",
+      "slug": "bodyweight-curl",
+      "name": "Bodyweight Curl",
+      "aliases": [
+        "Bodyweight Biceps Curl",
+        "Inverted Bar Biceps Curl",
+        "Bodyweight Bar Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.9,
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A bodyweight pull that curls your torso up to a fixed bar by bending the elbows, training the biceps while you lean back on a rack.",
+      "instructions": [
+        "Set the bar in a rack at a height where your arms stay straight when you hang under it and lean back.",
+        "Hold the bar with both hands about shoulder width apart and place your feet together on the floor with your legs straight.",
+        "Lean back until your arms are fully extended and your body forms one straight line from your heels to your head, then brace your core.",
+        "Bend your elbows and pull your head and chest up toward the bar as your torso rises closer to upright, keeping your feet planted.",
+        "Keep pulling until your head reaches the bar and your elbows are fully bent, then squeeze your biceps.",
+        "Straighten your elbows slowly and lean back to the starting position with your feet still in place."
+      ],
+      "video": "videos/bodyweight-curl.mp4",
+      "image": "images/bodyweight-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bodyweight-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "720",
+      "slug": "bodyweight-skull-crusher",
+      "name": "Bodyweight Skull Crusher",
+      "aliases": [
+        "Barbell-Rack Bodyweight Skull Crusher",
+        "Inclined Bodyweight Skull Crusher",
+        "Fixed-Bar Bodyweight Triceps Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push",
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "met": 3.8,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An inclined bodyweight triceps exercise: hands on a rack-set barbell, bend the elbows to lower the head to the bar, then extend to return.",
+      "instructions": [
+        "Set a barbell in a squat rack at about belly button height and lock it in place so it cannot move.",
+        "Grip the bar overhand with your hands about shoulder width or slightly wider, then walk your feet back, keeping them close together, until your arms are straight and your body forms an inclined line.",
+        "Brace your core and keep your body in one straight line from head to heels, with your elbows pointing toward the floor.",
+        "Bend your elbows to lower your head forward toward the bar, keeping your upper arms in place and your elbows from flaring out.",
+        "Stop when your head is close to the bar, then straighten your elbows to push your body back up the incline under control.",
+        "Return to the start with your arms extended, pause for a second, then repeat; when the set ends, step your feet forward and stand up."
+      ],
+      "video": "videos/bodyweight-skull-crusher.mp4",
+      "image": "images/bodyweight-skull-crusher.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bodyweight-skull-crusher",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "131",
+      "slug": "dumbbell-single-leg-calf-raise",
+      "name": "Dumbbell Single Leg Calf Raise",
+      "aliases": [
+        "Single-Leg Dumbbell Calf Raise",
+        "One-Leg Dumbbell Calf Raise",
+        "Unilateral Dumbbell Calf Raise",
+        "DB Single-Leg Calf Raise"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Weight Plate",
+        "Squat Rack"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.0,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A one-leg calf raise loaded with a dumbbell: the simplest way to load each calf hard without a machine.",
+      "instructions": [
+        "Place the ball of one foot on the edge of stacked weight plates with your heel hanging off and a dumbbell in the same-side hand.",
+        "Hold the squat rack upright with your other hand for balance and keep your standing leg slightly bent.",
+        "Lift your other foot and hold it in front of your standing leg with the knee bent.",
+        "Lower your heel slowly toward the floor until you feel a deep stretch in the calf.",
+        "Drive up onto the ball of your foot as high as you can go, squeezing the calf hard at the top.",
+        "Pause for one second at the top, lower under control, and repeat for reps before switching legs."
+      ],
+      "video": "videos/dumbbell-single-leg-calf-raise.mp4",
+      "image": "images/dumbbell-single-leg-calf-raise.webp",
+      "legacyIds": [
+        "0409",
+        "0727"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-single-leg-calf-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "681",
+      "slug": "foot-assisted-pull-up",
+      "name": "Foot-Assisted Pull-Up",
+      "aliases": [
+        "Self-Assisted Pull-Up",
+        "Box Foot-Assisted Pull-Up"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.27,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Practice a full vertical pull on a racked barbell while both feet provide adjustable assistance for your back, arms and grip.",
+      "instructions": [
+        "Rack a barbell in a squat rack at a height that lets you hang with straight arms while both feet remain flat on the floor.",
+        "Take an overhand grip slightly wider than shoulder width, place your feet flat below the bar, and bend your knees and hips to lower into the bottom position.",
+        "Brace your trunk and draw your shoulder blades down while keeping your torso close to vertical and your elbows straight.",
+        "Start the pull by driving your elbows down, then press lightly through both feet and partly extend your knees to help raise your body.",
+        "Continue bending your elbows until your chin clears the bar, keeping your feet planted and avoiding a kick or swing.",
+        "Lower smoothly by flexing your knees and straightening your elbows until your arms are fully extended again."
+      ],
+      "video": "videos/foot-assisted-pull-up.mp4",
+      "image": "images/foot-assisted-pull-up.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/foot-assisted-pull-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "152",
+      "slug": "inverted-row",
+      "name": "Inverted Row",
+      "aliases": [
+        "Inverted Rows",
+        "Fixed-Bar Inverted Row",
+        "Bar Inverted Row"
+      ],
+      "primaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Barbell",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.08,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A bodyweight horizontal row pulled from under a fixed bar: the foundational pull for any back or pull-day program.",
+      "instructions": [
+        "Set a barbell in a squat rack at about hip height.",
+        "Lie on your back under the bar and grip it with hands slightly wider than shoulder-width, palms facing forward.",
+        "Walk your feet out and lift your hips so your body forms a straight line from your heels to your head.",
+        "Pull your chest up to the bar by driving your elbows down and back, keeping your core braced.",
+        "Touch the bar with your chest and hold for a count, squeezing your shoulder blades together at the top.",
+        "Lower yourself slowly back to a full-arm hang over 2 to 3 seconds, then start the next rep."
+      ],
+      "video": "videos/inverted-row.mp4",
+      "image": "images/inverted-row.webp",
+      "legacyIds": [
+        "0499"
+      ],
+      "url": "https://movekit.com/exercises/inverted-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "519",
+      "slug": "seated-barbell-military-press",
+      "name": "Seated Barbell Military Press",
+      "aliases": [
+        "Seated Barbell Overhead Press",
+        "Seated BB Shoulder Press",
+        "BB Seated Military Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Barbell",
+        "Squat Rack",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.93,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated barbell overhead press from chin height, targeting the shoulders with a vertical bar path.",
+      "instructions": [
+        "Set an upright bench inside a rack so the bar sits at chin height when you are seated.",
+        "Sit tall, plant both feet, and take an overhand grip slightly wider than the shoulders.",
+        "Unrack the bar to chin height, brace the trunk, and keep the back against the pad.",
+        "Press the bar straight overhead, moving the head back just enough for the bar to clear the face.",
+        "Lock the elbows at the top without shrugging the shoulders into the ears.",
+        "Lower the bar to chin height under control and repeat."
+      ],
+      "video": "videos/seated-barbell-military-press.mp4",
+      "image": "images/seated-barbell-military-press.webp",
+      "legacyIds": [
+        "0091"
+      ],
+      "url": "https://movekit.com/exercises/seated-barbell-military-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

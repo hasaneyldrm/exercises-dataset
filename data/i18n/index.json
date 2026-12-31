@@ -1,0 +1,202 @@
+{
+  "schemaVersion": "2.0",
+  "defaultLocale": "en",
+  "totalLanguages": 13,
+  "totalExercises": 849,
+  "license": "CC BY 4.0",
+  "attribution": "© MoveKit (https://movekit.com)",
+  "locales": [
+    {
+      "locale": "pt-BR",
+      "nativeName": "Português (Brasil)",
+      "englishName": "Portuguese (Brazil)",
+      "rtl": false,
+      "path": "data/i18n/pt-BR.json",
+      "coverage": {
+        "translatedExercises": 849,
+        "totalExercises": 849,
+        "untranslatedCount": 0,
+        "muscles": 16,
+        "equipment": 29,
+        "movementPatterns": 14,
+        "difficulties": 3
+      }
+    },
+    {
+      "locale": "es",
+      "nativeName": "Español",
+      "englishName": "Spanish",
+      "rtl": false,
+      "path": "data/i18n/es.json",
+      "coverage": {
+        "translatedExercises": 849,
+        "totalExercises": 849,
+        "untranslatedCount": 0,
+        "muscles": 16,
+        "equipment": 29,
+        "movementPatterns": 14,
+        "difficulties": 3
+      }
+    },
+    {
+      "locale": "de",
+      "nativeName": "Deutsch",
+      "englishName": "German",
+      "rtl": false,
+      "path": "data/i18n/de.json",
+      "coverage": {
+        "translatedExercises": 849,
+        "totalExercises": 849,
+        "untranslatedCount": 0,
+        "muscles": 16,
+        "equipment": 29,
+        "movementPatterns": 14,
+        "difficulties": 3
+      }
+    },
+    {
+      "locale": "fr",
+      "nativeName": "Français",
+      "englishName": "French",
+      "rtl": false,
+      "path": "data/i18n/fr.json",
+      "coverage": {
+        "translatedExercises": 849,
+        "totalExercises": 849,
+        "untranslatedCount": 0,
+        "muscles": 16,
+        "equipment": 29,
+        "movementPatterns": 14,
+        "difficulties": 3
+      }
+    },
+    {
+      "locale": "it",
+      "nativeName": "Italiano",
+      "englishName": "Italian",
+      "rtl": false,
+      "path": "data/i18n/it.json",
+      "coverage": {
+        "translatedExercises": 849,
+        "totalExercises": 849,
+        "untranslatedCount": 0,
+        "muscles": 16,
+        "equipment": 29,
+        "movementPatterns": 14,
+        "difficulties": 3
+      }
+    },
+    {
+      "locale": "tr",
+      "nativeName": "Türkçe",
+      "englishName": "Turkish",
+      "rtl": false,
+      "path": "data/i18n/tr.json",
+      "coverage": {
+        "translatedExercises": 849,
+        "totalExercises": 849,
+        "untranslatedCount": 0,
+        "muscles": 16,
+        "equipment": 29,
+        "movementPatterns": 14,
+        "difficulties": 3
+      }
+    },
+    {
+      "locale": "pl",
+      "nativeName": "Polski",
+      "englishName": "Polish",
+      "rtl": false,
+      "path": "data/i18n/pl.json",
+      "coverage": {
+        "translatedExercises": 849,
+        "totalExercises": 849,
+        "untranslatedCount": 0,
+        "muscles": 16,
+        "equipment": 29,
+        "movementPatterns": 14,
+        "difficulties": 3
+      }
+    },
+    {
+      "locale": "ko",
+      "nativeName": "한국어",
+      "englishName": "Korean",
+      "rtl": false,
+      "path": "data/i18n/ko.json",
+      "coverage": {
+        "translatedExercises": 849,
+        "totalExercises": 849,
+        "untranslatedCount": 0,
+        "muscles": 16,
+        "equipment": 29,
+        "movementPatterns": 14,
+        "difficulties": 3
+      }
+    },
+    {
+      "locale": "ja",
+      "nativeName": "日本語",
+      "englishName": "Japanese",
+      "rtl": false,
+      "path": "data/i18n/ja.json",
+      "coverage": {
+        "translatedExercises": 849,
+        "totalExercises": 849,
+        "untranslatedCount": 0,
+        "muscles": 16,
+        "equipment": 29,
+        "movementPatterns": 14,
+        "difficulties": 3
+      }
+    },
+    {
+      "locale": "hi",
+      "nativeName": "हिन्दी",
+      "englishName": "Hindi",
+      "rtl": false,
+      "path": "data/i18n/hi.json",
+      "coverage": {
+        "translatedExercises": 849,
+        "totalExercises": 849,
+        "untranslatedCount": 0,
+        "muscles": 16,
+        "equipment": 29,
+        "movementPatterns": 14,
+        "difficulties": 3
+      }
+    },
+    {
+      "locale": "ar",
+      "nativeName": "العربية",
+      "englishName": "Arabic (MSA)",
+      "rtl": true,
+      "path": "data/i18n/ar.json",
+      "coverage": {
+        "translatedExercises": 849,
+        "totalExercises": 849,
+        "untranslatedCount": 0,
+        "muscles": 16,
+        "equipment": 29,
+        "movementPatterns": 14,
+        "difficulties": 3
+      }
+    },
+    {
+      "locale": "zh-CN",
+      "nativeName": "简体中文",
+      "englishName": "Simplified Chinese",
+      "rtl": false,
+      "path": "data/i18n/zh-CN.json",
+      "coverage": {
+        "translatedExercises": 849,
+        "totalExercises": 849,
+        "untranslatedCount": 0,
+        "muscles": 16,
+        "equipment": 29,
+        "movementPatterns": 14,
+        "difficulties": 3
+      }
+    }
+  ]
+}

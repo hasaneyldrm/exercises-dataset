@@ -1,0 +1,315 @@
+{
+  "muscle": "Neck",
+  "slug": "neck",
+  "count": 7,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "818",
+      "slug": "deep-neck-flexor-endurance-test",
+      "name": "Deep Neck Flexor Endurance Test",
+      "aliases": [
+        "Neck Flexor Endurance Test",
+        "Cranio-Cervical Flexion Hold",
+        "Supine Chin Tuck Endurance Test"
+      ],
+      "primaryMuscles": [
+        "Neck"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.25,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A timed supine hold: tuck your chin and keep your head about an inch off the floor to check deep neck flexor endurance.",
+      "instructions": [
+        "Lie on your back with your knees bent and both feet flat on the floor.",
+        "Clasp your hands together, rest them on your stomach and let your shoulders relax.",
+        "Draw your chin in toward your throat, as if making a double chin, with a gentle nod.",
+        "Keeping the chin tucked, lift your head about 1 inch (2.5 cm) off the floor.",
+        "Hold that position steadily while you time it, keeping your shoulders and torso still.",
+        "When you can no longer keep the chin tucked and the head lifted, slowly lower your head to the floor and rest."
+      ],
+      "video": "videos/deep-neck-flexor-endurance-test.mp4",
+      "image": "images/deep-neck-flexor-endurance-test.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/deep-neck-flexor-endurance-test",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "319",
+      "slug": "neck-curl",
+      "name": "Neck Curl",
+      "aliases": [
+        "Neck Flexion Curl",
+        "Neck Flexor Curl",
+        "Supine Neck Curl"
+      ],
+      "primaryMuscles": [
+        "Neck"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bench",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A weighted neck curl on a flat bench that trains the front of the neck with a plate held against the forehead.",
+      "instructions": [
+        "Lie face up on a bench with your head just past the edge.",
+        "Hold a weight plate against your forehead with both hands and keep your shoulders flat on the bench.",
+        "Let your head lower until you feel a light stretch at the front of the neck.",
+        "Tuck your chin slightly toward your chest and hold that position.",
+        "Curl your head up toward your chest without lifting your shoulders.",
+        "Pause at the top, then lower slowly through the full range and repeat."
+      ],
+      "video": "videos/neck-curl.mp4",
+      "image": "images/neck-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/neck-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "320",
+      "slug": "neck-extension",
+      "name": "Neck Extension",
+      "aliases": [
+        "Prone Neck Extension",
+        "Neck Extensor Curl",
+        "Reverse Neck Curl"
+      ],
+      "primaryMuscles": [
+        "Neck"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.27,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A prone neck extension with the upper body propped on the forearms, lifting the head against gravity to load the neck extensors.",
+      "instructions": [
+        "Lie face down on a flat bench with your hips centered and your upper chest raised above the bench.",
+        "Rest your elbows and forearms on the bench with your elbows under your shoulders and your hands together in front.",
+        "Lower your head toward your hands, keeping it above the bench surface.",
+        "Lift your head back until your neck lines up with your upper back.",
+        "Hold the top for a beat with your jaw and shoulders relaxed.",
+        "Lower your head slowly to the start and repeat for the prescribed reps."
+      ],
+      "video": "videos/neck-extension.mp4",
+      "image": "images/neck-extension.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/neck-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "754",
+      "slug": "neck-head-turns",
+      "name": "Neck Head Turns",
+      "aliases": [
+        "Supine Neck Rotation",
+        "Bench-Supported Neck Turns",
+        "Lying Cervical Rotation"
+      ],
+      "primaryMuscles": [
+        "Neck"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.83,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A slow supine head rotation on a flat bench that works the neck muscles through a turn to each side.",
+      "instructions": [
+        "Lie on your back on a flat bench with your shoulders on the pad and your head just past the end of the bench.",
+        "Bend your knees, rest your feet flat on the bench and place your hands one over the other on your stomach.",
+        "Relax your neck, breathe evenly and start with your head in a comfortable neutral position.",
+        "Turn your head slowly to one side, keeping your chin level, until you feel a stretch in the neck muscles.",
+        "Return your head to the middle, then turn it the same distance to the other side.",
+        "Come back to the middle, repeat for the planned repetitions on each side and rest your head before you sit up."
+      ],
+      "video": "videos/neck-head-turns.mp4",
+      "image": "images/neck-head-turns.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/neck-head-turns",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "520",
+      "slug": "seated-chin-tuck-neck-retraction",
+      "name": "Seated Chin Tuck / Neck Retraction",
+      "aliases": [
+        "Chin Tuck",
+        "Chin Tucks",
+        "Neck Retraction",
+        "Cervical Retraction"
+      ],
+      "primaryMuscles": [
+        "Neck"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A small seated retraction that glides the head straight back over the shoulders to train the deep neck flexors.",
+      "instructions": [
+        "Sit tall on a chair with your feet flat, your shoulders relaxed, and your eyes level.",
+        "Look straight ahead and lengthen the back of your neck without lifting your chin.",
+        "Glide your chin straight back over your shoulders, as if your head slid on a horizontal rail.",
+        "Stop at a gentle contraction after a small travel, not at the end of range.",
+        "Hold the retracted position for several seconds while breathing normally.",
+        "Release slowly back to neutral and repeat for the prescribed repetitions."
+      ],
+      "video": "videos/seated-chin-tuck-neck-retraction.mp4",
+      "image": "images/seated-chin-tuck-neck-retraction.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-chin-tuck-neck-retraction",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "521",
+      "slug": "seated-lateral-neck-flexion-hold",
+      "name": "Seated Lateral Neck Flexion (Hold)",
+      "aliases": [
+        "Lateral Neck Flexion",
+        "Neck Side Bend Stretch",
+        "Ear-to-Shoulder Neck Stretch"
+      ],
+      "primaryMuscles": [
+        "Neck"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Chair"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A seated side-bend hold that draws one ear toward the same-side shoulder to lengthen the lateral neck.",
+      "instructions": [
+        "Sit tall on a chair with both feet planted and the shoulders down.",
+        "Keep the face looking forward so the head does not rotate as it tilts.",
+        "Drop the opposite shoulder and slowly bring one ear toward the same-side shoulder.",
+        "Rest the same-side hand on the crown of the head and add only light pressure.",
+        "Hold the side-bent position while breathing, without shrugging the raised shoulder.",
+        "Return the head to center, then repeat on the other side."
+      ],
+      "video": "videos/seated-lateral-neck-flexion-hold.mp4",
+      "image": "images/seated-lateral-neck-flexion-hold.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/seated-lateral-neck-flexion-hold",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "831",
+      "slug": "side-lying-lateral-neck-lift",
+      "name": "Side-Lying Neck Endurance (lateral head lift)",
+      "aliases": [
+        "Side-Lying Lateral Neck Flexion",
+        "Lateral Neck Endurance Hold",
+        "Side-Lying Neck Lift"
+      ],
+      "primaryMuscles": [
+        "Neck"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.77,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A bodyweight side-lying lateral head lift on a flat bench that trains the muscles at the side of the neck through a small, controlled range.",
+      "instructions": [
+        "Lie on your side on a flat bench with your legs straight and together, and shift along the bench until your head extends past the end.",
+        "Brace your upper hand against the front edge of the bench and keep your lower arm bent in front of your chest, forearm supported and palm facing up, with your shoulders and hips stacked.",
+        "Let your head hang unsupported past the end of the bench, tipped below the line of your torso, with your face pointing forward and neck relaxed.",
+        "Bend your neck sideways to lift your head toward the ceiling, moving smoothly and keeping your torso still.",
+        "Stop lifting at a comfortable height, before the upper shoulder hikes or the face turns up or down.",
+        "Lower your head slowly, letting it pass back through body alignment and down toward the floor, then reverse into the next repetition; repeat for the set and switch to the other side."
+      ],
+      "video": "videos/side-lying-lateral-neck-lift.mp4",
+      "image": "images/side-lying-lateral-neck-lift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/side-lying-lateral-neck-lift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

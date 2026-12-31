@@ -1,0 +1,103 @@
+{
+  "equipment": "Backpack",
+  "slug": "backpack",
+  "count": 2,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "419",
+      "slug": "backpack-curls",
+      "name": "Backpack Curls",
+      "aliases": [
+        "Backpack Bicep Curl",
+        "Book Bag Curl",
+        "Loaded Backpack Curl",
+        "Weighted Backpack Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Backpack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing curl that uses a loaded backpack held by the straps as the resistance for the biceps and forearms.",
+      "instructions": [
+        "Pack a sturdy backpack so the load is even, then stand tall with the feet about hip-width apart.",
+        "Gather both shoulder straps in one hand so the bag hangs beside the thigh.",
+        "Keep the torso still and the working elbow close to the side.",
+        "Curl the bag toward the shoulder by bending the elbow, without swinging the hips.",
+        "Squeeze at the top, then lower the bag until the arm is almost straight.",
+        "Finish the set, then switch hands if you are curling one side at a time."
+      ],
+      "video": "videos/backpack-curls.mp4",
+      "image": "images/backpack-curls.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/backpack-curls",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "420",
+      "slug": "backpack-row",
+      "name": "Backpack Row",
+      "aliases": [
+        "Backpack Bent-Over Row",
+        "Book Bag Row",
+        "Loaded Backpack Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Forearms"
+      ],
+      "equipment": [
+        "Backpack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A bent-over row that pulls a packed backpack to the waist, loading the upper back, biceps, and rear shoulders.",
+      "instructions": [
+        "Pack a sturdy backpack, then hinge at the hips until the torso is close to 45 degrees with a long, flat back.",
+        "Hold opposite ends of the bag so it sits horizontal, straps hanging underneath, arms long.",
+        "Brace the trunk and keep a soft bend in both knees.",
+        "Row the bag toward the waist by driving the elbows back and squeezing the shoulder blades.",
+        "Pause at the top without shrugging the shoulders toward the ears.",
+        "Lower the bag until the arms are straight, then repeat."
+      ],
+      "video": "videos/backpack-row.mp4",
+      "image": "images/backpack-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/backpack-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

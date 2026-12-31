@@ -1,0 +1,1588 @@
+{
+  "equipment": "Band",
+  "slug": "band",
+  "count": 36,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "698",
+      "slug": "ankle-eversion",
+      "name": "Ankle Eversion",
+      "aliases": [
+        "Banded Ankle Eversion",
+        "Resistance Band Ankle Eversion",
+        "Seated Ankle Eversion"
+      ],
+      "primaryMuscles": [
+        "Calves"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.53,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A seated band exercise that turns the foot outward against resistance to work the muscles on the outside of the lower leg.",
+      "instructions": [
+        "Sit on the floor with the working leg extended in front of you, bend the other knee and tuck that foot behind the working shin, and lean back with a hand braced on the floor beside you.",
+        "Loop the band around the ball of the working foot and let it run away from the inner side of the foot so there is light tension on the band.",
+        "Start with the heel resting on the floor and the toes pointing up, with the working leg straight and relaxed.",
+        "Turn the sole of the working foot outward, away from the other leg, pressing the outer edge of the foot against the band.",
+        "Pause briefly at the end of the range, keeping the knee, the heel and the other foot where they are.",
+        "Turn the foot slowly back to the upright start position, controlling the band the whole way, then repeat and switch to the other side."
+      ],
+      "video": "videos/ankle-eversion.mp4",
+      "image": "images/ankle-eversion.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/ankle-eversion",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "213",
+      "slug": "band-assisted-pull-up",
+      "name": "Band Assisted Pull-Up",
+      "aliases": [
+        "Band-Assisted Pullup",
+        "Banded Pull-Up",
+        "Assisted Pull-Up with Band",
+        "Band Pull-Up Assist"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Band",
+        "Pull-up Bar"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A vertical pull where a looped resistance band offsets part of your bodyweight as you pull up toward the bar.",
+      "instructions": [
+        "Secure a looped resistance band around the center of the pull-up bar so a single loop hangs below it.",
+        "Step both feet into the bottom of the band loop and keep your legs straight.",
+        "Grip the bar with palms facing forward, hands slightly wider than your shoulders.",
+        "Brace your core, squeeze your glutes and pull your shoulder blades down.",
+        "Drive your elbows toward the floor to pull yourself up until your face reaches bar height.",
+        "Lower under control to a near-straight arm hang and repeat."
+      ],
+      "video": "videos/band-assisted-pull-up.mp4",
+      "image": "images/band-assisted-pull-up.webp",
+      "legacyIds": [
+        "0970"
+      ],
+      "url": "https://movekit.com/exercises/band-assisted-pull-up",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "5",
+      "slug": "band-curl",
+      "name": "Band Curl",
+      "aliases": [
+        "Resistance Band Curl",
+        "Band Bicep Curl",
+        "Standing Band Curl",
+        "Band Biceps Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing biceps curl using a resistance band: same movement pattern as a dumbbell curl, with progressive tension through the rep.",
+      "instructions": [
+        "Stand on the middle of the band with your feet shoulder-width apart, holding one handle in each hand at your sides.",
+        "Keep your elbows tucked into your ribs and your palms facing forward at the bottom of the rep.",
+        "Curl both hands up toward your shoulders by squeezing the biceps, keeping the elbows pinned in place.",
+        "Pause briefly at the top with the biceps fully contracted, feeling the band's tension at peak resistance.",
+        "Lower both handles back to your sides under control over about one second.",
+        "Repeat for 10 to 15 reps, focusing on the squeeze at the top rather than the speed of the movement."
+      ],
+      "video": "videos/band-curl.mp4",
+      "image": "images/band-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "699",
+      "slug": "band-d2-flexion",
+      "name": "Band D2 Flexion",
+      "aliases": [
+        "PNF D2 Shoulder Flexion",
+        "Resistance Band D2 Flexion",
+        "Banded Diagonal Shoulder Flexion"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A standing band exercise that sweeps one arm from across the hips up and out overhead, working the shoulder and the muscles around the shoulder blade.",
+      "instructions": [
+        "Stand tall facing forward with your feet about shoulder width apart and your weight even on both feet.",
+        "Hold one end of the band low at the hip on the other side, then grip the band with the working hand across the front of your lower abdomen so there is light tension.",
+        "Raise the working arm diagonally up and out to the side, leading with the fist and keeping the elbow nearly straight.",
+        "Let the band stretch along the diagonal as the arm rises, while the hand at the low end stays at the hip.",
+        "Finish with the working arm extended overhead and angled out to the side, with the torso upright and both feet flat.",
+        "Lower the arm slowly along the same path to the front of your hips, repeat for the planned reps, then switch sides."
+      ],
+      "video": "videos/band-d2-flexion.mp4",
+      "image": "images/band-d2-flexion.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-d2-flexion",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "214",
+      "slug": "band-external-rotation",
+      "name": "Band External Rotation",
+      "aliases": [
+        "Band External Rotations",
+        "Banded External Rotation",
+        "Shoulder External Rotation with Band",
+        "Band Cuff External Rotation"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Back"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing banded rotator cuff drill that turns both forearms outward with the elbows held near the ribs, isolating the external rotators.",
+      "instructions": [
+        "Stand upright and hold a resistance band between both hands at about elbow height.",
+        "Keep both elbows near your ribs and rotate both forearms outward together.",
+        "Keep both elbows bent at roughly ninety degrees and both shoulder blades set down and back.",
+        "Brace your trunk and rotate both forearms outward away from the midline together without letting the elbows drift.",
+        "Pause for one second at the end range where the back of the shoulder is working.",
+        "Return both hands slowly to the start position against band tension, then repeat."
+      ],
+      "video": "videos/band-external-rotation.mp4",
+      "image": "images/band-external-rotation.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-external-rotation",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "215",
+      "slug": "band-glute-bridge",
+      "name": "Band Glute Bridge",
+      "aliases": [
+        "Banded Glute Bridge",
+        "Band Hip Bridge",
+        "Resistance Band Glute Bridge"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.04,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A floor glute bridge with a loop band above the knees, adding an abduction demand to ordinary hip extension.",
+      "instructions": [
+        "Loop a resistance band around both legs just above the knees.",
+        "Lie on your back with your knees bent and feet flat, hip width apart.",
+        "Set your arms close alongside your torso and brace your abdominals.",
+        "Press your heels down and lift your hips while pushing outward against the band.",
+        "Stop when your knees, hips and shoulders form a straight line, then squeeze the glutes.",
+        "Lower your hips back toward the floor under control and repeat."
+      ],
+      "video": "videos/band-glute-bridge.mp4",
+      "image": "images/band-glute-bridge.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-glute-bridge",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "421",
+      "slug": "band-good-morning",
+      "name": "Band Good Morning",
+      "aliases": [
+        "Banded Good Morning",
+        "Band Good Mornings",
+        "Resistance Band Good Morning"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Core"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A standing hip hinge against a band looped under the feet and over the neck and upper shoulders, held low in both hands, loading the glutes and hamstrings.",
+      "instructions": [
+        "Stand on the middle of a resistance band with the feet about hip-width apart.",
+        "Loop the other end of the band over the neck and upper shoulders, then grip the strands with both hands low in front of the thighs.",
+        "Pull up slightly on the band so it does not dig into the neck, then brace the trunk.",
+        "Unlock the knees and hinge the hips back, bowing the torso forward with a flat back.",
+        "Stop when the torso is close to parallel, or wherever a neutral spine can still be held.",
+        "Drive through the whole foot and extend the hips back to standing without hyperextending at the top."
+      ],
+      "video": "videos/band-good-morning.mp4",
+      "image": "images/band-good-morning.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-good-morning",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "6",
+      "slug": "band-high-face-pull",
+      "name": "Band High Face Pull",
+      "aliases": [
+        "Band Face Pull",
+        "Banded Face Pull",
+        "High Band Face Pull",
+        "Band Rear Delt Face Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A high-anchor band pull to the face that builds rear-delt strength and balances out heavy pressing work.",
+      "instructions": [
+        "Anchor a band above head height and grip both ends with your palms facing the floor.",
+        "Step back until the band has tension at full arm extension and stand tall with your feet shoulder-width.",
+        "Pull both hands toward your face, leading with your elbows and keeping them at or above shoulder height.",
+        "Squeeze your shoulder blades together at the end of the pull, feeling the rear delts and mid-back engage.",
+        "Slowly return to the starting position over 2 to 3 seconds, keeping tension on the band the whole time.",
+        "Repeat for 12 to 20 reps, prioritizing a clean squeeze over heavy band tension."
+      ],
+      "video": "videos/band-high-face-pull.mp4",
+      "image": "images/band-high-face-pull.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-high-face-pull",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "7",
+      "slug": "band-hip-abduction",
+      "name": "Band Hip Abduction",
+      "aliases": [
+        "Banded Hip Abduction",
+        "Band Side Hip Abduction",
+        "Standing Band Hip Abduction"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hip Abduction"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.29,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing band-resisted hip abduction that targets the glute medius and primes the hips for squats, deadlifts, and running.",
+      "instructions": [
+        "Anchor a resistance band low on a post and loop the other end around your working ankle.",
+        "Stand tall with feet hip-width apart and a slight bend in the knees, holding a post with the hand on your working side while your other hand hangs by your side.",
+        "Shift your weight onto your supporting leg and press your working leg straight out to the side against the band.",
+        "Pause briefly at the top of the lift, feeling the squeeze in the side of your working hip.",
+        "Lower the working leg back to the starting position with control, keeping tension on the band throughout.",
+        "Complete 12 to 15 reps per side, alternating legs once the working glute is fully fatigued."
+      ],
+      "video": "videos/band-hip-abduction.mp4",
+      "image": "images/band-hip-abduction.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-hip-abduction",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "590",
+      "slug": "band-internal-rotation-endurance-test",
+      "name": "Rotator Cuff Endurance Test (internal rotation, resistance band)",
+      "aliases": [
+        "Banded Shoulder Internal Rotation Endurance Test",
+        "Resistance Band Internal Rotation Test"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Back"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.47,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A standing, one-arm band internal rotation test for observing shoulder control across repeated, endurance-focused repetitions.",
+      "instructions": [
+        "Anchor a resistance band at waist height and stand tall with your working side nearest the anchor, feet roughly shoulder-width apart and chest facing forward.",
+        "Hold the band in the working hand with the elbow bent to 90 degrees, upper arm vertical beside the ribs, and forearm pointing slightly away from the torso.",
+        "Let the other arm hang relaxed, brace the abdomen gently, and keep the working wrist straight with the band level.",
+        "Rotate the working shoulder inward, drawing the hand in an arc toward the midline without moving the elbow away from your side.",
+        "Stop with the hand near the working-side edge of the abdomen, pause briefly, and keep the chest and hips facing forward.",
+        "Slowly return the forearm to the starting angle, repeat for the prescribed test bout, and keep the same controlled range on every repetition."
+      ],
+      "video": "videos/band-internal-rotation-endurance-test.mp4",
+      "image": "images/band-internal-rotation-endurance-test.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-internal-rotation-endurance-test",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "8",
+      "slug": "band-kneeling-pulldown",
+      "name": "Band Kneeling Pulldown",
+      "aliases": [
+        "Kneeling Band Pulldown",
+        "Band Kneeling Lat Pulldown",
+        "Tall-Kneeling Band Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.87,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A kneeling pulldown using an overhead band anchor: a home-friendly alternative to the cable lat pulldown.",
+      "instructions": [
+        "Secure a loop band to a sturdy overhead anchor, such as the rack crossbar shown, and grip one strand in each hand.",
+        "Kneel down far enough that the band has tension at full arm extension, with arms reaching up and out.",
+        "Pull both elbows down and slightly back toward your ribs, leading with the elbows rather than the hands.",
+        "Squeeze your shoulder blades down and together at the bottom, feeling the lats fully contract.",
+        "Slowly return to the starting position over 2 to 3 seconds, fighting the band the whole way up.",
+        "Repeat for 10 to 15 reps, prioritizing a strong lat squeeze at the bottom of every rep."
+      ],
+      "video": "videos/band-kneeling-pulldown.mp4",
+      "image": "images/band-kneeling-pulldown.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-kneeling-pulldown",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "9",
+      "slug": "band-lateral-raise",
+      "name": "Band Lateral Raise",
+      "aliases": [
+        "Banded Lateral Raise",
+        "Resistance Band Lateral Raise",
+        "Band Side Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing lateral raise with band resistance: builds wider, more capped shoulders without dumbbells.",
+      "instructions": [
+        "Stand on the middle of a band with feet shoulder-width apart, holding one handle in each hand at your sides.",
+        "Keep a slight bend in your elbows and your palms facing your thighs at the start of the movement.",
+        "Keep that bend as you lift both arms out to the sides until your hands reach shoulder height, leading with the elbows.",
+        "Pause briefly at the top, feeling the side delts squeeze under the band's peak tension.",
+        "Lower your arms back down with control over a 2 to 3 second eccentric, fighting the band the whole way.",
+        "Repeat for 12 to 15 reps, prioritizing strict form over band tension."
+      ],
+      "video": "videos/band-lateral-raise.mp4",
+      "image": "images/band-lateral-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-lateral-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "216",
+      "slug": "band-leg-curl",
+      "name": "Band Leg Curl",
+      "aliases": [
+        "Banded Leg Curl",
+        "Band Hamstring Curl",
+        "Prone Band Leg Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Calves",
+        "Glutes"
+      ],
+      "equipment": [
+        "Band",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Prone hamstring curl against a looped resistance band that isolates knee flexion without a leg curl machine.",
+      "instructions": [
+        "Anchor a resistance band to a low fixed point and loop the free end around both ankles.",
+        "Lie face down far enough from the anchor that the band is already under tension.",
+        "Brace your abs and press your hips and thighs flat into the bench.",
+        "Curl your heels toward your glutes by bending only at the knees.",
+        "Pause briefly at the top, then lower until the knees are almost straight.",
+        "Keep the band taut through the whole set and repeat for reps."
+      ],
+      "video": "videos/band-leg-curl.mp4",
+      "image": "images/band-leg-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-leg-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "217",
+      "slug": "band-overhead-press",
+      "name": "Band Overhead Press",
+      "aliases": [
+        "Banded Overhead Press",
+        "Band Shoulder Press",
+        "Resistance Band Overhead Press",
+        "Standing Band Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Core",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing overhead press driven by a resistance band anchored under both feet, with tension rising toward lockout.",
+      "instructions": [
+        "Stand on the middle of a resistance band with your feet shoulder-width apart.",
+        "Take a handle or the band itself in each hand and bring them to shoulder height with the palms facing forward.",
+        "Brace your abs and squeeze your glutes so the ribs stay down.",
+        "Press both hands overhead, raising your upper arms from your sides and straightening your elbows.",
+        "Finish tall with your ears in line with your biceps.",
+        "Lower under control until your hands return to shoulder height."
+      ],
+      "video": "videos/band-overhead-press.mp4",
+      "image": "images/band-overhead-press.webp",
+      "legacyIds": [
+        "0997"
+      ],
+      "url": "https://movekit.com/exercises/band-overhead-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "422",
+      "slug": "band-pull-through",
+      "name": "Band Pull-Through",
+      "aliases": [
+        "Banded Pull-Through",
+        "Band Hip Pull-Through",
+        "Resistance Band Pull-Through"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A hip hinge that pulls a low-anchored band forward between the legs, driving the glutes with little spinal load.",
+      "instructions": [
+        "Anchor a resistance band low on a squat rack or other solid post and face away from the anchor.",
+        "Straddle the band, reach between your legs, and take the band in both hands.",
+        "Walk forward until the band is taut, then set the feet about hip-width apart.",
+        "Push the hips back and hinge forward with a flat back until the hands pass behind the legs.",
+        "Drive the hips forward and squeeze the glutes to stand tall, keeping the arms straight.",
+        "Control the return as the band pulls you back into the hinge, then repeat."
+      ],
+      "video": "videos/band-pull-through.mp4",
+      "image": "images/band-pull-through.webp",
+      "legacyIds": [
+        "0991"
+      ],
+      "url": "https://movekit.com/exercises/band-pull-through",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "10",
+      "slug": "band-pullover",
+      "name": "Band Pullover",
+      "aliases": [
+        "Banded Pullover",
+        "Resistance Band Lat Pullover"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.07,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing band pullover that trains the lats through their stretched range: a strong finisher for back day.",
+      "instructions": [
+        "Anchor a band overhead and grip it with both hands, reaching your arms diagonally forward and upward toward the anchor.",
+        "Step back until the band has tension with your arms extended toward the anchor, and hinge forward at your hips with knees slightly bent and feet shoulder-width.",
+        "Sweep your hands down in an arc toward the fronts of your upper thighs and let your elbows bend along the way.",
+        "Squeeze your lats hard at the bottom, feeling the contraction across the sides of your back.",
+        "Slowly return your arms overhead with control over 2 to 3 seconds, fighting the band the whole way up.",
+        "Repeat for 12 to 15 reps, focusing on the lat stretch at the top and the squeeze at the bottom."
+      ],
+      "video": "videos/band-pullover.mp4",
+      "image": "images/band-pullover.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-pullover",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "11",
+      "slug": "band-romanian-deadlift",
+      "name": "Band Romanian Deadlift",
+      "aliases": [
+        "Band RDL",
+        "Banded RDL",
+        "Banded Romanian Deadlift",
+        "Resistance Band RDL"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.53,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A hip-hinge Romanian deadlift using band resistance: trains the hamstrings and glutes without a barbell or dumbbells.",
+      "instructions": [
+        "Stand on the middle of a band with feet hip-width apart, holding one handle in each hand at your thighs.",
+        "Soften your knees slightly and lock your spine in a neutral position with your chest up.",
+        "Push your hips back and let the handles descend just in front of your thighs to about knee height, keeping your arms long.",
+        "Stop when you feel a strong stretch in your hamstrings: depth matters less than tension.",
+        "Drive your hips forward to return to standing, squeezing your glutes at the top of the movement.",
+        "Repeat for 10 to 12 reps, focusing on the hip-hinge pattern rather than band tension."
+      ],
+      "video": "videos/band-romanian-deadlift.mp4",
+      "image": "images/band-romanian-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-romanian-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "12",
+      "slug": "band-row",
+      "name": "Band Row",
+      "aliases": [
+        "Banded Row",
+        "Resistance Band Row",
+        "Standing Band Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.53,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing horizontal band row that trains the lats, mid-back, and biceps: the home-friendly answer to a cable row.",
+      "instructions": [
+        "Anchor a band at chest height and grip both handles with arms straight out in front of you.",
+        "Step back until the band has tension at full extension and stand tall with feet shoulder-width apart.",
+        "Pull both handles toward your ribs, keeping your elbows tucked close to your sides.",
+        "Squeeze your shoulder blades together at the end of the pull, feeling the mid-back engage.",
+        "Slowly return your hands forward over 2 to 3 seconds, fighting the band's pull the whole way.",
+        "Repeat for 10 to 15 reps, prioritizing the squeeze at the back rather than the speed of the pull."
+      ],
+      "video": "videos/band-row.mp4",
+      "image": "images/band-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "715",
+      "slug": "band-seated-hip-abduction",
+      "name": "Seated Band Hip Abduction, on a bench, loop band just above the knees",
+      "aliases": [
+        "Band Seated Hip Abduction",
+        "Seated Banded Hip Abduction",
+        "Seated Mini-Band Hip Abduction"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hip Abduction"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.58,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A seated hip abduction on a bench: push your knees apart against a loop band above the knees to work the outer hips and glutes.",
+      "instructions": [
+        "Sit tall on a flat bench with your feet flat on the floor about hip-width apart, and loop a band around both thighs just above the knees.",
+        "Rest your hands on the tops of your thighs, lift your chest and keep your torso upright.",
+        "Press both knees out to the sides at the same time against the band, keeping your feet planted on the floor.",
+        "Keep pushing until your knees are clearly wider than at the start, with your torso staying still.",
+        "Pause briefly at the widest point and feel the outer hips working.",
+        "Bring your knees back together slowly, keeping tension on the band, until you reach the starting position."
+      ],
+      "video": "videos/band-seated-hip-abduction.mp4",
+      "image": "images/band-seated-hip-abduction.webp",
+      "legacyIds": [
+        "3006"
+      ],
+      "url": "https://movekit.com/exercises/band-seated-hip-abduction",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "13",
+      "slug": "band-seated-pulldown",
+      "name": "Band Seated Pulldown",
+      "aliases": [
+        "Seated Band Pulldown",
+        "Band Seated Lat Pulldown",
+        "Resistance Band Seated Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Forearms"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.1,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A seated pulldown using a band anchored overhead: a stable, controlled way to train the lats from the floor.",
+      "instructions": [
+        "Loop a band over a secure overhead bar and sit on the floor beneath it with your legs extended.",
+        "Reach up and grasp opposite sides of the looped band with arms extended overhead and palms facing inward.",
+        "Pull both elbows down toward your ribs, leading with the elbows rather than the hands.",
+        "Squeeze your shoulder blades down and together at the bottom, fully contracting the lats.",
+        "Slowly return your arms overhead with control over 2 to 3 seconds, keeping band tension throughout.",
+        "Repeat for 10 to 15 reps, focusing on a clean lat squeeze at the bottom of every pull."
+      ],
+      "video": "videos/band-seated-pulldown.mp4",
+      "image": "images/band-seated-pulldown.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-seated-pulldown",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "423",
+      "slug": "band-shoulder-dislocates",
+      "name": "Band Shoulder Dislocates",
+      "aliases": [
+        "Band Shoulder Dislocations",
+        "Band Pass-Throughs",
+        "Resistance Band Dislocate"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Chest"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A standing shoulder-mobility pass-through that arcs a light band from the thighs, overhead, and behind the body.",
+      "instructions": [
+        "Stand tall with the feet about shoulder-width apart and hold a light band in front of the thighs with a wide overhand grip.",
+        "Brace the trunk and keep the ribs down so the lower back does not arch.",
+        "Keep both arms straight and lift the band in an arc up and over the head.",
+        "Continue the arc behind the body until the band reaches the lower back or the glutes, or stop at a pain-free end range.",
+        "Reverse the same path back overhead and down to the thighs.",
+        "Widen the grip if the elbows start to bend, and only narrow it as mobility improves."
+      ],
+      "video": "videos/band-shoulder-dislocates.mp4",
+      "image": "images/band-shoulder-dislocates.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-shoulder-dislocates",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "14",
+      "slug": "band-shrug",
+      "name": "Band Shrug",
+      "aliases": [
+        "Banded Shrug",
+        "Resistance Band Shrug",
+        "Band Trap Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.27,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing band shrug that isolates the upper traps: a low-impact way to build neck and upper back strength.",
+      "instructions": [
+        "Stand on the middle of a band with feet shoulder-width apart, holding one handle in each hand at your sides.",
+        "Stand tall with arms straight, shoulders relaxed down, and chin slightly tucked for a neutral neck.",
+        "Lift both shoulders straight up toward your ears, keeping your arms straight and elbows soft.",
+        "Pause briefly at the top, squeezing the upper traps under the band's peak tension.",
+        "Lower your shoulders back down with control over a 2 to 3 second eccentric, fighting the band.",
+        "Repeat for 12 to 20 reps, focusing on the trap squeeze at the top rather than the speed."
+      ],
+      "video": "videos/band-shrug.mp4",
+      "image": "images/band-shrug.webp",
+      "legacyIds": [
+        "1018"
+      ],
+      "url": "https://movekit.com/exercises/band-shrug",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "15",
+      "slug": "band-single-arm-lateral-raise",
+      "name": "Band Single Arm Lateral Raise",
+      "aliases": [
+        "Single-Arm Band Lateral Raise",
+        "Banded Single-Arm Lateral Raise",
+        "Unilateral Band Lateral Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.73,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A unilateral band lateral raise that builds the side delts one arm at a time: fixes side-to-side imbalances.",
+      "instructions": [
+        "Stand with both feet on a handleless band and grip the free end directly in your working hand beside your thigh.",
+        "Plant your feet shoulder-width apart, keeping a slight bend in your working elbow throughout.",
+        "Lift your working arm straight out to the side until your hand reaches shoulder height.",
+        "Pause briefly at the top, feeling the side delt squeeze under the band's peak tension.",
+        "Lower your arm back down with control over a 2 to 3 second eccentric, fighting the band the whole way.",
+        "Complete 10 to 12 reps per arm, switching sides once the working delt is fully fatigued."
+      ],
+      "video": "videos/band-single-arm-lateral-raise.mp4",
+      "image": "images/band-single-arm-lateral-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-single-arm-lateral-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "218",
+      "slug": "band-squat",
+      "name": "Band Squat",
+      "aliases": [
+        "Mini-Band Squat",
+        "Band Bodyweight Squat",
+        "Loop Band Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bodyweight squat with a loop band above the knees, keeping tension on the quads and glutes throughout.",
+      "instructions": [
+        "Place a loop band around both legs just above the knees.",
+        "Stand with your feet about shoulder-width apart and your toes turned out slightly.",
+        "Brace your abdominals and set your chest tall with your arms in front.",
+        "Push your hips back and bend your knees while pressing outward against the band.",
+        "Lower until your thighs are roughly parallel with the floor.",
+        "Drive through your whole foot to stand tall and repeat."
+      ],
+      "video": "videos/band-squat.mp4",
+      "image": "images/band-squat.webp",
+      "legacyIds": [
+        "1004"
+      ],
+      "url": "https://movekit.com/exercises/band-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "424",
+      "slug": "band-straight-arm-pulldown",
+      "name": "Band Straight Arm Pulldown",
+      "aliases": [
+        "Straight-Arm Band Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing lat isolation that pulls a high-anchored loop band to the hips with nearly straight elbows.",
+      "instructions": [
+        "Anchor a loop band high and stand facing the anchor with your feet about hip-width apart.",
+        "Hold one strand in each hand with the arms reaching forward and up, elbows nearly straight.",
+        "Hinge the hips slightly, pack the shoulders down, and brace the trunk.",
+        "Pull both hands down in an arc toward the hips by driving the upper arms back, without bending the elbows.",
+        "Pause when the hands reach the sides of the thighs and the lats are short.",
+        "Return your hands forward and up along the same path, keeping a firm grip on the loop band with both hands."
+      ],
+      "video": "videos/band-straight-arm-pulldown.mp4",
+      "image": "images/band-straight-arm-pulldown.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-straight-arm-pulldown",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "425",
+      "slug": "band-tricep-kickbacks",
+      "name": "Band Tricep Kickbacks",
+      "aliases": [
+        "Banded Tricep Kickback",
+        "Band Triceps Kickbacks",
+        "Resistance Band Triceps Kickback"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.73,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A hinged elbow-extension drill standing on a looped band, isolating the triceps through a full lockout.",
+      "instructions": [
+        "Stand on the middle of a looped band with your feet hip-width apart and hold one end in each hand.",
+        "Hinge at the hips until your torso is inclined about 45 degrees above the floor, keeping a long spine.",
+        "Hold both upper arms beside and behind your torso, nearly horizontal, with your elbows bent past 90 degrees and your hands near your lower ribs.",
+        "Extend both elbows until the arms are straight and the band is taut behind you.",
+        "Pause briefly at lockout without raising the upper arms or shrugging.",
+        "Bend the elbows under control back to the start and repeat."
+      ],
+      "video": "videos/band-tricep-kickbacks.mp4",
+      "image": "images/band-tricep-kickbacks.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-tricep-kickbacks",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "815",
+      "slug": "band-two-handed-rein-hold",
+      "name": "Two-Handed Resistance Band Hold (rein simulation)",
+      "aliases": [
+        "Banded Rein Hold",
+        "Two-Handed Band Isometric Row Hold",
+        "Seated Band Rein Hold"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Trapezius",
+        "Biceps"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "met": 3.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A standing isometric band pull: hold both band ends at your ribs with steady tension, as if drawing in a pair of reins.",
+      "instructions": [
+        "Anchor a looped resistance band to a sturdy fixed point at about the height of your hands, face it, and hold one end in each hand.",
+        "Stand with your feet about hip-width apart, bend your knees into a shallow squat, and keep your chest tall.",
+        "Step back until the band is taut, with your hands in front of your ribs and your elbows bent at about right angles.",
+        "Pull your elbows back past your torso until your hands reach your ribs, drawing your shoulder blades together as if taking up reins.",
+        "Hold that position with steady tension, keeping your torso still, your hands level and your breathing even.",
+        "Extend your arms slowly to return to the start, keeping tension on the band the whole way."
+      ],
+      "video": "videos/band-two-handed-rein-hold.mp4",
+      "image": "images/band-two-handed-rein-hold.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-two-handed-rein-hold",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "16",
+      "slug": "band-wood-chopper",
+      "name": "Band Wood Chopper",
+      "aliases": [
+        "Banded Wood Chopper",
+        "Band Woodchopper",
+        "Resistance Band Wood Chop",
+        "Standing Band Chop"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.33,
+      "met": 4.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A horizontal band chop that trains rotational power through the obliques and the entire core for sport-ready strength.",
+      "instructions": [
+        "Anchor a band at shoulder height beside you and stand perpendicular to the anchor.",
+        "Grip the handle with both hands and step away until the band has tension across your body.",
+        "Pull the handle across your body away from the anchor at chest-to-shoulder height, rotating through the torso.",
+        "Keep both feet planted as you rotate through the trunk to load the obliques explosively.",
+        "Slowly return to the starting position over 2 to 3 seconds, fighting the band's pull the whole way.",
+        "Complete 8 to 12 reps per side, then switch the anchor and work the opposite direction."
+      ],
+      "video": "videos/band-wood-chopper.mp4",
+      "image": "images/band-wood-chopper.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-wood-chopper",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "426",
+      "slug": "banded-ankle-dorsiflexion-mobilization",
+      "name": "Banded Ankle Dorsiflexion Mobilization",
+      "aliases": [
+        "Band Ankle Dorsiflexion Mobilization",
+        "Banded Ankle Mobilization",
+        "Ankle Dorsiflexion Band Stretch"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Shoulders",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Band",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A split-stance ankle mobility drill with a band pulling the talus back as the front knee drives over a planted heel.",
+      "instructions": [
+        "Anchor a looped band low on a rack and step the working foot into it so the band sits below the ankle bones.",
+        "Place that foot flat on a low box with the heel down and the band pulling backward.",
+        "Set the rear foot behind you in a split stance and rest the hands or forearm on the front thigh.",
+        "Drive the front knee forward over the toes without lifting the heel.",
+        "Ease back until the shin is just past vertical, then repeat in a slow pumping rhythm.",
+        "Switch feet and match the same range on the other ankle."
+      ],
+      "video": "videos/banded-ankle-dorsiflexion-mobilization.mp4",
+      "image": "images/banded-ankle-dorsiflexion-mobilization.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/banded-ankle-dorsiflexion-mobilization",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "716",
+      "slug": "banded-ankle-inversion",
+      "name": "Banded Ankle Inversion / Posterior Tibialis Pull",
+      "aliases": [
+        "Banded Ankle Inversion",
+        "Resistance Band Ankle Inversion",
+        "Posterior Tibialis Band Pull"
+      ],
+      "primaryMuscles": [
+        "Tibialis"
+      ],
+      "secondaryMuscles": [
+        "Calves"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A seated band exercise that turns the foot inward against resistance to train the muscles on the inner shin and ankle.",
+      "instructions": [
+        "Sit on the floor with your legs out in front of you, lean your torso back slightly and plant one hand on the floor beside your hip.",
+        "Cross the other leg over the working leg and wrap a resistance band around both feet so it runs between them, with the working foot inside the band and the other foot on its outer side acting as the anchor.",
+        "Grip the free end of the band in your other hand and take up the slack so there is light tension with your feet apart.",
+        "Keep the anchoring foot still and turn the working foot away from the anchoring foot toward upright, against the band.",
+        "Pause briefly with the foot turned in, moving only at the ankle while your knee and lower leg stay still.",
+        "Turn the foot back slowly toward the anchoring foot with the band under control, repeat for your reps, then switch sides."
+      ],
+      "video": "videos/banded-ankle-inversion.mp4",
+      "image": "images/banded-ankle-inversion.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/banded-ankle-inversion",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "427",
+      "slug": "banded-clamshell",
+      "name": "Banded Clamshell",
+      "aliases": [
+        "Clamshell",
+        "Banded Hip Clamshell",
+        "Side-Lying Band Clamshell",
+        "Band Clamshells"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hip Abduction"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A side-lying hip opener with a loop band above the knees, lifting the top knee while the feet stay together.",
+      "instructions": [
+        "Loop a mini band around both thighs just above the knees.",
+        "Lie on your side with the hips, knees, and feet stacked and the knees bent about 90 degrees.",
+        "Rest the head on the bottom arm and place the top hand on the floor in front of the chest.",
+        "Keeping the feet together, lift the top knee as high as you can without rolling the pelvis back.",
+        "Pause at the top, then lower the knee under control until it almost meets the bottom knee.",
+        "Finish the set, then switch sides and match the same range."
+      ],
+      "video": "videos/banded-clamshell.mp4",
+      "image": "images/banded-clamshell.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/banded-clamshell",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "428",
+      "slug": "banded-eccentric-tibialis-raise",
+      "name": "Banded Eccentric Tibialis Raise",
+      "aliases": [
+        "Band Eccentric Tibialis Raise",
+        "Eccentric Tibialis Raise with Band",
+        "Banded Eccentric Tib Raise"
+      ],
+      "primaryMuscles": [
+        "Tibialis"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.0,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated band-resisted toe raise that emphasizes a slow return to train the muscles at the front of the shin.",
+      "instructions": [
+        "Sit on the floor facing a secure low band anchor.",
+        "Loop the band over the top of the working foot and extend that leg.",
+        "Keep the extended heel just off the floor and sit far enough back to create light band tension.",
+        "Pull the toes toward the shin while keeping the knee still.",
+        "Let the foot travel forward slowly against the pull of the band.",
+        "Repeat the ankle movement while keeping the heel at a steady height just off the floor and the band in place."
+      ],
+      "video": "videos/banded-eccentric-tibialis-raise.mp4",
+      "image": "images/banded-eccentric-tibialis-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/banded-eccentric-tibialis-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "583",
+      "slug": "banded-monster-walk",
+      "name": "Banded Monster Walk",
+      "aliases": [
+        "Monster Walk",
+        "Monster Walks",
+        "Mini Band Monster Walk",
+        "Band Monster Walk"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Hamstrings",
+        "Core"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hip Abduction"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10.04,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A quarter-squat walking drill with a mini band at the ankles, stepping forward while the hips stay pushed out against the band.",
+      "instructions": [
+        "Loop a mini band around both ankles, just above the feet.",
+        "Drop into a quarter squat with the hips back, knees out, and hands clasped in front of the chest.",
+        "Step one foot diagonally forward and out, keeping tension in the band.",
+        "Bring the trailing foot forward without letting the feet snap together or cross.",
+        "Continue forward for the planned number of steps.",
+        "Stay in the quarter squat for the whole set and keep the toes pointing forward."
+      ],
+      "video": "videos/banded-monster-walk.mp4",
+      "image": "images/banded-monster-walk.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/banded-monster-walk",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "17",
+      "slug": "barbell-banded-back-squat",
+      "name": "Barbell Banded Back Squat",
+      "aliases": [
+        "Barbell Back Squat with Bands",
+        "Banded Barbell Back Squat",
+        "Band-Resisted Back Squat"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Glutes"
+      ],
+      "equipment": [
+        "Barbell",
+        "Band",
+        "Squat Rack"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.13,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A back squat with bands attached to the bar: adds resistance at the top of the rep where you're strongest.",
+      "instructions": [
+        "Loop bands around the bar near the sleeves and anchor them to the bottom of the squat rack.",
+        "Step under the bar, position it on your upper traps, and unrack with feet shoulder-width apart.",
+        "Brace your core hard and squat down with control until your hip crease is below knee level.",
+        "Drive explosively up through your heels, accelerating against the band tension as you stand.",
+        "Lock out at the top with hips fully extended, then reset your breath and brace before the next rep.",
+        "Complete 3 to 6 reps per set, prioritizing speed and bar control over pure load on the bar."
+      ],
+      "video": "videos/barbell-banded-back-squat.mp4",
+      "image": "images/barbell-banded-back-squat.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/barbell-banded-back-squat",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "752",
+      "slug": "mini-band-standing-hip-flexor-march",
+      "name": "Mini-Band Standing Hip Flexor March",
+      "aliases": [
+        "Banded Standing Hip Flexor March",
+        "Mini-Band Psoas March",
+        "Standing Foot-Band March"
+      ],
+      "primaryMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A standing march with a mini loop band around both feet, driving each knee up to hip height against the band's resistance.",
+      "instructions": [
+        "Loop a mini band around both feet, just behind the toes, and stand with your feet about hip-width apart so the band is under light tension.",
+        "Soften both knees, lean very slightly forward, and bend both elbows with one hand near your upper thigh and the other held forward, ready to swing your arms as you march: the arm opposite the lifting knee swings forward while the other arm moves back.",
+        "Brace your core and shift your weight onto one leg, keeping that foot flat on the floor.",
+        "Drive the opposite knee up to about hip height, pulling the foot against the band while the lower leg hangs relaxed.",
+        "Pause briefly at the top with your torso tall, without leaning back or to one side.",
+        "Lower the foot slowly back beside the standing foot, return to the starting stance, then repeat on the other leg."
+      ],
+      "video": "videos/mini-band-standing-hip-flexor-march.mp4",
+      "image": "images/mini-band-standing-hip-flexor-march.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/mini-band-standing-hip-flexor-march",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "325",
+      "slug": "pallof-press",
+      "name": "Pallof Press",
+      "aliases": [
+        "Band Pallof Press",
+        "Band Anti-Rotation Press",
+        "Standing Pallof Press"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "In this standing anti-rotation drill, grip a resistance band with both hands, stand side-on to its anchor, and press it out while keeping your torso square.",
+      "instructions": [
+        "Anchor a resistance band at chest height.",
+        "Stand side-on to the anchor and grip the band in both hands with your fingers laced.",
+        "Step away until the band is under tension and set your feet about hip-width apart.",
+        "Pull the band in to the center of your chest and brace your abs hard.",
+        "Press the band straight out and pause briefly without letting your torso turn.",
+        "Return the band to your chest under control, finish the set, then turn around and face the other way."
+      ],
+      "video": "videos/pallof-press.mp4",
+      "image": "images/pallof-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/pallof-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

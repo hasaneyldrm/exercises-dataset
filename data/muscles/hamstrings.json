@@ -1,0 +1,3334 @@
+{
+  "muscle": "Hamstrings",
+  "slug": "hamstrings",
+  "count": 72,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "713",
+      "slug": "alternating-dumbbell-clean",
+      "name": "Alternating Dumbbell Clean",
+      "aliases": [
+        "Alternating DB Clean",
+        "Alternating Single-Arm Dumbbell Clean",
+        "Alternating Floor Dumbbell Clean"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Trapezius",
+        "Forearms",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.75,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A single-arm dumbbell lift from the floor to the shoulder, driven by the legs and hips, switching hands each rep.",
+      "instructions": [
+        "Stand with your feet wider than shoulder width and your toes turned out, a dumbbell on the floor between your feet, and your hips and knees bent so your torso leans forward.",
+        "Grip the dumbbell handle with one hand, keep your back flat and your core braced, and hold your free arm out to the side for balance.",
+        "Press through your feet and extend your hips and knees together, pulling the dumbbell up close to your body with your elbow high.",
+        "Shrug at the top of the drive, then rotate your elbow under the dumbbell and catch it at your shoulder with your palm facing your body.",
+        "Finish standing tall with the dumbbell resting at your shoulder.",
+        "Take the dumbbell in your other hand near shoulder height, then lower it with control by hinging at the hips and bending your knees until it touches the floor, and clean it again with that hand."
+      ],
+      "video": "videos/alternating-dumbbell-clean.mp4",
+      "image": "images/alternating-dumbbell-clean.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/alternating-dumbbell-clean",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "789",
+      "slug": "b-stance-rdl",
+      "name": "B-Stance RDL",
+      "aliases": [
+        "Staggered-Stance Romanian Deadlift",
+        "Kickstand Romanian Deadlift"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.4,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A bodyweight hip hinge from a staggered stance that trains the hamstrings and glutes with most of the load on the front leg.",
+      "instructions": [
+        "Stand tall with your arms relaxed at your sides and your feet about hip-width apart, then take a short step back with one foot.",
+        "Rest the back foot on its toes with the heel lifted, keep the front foot flat, and place most of your weight on the front foot with a soft bend in the front knee.",
+        "Brace your core, keep your spine long and look down toward the floor so your neck stays in line with your back.",
+        "Push your hips back and hinge forward, letting your arms hang straight down in front of the front leg.",
+        "Lower until your torso is well forward, close to parallel with the floor, and your hands reach toward shin or ankle height, feeling the stretch in the back of the front thigh.",
+        "Drive your hips forward through the front foot to stand tall again, then repeat all reps and switch legs."
+      ],
+      "video": "videos/b-stance-rdl.mp4",
+      "image": "images/b-stance-rdl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/b-stance-rdl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "421",
+      "slug": "band-good-morning",
+      "name": "Band Good Morning",
+      "aliases": [
+        "Banded Good Morning",
+        "Band Good Mornings",
+        "Resistance Band Good Morning"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Core"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A standing hip hinge against a band looped under the feet and over the neck and upper shoulders, held low in both hands, loading the glutes and hamstrings.",
+      "instructions": [
+        "Stand on the middle of a resistance band with the feet about hip-width apart.",
+        "Loop the other end of the band over the neck and upper shoulders, then grip the strands with both hands low in front of the thighs.",
+        "Pull up slightly on the band so it does not dig into the neck, then brace the trunk.",
+        "Unlock the knees and hinge the hips back, bowing the torso forward with a flat back.",
+        "Stop when the torso is close to parallel, or wherever a neutral spine can still be held.",
+        "Drive through the whole foot and extend the hips back to standing without hyperextending at the top."
+      ],
+      "video": "videos/band-good-morning.mp4",
+      "image": "images/band-good-morning.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-good-morning",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "216",
+      "slug": "band-leg-curl",
+      "name": "Band Leg Curl",
+      "aliases": [
+        "Banded Leg Curl",
+        "Band Hamstring Curl",
+        "Prone Band Leg Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Calves",
+        "Glutes"
+      ],
+      "equipment": [
+        "Band",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Prone hamstring curl against a looped resistance band that isolates knee flexion without a leg curl machine.",
+      "instructions": [
+        "Anchor a resistance band to a low fixed point and loop the free end around both ankles.",
+        "Lie face down far enough from the anchor that the band is already under tension.",
+        "Brace your abs and press your hips and thighs flat into the bench.",
+        "Curl your heels toward your glutes by bending only at the knees.",
+        "Pause briefly at the top, then lower until the knees are almost straight.",
+        "Keep the band taut through the whole set and repeat for reps."
+      ],
+      "video": "videos/band-leg-curl.mp4",
+      "image": "images/band-leg-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-leg-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "11",
+      "slug": "band-romanian-deadlift",
+      "name": "Band Romanian Deadlift",
+      "aliases": [
+        "Band RDL",
+        "Banded RDL",
+        "Banded Romanian Deadlift",
+        "Resistance Band RDL"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Band"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.53,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A hip-hinge Romanian deadlift using band resistance: trains the hamstrings and glutes without a barbell or dumbbells.",
+      "instructions": [
+        "Stand on the middle of a band with feet hip-width apart, holding one handle in each hand at your thighs.",
+        "Soften your knees slightly and lock your spine in a neutral position with your chest up.",
+        "Push your hips back and let the handles descend just in front of your thighs to about knee height, keeping your arms long.",
+        "Stop when you feel a strong stretch in your hamstrings: depth matters less than tension.",
+        "Drive your hips forward to return to standing, squeezing your glutes at the top of the movement.",
+        "Repeat for 10 to 12 reps, focusing on the hip-hinge pattern rather than band tension."
+      ],
+      "video": "videos/band-romanian-deadlift.mp4",
+      "image": "images/band-romanian-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/band-romanian-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "24",
+      "slug": "barbell-deadlift",
+      "name": "Barbell Deadlift",
+      "aliases": [
+        "Deadlift",
+        "Conventional Deadlift",
+        "BB Deadlift",
+        "Conventional Barbell Deadlift"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Trapezius",
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.53,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "The conventional pull from the floor: the gold-standard hinge that loads the back, glutes, and hamstrings heavier than any other lift.",
+      "instructions": [
+        "Stand with feet hip-width apart, the bar over mid-foot, and shins about an inch from the bar.",
+        "Hinge down and grip the bar just outside the knees with a flat back and chest tall.",
+        "Pull the slack out of the bar, brace your core, and take a big breath into your stomach.",
+        "Push the floor away with your legs while keeping the bar dragging close to your shins.",
+        "Stand fully tall by squeezing the glutes and locking out the hips and knees together.",
+        "Lower the bar by hinging at the hips first, then bending the knees once it passes them."
+      ],
+      "video": "videos/barbell-deadlift.mp4",
+      "image": "images/barbell-deadlift.webp",
+      "legacyIds": [
+        "0032"
+      ],
+      "url": "https://movekit.com/exercises/barbell-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "717",
+      "slug": "barbell-good-morning",
+      "name": "Barbell Good Morning, bar on the upper back",
+      "aliases": [
+        "Barbell Good Morning",
+        "Back-Loaded Barbell Good Morning",
+        "Standing Barbell Good Morning"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.0,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A barbell hip hinge with the bar on the upper back, working the hamstrings and glutes as you fold forward and stand tall.",
+      "instructions": [
+        "Stand with your feet about hip-width apart and the barbell resting across your upper back, held with an overhand grip just outside your shoulders.",
+        "Brace your core, keep your head in line with your spine, and soften your knees slightly.",
+        "Push your hips straight back and let your torso tip forward, keeping the bar tight against your upper back.",
+        "Keep the knees only slightly bent and lower until your hamstrings are stretched and your torso is well forward, stopping before your back rounds.",
+        "Drive your hips forward and squeeze your glutes to bring your torso back up.",
+        "Return to the upright start position with both feet flat on the floor and the bar steady on your upper back, ready for the next rep."
+      ],
+      "video": "videos/barbell-good-morning.mp4",
+      "image": "images/barbell-good-morning.webp",
+      "legacyIds": [
+        "0044"
+      ],
+      "url": "https://movekit.com/exercises/barbell-good-morning",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "223",
+      "slug": "barbell-romanian-deadlift",
+      "name": "Barbell Romanian Deadlift",
+      "aliases": [
+        "Romanian Deadlift",
+        "RDL",
+        "Barbell RDL",
+        "BB Romanian Deadlift"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Back",
+        "Lower Back",
+        "Trapezius",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.27,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A hip hinge that lowers a barbell along the thighs with the knees barely bent, loading the hamstrings.",
+      "instructions": [
+        "Set the bar over your shoelaces and take a hip width stance.",
+        "Grip the bar just outside your hips and stand tall with the hips and knees locked.",
+        "Lift your chest, set your shoulder blades back and brace your abdominals.",
+        "Push your tailbone backward and lower the bar down the front of your legs.",
+        "Stop where your hamstrings stop stretching, keeping only a slight knee bend.",
+        "Press your feet into the floor and drive your hips forward to stand tall."
+      ],
+      "video": "videos/barbell-romanian-deadlift.mp4",
+      "image": "images/barbell-romanian-deadlift.webp",
+      "legacyIds": [
+        "0085"
+      ],
+      "url": "https://movekit.com/exercises/barbell-romanian-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "40",
+      "slug": "barbell-stiff-leg-deadlifts",
+      "name": "Barbell Stiff Leg Deadlifts",
+      "aliases": [
+        "Barbell Stiff Leg Deadlift",
+        "Stiff-Legged Barbell Deadlift",
+        "SLDL Barbell"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.0,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A near-straight-legged hinge from standing that loads the hamstrings and glutes through a deep stretch, a clean back-of-body builder.",
+      "instructions": [
+        "Stand with feet hip-width apart and grip the bar just outside the knees with arms extended.",
+        "Stand tall holding the bar at the hips, then unlock the knees with a small soft bend.",
+        "Push the hips back and lower the bar down the legs by hinging at the hips, keeping the back flat.",
+        "Continue lowering until you feel a strong stretch in the hamstrings, with the bar staying close to the legs.",
+        "Drive the hips forward and squeeze the glutes hard to stand back up to the starting position.",
+        "Lock out the hips at the top with a tall chest, reset your breath, and repeat for clean reps."
+      ],
+      "video": "videos/barbell-stiff-leg-deadlifts.mp4",
+      "image": "images/barbell-stiff-leg-deadlifts.webp",
+      "legacyIds": [
+        "0116"
+      ],
+      "url": "https://movekit.com/exercises/barbell-stiff-leg-deadlifts",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "48",
+      "slug": "bodyweight-deadlift",
+      "name": "Bodyweight Deadlift",
+      "aliases": [
+        "Unweighted Deadlift",
+        "Air Deadlift",
+        "Deadlift Pattern Drill"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.63,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "An unloaded hip hinge that teaches the deadlift pattern: the safest way to learn how to bend, brace, and stand back up.",
+      "instructions": [
+        "Stand tall with feet hip-width apart, arms hanging loose at your sides, and your core lightly braced.",
+        "Push your hips back as if closing a car door with your butt, letting your knees bend just slightly.",
+        "Hinge forward at the hips with a flat back and let your open hands track alongside your thighs toward your upper shins.",
+        "Lower until you feel a strong stretch in your hamstrings, stopping before your torso reaches parallel to the floor.",
+        "Drive through your heels and squeeze your glutes hard to stand back up to a tall position.",
+        "Lock out at the top by squeezing the glutes: do not lean back, just stand fully upright."
+      ],
+      "video": "videos/bodyweight-deadlift.mp4",
+      "image": "images/bodyweight-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bodyweight-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "440",
+      "slug": "bodyweight-squat-to-stand",
+      "name": "Bodyweight Squat to Stand",
+      "aliases": [
+        "Squat to Stand",
+        "Deep Squat to Stand",
+        "Toe Touch Squat"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Calves",
+        "Lower Back",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A mobility drill that folds forward, grips the toes, drops into a deep squat, then lifts the hips back into the fold.",
+      "instructions": [
+        "Stand with the feet wider than shoulder-width apart and the toes slightly out.",
+        "Hinge forward, keep the legs nearly straight, and grip the toes of each foot.",
+        "Bend the knees and drop the hips into a deep squat while lifting the chest, hands still on the toes.",
+        "Push the knees out with the elbows if they fit inside the thighs, and keep the heels down.",
+        "Straighten the legs slowly and lift the hips back into the forward fold without releasing the toes.",
+        "Cycle between the squat and the fold for the desired reps, then stand up."
+      ],
+      "video": "videos/bodyweight-squat-to-stand.mp4",
+      "image": "images/bodyweight-squat-to-stand.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bodyweight-squat-to-stand",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "238",
+      "slug": "cable-pull-through",
+      "name": "Cable Pull Through",
+      "aliases": [
+        "Cable Pullthrough",
+        "Rope Pull-Through",
+        "Glute Pull-Through"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.2,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A cable-loaded hip hinge that pulls resistance forward from between the legs, driving the glutes without a bar across the back.",
+      "instructions": [
+        "Attach a rope to the lowest setting on a cable stack and face away from the machine.",
+        "Straddle the cable, reach between your legs and take one rope end in each hand.",
+        "Walk forward until the cable is taut, then set your feet about shoulder width apart.",
+        "Push your hips back and hinge forward with a flat back until the rope passes behind your legs.",
+        "Drive the hips forward and squeeze the glutes to stand tall, keeping the arms straight.",
+        "Control the return as the cable pulls you back into the hinge, then repeat."
+      ],
+      "video": "videos/cable-pull-through.mp4",
+      "image": "images/cable-pull-through.webp",
+      "legacyIds": [
+        "0196"
+      ],
+      "url": "https://movekit.com/exercises/cable-pull-through",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "242",
+      "slug": "cable-single-leg-laying-leg-curl",
+      "name": "Machine Single Leg Lying Leg Curl",
+      "aliases": [
+        "Single-Leg Lying Machine Leg Curl",
+        "Single-Leg Machine Leg Curl",
+        "Unilateral Lying Machine Leg Curl",
+        "Prone Single-Leg Machine Leg Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Calves"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 11.67,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "Prone single leg curl on a lying leg curl machine with a padded roller that isolates one hamstring at a time.",
+      "instructions": [
+        "Adjust the machine's padded roller to sit against the working lower leg just above the heel.",
+        "Lie face down on the machine's bench with your knees at the edge.",
+        "Extend both legs and grip the machine's front handles for stability.",
+        "Brace your abs and press your hips into the bench.",
+        "Curl the working heel toward your glutes by bending only at the knee.",
+        "Pause at the top, lower under control, then finish the set and swap legs."
+      ],
+      "video": "videos/cable-single-leg-laying-leg-curl.mp4",
+      "image": "images/cable-single-leg-laying-leg-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-single-leg-laying-leg-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "725",
+      "slug": "cable-stiff-leg-deadlift",
+      "name": "Cable Stiff Leg Deadlift",
+      "aliases": [
+        "Cable Stiff-Legged Deadlift",
+        "Low-Pulley Cable Stiff-Leg Deadlift",
+        "Straight-Bar Cable SLDL"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Core"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.07,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A cable hip hinge with a straight bar on a low pulley that loads the hamstrings and glutes as you lower the torso and stand back up.",
+      "instructions": [
+        "Attach a straight bar to the low pulley and stand facing the machine with your feet about hip-width apart.",
+        "Grip the bar with both hands, overhand, and let your arms hang straight so the bar rests in front of your thighs.",
+        "Stand tall with a soft bend in your knees and brace your core.",
+        "Push your hips back and tip your torso forward, keeping your back flat and your arms straight as the bar slides down in front of your legs.",
+        "Lower until you feel a stretch in your hamstrings, with the bar near shin height and your knees only slightly bent.",
+        "Drive your hips forward and straighten your torso to stand tall again, squeezing your glutes at the top."
+      ],
+      "video": "videos/cable-stiff-leg-deadlift.mp4",
+      "image": "images/cable-stiff-leg-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-stiff-leg-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "454",
+      "slug": "deficit-barbell-romanian-deadlift",
+      "name": "Romanian Deadlift from Deficit",
+      "aliases": [
+        "Deficit Barbell RDL",
+        "Barbell Deficit Romanian Deadlift",
+        "Barbell RDL from a Deficit"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Trapezius",
+        "Forearms",
+        "Adductors",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Barbell",
+        "Weight Plate"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A Romanian deadlift performed standing on low plates so the bar can travel past the usual floor stop.",
+      "instructions": [
+        "Stand with each foot on a low plate, feet about hip width, holding a barbell against the thighs.",
+        "Lock the hips and knees at the top, brace the trunk, and set the shoulder blades back.",
+        "Push the hips back and slide the bar down the front of the legs.",
+        "Keep only a slight knee bend and the bar in contact with the legs.",
+        "Stop where the hamstrings run out of stretch, then drive the hips forward to stand tall.",
+        "Finish stacked at the top without leaning back, and repeat."
+      ],
+      "video": "videos/deficit-barbell-romanian-deadlift.mp4",
+      "image": "images/deficit-barbell-romanian-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/deficit-barbell-romanian-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "261",
+      "slug": "deficit-deadlift",
+      "name": "Deficit Deadlift",
+      "aliases": [
+        "Deadlift from a Deficit",
+        "Deficit Barbell Deadlift",
+        "Conventional Deficit Deadlift"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Back",
+        "Trapezius",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell",
+        "Box"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.27,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A conventional deadlift pulled while standing on a raised platform, adding range at the bottom of the lift.",
+      "instructions": [
+        "Stand on a stable platform roughly four to eight inches high with the bar over your midfoot.",
+        "Set your feet hip width apart and grip the bar just outside your shins.",
+        "Drop your hips until your shoulders sit over the bar with the shins near vertical.",
+        "Brace your abdominals hard and pull the slack out of the bar.",
+        "Drive through the whole foot and extend the hips and knees together to lockout.",
+        "Lower the bar under control back to the starting position and reset before the next rep."
+      ],
+      "video": "videos/deficit-deadlift.mp4",
+      "image": "images/deficit-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/deficit-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "262",
+      "slug": "deficit-dumbbell-romanian-deadlift",
+      "name": "Deficit Dumbbell Romanian Deadlift",
+      "aliases": [
+        "Deficit Dumbbell RDL",
+        "Dumbbell RDL from a Deficit",
+        "Elevated Deficit Dumbbell RDL",
+        "Deficit DB Romanian Deadlift"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Trapezius",
+        "Calves",
+        "Adductors"
+      ],
+      "equipment": [
+        "Dumbbell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A dumbbell Romanian deadlift performed from a low platform, lowering both dumbbells to about foot level.",
+      "instructions": [
+        "Stand on a low stable platform with your feet hip width apart.",
+        "Hold a dumbbell in each hand at your sides with a neutral grip.",
+        "Set your shoulders back and down and brace your abdominals.",
+        "Push your hips backward and lower the dumbbells close to your legs to about platform height.",
+        "Stop when the hamstrings reach the end of their stretch with the back still flat.",
+        "Drive your hips forward to stand fully upright with your hips extended."
+      ],
+      "video": "videos/deficit-dumbbell-romanian-deadlift.mp4",
+      "image": "images/deficit-dumbbell-romanian-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/deficit-dumbbell-romanian-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "93",
+      "slug": "dumbbell-cross-body-romanian-deadlift",
+      "name": "Dumbbell Cross Body Romanian Deadlift",
+      "aliases": [
+        "Cross-Body Dumbbell RDL",
+        "Single-Arm Cross-Body RDL",
+        "Cross-Body Dumbbell Deadlift",
+        "Diagonal Dumbbell RDL"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A cross-body dumbbell hip hinge performed with both feet grounded, lowering the weight diagonally toward the opposite foot.",
+      "instructions": [
+        "Stand with both feet planted and hold one dumbbell beside your thigh.",
+        "Keep a small bend in your knees and brace your trunk before lowering.",
+        "Move your hips back while guiding the dumbbell diagonally toward the opposite foot.",
+        "Keep both feet grounded throughout the descent.",
+        "Lower within a comfortable hip-hinge range while keeping the weight controlled.",
+        "Extend your hips to return upright and bring the dumbbell back beside your thigh."
+      ],
+      "video": "videos/dumbbell-cross-body-romanian-deadlift.mp4",
+      "image": "images/dumbbell-cross-body-romanian-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-cross-body-romanian-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "265",
+      "slug": "dumbbell-deadlift",
+      "name": "Dumbbell Deadlift",
+      "aliases": [
+        "DB Deadlift",
+        "Standing Dumbbell Deadlift",
+        "Dumbbell Romanian Deadlift"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Calves",
+        "Core",
+        "Trapezius",
+        "Forearms",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.53,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A hip driven pull with a dumbbell in each hand, lowered along the sides of the legs and driven back up.",
+      "instructions": [
+        "Take a dumbbell in each hand and set your feet about hip width apart.",
+        "Set your chest up, shoulders back and abdominals braced.",
+        "Keep a slight bend in your knees and push your hips backward.",
+        "Let the weights track close along your thighs and shins while your back stays flat.",
+        "Stop when you feel the stretch in your hamstrings, keeping the weights close.",
+        "Push through your heels and drive your hips forward to stand tall."
+      ],
+      "video": "videos/dumbbell-deadlift.mp4",
+      "image": "images/dumbbell-deadlift.webp",
+      "legacyIds": [
+        "0300"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "585",
+      "slug": "dumbbell-good-morning",
+      "name": "Dumbbell Good Morning",
+      "aliases": [
+        "DB Good Morning",
+        "Dumbbell Good Mornings",
+        "Good Morning with Dumbbell"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Calves"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A shoulder-loaded dumbbell hip hinge that works the hamstrings as the torso leans forward.",
+      "instructions": [
+        "Grip the dumbbell by the handle and rack it front to back at shoulder level beside your head, with your elbow bent and forward.",
+        "Stand tall with the feet about hip width and the knees softly unlocked.",
+        "Brace the trunk and keep the spine long from the head to the tailbone.",
+        "Push the hips back and lower the torso toward the floor, allowing the knees to bend while keeping the shins nearly upright.",
+        "Stop where the hamstrings stretch without the lower back rounding.",
+        "Drive the hips forward to stand tall and repeat."
+      ],
+      "video": "videos/dumbbell-good-morning.mp4",
+      "image": "images/dumbbell-good-morning.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-good-morning",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "116",
+      "slug": "dumbbell-leg-curl",
+      "name": "Dumbbell Leg Curl",
+      "aliases": [
+        "Prone Dumbbell Leg Curl",
+        "DB Leg Curl",
+        "Lying Dumbbell Leg Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A prone leg curl performed by squeezing a dumbbell between the feet: the hamstring isolation that needs no machine.",
+      "instructions": [
+        "Lie face down on a flat bench with your legs straight, your feet extending beyond the bench, and a dumbbell ready at your feet.",
+        "Have a partner place a dumbbell vertically between your feet, or set it carefully on your own.",
+        "Squeeze the feet together hard around the dumbbell to lock it in place for the full set.",
+        "Curl both heels up toward your glutes by bending only at the knees, keeping the hips pressed down.",
+        "Squeeze the hamstrings hard at the top with the lower legs near vertical, pausing briefly.",
+        "Lower the dumbbell under control over 2 to 3 seconds back to a fully straight-leg position."
+      ],
+      "video": "videos/dumbbell-leg-curl.mp4",
+      "image": "images/dumbbell-leg-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-leg-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "471",
+      "slug": "dumbbell-stiff-leg-deadlift",
+      "name": "Stiff-Legged Dumbbell Deadlift",
+      "aliases": [
+        "Dumbbell Stiff-Leg Deadlift",
+        "Straight-Leg Dumbbell Deadlift",
+        "DB Stiff-Leg Deadlift",
+        "Dumbbell Straight-Leg Deadlift"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Lower Back",
+        "Calves",
+        "Forearms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.47,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A hip hinge with nearly straight knees, lowering two dumbbells along the legs to load the hamstrings and glutes.",
+      "instructions": [
+        "Stand with your feet hip-width apart holding a dumbbell in each hand beside the thighs.",
+        "Brace the abs, keep the chest up, and unlock the knees only a small amount.",
+        "Hinge at the hips and slide the dumbbells down alongside the legs.",
+        "Lower until you feel a hamstring stretch, without rounding the lower back.",
+        "Drive the hips forward to stand tall and squeeze the glutes at the top.",
+        "Reset the brace and repeat, keeping the weights close to the body."
+      ],
+      "video": "videos/dumbbell-stiff-leg-deadlift.mp4",
+      "image": "images/dumbbell-stiff-leg-deadlift.webp",
+      "legacyIds": [
+        "0432",
+        "0434"
+      ],
+      "url": "https://movekit.com/exercises/dumbbell-stiff-leg-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "732",
+      "slug": "dumbbell-swing",
+      "name": "Dumbbell Swing",
+      "aliases": [
+        "Two-Hand Dumbbell Swing",
+        "DB Swing",
+        "Single-Dumbbell Hip-Hinge Swing"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Forearms",
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.7,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A two-hand hip hinge power move that swings one dumbbell from between the legs to shoulder height using hip drive.",
+      "instructions": [
+        "Stand with your feet about shoulder width apart and hold one dumbbell with both hands, arms straight in front of you at shoulder height.",
+        "Brace your core, keep your back flat and your arms long, then push your hips back so the dumbbell drops and swings toward your legs.",
+        "Let your knees bend slightly and your torso tip forward as the dumbbell passes back between your thighs.",
+        "Drive your hips forward hard, straightening your hips and knees, so the dumbbell swings forward and upward.",
+        "Stand tall with your glutes squeezed and let the dumbbell float to about shoulder height on straight arms, without lifting it with your shoulders.",
+        "Let the dumbbell fall, hinge at the hips again to guide it back between your legs, and start the next repetition."
+      ],
+      "video": "videos/dumbbell-swing.mp4",
+      "image": "images/dumbbell-swing.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/dumbbell-swing",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "605",
+      "slug": "eccentric-nordic-assisted",
+      "name": "Eccentric Nordic (Assisted)",
+      "aliases": [
+        "Assisted Eccentric Nordic Curl",
+        "Assisted Nordic Hamstring Lowering"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.04,
+      "met": 4.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Kneeling hamstring curl with a partner pinning the ankles while the torso lowers toward the floor.",
+      "instructions": [
+        "Kneel tall with the hips extended so knees, hips, and shoulders form one line.",
+        "Have a partner kneel behind you and pin both ankles to the floor with both hands.",
+        "Reach the arms forward and begin lowering the torso by rotating only at the knees.",
+        "Keep the hips extended; do not sit back or fold at the waist.",
+        "Catch the floor with the hands when you can no longer control the drop.",
+        "Push just enough to let the hamstrings pull you back to the tall kneel."
+      ],
+      "video": "videos/eccentric-nordic-assisted.mp4",
+      "image": "images/eccentric-nordic-assisted.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/eccentric-nordic-assisted",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "148",
+      "slug": "good-mornings",
+      "name": "Good Mornings",
+      "aliases": [
+        "Bodyweight Good Morning",
+        "Standing Bodyweight Good Morning",
+        "Bodyweight Good Mornings"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.8,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A standing hip-hinge bow that trains the hamstrings, glutes, and lower back: a clean teaching piece for the hinge pattern.",
+      "instructions": [
+        "Stand tall with your feet hip-width apart and your hands behind your head.",
+        "Brace your core, soften your knees, and let them bend slightly as your hips move back.",
+        "Push your hips backward and bow your torso forward, keeping your back flat from head to tailbone.",
+        "Lower until you feel a deep stretch in the hamstrings or your torso is roughly parallel to the floor.",
+        "Drive your hips forward to lift your torso back up to standing, squeezing your glutes at the top.",
+        "Return to standing, pause briefly, and start the next rep with soft knees."
+      ],
+      "video": "videos/good-mornings.mp4",
+      "image": "images/good-mornings.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/good-mornings",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "735",
+      "slug": "hack-squat-machine-good-morning",
+      "name": "Hack Squat Machine Good Morning",
+      "aliases": [
+        "Hack Squat Good Morning",
+        "Reverse Hack Squat Good Morning",
+        "Hack Machine Good Morning"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.5,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A machine-guided hip hinge on the hack squat station that loads the hamstrings and glutes while the sled fixes the path.",
+      "instructions": [
+        "Set a light load on the sled, or leave it unloaded, and place your feet on the platform about hip width apart.",
+        "Face the backrest with your chest against it and your shoulders against the pads, then take a light grip on the handles with both hands.",
+        "Unlock your knees to a small bend, brace your core and keep your back flat.",
+        "Push your hips back so your torso folds forward at the hips, keeping the knee bend small and constant.",
+        "Lower until you feel a strong stretch in the hamstrings while your back stays flat, then pause briefly without relaxing into the machine.",
+        "Drive your hips forward to bring your torso back against the backrest, squeeze your glutes at the top and repeat."
+      ],
+      "video": "videos/hack-squat-machine-good-morning.mp4",
+      "image": "images/hack-squat-machine-good-morning.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hack-squat-machine-good-morning",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "284",
+      "slug": "hamstring-curl",
+      "name": "Hamstring Curl",
+      "aliases": [
+        "Dumbbell Hamstring Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Calves",
+        "Glutes"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.87,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Prone leg curl with a dumbbell held between the feet, isolating the hamstrings without a curl machine.",
+      "instructions": [
+        "Lie face down on the floor with your legs almost straight and your hips flat.",
+        "Set a light dumbbell upright between your feet, or have a partner place it.",
+        "Squeeze the arches of your feet together until the dumbbell is fully secure.",
+        "Rest your forearms on the floor with your hands reaching forward and brace your abs.",
+        "Bend your knees to curl the dumbbell up toward your glutes.",
+        "Pause at the top, lower until the legs are almost straight, and repeat."
+      ],
+      "video": "videos/hamstring-curl.mp4",
+      "image": "images/hamstring-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hamstring-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "736",
+      "slug": "hand-to-hand-kettlebell-swing",
+      "name": "Hand-to-Hand Kettlebell Swing",
+      "aliases": [
+        "Hand-to-Hand KB Swing",
+        "Alternating Hand-to-Hand Kettlebell Swing",
+        "Kettlebell Swing Hand Switch"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Forearms",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 3.53,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "Swing one kettlebell with a hip hinge and pass it from hand to hand at the top of each rep.",
+      "instructions": [
+        "Stand with your feet turned slightly outward and a little wider than hip width, with one kettlebell on the floor between them.",
+        "Hinge at the hips with a flat back, grip the handle with one hand and let the other arm trail out to the side.",
+        "Hike the kettlebell back between your thighs with the arm close to the body, keeping your back flat and your weight over the heels.",
+        "Drive your hips forward and stand tall so the bell floats up to about chest height on a straight arm.",
+        "As the bell hangs weightless at the top, bring the free hand to the handle, let go with the holding hand and take the bell in the other hand.",
+        "Let the bell fall in the new hand, hinge back to send it between your thighs and repeat; after the last rep, let the swing die down and set the bell on the floor between your feet."
+      ],
+      "video": "videos/hand-to-hand-kettlebell-swing.mp4",
+      "image": "images/hand-to-hand-kettlebell-swing.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hand-to-hand-kettlebell-swing",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "290",
+      "slug": "hip-hinge-speed-romanian-deadlift",
+      "name": "Hip Hinge Speed Romanian Deadlift",
+      "aliases": [
+        "Speed Romanian Deadlift",
+        "Speed RDL",
+        "Dynamic-Effort Dumbbell RDL",
+        "Speed Dumbbell Romanian Deadlift"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Calves",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A dumbbell Romanian deadlift trained for speed, hinging to a hamstring stretch and snapping the hips through.",
+      "instructions": [
+        "Hold a dumbbell in each hand with your feet hip-width apart.",
+        "Set your shoulders back, brace your trunk and soften the knees.",
+        "Push the hips straight back and let the dumbbells slide down your thighs.",
+        "Stop at mid-shin, or sooner if your hamstrings run out of stretch.",
+        "Snap the hips forward and stand tall without leaning back.",
+        "Reset your brace at the top and start the next repetition."
+      ],
+      "video": "videos/hip-hinge-speed-romanian-deadlift.mp4",
+      "image": "images/hip-hinge-speed-romanian-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/hip-hinge-speed-romanian-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "742",
+      "slug": "kettlebell-deadlift",
+      "name": "Kettlebell Deadlift",
+      "aliases": [
+        "KB Deadlift",
+        "Two-Hand Kettlebell Deadlift",
+        "Single-Kettlebell Deadlift"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Back",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.79,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A two-handed hip hinge that lifts one kettlebell from the floor to standing, training the glutes and hamstrings.",
+      "instructions": [
+        "Stand with your feet about hip-width apart and the kettlebell on the floor, centered between your feet.",
+        "Push your hips back and bend your knees slightly to lower your torso until you can reach the handle.",
+        "Grip the handle with both hands, keep your arms straight and your chest up, hold a neutral spine and brace your core.",
+        "Press your feet into the floor and drive your hips forward to lift the kettlebell as you rise.",
+        "Finish standing tall with your legs straight and your glutes squeezed, the kettlebell hanging in front of your thighs on straight arms.",
+        "Push your hips back and bend your knees to lower the kettlebell to the floor under control, keeping your spine neutral, then reset for the next repetition."
+      ],
+      "video": "videos/kettlebell-deadlift.mp4",
+      "image": "images/kettlebell-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "744",
+      "slug": "kettlebell-high-pull",
+      "name": "Kettlebell High Pull",
+      "aliases": [
+        "Single-Arm Kettlebell High Pull",
+        "One-Arm KB High Pull",
+        "KB High Pull"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Forearms",
+        "Core"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.4,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A single-arm kettlebell drill where hip drive lifts the bell to head height on a high elbow before it swings back down.",
+      "instructions": [
+        "Stand tall with your feet about shoulder-width apart, hold one kettlebell by the handle in one hand and let the other arm hang loose.",
+        "Hinge at the hips with a slight knee bend, lean the chest forward and let the bell swing back behind your thighs on a long arm.",
+        "Drive your hips forward and stand up fast so the bell swings forward and upward.",
+        "As the bell rises, bend the elbow and lead with it, pulling it up and back until the hand is near your forehead with the bell above your head.",
+        "Keep the handle, forearm and shoulder in one line, then push the bell forward at once instead of holding it at the top.",
+        "Let the arm lengthen as the bell falls, then hinge and bend the knees so it passes between your thighs into the next repetition."
+      ],
+      "video": "videos/kettlebell-high-pull.mp4",
+      "image": "images/kettlebell-high-pull.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-high-pull",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "166",
+      "slug": "kettlebell-romanian-deadlift",
+      "name": "Kettlebell Romanian Deadlift",
+      "aliases": [
+        "KB RDL",
+        "Kettlebell RDL",
+        "Single Kettlebell Romanian Deadlift",
+        "Double-Handed Kettlebell RDL"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A kettlebell hinge that loads the hamstrings, glutes, and lower back through a slow, controlled stretch.",
+      "instructions": [
+        "Stand with feet hip-width apart and hold a kettlebell with both hands in front of your thighs.",
+        "Pull your shoulder blades back and brace your core to lock the spine in a neutral position.",
+        "Push your hips back and let the kettlebell travel down the front of your legs with a slight knee bend.",
+        "Lower the bell until you feel a deep stretch in the hamstrings, usually around mid-shin.",
+        "Drive your hips forward to stand back up, keeping the kettlebell close to your body the whole way.",
+        "Squeeze your glutes hard at the top and reset your brace before the next rep."
+      ],
+      "video": "videos/kettlebell-romanian-deadlift.mp4",
+      "image": "images/kettlebell-romanian-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kettlebell-romanian-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "747",
+      "slug": "kettlebell-snatch",
+      "name": "Kettlebell Snatch",
+      "aliases": [
+        "Single-Arm Kettlebell Snatch",
+        "One-Arm KB Snatch",
+        "KB Snatch"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Trapezius",
+        "Forearms",
+        "Core",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 5.92,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A single-arm kettlebell lift that drives the bell from a backswing between the thighs to a straight-arm overhead lockout using explosive hip extension.",
+      "instructions": [
+        "Stand with your feet about shoulder-width apart, hinged at the hips with a kettlebell held in one hand between your thighs.",
+        "Keep soft knees and a flat back, grip the handle with one hand, and let your other arm reach back behind your torso.",
+        "Hike the bell back between your thighs, then drive your feet into the floor and extend your hips to swing the bell up close to your body.",
+        "As the bell passes chest height, pull your elbow in, then punch your hand up so the bell rolls over and settles on the back of your wrist.",
+        "Finish standing tall with the working arm straight overhead, your legs straight and your glutes squeezed.",
+        "Draw the bell back down in front of your body, hinge at the hips to let it swing between your thighs, then start the next rep or set it down, and switch to the other side after the set."
+      ],
+      "video": "videos/kettlebell-snatch.mp4",
+      "image": "images/kettlebell-snatch.webp",
+      "legacyIds": [
+        "0542"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-snatch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "174",
+      "slug": "kettlebell-swing",
+      "name": "Kettlebell Swing",
+      "aliases": [
+        "KB Swing",
+        "Two-Hand Kettlebell Swing",
+        "Russian Kettlebell Swing"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.6,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "The defining kettlebell exercise: an explosive hip hinge that swings the bell to chest height for power and conditioning.",
+      "instructions": [
+        "Set your feet shoulder-width apart and hold a kettlebell by the handle with both hands.",
+        "Hinge at the hips, keeping both hands on the handle as the bell swings back between your legs.",
+        "Hike the kettlebell back between your legs, keeping your back flat and arms relaxed.",
+        "Snap your hips forward explosively to launch the kettlebell up to chest height with straight arms.",
+        "Let the bell float briefly at the top, then let it fall back down and load the next hinge.",
+        "Catch the bell between your legs with a soft hinge and immediately drive into the next rep."
+      ],
+      "video": "videos/kettlebell-swing.mp4",
+      "image": "images/kettlebell-swing.webp",
+      "legacyIds": [
+        "0549"
+      ],
+      "url": "https://movekit.com/exercises/kettlebell-swing",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "300",
+      "slug": "kickstand-dumbbell-romanian-deadlift",
+      "name": "Kickstand Dumbbell Romanian Deadlift",
+      "aliases": [
+        "B-Stance Dumbbell RDL",
+        "Kickstand RDL",
+        "B-Stance Dumbbell Romanian Deadlift",
+        "Staggered-Stance Dumbbell RDL"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Calves",
+        "Adductors"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.6,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A Romanian deadlift in a kickstand stance, with the rear forefoot down for balance and most of the load on the front leg.",
+      "instructions": [
+        "Hold a dumbbell in each hand and stand with your feet hip-width apart.",
+        "Step one foot back so its toes sit well behind the front heel.",
+        "Lift the rear heel and shift your weight onto the front foot.",
+        "Soften the front knee and push the hips straight back.",
+        "Lower until you feel the front hamstring stretch, keeping the spine long.",
+        "Drive the hips forward to stand, then finish the set and switch sides."
+      ],
+      "video": "videos/kickstand-dumbbell-romanian-deadlift.mp4",
+      "image": "images/kickstand-dumbbell-romanian-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/kickstand-dumbbell-romanian-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "587",
+      "slug": "leg-swings",
+      "name": "Leg Swings",
+      "aliases": [
+        "Leg Swing",
+        "Standing Leg Swings",
+        "Wall Leg Swings"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A standing dynamic swing of one leg, using a wall for balance, to open the hips before running or lifting.",
+      "instructions": [
+        "Stand next to a wall and rest the nearer hand on it for balance, about chest to shoulder height.",
+        "Load the planted foot, unlock that knee a little, and keep the ribs stacked.",
+        "Let the free leg pendulum in the sagittal plane, first with a short arc.",
+        "Hold the trunk still so range comes from the hip joint rather than a lumbar rock.",
+        "Lengthen the arc only while the pelvis stays square and the planted foot stays quiet.",
+        "Complete the set on that side, then change stance legs."
+      ],
+      "video": "videos/leg-swings.mp4",
+      "image": "images/leg-swings.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/leg-swings",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "495",
+      "slug": "leg-swings-front-to-back",
+      "name": "Leg Swings (Front-to-Back)",
+      "aliases": [
+        "Front-to-Back Leg Swings",
+        "Forward and Backward Leg Swings",
+        "Sagittal Leg Swings"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 2.5,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A side-view front-to-back leg swing, one hand on a wall, taking the working hip through flexion and extension.",
+      "instructions": [
+        "Stand in profile next to a wall and place the inside hand on it for balance.",
+        "Shift onto the far stance leg with a soft knee and a quiet torso.",
+        "Swing the near leg forward from the hip, keeping it nearly straight without locking the knee.",
+        "Let the same leg swing back past the stance leg under control.",
+        "Keep the toes pointing forward and the pelvis from twisting.",
+        "Build range as the hip warms, then switch sides."
+      ],
+      "video": "videos/leg-swings-front-to-back.mp4",
+      "image": "images/leg-swings-front-to-back.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/leg-swings-front-to-back",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "615",
+      "slug": "lever-romanian-deadlift-plate-loaded",
+      "name": "Machine Romanian Deadlift (plate-loaded lever)",
+      "aliases": [
+        "Plate-Loaded Lever RDL",
+        "Standing Machine Lever Romanian Deadlift"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Adductors",
+        "Forearms"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.08,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A standing hip hinge on a plate-loaded lever machine that trains the hamstrings and glutes along a fixed, guided path.",
+      "instructions": [
+        "Load equal plates on both weight horns, then stand on the floor at the end of the machine facing it, feet hip-width apart, between the two handles.",
+        "Hinge forward with a slight knee bend and take one handle in each hand at the sides of your legs, arms straight and back flat.",
+        "Brace your core and drive your hips forward to stand fully upright, with your arms hanging straight and the handles beside your upper thighs.",
+        "Send your hips back and tip your torso forward, letting your knees bend a little more while your shins stay nearly vertical, and keep your arms straight as the handles move along the lever's arc.",
+        "Stop when your hamstrings are firmly stretched, with your torso well forward but above parallel and the handles near knee height.",
+        "Squeeze your glutes to drive back up to standing without leaning back, repeat, and after the last rep lower the lever to rest with a flat back before letting go."
+      ],
+      "video": "videos/lever-romanian-deadlift-plate-loaded.mp4",
+      "image": "images/lever-romanian-deadlift-plate-loaded.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/lever-romanian-deadlift-plate-loaded",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "750",
+      "slug": "long-lever-bridge-alternating-heel-march",
+      "name": "Long-Lever Bridge With Alternating Heel March",
+      "aliases": [
+        "Long-Lever Glute Bridge March",
+        "Long-Lever Hamstring Bridge March",
+        "Extended-Foot Bridge Heel March"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.67,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A floor bridge with the feet set far from the hips, held while you lift one foot at a time, working glutes, hamstrings and core.",
+      "instructions": [
+        "Rest on your back with your elbows bent beside your body and your forearms raised, and set your heels on the ground with your toes lifted and your feet spaced roughly as wide as your hips.",
+        "Slide your feet away from your hips until your knees are only slightly bent.",
+        "Brace your abs, squeeze your glutes and press through your heels to lift your hips until your shoulders, hips and knees form one straight line.",
+        "Keeping your hips level and lifted, raise one foot off the floor by bending that knee and drawing it up over your hips.",
+        "Set that foot back on the floor with control, then raise the other foot the same way, alternating sides without letting your hips drop.",
+        "After your last repetition, lower your hips to the floor with control and rest with both feet flat."
+      ],
+      "video": "videos/long-lever-bridge-alternating-heel-march.mp4",
+      "image": "images/long-lever-bridge-alternating-heel-march.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/long-lever-bridge-alternating-heel-march",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "306",
+      "slug": "lying-leg-curl",
+      "name": "Lying Leg Curl",
+      "aliases": [
+        "Prone Leg Curl",
+        "Lying Hamstring Curl",
+        "Prone Leg Curl Machine"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Calves",
+        "Glutes"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.47,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Prone machine leg curl that isolates knee flexion with the hips supported flat against the pad.",
+      "instructions": [
+        "Set the ankle pad so it rests just above your heels and adjust the machine to your height.",
+        "Lie face down with your hips and thighs supported on the main pad, your knees near its edge, and your forearms braced on the front pad.",
+        "Position your feet under the pad and grip the handles.",
+        "Brace your abs and press your hips into the bench.",
+        "Curl your heels toward your glutes by contracting the hamstrings.",
+        "Pause at the top, then lower slowly until the knees are almost straight."
+      ],
+      "video": "videos/lying-leg-curl.mp4",
+      "image": "images/lying-leg-curl.webp",
+      "legacyIds": [
+        "0586"
+      ],
+      "url": "https://movekit.com/exercises/lying-leg-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "324",
+      "slug": "nordic-hamstring-curl",
+      "name": "Nordic Hamstring Curl",
+      "aliases": [
+        "Nordic Curl",
+        "Nordic Hamstring Raise",
+        "Russian Leg Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.33,
+      "met": 4.3,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A kneeling bodyweight curl where the hamstrings resist the whole body lowering toward the floor under eccentric control.",
+      "instructions": [
+        "Kneel on both knees on the floor with your lower legs angled back toward the ankle anchor.",
+        "Anchor your ankles under a loaded barbell.",
+        "Stand tall through the hips so knees, hips and shoulders form one line.",
+        "Reach your arms forward and lower your torso slowly, keeping the hips extended.",
+        "Catch yourself on your hands once you can no longer control the descent.",
+        "Push back just enough to let the hamstrings pull you upright, then repeat."
+      ],
+      "video": "videos/nordic-hamstring-curl.mp4",
+      "image": "images/nordic-hamstring-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/nordic-hamstring-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "331",
+      "slug": "power-clean",
+      "name": "Power Clean - no overhead press",
+      "aliases": [
+        "Power Clean",
+        "Below-Knee Hang Power Clean",
+        "Below-Knee Hang Clean",
+        "Low Hang Power Clean"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core",
+        "Shoulders",
+        "Back",
+        "Triceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "An explosive barbell pull from below the knees to a front rack catch on the shoulders, finishing without any overhead press.",
+      "instructions": [
+        "Hold a loaded barbell below your knees, close to your shins, with your feet hip-width apart.",
+        "Hinge at the hips with your knees bent, keeping your grip just outside your knees, your hips below your shoulders, and your chest up.",
+        "Extend your hips and knees to lift the bar while keeping your torso angle and the bar close to your legs.",
+        "As the bar passes your knees, drive your hips forward and explosively extend hips, knees and ankles.",
+        "Shrug and pull your elbows high, then whip them under the bar to catch it on your front deltoids in a quarter squat.",
+        "Stand tall to finish the rep, then lower the bar back to the below-knee hang position under control."
+      ],
+      "video": "videos/power-clean.mp4",
+      "image": "images/power-clean.webp",
+      "legacyIds": [
+        "0648"
+      ],
+      "url": "https://movekit.com/exercises/power-clean",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "339",
+      "slug": "romanian-deadlift-hamstring-sweeps",
+      "name": "Romanian Deadlift Hamstring Sweeps",
+      "aliases": [
+        "RDL Hamstring Sweeps",
+        "Hamstring Sweep",
+        "Standing Hamstring Sweep"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves",
+        "Core",
+        "Adductors"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Mobility",
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A standing bodyweight hinge with an arm sweep, taking the hamstrings through range as a dynamic warm-up.",
+      "instructions": [
+        "Stand tall with your feet under your hips and your arms by your sides.",
+        "Step one foot forward and set the heel down with the toes lifted.",
+        "Keep the front leg nearly straight, let the supporting knee bend, and brace your trunk lightly.",
+        "Hinge at the hips and sweep both arms from behind your hips down toward the front foot.",
+        "Sweep the arms forward and up as you drive the hips forward to stand.",
+        "Bring the front foot back under your hips, then reach the other foot forward and repeat, alternating sides."
+      ],
+      "video": "videos/romanian-deadlift-hamstring-sweeps.mp4",
+      "image": "images/romanian-deadlift-hamstring-sweeps.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/romanian-deadlift-hamstring-sweeps",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "348",
+      "slug": "seated-leg-curl",
+      "name": "Seated Leg Curl",
+      "aliases": [
+        "Seated Hamstring Curl",
+        "Seated Leg Curl Machine",
+        "Seated Knee Flexion Machine"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Calves"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.07,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A machine leg curl performed seated with the hips flexed, curling the heels down and back against the roller to load the hamstrings.",
+      "instructions": [
+        "Set the seat and back pad so your knees line up with the machine's pivot.",
+        "Sit back with your thighs flat and the lap pad locked down over them.",
+        "Rest your lower legs on top of the roller, contact just above the ankles.",
+        "Grip the handles on the lap pad and press your hips into the seat.",
+        "Curl your heels down and back toward the seat as far as the machine allows.",
+        "Return slowly until your knees are almost straight, then repeat."
+      ],
+      "video": "videos/seated-leg-curl.mp4",
+      "image": "images/seated-leg-curl.webp",
+      "legacyIds": [
+        "0599"
+      ],
+      "url": "https://movekit.com/exercises/seated-leg-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "690",
+      "slug": "single-arm-dumbbell-snatch",
+      "name": "Single-Arm DB Snatch",
+      "aliases": [
+        "One-Arm Dumbbell Snatch",
+        "Unilateral DB Snatch"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Quadriceps",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.53,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "Build full-body power with a one-arm dumbbell lift from the floor to an overhead catch, followed by a controlled return.",
+      "instructions": [
+        "Place one dumbbell on the floor between your feet, stand with your feet about shoulder-width apart, and grip it with one hand.",
+        "Hinge forward and bend your knees, keeping your back flat, your working arm straight and your free arm clear of the dumbbell.",
+        "Drive through your feet and explosively extend your hips and knees, letting the dumbbell rise close to your body with your arm still straight.",
+        "Shrug the working shoulder, pull your elbow upward, then dip into a partial squat and punch the dumbbell to a locked-out position overhead.",
+        "Stand tall with your hips and knees extended and the dumbbell stacked over your body, keeping your free arm clear of the load.",
+        "Lower the dumbbell under control past shoulder height and between your legs to the floor, then reset your stance and grip."
+      ],
+      "video": "videos/single-arm-dumbbell-snatch.mp4",
+      "image": "images/single-arm-dumbbell-snatch.webp",
+      "legacyIds": [
+        "3888"
+      ],
+      "url": "https://movekit.com/exercises/single-arm-dumbbell-snatch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "763",
+      "slug": "single-arm-kettlebell-clean",
+      "name": "Single-Arm Kettlebell Clean",
+      "aliases": [
+        "One-Arm Kettlebell Clean",
+        "Single-Arm KB Clean",
+        "One-Hand Kettlebell Clean"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Forearms",
+        "Trapezius",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.71,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A one-arm kettlebell lift in which a hip hinge and hip snap bring the bell from between your legs up to the rack at chest height.",
+      "instructions": [
+        "Stand tall with your feet about hip-width apart and one kettlebell racked at chest height, elbow against your ribs, the bell resting on your forearm and your free arm held out low for balance.",
+        "Push your hips back and let the bell drop out of the rack as you hinge forward, keeping your back flat and your knees slightly bent.",
+        "Let the bell swing back between your thighs while your free arm reaches out behind you for balance.",
+        "Drive your feet into the floor and snap your hips forward, squeezing your glutes as you rise to a tall stance.",
+        "Keep your elbow close and pull it in toward your ribs so the bell travels up near your body, turns over your forearm and lands in the rack at chest height.",
+        "Guide the bell back down from the rack into the next hinge, and switch hands after you finish your repetitions."
+      ],
+      "video": "videos/single-arm-kettlebell-clean.mp4",
+      "image": "images/single-arm-kettlebell-clean.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-arm-kettlebell-clean",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "764",
+      "slug": "single-arm-kettlebell-swing",
+      "name": "Single-Arm Kettlebell Swing",
+      "aliases": [
+        "One-Arm Kettlebell Swing",
+        "Single-Arm KB Swing",
+        "One-Hand Kettlebell Swing"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Quadriceps",
+        "Lower Back",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Kettlebell"
+      ],
+      "implementsNeeded": 1,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.9,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A one-handed hip-hinge swing that sends a kettlebell from between the legs to shoulder height using the glutes and hamstrings.",
+      "instructions": [
+        "Stand with your feet about shoulder-width apart, hinge at the hips with the knees bent, and hold the kettlebell handle in one hand with an overhand grip while the other arm hangs free.",
+        "Keep your back straight and your chest forward, then hike the kettlebell back between your thighs, with your torso leaning forward and your arm straight.",
+        "Drive your hips forward by squeezing the glutes and straightening the knees and hips, so the force comes from the legs and hips and not the shoulder.",
+        "Let that momentum carry the kettlebell forward and up to about shoulder height with the working arm straight, while the free arm stays relaxed by your side.",
+        "Stand tall at the top with your hips fully extended and your ribs stacked over your pelvis, without leaning back.",
+        "Let the kettlebell fall and guide it back between your thighs by hinging at the hips and bending the knees, then repeat, and switch hands after the set."
+      ],
+      "video": "videos/single-arm-kettlebell-swing.mp4",
+      "image": "images/single-arm-kettlebell-swing.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-arm-kettlebell-swing",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "356",
+      "slug": "single-leg-back-extension",
+      "name": "Single-Leg Back Extension",
+      "aliases": [
+        "Single-Leg 45-Degree Back Extension",
+        "Single-Leg Roman Chair Back Extension",
+        "One-Leg Back Extension"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings",
+        "Lower Back"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A single-leg 45-degree back extension with one ankle braced under the roller. The working hip drives the lift while the spine stays neutral.",
+      "instructions": [
+        "Set the hip pad of a 45-degree back extension bench just below your pelvis.",
+        "Anchor one leg under the ankle roller with that foot flat on the platform, and rest the other leg unhooked on top of the ankle roller.",
+        "Hold your hands together in front of your chest, brace your abdominals, and line up your head, spine and hips.",
+        "Hinge at the hips and lower your torso until you feel the hamstrings of the working leg lengthen.",
+        "Drive the working hip into the pad and extend until your body forms a straight line.",
+        "Pause at the top, lower with the same tempo, then repeat and switch legs."
+      ],
+      "video": "videos/single-leg-back-extension.mp4",
+      "image": "images/single-leg-back-extension.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-leg-back-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "357",
+      "slug": "single-leg-dumbbell-romanian-deadlift",
+      "name": "Single-Leg Dumbbell Romanian Deadlift",
+      "aliases": [
+        "Single-Leg DB RDL",
+        "One-Leg Dumbbell RDL",
+        "Unilateral Dumbbell Romanian Deadlift",
+        "Single-Leg Dumbbell RDL"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 9.87,
+      "met": 6.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A single-leg hip hinge with two dumbbells, loading one hamstring and glute while the free leg extends behind.",
+      "instructions": [
+        "Hold a dumbbell in each hand and stand with your weight on one leg.",
+        "Soften the standing knee and set your shoulders back.",
+        "Push the standing hip back and let the free leg lift behind you with its knee bent.",
+        "Lower the dumbbells along the standing leg to about the upper shin.",
+        "Keep the hips level and the spine long throughout the descent.",
+        "Drive the standing hip forward to stand, then switch sides."
+      ],
+      "video": "videos/single-leg-dumbbell-romanian-deadlift.mp4",
+      "image": "images/single-leg-dumbbell-romanian-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-leg-dumbbell-romanian-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "360",
+      "slug": "single-leg-kettlebell-romanian-deadlift-deficit",
+      "name": "Single-Leg Kettlebell Romanian Deadlift (Deficit)",
+      "aliases": [
+        "Deficit Single-Leg RDL",
+        "Single-Leg RDL from a Low Platform",
+        "Elevated Single-Leg Kettlebell RDL",
+        "Deficit Two-Kettlebell Single-Leg RDL"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Calves"
+      ],
+      "equipment": [
+        "Kettlebell",
+        "Box"
+      ],
+      "implementsNeeded": 2,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 8.8,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A single-leg Romanian deadlift with two kettlebells and the working foot on a low platform.",
+      "instructions": [
+        "Set a stable platform one to three inches high and stand on it with one foot.",
+        "Hold a kettlebell in each hand and shift your weight onto the standing leg.",
+        "Soften the standing knee and set your shoulders back.",
+        "Push the hip back and let the free leg extend behind you.",
+        "Let the kettlebells hang as you hinge, lowering toward platform height while keeping the hips level.",
+        "Drive the hip forward to stand, then finish the set and switch sides."
+      ],
+      "video": "videos/single-leg-kettlebell-romanian-deadlift-deficit.mp4",
+      "image": "images/single-leg-kettlebell-romanian-deadlift-deficit.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-leg-kettlebell-romanian-deadlift-deficit",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "766",
+      "slug": "single-leg-long-lever-hamstring-bridge",
+      "name": "Single-Leg Long-Lever Hamstring Bridge",
+      "aliases": [
+        "Cook-Style Single-Leg Long-Lever Bridge",
+        "Single-Leg Extended-Foot Hamstring Bridge",
+        "Unilateral Long-Lever Hamstring Bridge"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 3.83,
+      "met": 6.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A floor bridge that loads the hamstrings and glutes on one side with the leg extended and the opposite knee held to the chest.",
+      "instructions": [
+        "Lie on your back on a mat or the floor and bring one knee up toward your chest.",
+        "Clasp both hands around the shin of that raised leg, just below the knee, and hold it close to your chest.",
+        "Extend the other leg along the floor with the heel down, the toes pulled up and only a slight bend in the knee.",
+        "Brace your abdominals so your lower back stays settled and your shoulders and head remain on the floor.",
+        "Press the heel of the extended leg into the floor and lift your hips a short, controlled distance until you feel the back of that thigh working.",
+        "Lower your hips to the floor with control, repeat for the planned repetitions, then switch legs."
+      ],
+      "video": "videos/single-leg-long-lever-hamstring-bridge.mp4",
+      "image": "images/single-leg-long-lever-hamstring-bridge.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-leg-long-lever-hamstring-bridge",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "199",
+      "slug": "single-legged-romanian-deadlifts",
+      "name": "Single Legged Romanian Deadlifts",
+      "aliases": [
+        "Bodyweight Single-Leg Romanian Deadlift",
+        "Bodyweight Single-Leg RDL",
+        "Unloaded Single-Leg RDL"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.27,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A bodyweight single-leg hinge that loads the glutes and hamstrings while training balance: the single-leg answer to the RDL.",
+      "instructions": [
+        "Stand tall on one leg with a slight bend in the standing knee and arms hanging at your sides.",
+        "Brace your core and pull your shoulder blades down to set a tall, stable torso position.",
+        "Hinge at the hip by pushing the standing-leg hip back, letting the back leg float up behind you.",
+        "Keep your head aligned with your torso as you lower toward the floor, allowing the back knee to remain bent.",
+        "Stop when you feel a deep stretch in the standing leg's hamstring, with the torso roughly parallel to the floor.",
+        "Drive the standing-leg hip forward to return to the start position, squeezing the glute at the top."
+      ],
+      "video": "videos/single-legged-romanian-deadlifts.mp4",
+      "image": "images/single-legged-romanian-deadlifts.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-legged-romanian-deadlifts",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "836",
+      "slug": "sit-and-reach-test",
+      "name": "Sit-and-Reach Test",
+      "aliases": [
+        "Seated Hamstring Reach Test",
+        "Floor Sit and Reach",
+        "Sit and Reach Flexibility Test"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Lower Back"
+      ],
+      "secondaryMuscles": [
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch",
+        "Mobility"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.03,
+      "met": 2.3,
+      "mechanic": null,
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A seated flexibility test: reach both hands toward your toes with straight legs to check hamstring and lower back range.",
+      "instructions": [
+        "Sit on the floor with both legs straight out in front of you, feet close together and toes pointing up.",
+        "Rest both hands on your shins or knees, keep your knees straight and your thighs on the floor.",
+        "Drop your chin slightly and reach both hands forward above your legs, folding from the hips and letting the spine round.",
+        "Reach toward your toes with both hands at the same level, moving slowly with no bouncing or jerking.",
+        "Hold the furthest point you can reach with straight knees for one to two seconds.",
+        "Roll back up slowly, bringing your hands back through the air to your shins, and return to the starting seated position."
+      ],
+      "video": "videos/sit-and-reach-test.mp4",
+      "image": "images/sit-and-reach-test.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/sit-and-reach-test",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "538",
+      "slug": "slider-leg-curl",
+      "name": "Slider Leg Curl",
+      "aliases": [
+        "Single-Leg Slider Leg Curl",
+        "Single-Leg Slider Hamstring Curl",
+        "Single-Leg Slider Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Slider"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.04,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A single-leg hip bridge that curls one heel inward on a small round slider, then extends it back out.",
+      "instructions": [
+        "Lie on your back with one heel on a small round slider and the other leg bent in the air.",
+        "Place the arms on the floor and lift the hips into a low bridge.",
+        "Start with your working heel on the slider and your toes lifted. Aim to keep pressure through your heel as you curl.",
+        "Curl the heel toward the hips by bending the working knee, hips staying up.",
+        "Extend the working knee to slide the heel back out under control.",
+        "Keep the free leg, shoulders, and head still, then switch sides after the set."
+      ],
+      "video": "videos/slider-leg-curl.mp4",
+      "image": "images/slider-leg-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/slider-leg-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "770",
+      "slug": "smith-machine-good-morning",
+      "name": "Smith Machine Good Morning",
+      "aliases": [
+        "Smith Good Morning",
+        "Guided-Bar Good Morning",
+        "Smith Machine Hip Hinge"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.73,
+      "met": 4.7,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A hip-hinge on the Smith machine with the bar across the upper back, working the hamstrings and glutes along a fixed bar path.",
+      "instructions": [
+        "Set the Smith machine bar to about shoulder height and the safety stops to about waist height.",
+        "Step under the bar so it rests across your upper traps, below the bump at the base of your neck, and hold it overhand with both hands just outside your shoulders.",
+        "Stand with your feet about hip-width apart and the bar over midfoot, brace your core, then lift and turn the bar to release it from the hooks.",
+        "Keep your knees slightly bent and push your hips back, leaning your torso well forward while your back stays flat and your head stays in line with your spine.",
+        "Stop when you feel a strong stretch in your hamstrings, with your shins close to vertical.",
+        "Drive your hips forward and squeeze your glutes to stand tall again, then reset your brace before the next rep."
+      ],
+      "video": "videos/smith-machine-good-morning.mp4",
+      "image": "images/smith-machine-good-morning.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/smith-machine-good-morning",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "374",
+      "slug": "snatch-grip-deadlift",
+      "name": "Snatch-Grip Deadlift",
+      "aliases": [
+        "SGDL",
+        "Snatch Deadlift",
+        "Wide-Grip Deadlift"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes",
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core",
+        "Forearms",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge",
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "durationSeconds": 6.93,
+      "met": 7.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A deadlift pulled from a very wide snatch grip, which lowers the start position and loads the upper back hard.",
+      "instructions": [
+        "Set the bar over your midfoot and take a hip width stance.",
+        "Push your hips back and bend your knees, keeping your torso inclined forward.",
+        "Take a wide double overhand grip so your arms angle outward from your shoulders to your hands.",
+        "Pull the slack out of the bar and let your hips settle so the armpits sit over the bar.",
+        "Drive through the whole foot and extend the knees and hips, keeping the bar against your legs.",
+        "Stand tall at lockout, then bend your hips and knees to lower the bar to lower-shin height."
+      ],
+      "video": "videos/snatch-grip-deadlift.mp4",
+      "image": "images/snatch-grip-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/snatch-grip-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "542",
+      "slug": "spiderman-stretch",
+      "name": "Spiderman Stretch",
+      "aliases": [
+        "Spider-Man Stretch",
+        "Spiderman Lunge",
+        "Lunge Hip Opener Stretch"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch",
+        "Lunge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.93,
+      "met": 2.3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A hands-supported hip opener: one foot steps outside the same-side hand while the trailing knee lowers to the floor.",
+      "instructions": [
+        "Start with your hands under your shoulders, knees bent and toes on the floor.",
+        "Brace the trunk so the hips stay level and do not pike or sag.",
+        "Step one foot forward and outward, landing to the side and slightly behind the same-side hand with your heel slightly raised.",
+        "Keep the hips low and let the trailing knee rest on the floor so the front of that hip opens.",
+        "Hold the open stance briefly, then return the foot to the bent-knee support position.",
+        "Alternate sides, matching the clip's left-right cycle."
+      ],
+      "video": "videos/spiderman-stretch.mp4",
+      "image": "images/spiderman-stretch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/spiderman-stretch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "772",
+      "slug": "squat-machine-good-morning",
+      "name": "Squat Machine Good Morning",
+      "aliases": [
+        "Plate-Loaded Squat Machine Good Morning",
+        "V-Squat Machine Good Morning",
+        "Machine Squat Good Morning"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Core"
+      ],
+      "equipment": [
+        "Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.46,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A plate-loaded squat machine hip hinge that trains the glutes and hamstrings while the machine guides the path.",
+      "instructions": [
+        "Set the shoulder pads so they rest across your upper back, then step onto the foot platform with both feet flat and your knees slightly bent.",
+        "Take hold of the handles beside your head with both hands, press your upper back into the pads and brace your core.",
+        "Let your knees bend as your hips travel back, so your torso tips forward as one line.",
+        "Lower until you feel a strong stretch in your hamstrings, keeping your back flat and your heels on the platform.",
+        "Pause briefly at the bottom, then drive your hips forward by pushing through your midfoot and heels.",
+        "Return to the start position with your glutes squeezed, without leaning back or locking your knees hard, then repeat."
+      ],
+      "video": "videos/squat-machine-good-morning.mp4",
+      "image": "images/squat-machine-good-morning.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/squat-machine-good-morning",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "380",
+      "slug": "stability-ball-leg-curl",
+      "name": "Stability Ball Leg Curl",
+      "aliases": [
+        "Swiss Ball Leg Curl",
+        "Stability Ball Hamstring Curl",
+        "Physio Ball Leg Curl",
+        "Exercise Ball Leg Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Stability Ball"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A supine bridge with the heels on a stability ball, curling the ball toward the hips while the pelvis stays lifted.",
+      "instructions": [
+        "Lie on your back with both heels resting on a stability ball.",
+        "Place your arms out to your sides, palms down, and brace your midsection.",
+        "Lift your hips off the floor into a low bridge.",
+        "Bend your knees and pull the ball toward your hips, letting your hips rise as the ball rolls in.",
+        "Pause with your knees bent and your shins angled down toward your heels on the ball.",
+        "Roll the ball back out under control. Let your hips lower while keeping them off the floor, then repeat."
+      ],
+      "video": "videos/stability-ball-leg-curl.mp4",
+      "image": "images/stability-ball-leg-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/stability-ball-leg-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "779",
+      "slug": "straight-leg-hip-thrust-hold",
+      "name": "Straight Leg Hip Thrust Hold",
+      "aliases": [
+        "Bench-Heel Straight-Leg Bridge Hold",
+        "Elevated Straight-Leg Glute Bridge Hold",
+        "Straight-Leg Hip Bridge Hold"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.27,
+      "met": 3.0,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A bodyweight hip thrust hold with both legs straight and heels on a bench, finishing in a held line from shoulders to feet.",
+      "instructions": [
+        "Lie on your back on the floor with your legs straight and together, and rest your heels on the edge of a bench.",
+        "Place your arms along your sides and press them into the floor for stability.",
+        "Brace your core and press your heels into the bench.",
+        "Drive your hips up until your shoulders, hips and feet form one straight line, keeping both legs straight.",
+        "Squeeze your glutes and hold the top position for the planned time, breathing steadily.",
+        "Lower your hips under control back toward the floor, then reset before the next hold."
+      ],
+      "video": "videos/straight-leg-hip-thrust-hold.mp4",
+      "image": "images/straight-leg-hip-thrust-hold.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/straight-leg-hip-thrust-hold",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "840",
+      "slug": "supine-straight-leg-raise-test",
+      "name": "Straight Leg Raise (SLR)",
+      "aliases": [
+        "Active Straight Leg Raise Test",
+        "ASLR Test",
+        "Supine Hamstring Raise Test"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.03,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A supine, single-leg raise with a straight knee that works the hamstrings and glutes while the other leg stays flat on the floor.",
+      "instructions": [
+        "Lie on your back on a firm surface with both legs straight and together, arms resting at your sides with the palms up.",
+        "Brace your abdominals, tighten the thigh of the working leg, and press your head and lower back toward the floor.",
+        "Raise the working leg with the knee fully straight while the other leg stays flat on the floor.",
+        "Keep lifting slowly until the working leg is roughly vertical over the hip, or as high as you can keep the knee straight and the pelvis still.",
+        "Lower the working leg with control, keeping the knee straight the whole way down.",
+        "Rest the working leg beside the other leg on the floor, then repeat for the planned reps and switch to the other side."
+      ],
+      "video": "videos/supine-straight-leg-raise-test.mp4",
+      "image": "images/supine-straight-leg-raise-test.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/supine-straight-leg-raise-test",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "631",
+      "slug": "suspension-assisted-hip-hinge",
+      "name": "Suspension Assisted Hip Hinge",
+      "aliases": [
+        "Suspension Strap Assisted Hip Hinge",
+        "Suspension Supported Hip Hinge",
+        "Suspended Assisted Hip Hinge"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.67,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A standing hip hinge with both hands on suspension strap handles, folding at the hips with the straps taut.",
+      "instructions": [
+        "Hold one handle in each hand and face the anchor point.",
+        "Step back until the straps are taut, then stand with your feet flat on the floor and your arms straight out in front of you.",
+        "Soften your knees slightly and brace your core so your spine stays long and your head stays in line with it.",
+        "Send your hips straight back and fold forward at the hips, keeping your arms straight and the straps taut, until your torso leans well forward.",
+        "Pause when you feel the back of your thighs working, with your back flat and only a small bend in your knees.",
+        "Push your feet into the floor, drive your hips forward to stand tall and squeeze your glutes, then fold back at the hips for the next repetition."
+      ],
+      "video": "videos/suspension-assisted-hip-hinge.mp4",
+      "image": "images/suspension-assisted-hip-hinge.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-assisted-hip-hinge",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "635",
+      "slug": "suspension-assisted-single-leg-hinge",
+      "name": "Suspension Assisted Single-Leg Hinge",
+      "aliases": [
+        "Suspension Strap Single-Leg RDL",
+        "Suspension Assisted Single-Leg Deadlift",
+        "Suspended Assisted Single-Leg Hinge"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Lower Back"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.6,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": true,
+      "description": "A standing single-leg hip hinge with both suspension strap handles held for balance, training the glutes and hamstrings of the standing leg.",
+      "instructions": [
+        "Set the straps to mid length, face the anchor, and hold both handles with straight arms in front of your body, standing tall with your feet close together.",
+        "Take light tension in the straps and shift your weight onto the standing leg, keeping a soft bend in that knee.",
+        "Hinge at the hip of the standing leg, sending your hips back as your torso tips forward and the other leg reaches straight back behind you.",
+        "Keep your arms straight and your spine neutral as you continue until your torso is close to parallel with the floor and the free leg is roughly in line with it.",
+        "Keep both hip bones facing the floor, then press through the heel of the standing foot and squeeze the glute to raise your torso.",
+        "Stand back up to a tall position, letting the toes of the free foot touch down behind you, and repeat all reps before switching to the other side."
+      ],
+      "video": "videos/suspension-assisted-single-leg-hinge.mp4",
+      "image": "images/suspension-assisted-single-leg-hinge.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-assisted-single-leg-hinge",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "648",
+      "slug": "suspension-hamstring-curl",
+      "name": "Suspension Hamstring Curl",
+      "aliases": [
+        "Suspension Strap Hamstring Curl",
+        "Suspension Supine Leg Curl",
+        "Suspended Hamstring Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Core"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.2,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A suspended bridge hamstring curl: heels in suspension strap foot cradles, hips raised, knees bend to draw the heels toward you.",
+      "instructions": [
+        "Set the cradles at about calf height, lie on your back under the anchor point with your arms flat on the floor beside you, palms down, and place both heels in the cradles.",
+        "Press your heels into the cradles, tighten your core and glutes, and lift your hips until your body forms one line from shoulders to heels with your legs straight.",
+        "Keep your feet together and your head, shoulders and arms resting on the floor.",
+        "Bend your knees and draw your heels toward your hips, letting your hips rise slightly as the knees fold.",
+        "Pause briefly with your heels close to your hips, keeping the straps from swinging back and forth.",
+        "Straighten your legs slowly back to the starting line, keeping your hips lifted until you finish the set."
+      ],
+      "video": "videos/suspension-hamstring-curl.mp4",
+      "image": "images/suspension-hamstring-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-hamstring-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "649",
+      "slug": "suspension-hamstring-stretch",
+      "name": "Suspension Hamstring Stretch",
+      "aliases": [
+        "Suspension Strap Hamstring Stretch",
+        "Suspension Standing Hamstring Stretch",
+        "Suspended Hamstring Stretch"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Calves"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Stretch",
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.75,
+      "met": 2.3,
+      "mechanic": "compound",
+      "forceType": "static",
+      "isUnilateral": false,
+      "description": "A standing hamstring stretch on suspension straps: heel forward, hips back, and both hands on the handles for balance.",
+      "instructions": [
+        "Face the anchor point and take one handle in each hand with your arms reaching forward.",
+        "Step back until the straps carry light tension, then plant your feet about hip-width apart.",
+        "Slide one foot ahead so the heel rests on the floor with the toes pointing up, and keep the other foot flat with the knee bent.",
+        "Lift your chest and keep your spine long, with the front leg nearly straight.",
+        "Send your hips back and down, hinging forward until you feel a gentle pull along the back of the front thigh, and use the handles for balance only.",
+        "Hold for 15 to 30 seconds while breathing steadily, then drive through the flat foot to rise, step the front foot back and repeat on the other side."
+      ],
+      "video": "videos/suspension-hamstring-stretch.mp4",
+      "image": "images/suspension-hamstring-stretch.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-hamstring-stretch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "671",
+      "slug": "suspension-hip-press",
+      "name": "Suspension Hip Press",
+      "aliases": [
+        "Suspension Strap Glute Bridge",
+        "Suspended Hip Bridge",
+        "Suspended Hip Press"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Suspension Straps"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.27,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "Lift your hips from a supine position with both feet supported in suspension strap foot cradles, training the glutes, hamstrings, and trunk control.",
+      "instructions": [
+        "Lie on your back with your knees bent, and place both feet in the suspension strap foot cradles so the loops support them forward of the heels.",
+        "Keep your feet together, point your toes toward your shins, and rest your arms at your sides with your palms flat on the floor.",
+        "Brace your abdomen and squeeze your glutes while keeping your head, shoulders, and upper back on the floor.",
+        "Exhale and press through both supported feet to lift your hips until your shoulders, hips, and knees form a straight line.",
+        "Pause briefly without arching your lower back, and keep your knees bent and the straps still.",
+        "Inhale and slowly lower your hips to the starting position while maintaining control."
+      ],
+      "video": "videos/suspension-hip-press.mp4",
+      "image": "images/suspension-hip-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/suspension-hip-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "386",
+      "slug": "swim-kick-drill",
+      "name": "Swim Kick Drill",
+      "aliases": [
+        "Flutter Kick Drill",
+        "Freestyle Kick Drill",
+        "Freestyle Flutter Kick Drill"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Calves",
+        "Back",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Cardio"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 3.67,
+      "met": 7.0,
+      "mechanic": null,
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "An isolated freestyle flutter kick drill that builds propulsion and body position without using the arms.",
+      "instructions": [
+        "Push off into a streamlined position on your front with the body long and the head neutral.",
+        "Hold one arm extended ahead and the other bent back with its hand beside your hip, so the arms take no part in propulsion.",
+        "Point the toes and keep the ankles loose so the feet can whip through the water.",
+        "Start each down-kick from the hip, letting the knee bend follow and the ankle finish the movement.",
+        "Bring each leg back up with a soft knee bend and keep both feet submerged.",
+        "Kick at a quick rate over a small range for the length of the drill, then reset and repeat."
+      ],
+      "video": "videos/swim-kick-drill.mp4",
+      "image": "images/swim-kick-drill.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/swim-kick-drill",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "781",
+      "slug": "t-bar-stiff-leg-deadlift",
+      "name": "T Bar Stiff Leg Deadlift",
+      "aliases": [
+        "Landmine Stiff-Leg Deadlift",
+        "T-Bar Stiff-Legged Deadlift",
+        "Landmine SLDL"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell",
+        "Landmine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.8,
+      "met": 6.3,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A stiff-leg hip hinge with a barbell anchored at one end, working the hamstrings and glutes.",
+      "instructions": [
+        "Stand facing the anchored end of the bar with your feet about hip-width apart and flat on the floor.",
+        "Grip the free end of the bar with both hands and stand tall with your arms straight and the bar in front of your thighs.",
+        "Brace your abs, set your shoulders down and back, and keep your knees soft and almost straight.",
+        "Push your hips back and hinge forward, keeping your arms straight and your back flat, until the bar end is about mid-shin height.",
+        "Keep your weight spread over the whole foot, then push the floor away and drive your hips forward to stand up with the bar close to your legs.",
+        "Finish standing tall with your hips extended and the bar back in front of your thighs, then hinge again for the next repetition."
+      ],
+      "video": "videos/t-bar-stiff-leg-deadlift.mp4",
+      "image": "images/t-bar-stiff-leg-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/t-bar-stiff-leg-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "393",
+      "slug": "towel-slide-leg-curl",
+      "name": "Towel Slide Leg Curl",
+      "aliases": [
+        "Towel Hamstring Curl",
+        "Supine Towel Leg Curl",
+        "Heel Slide Leg Curl"
+      ],
+      "primaryMuscles": [
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Glutes",
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Towel"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.04,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A supine bridge with the heels on towels, sliding them toward the hips and back out under hamstring control.",
+      "instructions": [
+        "Lie on your back with a folded towel under each heel on a smooth floor.",
+        "Bend your knees slightly and rest your arms on the floor beside you.",
+        "Press through your heels and lift your hips until your body forms a line.",
+        "Slide both heels in toward your glutes while keeping the hips high.",
+        "Push the heels back out slowly until the legs are almost straight.",
+        "Hold the hips up throughout and repeat for the prescribed reps."
+      ],
+      "video": "videos/towel-slide-leg-curl.mp4",
+      "image": "images/towel-slide-leg-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/towel-slide-leg-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "395",
+      "slug": "trap-bar-deadlift",
+      "name": "Trap Bar Deadlift",
+      "aliases": [
+        "Hex Bar Deadlift",
+        "Hex Bar DL",
+        "Trap Bar DL"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Trapezius",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Barbell"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "met": 5.5,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A loaded hip hinge pulled from inside a hexagonal bar using raised neutral-grip side handles.",
+      "instructions": [
+        "Step inside the trap bar with the handles at your sides, feet about hip width apart.",
+        "Send your hips back and bend your knees while keeping a neutral spine until you can grip the handles.",
+        "Take a neutral grip with your armpits directly over the handles and your shins near vertical.",
+        "Pull the slack out of the bar, brace your trunk, and squeeze your lats.",
+        "Drive through the whole foot and extend your knees and hips together until you stand tall.",
+        "Reverse the hinge and return the bar to the floor under control."
+      ],
+      "video": "videos/trap-bar-deadlift.mp4",
+      "image": "images/trap-bar-deadlift.webp",
+      "legacyIds": [
+        "0811"
+      ],
+      "url": "https://movekit.com/exercises/trap-bar-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "557",
+      "slug": "tuck-jump",
+      "name": "Tuck Jumps",
+      "aliases": [
+        "Tuck Jump",
+        "Knee Tuck Jump",
+        "Double-Leg Tuck Jump"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.47,
+      "met": 7.5,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A two-footed plyometric jump that lifts both knees toward the torso in the air, then lands softly on the balls of the feet.",
+      "instructions": [
+        "Stand with the feet about hip-width apart and the arms extended forward.",
+        "Brace the trunk and keep the chest up before the first jump.",
+        "Dip quickly by sitting the hips back and bending the knees.",
+        "Drive through both feet and keep the arms extended forward as you jump straight up.",
+        "Lift both knees toward your torso at the peak, keeping your chest lifted.",
+        "Extend your legs toward the floor and land softly on the balls of your feet with bent knees."
+      ],
+      "video": "videos/tuck-jump.mp4",
+      "image": "images/tuck-jump.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/tuck-jump",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "697",
+      "slug": "vertical-jump",
+      "name": "Vertical Jump",
+      "aliases": [
+        "Standing Vertical Leap",
+        "Countermovement Vertical Jump"
+      ],
+      "primaryMuscles": [
+        "Quadriceps",
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Calves",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "met": 6.8,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A maximal countermovement jump: a fast dip with the arms swinging back, then full hip, knee, and ankle extension upward.",
+      "instructions": [
+        "Stand upright with the feet about hip-width apart and the arms relaxed at the sides.",
+        "Brace the trunk and keep the chest up, eyes forward.",
+        "Drop quickly into a partial squat, pushing the hips back as the knees bend.",
+        "Swing both arms behind you as you descend to load the jump.",
+        "Reverse without pausing and extend hips, knees, and ankles as the arms swing overhead.",
+        "Land softly on the balls of the feet with the knees bent to absorb the landing."
+      ],
+      "video": "videos/vertical-jump.mp4",
+      "image": "images/vertical-jump.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/vertical-jump",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}

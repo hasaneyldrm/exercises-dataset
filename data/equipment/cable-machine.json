@@ -1,0 +1,3385 @@
+{
+  "equipment": "Cable Machine",
+  "slug": "cable-machine",
+  "count": 76,
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "© MoveKit (https://movekit.com)",
+    "mediaNotice": "Summary only; root LICENSE controls. MoveKit Media (videos/, images/, previews/) is licensed solely for private prototyping, personal learning, and non-commercial evaluation (no commercial or production use, streaming/hotlinking, off-GitHub mirroring, watermark removal, or AI/ML/pose extraction; EU Directive 2019/790 Art. 4(3) TDM rights reserved). Commercial licenses: https://movekit.com/license"
+  },
+  "attribution": "© MoveKit (https://movekit.com)",
+  "exercises": [
+    {
+      "id": "225",
+      "slug": "bayesian-curl",
+      "name": "Bayesian Curl",
+      "aliases": [
+        "Cable Bayesian Curl",
+        "Behind-the-Body Cable Curl",
+        "Stretch-Position Cable Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 6.53,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "Single-arm cable curl performed with the elbow held behind the torso to train the biceps in a stretched position.",
+      "instructions": [
+        "Set a single handle on the lowest pulley and select a light weight.",
+        "Face away from the stack and take the handle with your palm forward.",
+        "Step forward until your working elbow sits behind your ribs and the selected plates stay slightly lifted at the bottom.",
+        "Brace your abs and lean slightly forward in a split stance.",
+        "Bend the elbow to curl the handle toward your shoulder without letting the elbow move forward.",
+        "Lower under control back into the stretch, finish the set, then swap arms."
+      ],
+      "video": "videos/bayesian-curl.mp4",
+      "image": "images/bayesian-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/bayesian-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "60",
+      "slug": "cable-30-degree-shrug",
+      "name": "Cable 30 Degree Shrug",
+      "aliases": [
+        "Cable Shrug",
+        "Angled Cable Shrug",
+        "Low Pulley Shrug"
+      ],
+      "primaryMuscles": [
+        "Trapezius"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.0,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A cable shrug with your arms angled outward about 30 degrees to load the upper traps along their natural fiber line.",
+      "instructions": [
+        "Set both cables at the lowest pulley setting and attach a separate handle to each.",
+        "Stand centered between the low pulleys and grip one handle in each hand with arms straight.",
+        "Keep your torso upright with your arms angled outward about 30 degrees, keeping a flat back and braced core.",
+        "Let your shoulders relax down so the cable pulls your traps into a stretch.",
+        "Shrug both shoulders toward your ears while keeping your arms angled outward and your elbows nearly straight.",
+        "Lower the weight back down under control over 2 to 3 seconds and repeat for high reps."
+      ],
+      "video": "videos/cable-30-degree-shrug.mp4",
+      "image": "images/cable-30-degree-shrug.webp",
+      "legacyIds": [
+        "0220"
+      ],
+      "url": "https://movekit.com/exercises/cable-30-degree-shrug",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "61",
+      "slug": "cable-bar-curl",
+      "name": "Cable Bar Curl",
+      "aliases": [
+        "Low Pulley Bar Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing, two-handed biceps curl using a wide bar with angled ends on a low cable pulley.",
+      "instructions": [
+        "Attach a wide bar with downturned ends to the low pulley and grip the straight center section underhand at about shoulder width.",
+        "Step back so the cable has tension at full arm extension and stand tall with your elbows tucked at your ribs.",
+        "Curl the bar up toward your shoulders by bending only at the elbows, keeping the upper arms locked in place.",
+        "Squeeze the biceps hard at the top with the bar a few inches from your collarbone.",
+        "Lower the bar slowly over 2 to 3 seconds, fighting the cable tension all the way back to full extension.",
+        "Reset your stance and repeat for 10 to 15 controlled reps without using your back or hips."
+      ],
+      "video": "videos/cable-bar-curl.mp4",
+      "image": "images/cable-bar-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-bar-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "62",
+      "slug": "cable-bar-face-pull",
+      "name": "Cable Bar Face Pull",
+      "aliases": [
+        "Bar Face Pull",
+        "Angled Bar Face Pull",
+        "Standing Bar Face Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Back"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.8,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A high-cable face pull using a rigid angled-end bar that targets the rear delts and upper back.",
+      "instructions": [
+        "Set the pulley above head height and attach a rigid angled-end bar, then take an overhand grip about shoulder-width apart.",
+        "Step back until the cable has tension and stand upright with feet hip-width apart and a slight backward lean to counterbalance the pull.",
+        "Pull the bar toward your forehead with the elbows flaring wide and high, leading with the back of the upper arms.",
+        "Squeeze your rear delts and upper back at the end of the pull, keeping your wrists in line with your forearms.",
+        "Slowly let the bar travel back to full arm extension over 2 to 3 seconds, keeping the chest tall.",
+        "Repeat for 12 to 20 reps, prioritizing the squeeze and elbow path over loading heavy weight."
+      ],
+      "video": "videos/cable-bar-face-pull.mp4",
+      "image": "images/cable-bar-face-pull.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-bar-face-pull",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "63",
+      "slug": "cable-bar-pushdown",
+      "name": "Cable Bar Pushdown",
+      "aliases": [
+        "Straight Bar Pushdown",
+        "Straight Bar Tricep Pushdown",
+        "Bar Pushdown"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing triceps pushdown using a straight bar attachment: the most efficient way to isolate the triceps with cables.",
+      "instructions": [
+        "Set the pulley to the highest position and attach a straight bar, then grip it overhand at shoulder width.",
+        "Step close to the stack and tuck your elbows tight against your ribs with your forearms angled upward toward your chest.",
+        "Extend your elbows to press the bar down in an arc toward your thighs, keeping your upper arms steady.",
+        "Squeeze the triceps hard at the bottom with the arms straight and the bar near your thighs.",
+        "Let the bar travel back up slowly over 2 seconds, stopping when your forearms are angled upward toward your chest.",
+        "Repeat for 10 to 15 reps, keeping a steady forward torso lean and avoiding using bodyweight to muscle the bar down."
+      ],
+      "video": "videos/cable-bar-pushdown.mp4",
+      "image": "images/cable-bar-pushdown.webp",
+      "legacyIds": [
+        "0201"
+      ],
+      "url": "https://movekit.com/exercises/cable-bar-pushdown",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "597",
+      "slug": "cable-bar-reverse-grip-curl",
+      "name": "Cable Bar Reverse Grip Curl",
+      "aliases": [
+        "Reverse-Grip Cable Bar Curl"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing cable curl on a low pulley with a straight bar held palms down, built to load the forearms and the front of the upper arm.",
+      "instructions": [
+        "Attach a straight bar to a low pulley on a cable machine and select a load you can lift without swinging.",
+        "Face the stack, grip the bar with your palms down and your hands about shoulder-width apart, then step back until the cable is taut.",
+        "Set your feet about hip-width apart, stand tall with your chest up, and tuck your elbows against your sides with the bar resting at upper thigh height.",
+        "Bend your elbows to curl the bar toward the front of your shoulders, keeping your palms facing down and your wrists straight.",
+        "Pause briefly at the top with your elbows still at your sides and your torso upright.",
+        "Lower the bar under control until your arms are nearly straight and the cable is still taut, then repeat for the planned reps."
+      ],
+      "video": "videos/cable-bar-reverse-grip-curl.mp4",
+      "image": "images/cable-bar-reverse-grip-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-bar-reverse-grip-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "64",
+      "slug": "cable-bench-chest-fly",
+      "name": "Cable Bench Chest Fly",
+      "aliases": [
+        "Bench Cable Fly",
+        "Flat Bench Cable Fly",
+        "Seated Cable Chest Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bench-supported cable fly that puts the chest under deep stretch with constant tension top to bottom.",
+      "instructions": [
+        "Position a flat bench between two cable stations and set both pulleys around seated shoulder height with single handles.",
+        "Sit upright on the bench and bring both handles together in front of your chest with a slight bend in your elbows.",
+        "Move the handles out to your sides in a wide arc at shoulder height, keeping the elbow angle locked throughout.",
+        "Stop when your hands are roughly level with your shoulders and you feel a deep stretch across the chest.",
+        "Bring the handles back together in the same arc by squeezing the chest, finishing with the hands meeting in front of your chest.",
+        "Pause at the top with a hard chest squeeze, then repeat for 10 to 15 controlled reps."
+      ],
+      "video": "videos/cable-bench-chest-fly.mp4",
+      "image": "images/cable-bench-chest-fly.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-bench-chest-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "65",
+      "slug": "cable-bench-press",
+      "name": "Cable Bench Press",
+      "aliases": [
+        "Bench Cable Press",
+        "Seated Cable Chest Press",
+        "Seated Cable Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A bench-supported cable press that trains the chest and triceps with smooth, constant tension through the full press.",
+      "instructions": [
+        "Use a seated bench with a tall, slightly reclined backrest and set both cable pulleys behind you at chest height with single handles.",
+        "Sit back against the backrest and press both handles forward so your arms are extended in front of your chest.",
+        "Bring the handles back toward your chest with the elbows tracking at about 60 to 75 degrees from your torso.",
+        "Pause briefly at the bottom with a deep chest stretch and a tight upper back pressed into the bench.",
+        "Press both handles forward in a slight arc, bringing them closer together in front of your chest at full arm extension.",
+        "Squeeze the chest at the top and repeat for 8 to 12 controlled reps."
+      ],
+      "video": "videos/cable-bench-press.mp4",
+      "image": "images/cable-bench-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "66",
+      "slug": "cable-bench-straight-leg-kickback",
+      "name": "Cable Bench Straight Leg Kickback",
+      "aliases": [
+        "Bench Cable Kickback",
+        "Straight-Leg Cable Kickback",
+        "Kneeling Bench Cable Kickback"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Cable Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A bench-supported cable kickback that targets the glutes as the working leg extends back and straightens against cable resistance.",
+      "instructions": [
+        "Attach a cable cuff to your ankle and set the pulley to the lowest position, then face the cable stack.",
+        "Place the other knee and shin on a flat bench and support yourself with both hands, keeping your arms straight.",
+        "Brace your core and start with the working leg lightly forward so the cable has tension at rest.",
+        "Drive the leg back and up by squeezing the glute, letting the knee straighten as you reach about hip height.",
+        "Pause at the top for a hard glute squeeze, keeping your hips level and your lower back neutral.",
+        "Lower the leg under control back to the start, then repeat for 12 to 15 reps before switching sides."
+      ],
+      "video": "videos/cable-bench-straight-leg-kickback.mp4",
+      "image": "images/cable-bench-straight-leg-kickback.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-bench-straight-leg-kickback",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "67",
+      "slug": "cable-chest-press",
+      "name": "Cable Chest Press",
+      "aliases": [
+        "Standing Cable Chest Press",
+        "Standing Cable Press",
+        "Upright Cable Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.03,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing cable press that trains the chest, triceps, and front delts through a horizontal push pattern with constant tension.",
+      "instructions": [
+        "Set both cable pulleys near head height and grip a single handle in each hand with an overhand grip.",
+        "Step forward into a staggered stance with one foot ahead of the other and brace your core hard.",
+        "Start with the handles by your chest, elbows tucked at about 60 to 75 degrees from your torso.",
+        "Press both handles forward and slightly downward until your arms reach full extension in front of your chest, keeping the handles about shoulder width apart.",
+        "Squeeze the chest at the top, then return the handles slowly to the start over 2 to 3 seconds.",
+        "Repeat for 10 to 15 reps, keeping the torso upright and the staggered stance locked the whole set."
+      ],
+      "video": "videos/cable-chest-press.mp4",
+      "image": "images/cable-chest-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-chest-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "444",
+      "slug": "cable-chop",
+      "name": "Cable Chop",
+      "aliases": [
+        "High Cable Chop",
+        "Diagonal Cable Chop",
+        "High-to-Low Cable Chop"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "A standing diagonal cable pull across the body, with both hands sharing a handle and the obliques highlighted through the turn.",
+      "instructions": [
+        "Set the cable above shoulder height and stand sideways to the stack.",
+        "Hold one handle with both hands and take a comfortably wide stance.",
+        "Brace the trunk with the hands near the high-pulley side.",
+        "Turn smoothly while guiding the handle down across the body.",
+        "Finish near the opposite hip without pulling the shoulders upward.",
+        "Control the return to the high starting position before repeating."
+      ],
+      "video": "videos/cable-chop.mp4",
+      "image": "images/cable-chop.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-chop",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "598",
+      "slug": "cable-crossover-rear-delt-fly",
+      "name": "Cable Rear Delt Fly (crossover, shoulder height)",
+      "aliases": [
+        "High-Pulley Cable Rear Delt Crossover",
+        "Standing Cable Crossover Reverse Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing cable fly on a dual-pulley machine that trains the rear delts by sweeping the arms out and down to shoulder height.",
+      "instructions": [
+        "Set both pulleys of a dual cable machine to a high position, attach a handle to each cable, and stand centered between the two stacks with your feet about hip-width apart and your torso upright.",
+        "Take one handle in each hand and raise your arms overhead with the elbows bent, bringing your hands together above your head so the cables run across to the pulleys.",
+        "Brace your core, keep your chest tall, and draw your shoulder blades down and back before you start the pull.",
+        "Sweep your arms out and down in a wide arc, letting the elbows open up from the deep overhead bend as you go, until your arms are almost straight in a T at shoulder height.",
+        "Pause briefly in the open position and squeeze the back of your shoulders while your torso stays still.",
+        "Control the cables as your arms travel back up and together overhead along the same arc, then repeat for the planned reps."
+      ],
+      "video": "videos/cable-crossover-rear-delt-fly.mp4",
+      "image": "images/cable-crossover-rear-delt-fly.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-crossover-rear-delt-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "68",
+      "slug": "cable-decline-bench-press",
+      "name": "Seated Cable Decline Press",
+      "aliases": [
+        "Decline Cable Press",
+        "Cable Decline Press",
+        "Decline Cable Chest Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A seated cable decline press that targets the lower chest with smooth constant tension as you press forward and down.",
+      "instructions": [
+        "Set a seated bench with a slightly reclined backrest between two cable stations with both pulleys above shoulder level and single handles attached.",
+        "Lock your feet under the pads and sit back against the backrest, then press both handles forward and down toward your lap.",
+        "Return the handles upward and outward to chest level with the elbows tracking at about 60 to 75 degrees from your torso.",
+        "Pause briefly with the handles at chest level for a deep chest stretch, keeping the upper back tight against the bench.",
+        "Press the handles diagonally forward and down until they nearly meet in front of your lap at full extension.",
+        "Squeeze the chest hard at full extension and repeat for 8 to 12 reps with controlled tempo."
+      ],
+      "video": "videos/cable-decline-bench-press.mp4",
+      "image": "images/cable-decline-bench-press.webp",
+      "legacyIds": [
+        "1261"
+      ],
+      "url": "https://movekit.com/exercises/cable-decline-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "231",
+      "slug": "cable-external-rotation",
+      "name": "Cable External Rotation",
+      "aliases": [
+        "External Rotation (Cable)",
+        "Cable Rotator Cuff ER",
+        "Standing Cable External Rotation"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.47,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A cable rotator cuff drill that rotates the forearm away from the stomach with the elbow fixed against the ribs.",
+      "instructions": [
+        "Set a cable pulley to about waist height and attach a single handle.",
+        "Stand side on so the working arm is furthest from the machine, and take the handle across your body.",
+        "Tuck the working elbow against your ribs and bend it to ninety degrees.",
+        "Brace your trunk and rotate the forearm outward, away from your stomach, without moving the elbow.",
+        "Pause for about one second at the end of the rotation.",
+        "Let the cable draw the hand back slowly to the start, then repeat and switch sides."
+      ],
+      "video": "videos/cable-external-rotation.mp4",
+      "image": "images/cable-external-rotation.webp",
+      "legacyIds": [
+        "0235"
+      ],
+      "url": "https://movekit.com/exercises/cable-external-rotation",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "232",
+      "slug": "cable-front-raise",
+      "name": "Cable Front Raise",
+      "aliases": [
+        "Cable Front Delt Raise",
+        "Low Pulley Front Raise",
+        "Two-Handed Cable Front Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.04,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A two-handed front raise with the cable running between your legs, holding the front deltoid under load from the bottom up.",
+      "instructions": [
+        "Set a cable pulley to its lowest position and attach a straight bar.",
+        "Stand facing away from the stack with the cable running between your legs and your feet shoulder-width apart.",
+        "Grip the handle with both hands using an overhand grip and let it rest near your thighs.",
+        "Brace your abs and lift the bar forward toward shoulder height, allowing your elbows to bend more as the bar approaches the top.",
+        "Stop when your hands reach shoulder height and pause briefly.",
+        "Lower the handle back toward your thighs under control and repeat."
+      ],
+      "video": "videos/cable-front-raise.mp4",
+      "image": "images/cable-front-raise.webp",
+      "legacyIds": [
+        "0162"
+      ],
+      "url": "https://movekit.com/exercises/cable-front-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "233",
+      "slug": "cable-high-to-low-fly",
+      "name": "Cable High-to-Low Fly",
+      "aliases": [
+        "High-to-Low Cable Fly",
+        "High Cable Crossover",
+        "Downward Cable Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.23,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Standing cable fly that sweeps both handles down and together from high pulleys to load the lower chest.",
+      "instructions": [
+        "Set both cable pulleys to their highest position and select a light load on each side.",
+        "Take one handle in each hand with a neutral grip and stand in a narrow, staggered stance with one foot forward and the rear heel slightly raised.",
+        "Brace your abdominals and hold your torso upright. Start with a slight bend in both elbows and let them bend a little more as the handles come together.",
+        "Sweep both hands down and together in a wide arc until they nearly meet in front of your hips.",
+        "Hold the squeeze for a beat without letting the two handles touch.",
+        "Let your arms open back out under control until you feel a stretch across the chest, then repeat."
+      ],
+      "video": "videos/cable-high-to-low-fly.mp4",
+      "image": "images/cable-high-to-low-fly.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-high-to-low-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "234",
+      "slug": "cable-hip-abduction",
+      "name": "Cable Hip Abduction",
+      "aliases": [
+        "Cable Glute Medius Abduction",
+        "Side Cable Hip Abduction",
+        "Cable Leg Abduction"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hip Abduction",
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing cable exercise that lifts one straight leg out to the side, isolating the hip abductors.",
+      "instructions": [
+        "Attach an ankle strap to the lowest setting on a cable pulley.",
+        "Fasten the strap to the ankle furthest from the machine and stand side on.",
+        "Hold the frame for balance with your feet close together.",
+        "Brace your abdominals and keep the working knee straight.",
+        "Sweep the strapped leg away from the midline with the heel leading the path.",
+        "Pause briefly, lower under control against the cable and repeat."
+      ],
+      "video": "videos/cable-hip-abduction.mp4",
+      "image": "images/cable-hip-abduction.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-hip-abduction",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "69",
+      "slug": "cable-incline-bench-press",
+      "name": "Cable Incline Bench Press",
+      "aliases": [
+        "Incline Cable Press",
+        "Cable Incline Press",
+        "Upper Chest Cable Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "An incline cable press that targets the upper chest and triceps with constant tension through every inch of the press.",
+      "instructions": [
+        "Set a bench to a steep incline between two cable stations with pulleys at about seated hip height and single handles.",
+        "Sit back into the bench and press both handles up so the arms are extended over the upper chest.",
+        "Lower the handles to upper-chest level with the elbows tracking at about 60 to 75 degrees from your torso.",
+        "Pause at the bottom with a deep stretch across the upper chest and a tight upper back.",
+        "Press the handles back up in a slight arc to full arm extension above the upper chest, keeping your hands apart.",
+        "Squeeze the upper chest at the top and repeat for 8 to 12 controlled reps."
+      ],
+      "video": "videos/cable-incline-bench-press.mp4",
+      "image": "images/cable-incline-bench-press.webp",
+      "legacyIds": [
+        "0169"
+      ],
+      "url": "https://movekit.com/exercises/cable-incline-bench-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "235",
+      "slug": "cable-kickback",
+      "name": "Cable Kickback",
+      "aliases": [
+        "Standing Cable Kickback",
+        "Cable Glute Kickback",
+        "Low Cable Kickback"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.8,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "Standing single leg hip extension against a low cable that emphasizes the glutes through a controlled range.",
+      "instructions": [
+        "Attach an ankle cuff to a low pulley and fasten it around one ankle.",
+        "Face the stack, lean forward and brace both hands on the frame for balance.",
+        "Step back until the cable is taut and shift your weight onto the standing leg.",
+        "Brace your abs and keep a small bend in the standing knee.",
+        "Drive the working leg back and up as it straightens, squeezing the glute and keeping the hips square.",
+        "Return the leg forward under control, finish the set, then swap sides."
+      ],
+      "video": "videos/cable-kickback.mp4",
+      "image": "images/cable-kickback.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-kickback",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "724",
+      "slug": "cable-lat-pulldown-twist-to-reverse-grip",
+      "name": "Cable Lat Pulldown with Twist to Reverse Grip",
+      "aliases": [
+        "Rotating-Grip Cable Lat Pulldown",
+        "Dual-Handle Supinating Lat Pulldown",
+        "Twist-to-Reverse-Grip Lat Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.73,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A seated cable pulldown on two handles that finishes with the palms turned toward you, working the lats and biceps.",
+      "instructions": [
+        "Sit facing the weight stack with your feet flat on the floor and adjust the thigh pad so it sits firmly across the top of your thighs.",
+        "Reach up and take one handle in each hand, arms extended overhead, torso tall and leaning back only slightly.",
+        "Pull your shoulders down away from your ears to set your shoulder blades before the handles move.",
+        "Drive your elbows down and back toward your ribs so the handles travel toward your upper chest.",
+        "As the handles come down, rotate your forearms so your palms turn toward you, finishing in an underhand grip with your hands near chin height.",
+        "Pause briefly, then let the handles rise under control as your arms extend overhead, with your torso steady throughout."
+      ],
+      "video": "videos/cable-lat-pulldown-twist-to-reverse-grip.mp4",
+      "image": "images/cable-lat-pulldown-twist-to-reverse-grip.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-lat-pulldown-twist-to-reverse-grip",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "236",
+      "slug": "cable-low-single-arm-lateral-raise",
+      "name": "Cable Low Single Arm Lateral Raise",
+      "aliases": [
+        "Cable Lateral Raise",
+        "One-Arm Cable Lateral Raise",
+        "Low Pulley Lateral Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A one-arm lateral raise from a low cable pulley, with the cable crossing the body to load the side of the shoulder.",
+      "instructions": [
+        "Set a cable pulley to its lowest position and attach a single handle.",
+        "Stand side-on to the stack so the working arm is the one furthest from the pulley.",
+        "Reach across your body and take the handle with a neutral grip, keeping the chest tall and hips level.",
+        "Brace your abs and press both feet into the floor.",
+        "Raise the working arm out to the side with a slight elbow bend until it is level with the floor.",
+        "Hold for a second, lower slowly back across your body, then finish the set and switch arms."
+      ],
+      "video": "videos/cable-low-single-arm-lateral-raise.mp4",
+      "image": "images/cable-low-single-arm-lateral-raise.webp",
+      "legacyIds": [
+        "0192"
+      ],
+      "url": "https://movekit.com/exercises/cable-low-single-arm-lateral-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "237",
+      "slug": "cable-low-to-high-fly",
+      "name": "Cable Low-to-High Fly",
+      "aliases": [
+        "Cable Fly Low-to-High",
+        "Low-to-High Cable Fly",
+        "Upward Cable Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 7.73,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Standing cable fly driven upward and inward from low pulleys so the upper chest does the adduction work.",
+      "instructions": [
+        "Set both pulleys to their lowest position and select a light load on each side.",
+        "Grip a handle in each hand with palms turned slightly upward and stand with your feet roughly shoulder-width apart.",
+        "Stand tall, brace your abdominals, and keep a soft bend in both elbows.",
+        "Sweep both handles up and inward in an arc, finishing near face height with space between the handles.",
+        "Pause briefly at the top and hold the chest contraction without clashing the handles.",
+        "Lower your arms back down and out under control, then repeat for the prescribed reps."
+      ],
+      "video": "videos/cable-low-to-high-fly.mp4",
+      "image": "images/cable-low-to-high-fly.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-low-to-high-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "70",
+      "slug": "cable-overhead-press",
+      "name": "Cable Overhead Press",
+      "aliases": [
+        "Standing Cable Overhead Press",
+        "Cable Shoulder Press",
+        "Dual Cable Overhead Press"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.3,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing cable press overhead that builds the front and side shoulders with smooth constant tension top to bottom.",
+      "instructions": [
+        "Set both cable pulleys to the lowest position and grip a single handle in each hand with an overhand grip.",
+        "Step into the cables with a hip-width stance, brace your core, and bring the handles to shoulder height.",
+        "Start with your elbows bent and out to the sides, with your forearms angled inward toward your head.",
+        "Press both handles straight up overhead until the arms lock out with the handles remaining apart above your head.",
+        "Squeeze the shoulders at the top, then lower the handles slowly back to shoulder height over 2 seconds.",
+        "Repeat for 8 to 12 controlled reps without leaning back or pressing the hips forward."
+      ],
+      "video": "videos/cable-overhead-press.mp4",
+      "image": "images/cable-overhead-press.webp",
+      "legacyIds": [
+        "0219"
+      ],
+      "url": "https://movekit.com/exercises/cable-overhead-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "445",
+      "slug": "cable-overhead-straight-bar-extensions",
+      "name": "Cable Overhead Straight Bar Extensions",
+      "aliases": [
+        "Straight Bar Overhead Extension",
+        "Straight-Bar Overhead Tricep Extension",
+        "Overhead Straight Bar Tricep Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 3.83,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing overhead triceps extension from a high cable, using a straight bar behind the head with the upper arms steady.",
+      "instructions": [
+        "Clip a straight bar to a high pulley and stand facing away from the stack.",
+        "Take an overhand grip on the short straight bar with your hands inside shoulder width, starting just behind the crown of your head.",
+        "Hinge the torso slightly forward so the upper arms sit beside the head, angled diagonally upward.",
+        "Brace your trunk, keep your upper arms steady, and move mainly at the elbows.",
+        "Extend the elbows until the arms are straight and the bar travels forward.",
+        "Bend the elbows under control to return the bar behind the head, then repeat."
+      ],
+      "video": "videos/cable-overhead-straight-bar-extensions.mp4",
+      "image": "images/cable-overhead-straight-bar-extensions.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-overhead-straight-bar-extensions",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "599",
+      "slug": "cable-overhead-tricep-press",
+      "name": "Cable Overhead Tricep Press",
+      "aliases": [
+        "Overhead Cable Triceps Press",
+        "Cable Overhead Triceps Extension Press"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.87,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Build triceps strength with a controlled overhead rope press from a low cable pulley, keeping your torso upright and upper arms steady.",
+      "instructions": [
+        "Attach a rope to the lowest pulley and select a load you can control.",
+        "Stand facing away from the machine with your feet hip-width apart and your torso upright.",
+        "Hold the rope with both hands behind your head, elbows bent and pointing upward beside your ears.",
+        "Brace your core and keep your upper arms stationary as you straighten your elbows.",
+        "Press the rope upward until your arms are nearly straight overhead, without leaning or moving your shoulders.",
+        "Bend your elbows slowly to return the rope behind your head, keeping tension on the cable."
+      ],
+      "video": "videos/cable-overhead-tricep-press.mp4",
+      "image": "images/cable-overhead-tricep-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-overhead-tricep-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "446",
+      "slug": "cable-pallof-press",
+      "name": "Cable Pallof Press",
+      "aliases": [
+        "Standing Cable Anti-Rotation Press",
+        "Single-Handle Cable Pallof Press"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Chest",
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A standing anti-rotation drill: hold a chest-height cable side-on and press it out without letting the torso turn.",
+      "instructions": [
+        "Set a single handle on a cable pulley at mid-chest height.",
+        "Stand side-on to the stack, take the handle in both hands, and hold it at the center of the chest.",
+        "Step out until the cable is taut, with the feet about hip-width and the knees slightly bent.",
+        "Brace the trunk so the shoulders and hips face straight ahead.",
+        "Press the handle straight out until the elbows are extended, without letting the torso turn.",
+        "Pause, then bring the handle back to the chest under control, finish the set, and switch sides."
+      ],
+      "video": "videos/cable-pallof-press.mp4",
+      "image": "images/cable-pallof-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-pallof-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "71",
+      "slug": "cable-pec-fly",
+      "name": "Cable Pec Fly",
+      "aliases": [
+        "Standing Cable Crossover",
+        "Standing Cable Fly",
+        "Standing Cable Pec Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10.0,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing cable fly that isolates the chest with continuous tension from a deep stretch to a hard squeeze.",
+      "instructions": [
+        "Set both cable pulleys to chest height and grip a single handle in each hand with a slight elbow bend.",
+        "Step forward into a staggered stance and lean slightly forward at the hips with a tall chest.",
+        "Start with the arms stretched out wide in line with your chest, palms facing forward.",
+        "Bring both handles inward in a wide arc by squeezing your chest, finishing with your hands close together in front of you.",
+        "Pause at the top with a hard chest squeeze, keeping the elbow bend locked the whole way.",
+        "Open the arms back out slowly over 2 to 3 seconds and repeat for 12 to 15 reps."
+      ],
+      "video": "videos/cable-pec-fly.mp4",
+      "image": "images/cable-pec-fly.webp",
+      "legacyIds": [
+        "0227"
+      ],
+      "url": "https://movekit.com/exercises/cable-pec-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "238",
+      "slug": "cable-pull-through",
+      "name": "Cable Pull Through",
+      "aliases": [
+        "Cable Pullthrough",
+        "Rope Pull-Through",
+        "Glute Pull-Through"
+      ],
+      "primaryMuscles": [
+        "Glutes",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.2,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A cable-loaded hip hinge that pulls resistance forward from between the legs, driving the glutes without a bar across the back.",
+      "instructions": [
+        "Attach a rope to the lowest setting on a cable stack and face away from the machine.",
+        "Straddle the cable, reach between your legs and take one rope end in each hand.",
+        "Walk forward until the cable is taut, then set your feet about shoulder width apart.",
+        "Push your hips back and hinge forward with a flat back until the rope passes behind your legs.",
+        "Drive the hips forward and squeeze the glutes to stand tall, keeping the arms straight.",
+        "Control the return as the cable pulls you back into the hinge, then repeat."
+      ],
+      "video": "videos/cable-pull-through.mp4",
+      "image": "images/cable-pull-through.webp",
+      "legacyIds": [
+        "0196"
+      ],
+      "url": "https://movekit.com/exercises/cable-pull-through",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "239",
+      "slug": "cable-rope-hammer-curl",
+      "name": "Cable Rope Hammer Curl",
+      "aliases": [
+        "Cable Hammer Curl",
+        "Rope Hammer Curl",
+        "Cable Rope Curl",
+        "Standing Cable Hammer Curl",
+        "Neutral-Grip Cable Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Standing cable curl on a rope with a neutral grip that loads the biceps, brachialis and forearms together.",
+      "instructions": [
+        "Attach a rope to the low pulley and select a light weight.",
+        "Stand facing the stack with your feet about shoulder width apart.",
+        "Take one end of the rope in each hand with your palms facing each other.",
+        "Tuck your elbows against your sides and brace your abs.",
+        "Curl the rope up toward your shoulders, keeping the wrists neutral.",
+        "Squeeze at the top, then lower until the arms are almost straight."
+      ],
+      "video": "videos/cable-rope-hammer-curl.mp4",
+      "image": "images/cable-rope-hammer-curl.webp",
+      "legacyIds": [
+        "0165"
+      ],
+      "url": "https://movekit.com/exercises/cable-rope-hammer-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "73",
+      "slug": "cable-rope-kneeling-face-pull",
+      "name": "Cable Rope Kneeling Face Pull",
+      "aliases": [
+        "Kneeling Face Pull",
+        "Kneeling Cable Face Pull",
+        "Kneeling Rope Face Pull",
+        "Half-Kneeling Face Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.5,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A half-kneeling rope face pull that uses a stable base to target the rear delts and mid-back.",
+      "instructions": [
+        "Set the pulley above head height and attach a rope, then half-kneel facing the cable stack with one knee down and the other foot planted forward.",
+        "Grip the rope with palms facing each other and arms extended forward at eye level with cable tension.",
+        "Pull the rope toward your forehead with the elbows flaring wide and high, leading with the upper arms.",
+        "Separate the rope ends as you pull, finishing with hands by your ears and elbows above your shoulders near head height.",
+        "Squeeze the rear delts and mid-back hard at the end of the pull, keeping the chest tall.",
+        "Slowly let the rope travel back to the start over 2 seconds and repeat for 12 to 20 reps."
+      ],
+      "video": "videos/cable-rope-kneeling-face-pull.mp4",
+      "image": "images/cable-rope-kneeling-face-pull.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-rope-kneeling-face-pull",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "240",
+      "slug": "cable-rope-overhead-tricep-extension",
+      "name": "Cable Rope Overhead Tricep Extension",
+      "aliases": [
+        "Overhead Rope Extension",
+        "Rope Overhead Triceps Extension",
+        "High-Pulley Rope Overhead Tricep Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.53,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "Overhead rope extension from a high pulley that stretches the triceps long head before every elbow extension.",
+      "instructions": [
+        "Attach a rope to a high pulley and select a moderate weight.",
+        "Grip both ends with a neutral grip and turn away from the stack.",
+        "Take a split stance and bring the rope behind your head with the elbows bent.",
+        "Hinge slightly forward at the hips and brace your abs.",
+        "Extend your elbows to drive the rope forward and slightly apart.",
+        "Stop just short of lockout, then lower back into the stretch under control."
+      ],
+      "video": "videos/cable-rope-overhead-tricep-extension.mp4",
+      "image": "images/cable-rope-overhead-tricep-extension.webp",
+      "legacyIds": [
+        "0194",
+        "1724"
+      ],
+      "url": "https://movekit.com/exercises/cable-rope-overhead-tricep-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "241",
+      "slug": "cable-rope-pullover",
+      "name": "Cable Rope Pullover",
+      "aliases": [
+        "Rope Pullover",
+        "Straight-Arm Rope Pullover",
+        "Cable Lat Pullover"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Straight-arm cable pullover with a rope that extends the shoulders and drives the lats through a long range.",
+      "instructions": [
+        "Attach a rope to a high cable pulley and select a moderate load.",
+        "Take one rope end in each hand with a neutral grip and step back until the cable is taut.",
+        "Hinge slightly at the hips, brace your abdominals, and reach your arms forward around shoulder height with a soft bend in your elbows.",
+        "Depress your shoulder blades, then pull the rope down in an arc toward your thighs.",
+        "Finish with the hands beside your hips and hold the lat contraction for a beat.",
+        "Let the rope travel forward to around shoulder height under control until you feel the lats lengthen, then repeat."
+      ],
+      "video": "videos/cable-rope-pullover.mp4",
+      "image": "images/cable-rope-pullover.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-rope-pullover",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "74",
+      "slug": "cable-rope-pushdown",
+      "name": "Cable Rope Pushdown",
+      "aliases": [
+        "Cable Rope Tricep Pushdown",
+        "Rope Pushdown",
+        "Rope Tricep Pushdown",
+        "Tricep Rope Pushdown",
+        "Cable Rope Triceps Pushdown"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing triceps pushdown using a rope attachment that lets the hands separate beside the thighs at full elbow extension.",
+      "instructions": [
+        "Set the pulley to the highest position and attach a rope, then grip both ends with palms facing each other.",
+        "Step close to the stack and tuck your elbows tight against your ribs with forearms angled upward and hands near your lower chest.",
+        "Press both ends of the rope straight down by extending your elbows until your arms are fully locked out.",
+        "Spread the rope ends apart as you finish straightening your elbows, ending with your hands beside your thighs.",
+        "Let the rope travel back up slowly over 2 seconds, stopping when your hands are near your lower chest and above your elbows.",
+        "Repeat for 10 to 15 reps with a slight forward lean, without letting the elbows drift away from the ribs."
+      ],
+      "video": "videos/cable-rope-pushdown.mp4",
+      "image": "images/cable-rope-pushdown.webp",
+      "legacyIds": [
+        "0200"
+      ],
+      "url": "https://movekit.com/exercises/cable-rope-pushdown",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "600",
+      "slug": "cable-rope-upright-row",
+      "name": "Cable Rope Upright Row",
+      "aliases": [
+        "Rope Cable Upright Row",
+        "Low-Pulley Rope Upright Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing low-pulley pull with a rope: raise the elbows to shoulder height to work the deltoids and upper trapezius.",
+      "instructions": [
+        "Set the pulley to its lowest position, attach a rope, and stand upright close to the machine with your feet about hip-width apart.",
+        "Hold one rope end in each hand and let your arms hang in front of your thighs with the elbows almost straight.",
+        "Brace your core, keep your legs straight and your head neutral, and keep your torso upright for the whole set.",
+        "Pull the rope up along the front of your body, leading with your elbows so they travel out to the sides.",
+        "Stop when your elbows reach about shoulder height, with your hands near your chest and below your elbows, and pause briefly.",
+        "Lower the rope under control along the same path until your arms hang straight again, and keep the cable taut before the next repetition."
+      ],
+      "video": "videos/cable-rope-upright-row.mp4",
+      "image": "images/cable-rope-upright-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-rope-upright-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "75",
+      "slug": "cable-row-bar-standing-row",
+      "name": "Cable Row Bar Standing Row",
+      "aliases": [
+        "Standing Cable Row",
+        "Standing Neutral-Grip Cable Row",
+        "Standing Dual-Handle Cable Row",
+        "Two-Handle Standing Cable Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.8,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing cable row using a paired neutral-grip handle to pull toward the torso while the feet stay planted.",
+      "instructions": [
+        "Attach a paired neutral-grip row handle and set the pulley so the cable runs toward your mid-torso.",
+        "Hold the upright grips with your palms facing each other and step back until the cable is taut.",
+        "Stand with both feet planted and brace your trunk.",
+        "Pull the handle toward your torso, moving your elbows back alongside your body.",
+        "Return the handle smoothly as your arms extend.",
+        "Repeat while keeping your stance steady and avoiding a large backward lean."
+      ],
+      "video": "videos/cable-row-bar-standing-row.mp4",
+      "image": "images/cable-row-bar-standing-row.webp",
+      "legacyIds": [
+        "0234"
+      ],
+      "url": "https://movekit.com/exercises/cable-row-bar-standing-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "76",
+      "slug": "cable-seated-rope-face-pull",
+      "name": "Cable Seated Rope Face Pull",
+      "aliases": [
+        "Seated Face Pull",
+        "Seated Cable Face Pull",
+        "Seated Rope Face Pull",
+        "Floor-Seated Face Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A seated rope face pull that removes body english and isolates the rear delts and upper back.",
+      "instructions": [
+        "Set the pulley above head height and attach a rope, then sit on the floor facing the cable stack.",
+        "Grip the rope with palms facing each other and arms extended diagonally upward, hands above head level with cable tension.",
+        "Sit tall with feet planted, brace your core, and start with no slack in the cable.",
+        "Pull the rope toward your forehead with elbows flaring wide and high, leading with the upper arms.",
+        "Separate the rope ends and squeeze the rear delts and upper back hard at the end of the pull.",
+        "Slowly let the rope travel back to the start over 2 seconds and repeat for 12 to 20 reps."
+      ],
+      "video": "videos/cable-seated-rope-face-pull.mp4",
+      "image": "images/cable-seated-rope-face-pull.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-seated-rope-face-pull",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "601",
+      "slug": "cable-seated-single-arm-row",
+      "name": "Seated Single-Arm Cable Row",
+      "aliases": [
+        "One-Arm Seated Cable Row",
+        "Unilateral Seated Cable Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A seated cable row done one arm at a time with a D-handle on a low pulley, building the lats and upper back.",
+      "instructions": [
+        "Attach a single D-handle to the low pulley of the seated row station, pick a light to moderate load, and sit on the bench facing the weight stack.",
+        "Place both feet on the footplates with your knees bent, and rest your free hand on your thigh.",
+        "Reach forward with the working arm, grip the handle with your palm facing in, and let the arm extend forward and down to the handle at about lower-rib height with your torso upright or leaning only slightly forward.",
+        "Exhale and pull the handle toward your lower ribs, driving the elbow back alongside your torso while keeping it close to your side.",
+        "Squeeze the shoulder blade toward your spine for a brief pause, keeping your chest facing forward and your shoulder from rolling ahead.",
+        "Inhale and extend the arm slowly back to the start, then complete all reps on the working side and repeat on the other side."
+      ],
+      "video": "videos/cable-seated-single-arm-row.mp4",
+      "image": "images/cable-seated-single-arm-row.webp",
+      "legacyIds": [
+        "0214"
+      ],
+      "url": "https://movekit.com/exercises/cable-seated-single-arm-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "77",
+      "slug": "cable-side-bend",
+      "name": "Cable Side Bend",
+      "aliases": [
+        "Standing Cable Side Bend",
+        "Cable Oblique Side Bend",
+        "Cable Lateral Flexion",
+        "Oblique Cable Side Bend"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.4,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A standing cable side bend that loads the obliques against constant tension for a stronger, more defined waist.",
+      "instructions": [
+        "Set the pulley to the lowest position and attach a single handle, then stand sideways to the cable stack.",
+        "Grip the handle with the hand closest to the stack and stand tall with feet hip-width apart.",
+        "Let your free hand hang beside your thigh and start upright with the handle held at your side.",
+        "Bend sideways away from the stack by contracting the obliques on the far side of your body.",
+        "Pause at the end of the bend with a hard oblique squeeze, keeping the hips square and chest tall.",
+        "Return slowly to the start over 2 seconds, then repeat for 12 to 15 reps before switching sides."
+      ],
+      "video": "videos/cable-side-bend.mp4",
+      "image": "images/cable-side-bend.webp",
+      "legacyIds": [
+        "0222"
+      ],
+      "url": "https://movekit.com/exercises/cable-side-bend",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "602",
+      "slug": "cable-single-arm-high-row-bench-supported",
+      "name": "Single-Arm High Cable Row, Seated on a Bench (chest-supported)",
+      "aliases": [
+        "Chest-Supported Single-Arm High Cable Row",
+        "Bench-Supported One-Arm High Cable Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Trapezius",
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A seated single-arm cable row from a high pulley with the chest on an angled pad, pulling the handle down toward the ribs to train the lats.",
+      "instructions": [
+        "Set the pulley above shoulder height with a single D-handle attached, then sit on the bench facing the stack with the angled pad in front of you and both feet flat on the floor.",
+        "Lean your chest into the top of the pad and brace your free arm against it, keeping your torso square to the machine.",
+        "Reach the working arm forward and slightly up to take the handle, letting the shoulder blade glide forward until you feel a stretch through the lat.",
+        "Row the handle down and back toward your ribs, driving the elbow down alongside your torso and keeping the upper arm close to your side while your chest stays on the pad.",
+        "As you finish pulling, lower and retract your scapula, then hold for a moment with your elbow beside your torso and your hand at chest height in front of the pad.",
+        "Extend the arm slowly along the same path back to the stretched start position, finish all repetitions, then repeat on the other side."
+      ],
+      "video": "videos/cable-single-arm-high-row-bench-supported.mp4",
+      "image": "images/cable-single-arm-high-row-bench-supported.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-single-arm-high-row-bench-supported",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "78",
+      "slug": "cable-single-arm-neutral-grip-row",
+      "name": "Cable Single Arm Neutral Grip Row",
+      "aliases": [
+        "Single-Arm Neutral-Grip Cable Row",
+        "One-Arm Cable Row Neutral Grip",
+        "D-Handle Single-Arm Cable Row",
+        "Neutral-Grip Single-Arm Cable Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.04,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A single-arm cable row with a neutral-grip handle that builds the lats and biceps one side at a time.",
+      "instructions": [
+        "Set the cable pulley to chest height and attach a single neutral-grip handle, then grip it with one hand.",
+        "Step back until the cable has tension at full arm extension and stand with your feet parallel and side by side.",
+        "Brace your core and rest your non-working hand against the front of your abdomen.",
+        "Pull the handle toward your lower ribs, keeping the elbow close to your side and leading with the elbow.",
+        "Squeeze your shoulder blade back and down at the end of the pull, feeling the lat engage.",
+        "Slowly let the handle travel back to full arm extension over 2 to 3 seconds, then repeat for 10 to 15 reps per side."
+      ],
+      "video": "videos/cable-single-arm-neutral-grip-row.mp4",
+      "image": "images/cable-single-arm-neutral-grip-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-single-arm-neutral-grip-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "447",
+      "slug": "cable-single-arm-rear-delt-row",
+      "name": "Cable Single Arm Rear Delt Row",
+      "aliases": [
+        "Single-Arm Rear Delt Cable Row",
+        "Standing Cable Rear Delt Row",
+        "Single-Arm Cable Rear Delt Row",
+        "Cable Rear Delt Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.33,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A standing one-arm cable row at shoulder height, pulling a pronated handle out and back to load the rear deltoid.",
+      "instructions": [
+        "Set a D-handle on a cable pulley at about shoulder height.",
+        "Stand facing the stack, hold the handle in the working hand with a pronated grip, and rest the free hand on the torso.",
+        "Step out until the cable is taut and the working arm is straight at shoulder height.",
+        "Brace the trunk so the torso does not rotate toward the stack.",
+        "Pull the elbow out and back at shoulder height until the hand approaches the chest.",
+        "Extend the arm forward under control and repeat, then switch sides."
+      ],
+      "video": "videos/cable-single-arm-rear-delt-row.mp4",
+      "image": "images/cable-single-arm-rear-delt-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-single-arm-rear-delt-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "79",
+      "slug": "cable-single-arm-rope-pushdown",
+      "name": "Cable Single Arm Rope Pushdown",
+      "aliases": [
+        "Single-Arm Rope Pushdown",
+        "One-Arm Tricep Pushdown",
+        "Single-Arm Cable Tricep Pushdown",
+        "Single-Arm Cable Pushdown"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.07,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A one-arm rope pushdown that isolates each triceps independently so you can compare strength on both sides.",
+      "instructions": [
+        "Set the pulley to the highest position and attach a rope, then grip one end with one hand using a neutral grip.",
+        "Step close to the stack and tuck your working elbow tight against your ribs with the forearm angled upward.",
+        "Let your free arm hang beside and slightly behind your body, and brace your core to keep the torso square to the cable.",
+        "Press the rope end down by extending your elbow until your arm is fully straight beside your thigh.",
+        "Keep the wrist neutral in line with the forearm and pause briefly at lockout.",
+        "Let the rope travel back up slowly over 2 seconds and repeat for 10 to 15 reps per side."
+      ],
+      "video": "videos/cable-single-arm-rope-pushdown.mp4",
+      "image": "images/cable-single-arm-rope-pushdown.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-single-arm-rope-pushdown",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "80",
+      "slug": "cable-single-arm-underhand-grip-row",
+      "name": "Cable Single Arm Underhand Grip Row",
+      "aliases": [
+        "Single-Arm Underhand Cable Row",
+        "Underhand-Grip Single-Arm Row",
+        "One-Arm Supinated Cable Row",
+        "Single-Arm Cable Row Underhand"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.0,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A single-arm cable row with an underhand grip that works the lats through a tucked-elbow pull with added biceps engagement.",
+      "instructions": [
+        "Set the cable pulley to chest height and attach a single handle, then grip it underhand with one hand.",
+        "Step back until the cable has tension at full arm extension and stand with your feet parallel.",
+        "Brace your core and let your non-working arm hang naturally beside your body.",
+        "Pull the handle toward your lower ribs with the elbow tucked tight to your side, palm facing up.",
+        "Squeeze the lat hard at the end of the pull, keeping the chest tall and the shoulder packed down.",
+        "Slowly let the handle travel back to full arm extension over 2 to 3 seconds, then repeat for 10 to 15 reps per side."
+      ],
+      "video": "videos/cable-single-arm-underhand-grip-row.mp4",
+      "image": "images/cable-single-arm-underhand-grip-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-single-arm-underhand-grip-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "81",
+      "slug": "cable-standing-low-to-high-wood-chopper",
+      "name": "Cable Standing Low To High Wood Chopper",
+      "aliases": [
+        "Low-to-High Wood Chopper",
+        "Low-to-High Cable Chop",
+        "Reverse Wood Chopper",
+        "Low-to-High Cable Woodchopper"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.0,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A standing low-to-high cable chop that builds rotational power through the obliques and full midsection.",
+      "instructions": [
+        "Set the pulley to the lowest position and attach a single handle, then stand sideways to the cable stack.",
+        "Grip the handle with both hands and stand with feet shoulder-width apart, knees slightly bent.",
+        "Brace your core and start with the handle near the hip closest to the stack, arms extended.",
+        "Rotate your torso and pull the handle up and across your body to shoulder-to-head height on the opposite side.",
+        "Keep both feet planted as you rotate, finishing with arms extended diagonally at shoulder-to-head height.",
+        "Reverse the path slowly back to the starting position over 2 to 3 seconds, then repeat for 10 reps per side."
+      ],
+      "video": "videos/cable-standing-low-to-high-wood-chopper.mp4",
+      "image": "images/cable-standing-low-to-high-wood-chopper.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-standing-low-to-high-wood-chopper",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "710",
+      "slug": "cable-standing-rear-delt-fly",
+      "name": "Standing Cable Rear-Delt Fly",
+      "aliases": [
+        "Cable Rear Delt Fly",
+        "Standing Cable Reverse Fly",
+        "Cable Cross Rear Delt Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 5.93,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A standing two-arm cable fly from crossed hands overhead to a wide T, training the rear delts and upper back.",
+      "instructions": [
+        "Set both pulleys at the top of a dual cable station and stand centered between the weight stacks, facing the machine, with your feet flat and a short distance apart.",
+        "Reach overhead, cross your arms, and take the cable end from each pulley in the opposite hand, using the bare cable ends rather than handles.",
+        "Stand tall with your knees soft and your torso upright, and step back until both cables are taut.",
+        "Draw your shoulder blades gently together, keep a slight bend in your elbows, and brace your core.",
+        "Sweep both arms outward and sideways along a broad curve, holding your elbows high, until your body and arms make a T shape and your hands sit level with your shoulders.",
+        "Pause briefly, then let the cables bring your arms back overhead under control, crossing your wrists again to reset, while your legs and torso stay still."
+      ],
+      "video": "videos/cable-standing-rear-delt-fly.mp4",
+      "image": "images/cable-standing-rear-delt-fly.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-standing-rear-delt-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "82",
+      "slug": "cable-standing-single-arm-chest-press",
+      "name": "Cable Standing Single Arm Chest Press",
+      "aliases": [
+        "Single-Arm Cable Chest Press",
+        "One-Arm Cable Press",
+        "Unilateral Cable Chest Press",
+        "Single-Arm Standing Cable Press"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 4.33,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A standing one-arm cable press that trains the chest, front delts, and triceps while exposing side-to-side strength gaps.",
+      "instructions": [
+        "Set the cable pulley to chest height and grip the handle with one hand, palm facing down.",
+        "Step forward into a split stance with the working side back, then square your shoulders and hips to the front.",
+        "Brace your core hard so the cable can't pull your torso into rotation as you start the press.",
+        "Press the handle forward until your elbow is nearly straight, letting the working shoulder reach naturally while keeping your trunk steady.",
+        "Pause for a beat at the end of the press, feeling the chest and triceps under tension before reversing.",
+        "Return the handle slowly to your chest under control, then repeat for reps before switching sides."
+      ],
+      "video": "videos/cable-standing-single-arm-chest-press.mp4",
+      "image": "images/cable-standing-single-arm-chest-press.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-standing-single-arm-chest-press",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "725",
+      "slug": "cable-stiff-leg-deadlift",
+      "name": "Cable Stiff Leg Deadlift",
+      "aliases": [
+        "Cable Stiff-Legged Deadlift",
+        "Low-Pulley Cable Stiff-Leg Deadlift",
+        "Straight-Bar Cable SLDL"
+      ],
+      "primaryMuscles": [
+        "Hamstrings",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Lower Back",
+        "Core"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.07,
+      "met": 5.8,
+      "mechanic": "compound",
+      "forceType": "hinge",
+      "isUnilateral": false,
+      "description": "A cable hip hinge with a straight bar on a low pulley that loads the hamstrings and glutes as you lower the torso and stand back up.",
+      "instructions": [
+        "Attach a straight bar to the low pulley and stand facing the machine with your feet about hip-width apart.",
+        "Grip the bar with both hands, overhand, and let your arms hang straight so the bar rests in front of your thighs.",
+        "Stand tall with a soft bend in your knees and brace your core.",
+        "Push your hips back and tip your torso forward, keeping your back flat and your arms straight as the bar slides down in front of your legs.",
+        "Lower until you feel a stretch in your hamstrings, with the bar near shin height and your knees only slightly bent.",
+        "Drive your hips forward and straighten your torso to stand tall again, squeezing your glutes at the top."
+      ],
+      "video": "videos/cable-stiff-leg-deadlift.mp4",
+      "image": "images/cable-stiff-leg-deadlift.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-stiff-leg-deadlift",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "700",
+      "slug": "cable-straight-bar-reverse-curl",
+      "name": "Cable Straight-Bar Reverse Curl",
+      "aliases": [
+        "Straight-Bar Cable Reverse Curl",
+        "Cable Overhand Straight-Bar Curl",
+        "Standing Cable Straight-Bar Reverse Curl"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull",
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.6,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Standing overhand curl with a straight bar on a low cable pulley, targeting the forearms with help from the biceps.",
+      "instructions": [
+        "Attach a straight bar to the low pulley of the cable machine and select a load you can control for every rep.",
+        "Stand upright facing the weight stack with your feet planted, and take the bar with an overhand grip, hands about shoulder-width apart.",
+        "Let your arms hang in front of your thighs with the elbows at your sides, and take up the slack so the stack is just lifted.",
+        "Keeping your elbows against your sides and your wrists straight, bend the elbows and curl the bar up toward your shoulders.",
+        "Pause briefly at the top with the bar near shoulder height and your torso still upright.",
+        "Lower the bar slowly along the same path until your arms are nearly straight, then repeat."
+      ],
+      "video": "videos/cable-straight-bar-reverse-curl.mp4",
+      "image": "images/cable-straight-bar-reverse-curl.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-straight-bar-reverse-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "83",
+      "slug": "cable-supinating-row",
+      "name": "Cable Supinating Row",
+      "aliases": [
+        "Supinating Cable Row",
+        "Rotating-Grip Cable Row",
+        "Pronated-to-Supinated Cable Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.0,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A horizontal cable row that rotates the working palm up at the finish to load the lats and biceps in the same pull.",
+      "instructions": [
+        "Attach one single-handle attachment to a cable pulley at lower-chest height and grip it with the working hand, palm facing down.",
+        "Step back until the cable is taut and stand tall with a slight knee bend and braced trunk.",
+        "Pull the handle toward your ribs while rotating your working wrist so your palm finishes facing up at the top.",
+        "Draw the working shoulder blade back as you finish the pull, keeping your torso steady.",
+        "Pause briefly with the working elbow behind your torso, then begin reversing under control.",
+        "Rotate the working palm back down as your working arm straightens, fighting the cable the whole way out."
+      ],
+      "video": "videos/cable-supinating-row.mp4",
+      "image": "images/cable-supinating-row.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-supinating-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "448",
+      "slug": "cable-tricep-kickback",
+      "name": "Cable Tricep Kickback",
+      "aliases": [
+        "Single-Arm Bent-Over Cable Triceps Kickback",
+        "Cable Triceps Kickback",
+        "Standing Cable Tricep Kickback",
+        "Bent-Over Cable Tricep Kickback"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A hinged one-arm cable extension: the upper arm stays beside the torso while the elbow straightens behind the hip.",
+      "instructions": [
+        "Clip a single handle to a low or mid pulley and stand facing the stack.",
+        "Hinge the hips, plant the feet, and brace your core while holding the handle in your working hand.",
+        "Bring the working upper arm beside the torso so it is roughly aligned with the torso, with your elbow tightly bent and the handle near your lower ribs.",
+        "Keep that elbow still and extend the forearm backward until the arm is straight.",
+        "Squeeze the triceps at lockout without swinging the shoulder.",
+        "Bend the elbow under control to return, then repeat and switch arms."
+      ],
+      "video": "videos/cable-tricep-kickback.mp4",
+      "image": "images/cable-tricep-kickback.webp",
+      "legacyIds": [
+        "0860"
+      ],
+      "url": "https://movekit.com/exercises/cable-tricep-kickback",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "603",
+      "slug": "cable-upright-row",
+      "name": "Cable Upright Row",
+      "aliases": [
+        "Straight-Bar Cable Upright Row",
+        "Low-Pulley Cable Upright Row"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.53,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Standing low-pulley upright row with a short bar: drive the elbows up and out to raise the bar to upper chest height for the shoulders and traps.",
+      "instructions": [
+        "Set a cable pulley to its lowest position, clip on a short bar with angled ends and choose a light to moderate load.",
+        "Stand close to the pulley with your feet about hip-width apart and flat on the floor, so the cable runs up to the middle of the bar.",
+        "Hold the bar with both hands in an overhand grip about shoulder-width apart, arms straight, the bar at your upper thighs and your chest up.",
+        "Drive your elbows up and out to pull the bar straight up the front of your body, keeping it close to your torso.",
+        "Continue until the bar reaches upper chest height and your elbows sit above your shoulders and higher than your hands, with your legs and torso still.",
+        "Lower the bar under control along the same path until your arms are straight and the bar is back at your upper thighs, then repeat."
+      ],
+      "video": "videos/cable-upright-row.mp4",
+      "image": "images/cable-upright-row.webp",
+      "legacyIds": [
+        "0246"
+      ],
+      "url": "https://movekit.com/exercises/cable-upright-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "84",
+      "slug": "cable-wood-chopper",
+      "name": "Cable Wood Chopper",
+      "aliases": [
+        "Standing Cable Wood Chopper",
+        "Chest-Height Cable Wood Chopper"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "A chest-height cable rotation that trains the obliques to drive the handle across the body from a high anchor.",
+      "instructions": [
+        "Anchor the cable above shoulder height and grip the handle with both hands in front of your chest.",
+        "Step out into a wide, athletic stance with feet planted and your knees softly bent.",
+        "Brace your core, then pull the handle across your body at chest height, away from the machine.",
+        "Drive the rotation with your trunk, letting your back foot pivot naturally as your hips turn.",
+        "Pause for a beat at the end of the rotation with arms straight and core locked, feeling the obliques under load.",
+        "Return the handle slowly back to the start position at chest height toward the machine, then repeat for reps."
+      ],
+      "video": "videos/cable-wood-chopper.mp4",
+      "image": "images/cable-wood-chopper.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cable-wood-chopper",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "243",
+      "slug": "cable-wrist-curl",
+      "name": "Cable Wrist Curl",
+      "aliases": [
+        "Standing Cable Wrist Curl",
+        "Low-Pulley Wrist Curl",
+        "Cable Wrist Flexion Curl"
+      ],
+      "primaryMuscles": [
+        "Forearms"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.53,
+      "met": 2.6,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Standing cable wrist curl with the arms hanging by your sides that isolates wrist flexion and builds grip strength.",
+      "instructions": [
+        "Attach a straight bar to a low pulley and set a light weight.",
+        "Stand facing the stack with your feet about hip width apart.",
+        "Grip the bar underhand at shoulder width and let your arms hang down in front of your thighs.",
+        "Let the bar drop by bending only at the wrists, allowing it to roll toward your fingers.",
+        "Close your grip and curl your wrists upward, squeezing the forearms at the top.",
+        "Pause briefly, then lower under control and repeat for reps."
+      ],
+      "video": "videos/cable-wrist-curl.mp4",
+      "image": "images/cable-wrist-curl.webp",
+      "legacyIds": [
+        "0247"
+      ],
+      "url": "https://movekit.com/exercises/cable-wrist-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "726",
+      "slug": "chest-supported-cable-rear-delt-fly",
+      "name": "Chest Supported Cable Rear Delt Fly",
+      "aliases": [
+        "Chest-Supported Cable Reverse Fly",
+        "Seated Chest-Supported Cable Rear Delt Fly",
+        "Incline-Bench Cable Rear Delt Fly"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Back"
+      ],
+      "equipment": [
+        "Cable Machine",
+        "Bench"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.77,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A seated cable fly that opens both arms to the sides while the chest rests on a pad, isolating the rear delts.",
+      "instructions": [
+        "Set both pulleys near shoulder height, then sit on the bench facing the backrest with your chest against the pad and both feet flat on the floor.",
+        "Take one cable handle in each hand and bring your hands together in front of your chest, arms reaching forward at about shoulder height with a slight bend in the elbows.",
+        "Draw your shoulders down and away from your ears, and keep your chest firmly on the pad.",
+        "Open both arms out to the sides in a wide arc, leading with the elbows and holding the same elbow bend throughout.",
+        "Stop when your arms reach shoulder line, pause briefly and squeeze the back of your shoulders without shrugging.",
+        "Return the handles slowly along the same arc until your arms are back in front of your chest with your hands still slightly apart, controlling the weight stack, then reset your posture for the next rep."
+      ],
+      "video": "videos/chest-supported-cable-rear-delt-fly.mp4",
+      "image": "images/chest-supported-cable-rear-delt-fly.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/chest-supported-cable-rear-delt-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "452",
+      "slug": "cross-body-cable-tricep-extension",
+      "name": "Cross-Body Cable Tricep Extension",
+      "aliases": [
+        "Cross-Body Triceps Extension",
+        "High Pulley Cross-Body Extension",
+        "Cross-Body Cable Triceps Extension",
+        "Across-Body Cable Tricep Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 2.1,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A high-pulley triceps extension that drives the working arm across the body from the opposite shoulder to lockout.",
+      "instructions": [
+        "Set a cable at a high pulley and hold the bare cable end in the working hand.",
+        "Stand beside the stack and bring that hand to the opposite shoulder, elbow bent.",
+        "Rest the free hand on your hip and brace the trunk so the torso stays still.",
+        "Extend the elbow down and out to the side until the arm is straight, keeping the upper arm close to your body.",
+        "Pause at lockout, then bend the elbow under control back to the opposite shoulder.",
+        "Finish the set, then switch arms."
+      ],
+      "video": "videos/cross-body-cable-tricep-extension.mp4",
+      "image": "images/cross-body-cable-tricep-extension.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/cross-body-cable-tricep-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "301",
+      "slug": "kneeling-cable-crunch",
+      "name": "Kneeling Cable Crunch",
+      "aliases": [
+        "Cable Crunch",
+        "Cable Rope Kneeling Crunch",
+        "Kneeling Rope Crunch",
+        "High Cable Crunch",
+        "Rope Crunch"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Core",
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "other",
+      "isUnilateral": false,
+      "description": "Kneeling spinal flexion against a high cable, loading the abdominals through a controlled crunch.",
+      "instructions": [
+        "Attach a rope to the high pulley and select a load you can control for ten to fifteen reps.",
+        "Kneel a couple of feet from the stack and hold the rope ends beside your head.",
+        "Set your hips over your knees and take the slack out of the cable so the abdominals are under tension.",
+        "Crunch the ribcage down toward the pelvis, rounding the spine and keeping the elbows fixed.",
+        "Pause at the shortest position and squeeze the abdominals hard.",
+        "Return to the start under control without letting the weight stack touch down."
+      ],
+      "video": "videos/kneeling-cable-crunch.mp4",
+      "image": "images/kneeling-cable-crunch.webp",
+      "legacyIds": [
+        "0175"
+      ],
+      "url": "https://movekit.com/exercises/kneeling-cable-crunch",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "303",
+      "slug": "lat-pulldown",
+      "name": "Lat Pulldown",
+      "aliases": [
+        "Cable Lat Pulldown",
+        "Seated Lat Pulldown",
+        "Standard Lat Pulldown",
+        "Front Lat Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Shoulders",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.07,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A seated cable pulldown that brings the bar down in front of the head to just below chin height, loading the lats through a full vertical pull.",
+      "instructions": [
+        "Attach a wide bar to the high pulley and set the thigh pad snug.",
+        "Sit down and take the bar with palms forward and hands well outside your shoulders.",
+        "Sit tall with a slight backward lean and your arms fully extended.",
+        "Pull your shoulder blades down before you bend your elbows.",
+        "Draw the bar down in front of your head to just below chin height and pause with the lats contracted.",
+        "Let the bar rise slowly to full arm extension and repeat."
+      ],
+      "video": "videos/lat-pulldown.mp4",
+      "image": "images/lat-pulldown.webp",
+      "legacyIds": [
+        "0198"
+      ],
+      "url": "https://movekit.com/exercises/lat-pulldown",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "304",
+      "slug": "leaning-cable-lateral-raise",
+      "name": "Leaning Cable Lateral Raise",
+      "aliases": [
+        "Leaning Single-Arm Cable Lateral Raise",
+        "Cable Lean-Away Lateral Raise",
+        "Low Cable Leaning Lateral Raise"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Trapezius",
+        "Core",
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 4.67,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A single-arm cable lateral raise done leaning away from the machine, which lengthens the side delt at the bottom.",
+      "instructions": [
+        "Set a cable pulley to its lowest position and attach a single handle.",
+        "Stand side-on to the stack and grip the machine upright with your near hand.",
+        "Take the handle in your outside hand with a neutral grip across your body.",
+        "Straighten the supporting arm and lean away from the stack until your torso is angled out.",
+        "Raise the working arm out to the side with a slight elbow bend until it reaches shoulder height.",
+        "Lower slowly back across your body, then finish the set and switch sides."
+      ],
+      "video": "videos/leaning-cable-lateral-raise.mp4",
+      "image": "images/leaning-cable-lateral-raise.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/leaning-cable-lateral-raise",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "179",
+      "slug": "machine-cable-v-bar-push-downs",
+      "name": "Machine Cable V Bar Push Downs",
+      "aliases": [
+        "Parallel-Grip Pushdown",
+        "Cable Neutral-Grip Pushdown",
+        "Parallel-Grip Tricep Pushdown",
+        "Close-Grip Cable Pushdown",
+        "Machine Cable Parallel-Grip Pushdowns"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.6,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A parallel-grip cable pushdown that isolates all three heads of the triceps through a clean, controlled extension.",
+      "instructions": [
+        "Attach a short parallel-grip handle to a high cable pulley and stand facing the machine with feet hip-width apart.",
+        "Grip both sides of the parallel handle with a neutral grip, palms facing each other.",
+        "Tuck your elbows in close to your sides and pull the handle down to chest height as the start.",
+        "Brace your core and press the handle down by extending your elbows, keeping them pinned.",
+        "Lock the arms out fully at the bottom with a brief squeeze of the triceps.",
+        "Let the handle travel slowly back up to chest height under control before the next rep."
+      ],
+      "video": "videos/machine-cable-v-bar-push-downs.mp4",
+      "image": "images/machine-cable-v-bar-push-downs.webp",
+      "legacyIds": [
+        "0241"
+      ],
+      "url": "https://movekit.com/exercises/machine-cable-v-bar-push-downs",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "72",
+      "slug": "machine-face-pulls",
+      "name": "Cable Rope Face Pulls",
+      "aliases": [
+        "Standing Cable Face Pull",
+        "Standing Rope Face Pull",
+        "High Cable Face Pull",
+        "Rear Delt Face Pull",
+        "Cable Rope Face Pull"
+      ],
+      "primaryMuscles": [
+        "Shoulders"
+      ],
+      "secondaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.8,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A high-cable rope pull to the face that trains the rear delts and upper back: the go-to fix for forward-rolled shoulders.",
+      "instructions": [
+        "Set the cable to slightly above eye level and attach a rope handle at the end of the cable.",
+        "Grip the rope with palms facing inward and step back until the cable has tension in the start position.",
+        "Plant your feet shoulder-width apart and brace your core, leaning back only slightly to balance the load.",
+        "Pull the rope toward your face, leading with the elbows and keeping them high and wide.",
+        "Squeeze the rear shoulders and upper back hard at the end of the pull, ears between the rope ends.",
+        "Return slowly to the start over 2 to 3 seconds, keeping the elbows up the entire way back."
+      ],
+      "video": "videos/machine-face-pulls.mp4",
+      "image": "images/machine-face-pulls.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-face-pulls",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "190",
+      "slug": "machine-pulldown",
+      "name": "Machine Pulldown",
+      "aliases": [
+        "Seated Machine Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 10.47,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A seated cable lat pulldown that trains the lats and biceps by pulling a wide bar from overhead toward the upper chest.",
+      "instructions": [
+        "Sit on the machine and lock your thighs under the pad with feet flat on the floor.",
+        "Grip the bar wide with both hands, palms facing forward.",
+        "Lean your torso back about 10 to 15 degrees and pull your shoulder blades down to set the lats.",
+        "Pull the bar down to the upper chest by driving the elbows down and back, not by yanking with the arms.",
+        "Pause briefly at the bottom with the bar at your collarbones, squeezing the lats hard.",
+        "Let the bar travel slowly back up over 2 to 3 seconds until your arms are overhead with your elbows still slightly bent."
+      ],
+      "video": "videos/machine-pulldown.mp4",
+      "image": "images/machine-pulldown.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/machine-pulldown",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "191",
+      "slug": "machine-seated-cable-row",
+      "name": "Machine Seated Cable Row",
+      "aliases": [
+        "Close-Grip Seated Cable Row",
+        "V-Bar Seated Row",
+        "Close-Grip Cable Row"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.07,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A seated cable row that trains the lats, mid-back, and biceps through a clean horizontal pull: the benchmark row in any gym.",
+      "instructions": [
+        "Sit on the machine and brace your feet against the platform with your knees slightly bent.",
+        "Grip the handle, keep your torso upright or slightly reclined, and let the cable pull your arms fully extended.",
+        "Sit tall with a flat back and pull your shoulder blades down and back to set the start position.",
+        "Pull the handle to your lower chest or upper stomach by driving the elbows back behind the body.",
+        "Squeeze the mid-back hard at the top of the pull, pausing for a full beat before reversing.",
+        "Let the handle travel slowly back forward over 2 to 3 seconds, fighting the cable the whole way."
+      ],
+      "video": "videos/machine-seated-cable-row.mp4",
+      "image": "images/machine-seated-cable-row.webp",
+      "legacyIds": [
+        "0861",
+        "1323"
+      ],
+      "url": "https://movekit.com/exercises/machine-seated-cable-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "194",
+      "slug": "narrow-pulldown",
+      "name": "Narrow Pulldown",
+      "aliases": [
+        "Narrow Lat Pulldown",
+        "Narrow-Grip Cable Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A close-grip lat pulldown that bias-loads the lower lats and biceps: the narrow-grip take on the classic vertical pull.",
+      "instructions": [
+        "Attach a short, bent pulldown bar to the cable and sit on the machine with your thighs locked under the pad.",
+        "Grip the bar with a narrow overhand grip, palms facing the machine, and let your arms extend fully overhead.",
+        "Start nearly upright and draw your shoulder blades down as you begin the pull. Let your torso lean back slightly as the bar approaches your upper chest.",
+        "Pull the handle down to your upper chest by driving the elbows down close to the sides of your body.",
+        "Pause briefly at the bottom with the handle at your collarbones, squeezing the lower lats hard.",
+        "Let the handle travel slowly back overhead over 2 to 3 seconds until your arms are fully extended."
+      ],
+      "video": "videos/narrow-pulldown.mp4",
+      "image": "images/narrow-pulldown.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/narrow-pulldown",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "322",
+      "slug": "neutral-grip-lat-pulldown",
+      "name": "Neutral-Grip Lat Pulldown",
+      "aliases": [
+        "Parallel-Grip Lat Pulldown",
+        "V-Bar Lat Pulldown",
+        "Neutral Grip Pulldown",
+        "Hammer-Grip Lat Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.33,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A cable pulldown pulled on a V-bar with palms facing each other, keeping the shoulders and wrists neutral.",
+      "instructions": [
+        "Clip a V-bar or parallel handle onto the high pulley of a pulldown station.",
+        "Sit down and lock your thighs under the pad.",
+        "Take the handle with palms facing each other and straighten your arms.",
+        "Pull your shoulder blades down and keep your chest tall.",
+        "Draw the handle down to about chin height while keeping your elbows tucked in and slightly in front of your torso.",
+        "Return slowly until your arms are fully extended and repeat."
+      ],
+      "video": "videos/neutral-grip-lat-pulldown.mp4",
+      "image": "images/neutral-grip-lat-pulldown.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/neutral-grip-lat-pulldown",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "757",
+      "slug": "overhead-cable-curl",
+      "name": "Overhead Cable Curl",
+      "aliases": [
+        "High-Pulley Cable Biceps Curl",
+        "Crucifix Cable Curl",
+        "Dual High-Cable Curl"
+      ],
+      "primaryMuscles": [
+        "Biceps"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.67,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing two-arm biceps curl on a dual cable machine, with both handles held out to the sides at or above shoulder height.",
+      "instructions": [
+        "Set both pulleys above shoulder height, attach a handle to each, and select the same weight on both stacks.",
+        "Stand centered between the stacks, facing forward, with your feet about hip-width apart and your torso upright.",
+        "Take a handle in each hand with your palms facing up and extend your arms out to the sides toward the pulleys until the cables are taut.",
+        "Exhale and bend your elbows, bringing both handles toward the sides of your head while your upper arms stay out to the sides.",
+        "Pause briefly at the top with your hands beside your head and squeeze your biceps.",
+        "Inhale and straighten your elbows slowly until your arms are back out to the sides, keeping your feet planted and your torso still."
+      ],
+      "video": "videos/overhead-cable-curl.mp4",
+      "image": "images/overhead-cable-curl.webp",
+      "legacyIds": [
+        "1636"
+      ],
+      "url": "https://movekit.com/exercises/overhead-cable-curl",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "335",
+      "slug": "reverse-grip-tricep-pushdown",
+      "name": "Reverse-Grip Tricep Pushdown",
+      "aliases": [
+        "Underhand Tricep Pushdown",
+        "Reverse-Grip Cable Pushdown",
+        "Supinated-Grip Pushdown",
+        "Underhand-Grip Triceps Pushdown"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 5.33,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": false,
+      "description": "A cable pushdown taken with the palms up, keeping the elbows tucked so the triceps extend the arm through a long range.",
+      "instructions": [
+        "Set an angled bar on the high pulley of a cable stack and select your weight.",
+        "Face the machine and grip the bar palms up with your hands shoulder-width apart.",
+        "Pull your elbows in against your ribs and hinge forward very slightly.",
+        "Press the bar down by straightening your elbows, keeping your upper arms still.",
+        "Stop just short of lockout and hold the bottom for a beat.",
+        "Let the bar rise under control toward chest height, bending your elbows past 90 degrees while keeping your upper arms by your ribs."
+      ],
+      "video": "videos/reverse-grip-tricep-pushdown.mp4",
+      "image": "images/reverse-grip-tricep-pushdown.webp",
+      "legacyIds": [
+        "0207"
+      ],
+      "url": "https://movekit.com/exercises/reverse-grip-tricep-pushdown",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "705",
+      "slug": "shoulder-width-neutral-grip-bar-lat-pulldown",
+      "name": "Shoulder-Width Neutral-Grip Bar Lat Pulldown",
+      "aliases": [
+        "Shoulder-Width Parallel-Grip Lat Pulldown",
+        "Medium Neutral-Grip Lat Pulldown",
+        "Palms-Facing Bar Lat Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Trapezius",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.93,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A seated cable lat pulldown on a bar held with a neutral grip at about shoulder width, training the lats and upper back.",
+      "instructions": [
+        "Sit on the seat facing the weight stack with both feet flat on the floor and your thighs snug under the pads.",
+        "Reach up and take the bar by its angled ends with a neutral grip, palms facing each other, hands about shoulder width apart or a touch wider.",
+        "Extend your arms fully overhead, raise your chest, tighten your midsection, and keep your shoulders lowered and well clear of your ears.",
+        "Push your elbows downward and outward to your sides, bringing the bar toward your chin and upper chest while your torso stays still.",
+        "Stop when your elbows are down beside your torso and your shoulder blades are down and back, without dragging the bar any further.",
+        "Let the bar rise under control, straightening your elbows fully and letting your shoulders lift slightly, then start the next repetition from straight arms."
+      ],
+      "video": "videos/shoulder-width-neutral-grip-bar-lat-pulldown.mp4",
+      "image": "images/shoulder-width-neutral-grip-bar-lat-pulldown.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/shoulder-width-neutral-grip-bar-lat-pulldown",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "350",
+      "slug": "single-arm-cable-fly",
+      "name": "Single-Arm Cable Fly",
+      "aliases": [
+        "One-Arm Cable Fly",
+        "Single-Arm Cable Chest Fly",
+        "Unilateral Cable Fly",
+        "One-Arm Standing Cable Fly"
+      ],
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Triceps",
+        "Core"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 9.6,
+      "met": 3.5,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "One-arm standing cable fly that adducts a single working arm while the trunk resists being pulled around.",
+      "instructions": [
+        "Set one pulley to roughly shoulder height and select a light load.",
+        "Take the handle in the hand nearest the stack, rest the other hand on your hip and step out until the cable is taut.",
+        "Stand with your feet wide and side by side and brace your abdominals.",
+        "Keep a soft bend in the working elbow and sweep the hand across your body to the midline.",
+        "Hold the contraction briefly without letting your torso rotate toward the pulley.",
+        "Let the arm travel back out under control until the chest lengthens, then repeat and switch sides."
+      ],
+      "video": "videos/single-arm-cable-fly.mp4",
+      "image": "images/single-arm-cable-fly.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-arm-cable-fly",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "353",
+      "slug": "single-arm-lat-pulldown",
+      "name": "Single-Arm Lat Pulldown",
+      "aliases": [
+        "One-Arm Lat Pulldown",
+        "Single-Arm Cable Pulldown",
+        "Unilateral Lat Pulldown",
+        "One-Arm Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Trapezius",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.73,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "One-arm cable pulldown that loads a single lat and lets the shoulder blade travel through its full range.",
+      "instructions": [
+        "Set a single handle on a high pulley and choose a load you can control through the full range.",
+        "Sit facing the stack with the working shoulder lined up under the cable.",
+        "Reach up and let the shoulder blade rise, keeping your ribs down and your abs braced.",
+        "Depress the shoulder blade first, then drive the elbow down and back toward your hip.",
+        "Pause where the lat is fully shortened and hold the torso square to the stack.",
+        "Return slowly to a full overhead stretch, finish the reps, then switch sides."
+      ],
+      "video": "videos/single-arm-lat-pulldown.mp4",
+      "image": "images/single-arm-lat-pulldown.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-arm-lat-pulldown",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "354",
+      "slug": "single-arm-overhead-cable-extension",
+      "name": "Single-Arm Overhead Cable Extension",
+      "aliases": [
+        "One-Arm Overhead Cable Extension",
+        "Unilateral Overhead Cable Extension",
+        "One-Arm Overhead Tricep Cable Extension"
+      ],
+      "primaryMuscles": [
+        "Triceps"
+      ],
+      "secondaryMuscles": [],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation",
+        "Push"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 8.0,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "push",
+      "isUnilateral": true,
+      "description": "A standing single-arm cable extension with the handle held overhead, straightening the elbow against cable resistance.",
+      "instructions": [
+        "Attach a single handle to the low pulley of a cable stack and select your weight.",
+        "Take the handle in one hand and turn to face away from the machine.",
+        "Raise the working arm overhead so the upper arm sits beside your head.",
+        "Bend the elbow to let the handle travel down behind your head under control.",
+        "Extend the elbow to press the handle back overhead, stopping short of a hard lockout.",
+        "Complete the set, then swap hands and repeat on the other side."
+      ],
+      "video": "videos/single-arm-overhead-cable-extension.mp4",
+      "image": "images/single-arm-overhead-cable-extension.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/single-arm-overhead-cable-extension",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "692",
+      "slug": "standing-cable-chop",
+      "name": "Standing Cable Chop",
+      "aliases": [
+        "High-to-Low Standing Cable Wood Chop",
+        "Standing High-Pulley Cable Chop"
+      ],
+      "primaryMuscles": [
+        "Core"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Quadriceps",
+        "Glutes"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Rotation",
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "durationSeconds": 8.53,
+      "met": 5.0,
+      "mechanic": "compound",
+      "forceType": "other",
+      "isUnilateral": true,
+      "description": "Pull a high cable handle on a diagonal from head height on the machine side to outside the far hip, turning the trunk to work the obliques and abs.",
+      "instructions": [
+        "Attach a single D-handle to the top pulley of a cable machine and select a load you can move with control.",
+        "Stand side-on to the machine with the pulley high on your near side, step out until the cable is taut, and set your feet wider than shoulder-width with soft knees.",
+        "Reach up and wrap both hands around the handle at about head height on the machine side, with the far arm crossing your body almost straight and the near elbow bent.",
+        "Brace your trunk and pull the handle down and across your body on a diagonal, turning your chest and hips away from the machine while your torso stays tall.",
+        "Shift your weight onto the far leg as you turn, bending that knee, straightening the near leg and letting its foot pivot, and stop with your arms extended and your hands outside the far hip at waist height.",
+        "Reverse the path slowly, turning back toward the machine until the handle returns to head height, then finish the set and repeat with the other side facing the stack."
+      ],
+      "video": "videos/standing-cable-chop.mp4",
+      "image": "images/standing-cable-chop.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/standing-cable-chop",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "382",
+      "slug": "standing-cable-hip-abduction",
+      "name": "Standing Cable Hip Abduction",
+      "aliases": [
+        "Standing Low-Pulley Hip Abduction"
+      ],
+      "primaryMuscles": [
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Quadriceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Hip Abduction"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 6.13,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": true,
+      "description": "A standing cable isolation that lifts one leg out to the side against a low pulley to load the hip abductors.",
+      "instructions": [
+        "Attach an ankle strap to the low pulley of a cable machine.",
+        "Fasten the strap around the ankle of the leg furthest from the machine.",
+        "Stand side on with the cable across the front of your standing leg and hold the frame for balance.",
+        "Brace your trunk and keep both hips level and facing forward.",
+        "Lift the cuffed leg out to the side with the knee straight while keeping the pelvis level and trunk steady.",
+        "Return under control without letting the weight stack touch down, then repeat and switch sides."
+      ],
+      "video": "videos/standing-cable-hip-abduction.mp4",
+      "image": "images/standing-cable-hip-abduction.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/standing-cable-hip-abduction",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "385",
+      "slug": "straight-arm-lat-pulldown",
+      "name": "Straight-Arm Lat Pulldown",
+      "aliases": [
+        "Cable Straight Arm Pulldown",
+        "Straight-Arm Pulldown",
+        "Standing Straight-Arm Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Trapezius",
+        "Core"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.87,
+      "met": 3.0,
+      "mechanic": "isolation",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Standing cable pulldown with near straight arms that isolates shoulder extension and keeps the lats loaded.",
+      "instructions": [
+        "Attach a lat bar to a high pulley and stand a step back from the stack.",
+        "Take an overhand grip at shoulder width and hinge forward slightly at the hips.",
+        "Set a small bend in your elbows and hold that angle for the whole set.",
+        "Depress your shoulder blades and sweep the handle down toward your thighs.",
+        "Squeeze the lats at the bottom without folding the trunk forward.",
+        "Let the handle rise back to head height under control and repeat."
+      ],
+      "video": "videos/straight-arm-lat-pulldown.mp4",
+      "image": "images/straight-arm-lat-pulldown.webp",
+      "legacyIds": [
+        "0237",
+        "0238"
+      ],
+      "url": "https://movekit.com/exercises/straight-arm-lat-pulldown",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "549",
+      "slug": "straight-arm-rope-pulldown-light",
+      "name": "Straight Arm Rope Pulldown (Light)",
+      "aliases": [
+        "Light Straight-Arm Pulldown",
+        "Light Straight-Arm Rope Pulldown",
+        "Light-Load Straight-Arm Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Core",
+        "Triceps"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.0,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "A standing straight-arm pulldown on a rope: the shoulders extend and the hands sweep from high toward the thighs.",
+      "instructions": [
+        "Clip a rope to a high cable and stand facing the stack, feet about hip width.",
+        "Take a neutral grip on the rope and hinge deeply forward at the hips with a neutral spine, reaching the arms long toward the high pulley.",
+        "Keep both elbows nearly straight, not locked hard and not bent into a row.",
+        "Depress the shoulder blades and sweep the hands down toward the thighs.",
+        "Stop when the lats are short, then raise the rope back to the high start under control.",
+        "Let your torso rise as you pull down, then hinge forward on the return; do not squat or curl."
+      ],
+      "video": "videos/straight-arm-rope-pulldown-light.mp4",
+      "image": "images/straight-arm-rope-pulldown-light.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/straight-arm-rope-pulldown-light",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "405",
+      "slug": "wide-grip-lat-pulldown",
+      "name": "Wide-Grip Lat Pulldown",
+      "aliases": [
+        "Wide-Grip Cable Lat Pulldown",
+        "Wide-Grip Cable Pulldown",
+        "Wide-Bar Lat Pulldown",
+        "Wide-Bar Pulldown"
+      ],
+      "primaryMuscles": [
+        "Back"
+      ],
+      "secondaryMuscles": [
+        "Biceps",
+        "Shoulders",
+        "Trapezius",
+        "Core",
+        "Forearms"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 9.07,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Seated cable pulldown taken wider than shoulder width, pulling the bar to the chest with the lats.",
+      "instructions": [
+        "Attach a wide bar to the pulldown station and set the thigh pads snug.",
+        "Sit down and take an overhand grip clearly outside shoulder width.",
+        "Sit tall with braced abs and only a slight backward lean of the torso.",
+        "Depress your shoulder blades, then pull the bar toward your upper chest.",
+        "Stop when your elbows reach your torso and hold for a beat.",
+        "Let the bar rise under control to a full overhead stretch and repeat."
+      ],
+      "video": "videos/wide-grip-lat-pulldown.mp4",
+      "image": "images/wide-grip-lat-pulldown.webp",
+      "legacyIds": [],
+      "url": "https://movekit.com/exercises/wide-grip-lat-pulldown",
+      "attribution": "© MoveKit (https://movekit.com)"
+    },
+    {
+      "id": "407",
+      "slug": "wide-grip-seated-cable-row",
+      "name": "Wide-Grip Seated Cable Row",
+      "aliases": [
+        "Wide-Grip Cable Row",
+        "Wide Bar Seated Row",
+        "Wide-Grip Seated Row"
+      ],
+      "primaryMuscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Biceps",
+        "Core",
+        "Lower Back"
+      ],
+      "equipment": [
+        "Cable Machine"
+      ],
+      "implementsNeeded": null,
+      "movementPattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "durationSeconds": 7.2,
+      "met": 4.2,
+      "mechanic": "compound",
+      "forceType": "pull",
+      "isUnilateral": false,
+      "description": "Seated cable row taken on a wide bar, pulling to the upper abdomen with the elbows away from the ribs.",
+      "instructions": [
+        "Attach a wide bar to a seated row station and set the load.",
+        "Sit with your feet on the plate, knees slightly bent, and take an overhand grip outside shoulder width.",
+        "Sit tall, brace your abs and pull your shoulder blades down away from your ears.",
+        "Row the bar to your upper abdomen with the elbows traveling out and back.",
+        "Squeeze the shoulder blades together for a beat with the torso still.",
+        "Extend the arms slowly to a full stretch without rounding your back and repeat."
+      ],
+      "video": "videos/wide-grip-seated-cable-row.mp4",
+      "image": "images/wide-grip-seated-cable-row.webp",
+      "legacyIds": [
+        "0218"
+      ],
+      "url": "https://movekit.com/exercises/wide-grip-seated-cable-row",
+      "attribution": "© MoveKit (https://movekit.com)"
+    }
+  ]
+}
